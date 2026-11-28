@@ -14210,7 +14210,7 @@
  {
   "country": "Micronesia",
   "route": "visafree",
-  "summary": "No visa is needed for a tourist visit. The FSM Embassy states that a valid passport, sufficient funds and proof of onward travel are enough for entry for 30 days. Carry a return or onward ticket and note that you must know your island (Pohnpei, Chuuk, Yap or Kosrae) because there are no sea links between them. Rule as stated on the FSM Embassy page, checked 2026-10-16.",
+  "summary": "No visa or written entry permit is needed for a tourist visit of 30 days or less. The FSM Embassy states that a valid passport, sufficient funds and proof of onward travel are sufficient. Embassy-published regulations require passport validity for at least 120 days beyond the authorised duration of stay. For an extension beyond 30 days, apply in person to immigration; an additional 60 days may be granted. Confirm current forms and any infected-area vaccination requirements before travel.",
   "applyLinks": [
    {
     "label": "Official entry requirements (FSM Embassy visitors FAQ)",
@@ -14221,7 +14221,7 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid passport; 6 months validity beyond arrival is the usual rule (US State Dept page, which blocks automated checks). Keep blank pages."
+    "note": "Embassy-published immigration regulations, Part 2.2: passport valid at entry and for at least 120 days beyond the authorised duration of stay."
    },
    {
     "item": "Return or onward ticket",
@@ -14237,11 +14237,11 @@
    },
    {
     "item": "Yellow fever certificate",
-    "note": "Only if arriving from an infected area"
+    "note": "CDC currently states no yellow fever entry requirement. Older embassy-published regulations include vaccination certificates when arriving from areas infected with yellow fever, smallpox or cholera. Current enforcement and infected-area list are UNVERIFIED."
    },
    {
     "item": "Immigration and customs forms",
-    "note": "Handed out on the flight or at the airport"
+    "note": "The immigration regulations require a completed Immigration and Departure Control Record Form 5004 on arrival. The current CIQ form and delivery method are UNVERIFIED."
    }
   ],
   "photo": {
@@ -14257,21 +14257,25 @@
   "biometrics": "UNVERIFIED",
   "centres": "Not applicable",
   "warnings": [
-   "Stay limit is 30 days; longer stays need a permit from FSM immigration, so do not overstay.",
-   "Most flights from India connect through Guam or Honolulu (US territory or state). An Indian passport holder normally needs a US visa even to transit there, so check the routing before you book. This is not stated on the FSM page.",
-   "The exemption end date is not stated on the page read; confirm with the airline before flying.",
-   "Entry rules were read on a single embassy page; treat it as the rule as of 2026-10-16."
+   "A stay beyond 30 days requires an immigration application; an additional 60 days may be granted, not automatically provided.",
+   "Carry proof of onward travel to a destination where your travel documents will be accepted.",
+   "The immigration regulations require document checks on commercial flights between FSM states, even after a domestic connection.",
+   "Guam or Honolulu connections involve US immigration requirements; obtain routing-specific advice before booking. The FSM exemption does not waive another country's visa.",
+   "Keep your passport valid for at least 120 days beyond your authorised stay, as required by the embassy-linked regulations, and confirm with the airline."
   ],
   "unverified": [
-   "Departure tax amount",
-   "Arrival form requirement",
-   "Whether an Indian-specific rule exists on an FSM immigration page (the official FSM government site did not open)",
-   "Biometrics at the border"
+   "Current departure tax amount: destination-government fee schedule not read",
+   "Current CIQ or online arrival form and border biometrics",
+   "Current amendment status of embassy-linked immigration regulations",
+   "Current infected-area vaccination requirements: older regulations differ from CDC's current yellow fever entry listing"
   ],
   "sources": [
-   "https://fsmembassy.fm/for-guests-visitors"
+   "https://fsmembassy.fm/for-guests-visitors",
+   "https://fsmembassy.fm/for-guests-visitors/",
+   "https://fsmembassy.fm/wp-content/uploads/2022/05/RevFSMImmigrationReg.pdf",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/micronesia"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-29",
   "confidence": "partial"
  },
  {

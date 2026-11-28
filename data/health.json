@@ -719,17 +719,21 @@
   "recommendedVaccines": [
    "Hepatitis A (consider, for most travelers, especially rural areas or street food)",
    "Hepatitis B",
-   "Measles-mumps-rubella (MMR) up to date, per CDC"
+   "Measles-mumps-rubella (MMR) up to date, per CDC",
+   "Routine vaccines and COVID-19 up to date",
+   "Rabies pre-exposure vaccine for higher-risk activities or limited access to prompt treatment, after medical assessment",
+   "Mpox vaccine for adults anticipating higher-risk sexual or intimate contact, per CDC"
   ],
   "malaria": "none",
   "otherHealth": [],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/monaco"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-29",
   "confidence": "partial",
   "unverified": [
-   "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
+   "WHO ITH and destination health ministry entry requirements not verified; yellow fever rule confirmed from CDC only",
+   "Malaria absence not independently reverified: destination page has no malaria entry and the linked country table was unavailable"
   ]
  },
  {
@@ -2480,16 +2484,18 @@
   ],
   "malaria": "some areas",
   "otherHealth": [
-   "CDC: elevated chikungunya risk, dengue, Zika, New World screwworm notice"
+   "CDC reports elevated chikungunya risk, dengue and Zika risk, and New World screwworm myiasis risk.",
+   "CDC reports increased cyclosporiasis in returning travellers, including Cancun and Riviera Maya, and increased cutaneous leishmaniasis in Mexico.",
+   "CDC lists a Level 1 Rocky Mountain spotted fever notice for northern states along the US border, and the global measles notice."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mexico"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-29",
   "confidence": "partial",
   "unverified": [
-   "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
-   "CDC lists no entry rule for travellers from India specifically; India is not a yellow fever risk country"
+   "WHO ITH country list and destination health ministry not independently checked; entry requirements and vaccine recommendations rechecked against the full CDC page",
+   "India-specific wording is not published by CDC; CDC states that yellow fever vaccine is not required for Mexico from any country"
   ]
  },
  {
@@ -3776,17 +3782,22 @@
   "recommendedVaccines": [
    "Hepatitis A",
    "Hepatitis B",
-   "Rabies (dogs sometimes rabid)"
+   "Measles-mumps-rubella (MMR) up to date, per CDC",
+   "Rabies pre-exposure vaccine for higher-risk activities or limited access to prompt treatment, after medical assessment",
+   "Tick-borne encephalitis vaccine for extensive tick exposure in endemic areas; consider for other outdoor exposure after medical assessment",
+   "Routine vaccines and COVID-19 up to date",
+   "Mpox vaccine for adults anticipating higher-risk sexual or intimate contact, per CDC"
   ],
   "malaria": "none",
   "otherHealth": [],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/moldova"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-29",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"
+   "WHO ITH and destination health ministry entry requirements not verified; yellow fever rule confirmed from CDC only",
+   "Malaria absence not independently reverified: destination page has no malaria entry and the linked country table was unavailable"
   ]
  },
  {
@@ -5742,15 +5753,19 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "Dengue risk (CDC)"
+   "Dengue risk (CDC)",
+   "CDC lists the global measles Level 1 notice; international travellers should be fully vaccinated against measles."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/micronesia"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/micronesia",
+   "https://fsmembassy.fm/wp-content/uploads/2022/05/RevFSMImmigrationReg.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-29",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only"
+   "WHO ITH country list and destination health ministry not checked; CDC Travelers Health was read in full",
+   "Older embassy-published immigration regulations require vaccination certificates for arrivals from areas infected with yellow fever, smallpox or cholera; current enforcement was not confirmed and CDC currently lists no yellow fever entry requirement",
+   "No malaria prevention section appeared on the CDC destination page; a separate official statement establishing zero transmission was not obtained"
   ]
  },
  {

@@ -1,6 +1,6 @@
 {
   "about": "Active travel alerts for an Indian passport holder: airline suspensions, Indian embassy or MEA advisories, entry restrictions and closures. An alert stays listed until it is lifted. sourceLevel is official (official page read) or news (reported by news, official page not read yet).",
-  "lastChecked": "2026-11-28",
+  "lastChecked": "2026-11-29",
   "alerts": [
     {
       "id": "saudi-arabia-air-india-suspension",
@@ -397,6 +397,37 @@
       "sources": [
         "https://passport.govmu.org/passport/?p=1494",
         "https://passport.govmu.org/passport/wp-content/uploads/2026/08/EBOLA-VIRUS-DISEASE-TRAVEL-ADVISORY.pdf"
+      ]
+    },
+    {
+      "id": "mexico-indian-travel-documents-trafficking-2025",
+      "country": "Mexico",
+      "type": "advisory",
+      "severity": "high",
+      "title": "Indian Embassy warns of trafficking linked to undocumented travel",
+      "summary": "The Embassy of India reports Indian citizens being kidnapped, held hostage, assaulted and subjected to ransom demands after using agents or traffickers promising entry into Mexico without proper documentation. It warns against these agents and calls for travel only through legal and official immigration channels. Rescue is not guaranteed.",
+      "since": "2025-05-25",
+      "until": "",
+      "lastChecked": "2026-11-29",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.indiainmexico.gov.in/",
+        "https://eoi-mexico-prod-ap-south-1-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/updates/pdfs/Travel_Advisory_for_Mexico-25_may_2025.pdf"
+      ]
+    },
+    {
+      "id": "moldova-transit-entry-refusals-2026-01-05",
+      "country": "Moldova",
+      "type": "advisory",
+      "severity": "medium",
+      "title": "Tightened border checks for transit through Moldova",
+      "summary": "The Indian Embassy in Bucharest reports entry refusals at Chisinau airport for travellers continuing to Ukraine or other regional destinations, despite valid transit and destination visas. Moldovan authorities have tightened border checks, and passengers must satisfactorily justify their purpose of travel and onward journey. The Embassy advises Indian nationals to exercise utmost caution when planning these journeys.",
+      "since": "2026-01-05",
+      "until": "",
+      "lastChecked": "2026-11-29",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.eoibucharest.gov.in/alert_detail/?alertid=118"
       ]
     }
   ]

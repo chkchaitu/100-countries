@@ -1398,7 +1398,7 @@
       "name": "Mexico",
       "trip": "P",
       "category": "conditional",
-      "rule": "Visa required, but exempt with a valid visa or residence from the US, Canada, Japan, UK or Schengen.",
+      "rule": "Visa required for Indian ordinary passport holders unless carrying a valid visa from Canada, the US, Japan, the UK or a Schengen country, or proof of permanent residence in one of those countries or Chile, Colombia or Peru. Tourist and other unpaid visits cannot exceed 180 days. A valid passport is required; entry remains subject to immigration approval.",
       "easedBy": [
         "US",
         "CA",
@@ -1408,10 +1408,12 @@
       ],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.inm.gob.mx/gobmx/word/index.php/paises-requieren-visa-para-mexico/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-11-29",
+      "note": "Indian nationals are listed by INM as requiring a visa. Qualifying residence must be permanent, not any residence permit. INM lists valid foreign visas without a multiple-entry condition on the page read. Confirm the exact document accepted before travel.",
+      "confidence": "official"
     },
     {
       "country": "Colombia",
@@ -3129,15 +3131,18 @@
       "name": "Micronesia",
       "trip": "AB",
       "category": "visa_free",
-      "rule": "Visa not required for visits of 30 days or less. No entry permit needed up to 30 days; longer stays need an Entry Permit application (non-US nationals may be granted an extension of up to 60 days). Passport valid at least 120 days beyond entry. Proof of onward or return travel required. Complete the Customs, Immigration and Quarantine form on the flight. No vaccinations required unless arriving from an infected area, so no yellow fever certificate for arrivals from India (verify if transiting endemic countries). Departure tax US$20 at each airport. Each state (Yap, Chuuk, Pohnpei, Kosrae) has its own immigration check. No special easing from US/UK/Schengen visas, none needed.",
+      "rule": "No visa or written entry permit is needed for a non-citizen visit of 30 days or less. Carry a valid passport, sufficient funds and proof of onward travel. The embassy-published immigration regulations require the passport to remain valid for at least 120 days beyond the authorised duration of stay, not merely 120 days after arrival. Complete the immigration arrival record. A visitor wishing to remain beyond 30 days must apply in person to immigration for an extension; an additional 60 days may be granted. Domestic commercial flights between FSM states are subject to immigration document checks. Departure tax is UNVERIFIED on a destination-government source. CDC lists no yellow fever vaccine entry requirement; older immigration regulations contain an infected-area vaccination clause, so confirm requirements if arriving from an infected area.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
         "https://www.fsmtravel.com/entry-requirements",
-        "https://fsmembassy.fm/faq"
+        "https://fsmembassy.fm/faq",
+        "https://fsmembassy.fm/for-guests-visitors/",
+        "https://fsmembassy.fm/wp-content/uploads/2022/05/RevFSMImmigrationReg.pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Rule read on fsmtravel.com entry page (FSM visitor site, ownership not confirmed official) and FSM embassy FAQ snippet; it does not name Indian nationals separately. UNVERIFIED: FSM government site visa page 404. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-11-29",
+      "note": "Part 3.1 of the embassy-published FSM Immigration Regulations exempts all non-citizens visiting for 30 days or less, including Indian ordinary passport holders. Part 2.2 requires passport validity for at least 120 days beyond the authorised stay. The embassy still links these older regulations; their current amendment status is UNVERIFIED. Confirm with the airline before travel.",
+      "confidence": "partial"
     },
     {
       "country": "Nauru",
