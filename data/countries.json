@@ -1806,8 +1806,8 @@
   "places": [
    {
     "name": "Prince's Palace",
-    "note": "",
-    "fee": "about ₹1,400"
+    "note": "State Apartments visits are currently closed and will reopen in spring 2027. Exact 2027 opening date not announced. Published 2026 season ran from 30 March to 15 October.",
+    "fee": "EUR 13 adult; EUR 11 student; EUR 8 ages 6 to 17; free under 6 (published tariff, recheck for 2027)"
    },
    {
     "name": "Monte Carlo Casino",
@@ -1847,17 +1847,20 @@
   ],
   "cautions": [
    "Schengen visa needed; apply 3 to 6 months ahead; EES biometric check live since 10 Apr 2026",
-   "Monaco Grand Prix dates differ between sources: recheck"
+   "Monaco Grand Prix dates differ between sources: recheck",
+   "Prince's Palace State Apartments are closed until spring 2027; the Palace may also close without prior notice."
   ],
   "neighbours": [
    "France",
    "Italy"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Monaco"
+   "https://en.wikipedia.org/wiki/Monaco",
+   "https://www.visitepalaisdemonaco.com/",
+   "https://www.palais.mc/en/sovereign-house/the-palace-guards-1-24.html"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-11-29",
+  "confidence": "partial",
   "iso": "mc",
   "currency": {
    "name": "Euro",
@@ -6221,8 +6224,8 @@
   "places": [
    {
     "name": "Chichen Itza",
-    "note": "",
-    "fee": "about ₹3,000 to ₹3,500"
+    "note": "Open daily 08:00 to 17:00; last entry 16:00, clearing starts 16:30.",
+    "fee": "MXN 697 for foreign visitors: MXN 105 INAH fee plus MXN 592 Yucatan state fee"
    },
    {
     "name": "Teotihuacan",
@@ -6277,14 +6280,19 @@
   ],
   "cautions": [
    "Hurricane season Jun to Nov, highest risk Aug to Oct: buy flexible tickets and insurance",
-   "Day of the Dead draws crowds"
+   "Day of the Dead draws crowds",
+   "Indian Embassy advisory: agents and traffickers promising entry without proper documents have exposed Indian citizens to kidnapping, assault and ransom demands. Use legal immigration channels."
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Mexico"
+   "https://en.wikipedia.org/wiki/Mexico",
+   "https://www.inah.gob.mx/zonas/146-zona-arqueologica-de-chichen-itza",
+   "https://www.inah.gob.mx/zonas/23-zona-arqueologica-de-teotihuacan",
+   "https://www.indiainmexico.gov.in/",
+   "https://eoi-mexico-prod-ap-south-1-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/updates/pdfs/Travel_Advisory_for_Mexico-25_may_2025.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-11-29",
+  "confidence": "partial",
   "iso": "mx",
   "currency": {
    "name": "Mexican peso",
@@ -9790,7 +9798,8 @@
   "cautions": [
    "Transnistria is not under Moldovan government control, check MEA and local advice before crossing",
    "Winters are cold and some areas are affected by energy supply issues",
-   "Ukraine war proximity, check current advisories near the eastern and southern borders"
+   "Ukraine war proximity, check current advisories near the eastern and southern borders",
+   "Indian Embassy advisory: entry at Chisinau airport can be refused even with valid transit and destination visas if the purpose of travel or onward journey is not satisfactorily justified."
   ],
   "neighbours": [
    "Romania",
@@ -9798,10 +9807,11 @@
   ],
   "sources": [
    "https://mfa.gov.md/en/content/visa-regime-foreigners",
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Moldova"
+   "https://en.wikipedia.org/wiki/Visa_policy_of_Moldova",
+   "https://www.eoibucharest.gov.in/alert_detail/?alertid=118"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-11-29",
+  "confidence": "partial",
   "trip": "AG",
   "iso": "md",
   "currency": {
@@ -14707,10 +14717,12 @@
   ],
   "sources": [
    "https://www.fsmtravel.com/entry-requirements",
-   "https://fsmembassy.fm/faq"
+   "https://fsmembassy.fm/faq",
+   "https://fsmembassy.fm/for-guests-visitors/",
+   "https://fsmembassy.fm/fsm-at-a-glance/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-11-29",
+  "confidence": "partial",
   "trip": "AB",
   "iso": "fm",
   "currency": {

@@ -852,14 +852,16 @@
    "Reached via Nice airport in France or by road; France airside transit is visa-free for Indians from 10 April 2026 but leaving the airport needs a Schengen visa."
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en"
+   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
+   "https://in.diplomatie.gouv.fr/en/france-lifts-airport-transit-visa-requirements-indian-nationals"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-11-29",
+  "confidence": "partial",
   "unverified": [
    "Any Monaco-specific rule",
    "Maximum airside layover length",
-   "Any exemptions for Indians with US or other visas"
+   "Any exemptions for Indians with US or other visas",
+   "Only the French international-zone airport transit exemption was rechecked; Monaco-specific and landside rules were not reverified."
   ]
  },
  {
@@ -3029,7 +3031,7 @@
   },
   "landside": {
    "visaNeeded": "depends",
-   "rule": "Indians need a Mexican visa unless they hold a valid multiple-entry visa or permit from Schengen, Canada, Japan, UK or US (and Chile, Colombia), per secondary source; stay up to 180 days",
+   "rule": "Indians need a Mexican visa unless carrying a valid visa from Canada, the US, Japan, the UK or a Schengen country, or permanent residence in one of those countries or Chile, Colombia or Peru. INM limits unpaid visitor stays to a maximum of 180 days; the actual authorised stay is decided at entry.",
    "maxHours": "UNVERIFIED",
    "scheme": "none"
   },
@@ -3037,7 +3039,8 @@
    "US",
    "UK",
    "CA",
-   "JP"
+   "JP",
+   "SC"
   ],
   "landTransit": "Not applicable",
   "howToGet": "Embassy of Mexico in New Delhi: https://embamex.sre.gob.mx/india/index.php/en/visa-information",
@@ -3049,13 +3052,15 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Visa_policy_of_Mexico",
-   "https://embamex.sre.gob.mx/india/index.php/en/visa-information"
+   "https://embamex.sre.gob.mx/india/index.php/en/visa-information",
+   "https://www.inm.gob.mx/gobmx/word/index.php/paises-requieren-visa-para-mexico/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-29",
   "confidence": "partial",
   "unverified": [
-   "Embassy page opened but could not extract wording; rule taken from secondary summary",
-   "Fee"
+   "Airside transit requirement and the 22 October 2023 start date: official London, Egypt and Switzerland consular pages returned Radware checks; the existing airside rule remains a secondary-source statement",
+   "Transit-specific fee and maximum airside stay",
+   "New Delhi visa-information page returned a browser challenge"
   ]
  },
  {
@@ -4586,11 +4591,14 @@
   "fee": "UNVERIFIED",
   "warnings": [
    "Rules could not be confirmed from an official source; confirm with the embassy and your airline before booking.",
-   "Avoid separate tickets, as you may have to enter the country to re-check baggage."
+   "Avoid separate tickets, as you may have to enter the country to re-check baggage.",
+   "The Indian Embassy reports tightened border checks and entry refusals at Chisinau airport even with valid transit and destination visas when onward travel cannot be satisfactorily justified."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://www.eoibucharest.gov.in/alert_detail/?alertid=118"
+  ],
+  "lastChecked": "2026-11-29",
+  "confidence": "partial",
   "unverified": [
    "airside rule",
    "landside rule",
@@ -6557,7 +6565,7 @@
   },
   "landside": {
    "visaNeeded": "no",
-   "rule": "Visa free for up to 30 days listed for Indians (secondary source)",
+   "rule": "Embassy-published FSM Immigration Regulations exempt non-citizens visiting for 30 days or less from a written entry permit. Carry the required passport and proof of onward travel; sufficient funds are also stated in the embassy visitor FAQ.",
    "maxHours": "UNVERIFIED",
    "scheme": "none found"
   },
@@ -6566,18 +6574,21 @@
   "howToGet": "Not applicable",
   "fee": "Not applicable",
   "warnings": [
-   "Flights run mainly via Guam and Honolulu, so US transit rules usually apply on the way",
-   "Not a connection point from India",
-   "Entry conditions not confirmed officially"
+   "Airside-only transit conditions remain UNVERIFIED; confirm with the airline.",
+   "Commercial flights between FSM states require immigration document checks, according to the embassy-published regulations.",
+   "Guam and Honolulu connections have separate US entry or transit requirements; the FSM exemption does not waive them."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+   "https://fsmembassy.fm/wp-content/uploads/2022/05/RevFSMImmigrationReg.pdf",
+   "https://fsmembassy.fm/for-guests-visitors/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-11-29",
+  "confidence": "partial",
   "unverified": [
-   "official rule",
-   "airside rule"
+   "Airside-only transit rule and maximum permitted airside stay",
+   "US transit visa conditions for the actual route were not separately researched",
+   "Current amendment status of embassy-published immigration regulations"
   ]
  },
  {
