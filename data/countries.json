@@ -2805,10 +2805,11 @@
    "Kosovo"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Montenegro"
+   "https://en.wikipedia.org/wiki/Montenegro",
+   "https://www.montenegro.travel/en/plan-your-stay-in-montenegro/useful-tips-and-facts/currency-and-payment-methods"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-11-30",
+  "confidence": "partial",
   "iso": "me",
   "currency": {
    "name": "Euro",
@@ -3763,13 +3764,13 @@
    },
    {
     "name": "Hassan II Mosque",
-    "note": "Casablanca",
-    "fee": "about ₹1,200"
+    "note": "Casablanca. Guided visits run on seasonal schedules, with different hours during Ramadan. Dress must cover shoulders, torso and below the knees.",
+    "fee": "140 MAD for foreign adults"
    },
    {
     "name": "Majorelle Garden",
-    "note": "Marrakech",
-    "fee": "about ₹1,350"
+    "note": "Marrakech. Tickets can only be bought online at tickets.jardinmajorelle.com; book a date and time ahead. Open daily; exact hours differ between official pages, so check when booking.",
+    "fee": "170 MAD general admission"
    }
   ],
   "bestMonths": [
@@ -3808,10 +3809,14 @@
    "Spain"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Morocco"
+   "https://en.wikipedia.org/wiki/Morocco",
+   "https://www.fmh2.ma/fr/mosqu%C3%A9e/visites/visites-guid%C3%A9es-payantes",
+   "https://www.jardinmajorelle.com/en",
+   "https://www.jardinmajorelle.com/en/thegarden/",
+   "https://www.visitmorocco.com/en/useful-information"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-11-30",
+  "confidence": "partial",
   "iso": "ma",
   "currency": {
    "name": "Moroccan dirham",
@@ -8801,10 +8806,11 @@
   ],
   "sources": [
    "https://evisa.mn/",
-   "https://immigration.gov.mn/en/articles/124"
+   "https://immigration.gov.mn/en/articles/124",
+   "https://www.mongolbank.mn/en/p/1392"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-11-30",
+  "confidence": "partial",
   "trip": "AJ",
   "iso": "mn",
   "currency": {
@@ -10070,8 +10076,8 @@
    "Walk Ilha de Mocambique"
   ],
   "cautions": [
-   "Cabo Delgado province has insurgent violence; avoid and check MEA and other advisories (UNVERIFIED current status)",
-   "Malaria is widespread, prophylaxis advised; polio dose needed before leaving India",
+   "FCDO advises against all travel to Cabo Delgado except Palma town and the Pemba/Afungi area, where it advises against all but essential travel. It also advises against all travel to Memba and Erati in Nampula, and Mecula and Marrupa in Niassa.",
+   "Malaria transmission is countrywide; CDC recommends prescription prevention medicine. Indian residents and NRIs travelling from India need OPV or IPV at least 4 weeks before departure, with a certificate valid 1 year.",
    "Police roadside fines and petty crime in cities, carry copies not originals"
   ],
   "neighbours": [
@@ -10084,10 +10090,14 @@
   ],
   "sources": [
    "https://evisa.gov.mz/",
-   "https://www.chaloafrica.com/mozambique-health-vaccinations"
+   "https://www.chaloafrica.com/mozambique-health-vaccinations",
+   "https://www.gov.uk/foreign-travel-advice/mozambique",
+   "https://www.gov.uk/foreign-travel-advice/mozambique/regional-risks",
+   "https://ihpoe.mohfw.gov.in/assets/pdf/advisory_Poliovirus_guideline_for_travellers_from_Endemic_Countries.pdf",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mozambique"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-11-30",
+  "confidence": "partial",
   "trip": "W",
   "iso": "mz",
   "currency": {

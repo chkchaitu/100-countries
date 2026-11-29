@@ -2104,27 +2104,30 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Indian citizens need a visa to enter Morocco. The Moroccan embassy in India says Indians can use the e-visa since 10 Jan 2023, processed in 24 to 72 hours, valid 30 days.",
+   "rule": "Indian ordinary passport holders need a visa to enter Morocco and can use the e-visa for up to 30 days. A separate consular transit visa permits one or two transits through Moroccan territory, each lasting no more than 72 hours.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "Consular transit visa: one or two transits, each up to 72 hours"
   },
   "easedBy": [],
-  "landTransit": "Not applicable",
+  "landTransit": "A consular transit visa allows crossing Moroccan territory to a third country, for one or two transits of up to 72 hours each.",
   "howToGet": "Apply for the e-visa through the portal linked from the Moroccan embassy page: https://in.diplomatie.ma/en/e-visa",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Do not assume a free airside connection; ask Royal Air Maroc or the embassy.",
-   "Entering Morocco on a connection (bag re-check, separate tickets) needs the e-visa."
+   "Airside visa requirements for Indian passports remain UNVERIFIED; confirm with Royal Air Maroc or the embassy.",
+   "Leaving Casablanca airport for airline hotel accommodation requires a transit visa or an exit permit, according to Royal Air Maroc.",
+   "Entering Morocco to re-check baggage requires permission to enter; Indian ordinary passport holders can apply for the e-visa."
   ],
   "sources": [
-   "https://in.diplomatie.ma/en/e-visa"
+   "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20An.pdf",
+   "https://www.royalairmaroc.com/int-en/airport-transit",
+   "https://www.consulat.ma/en/types-granted-visas"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-11-30",
+  "confidence": "partial",
   "unverified": [
-   "Airside transit rule",
-   "e-visa fee and eligibility conditions",
-   "Transit visa rule"
+   "Indian airside transit visa requirement and maximum airside duration",
+   "E-visa and consular transit visa fees",
+   "Eligibility for an airport exit permit"
   ]
  },
  {
@@ -4174,32 +4177,36 @@
   "country": "Mongolia",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No published transit rule found; treat as needing the entry visa rule. UNVERIFIED Not a realistic connection point from India.",
+   "rule": "A K6 transit e-visa is available to Indian passport holders for up to 10 days. Whether a visa is required for a connection that remains entirely airside is UNVERIFIED.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "No published transit rule found; treat as needing the entry visa rule for Indian citizens. UNVERIFIED",
-   "maxHours": "UNVERIFIED",
-   "scheme": "none"
+   "visaNeeded": "yes",
+   "rule": "Indian passport holders can apply online for the K6 transit e-visa for a transit stay up to 10 days.",
+   "maxHours": "Up to 10 days",
+   "scheme": "K6 transit e-visa"
   },
   "easedBy": [],
   "landTransit": "UNVERIFIED",
-  "howToGet": "UNVERIFIED",
+  "howToGet": "Apply for the K6 transit e-visa at evisa.mn. The Immigration Agency lists K6 among the online visa categories, and an Indian embassy notice confirms eligibility and a stay up to 10 days.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Check the airline and the country's immigration authority before booking a connection here.",
-   "Do not assume airside transit without a visa; no official page was opened."
+   "Do not assume an airside visa exemption; the official pages read do not specify it.",
+   "Confirm onward-country entry requirements and the approved transit itinerary before travel."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://evisa.mn/en/apply",
+   "https://immigration.gov.mn/en/articles/124",
+   "https://www.eoibahrain.gov.in/pdf/Mongolian%20E-Visa%20(1sda).pdf"
+  ],
+  "lastChecked": "2026-11-30",
+  "confidence": "partial",
   "unverified": [
-   "airside rule",
-   "landside rule",
-   "easing visas",
-   "fee"
+   "Airside visa exemption and connection time limit",
+   "Transit visa fee for Indian passports",
+   "Land border acceptance and any transit visa on arrival",
+   "Third-country visas that may ease the requirement"
   ]
  },
  {

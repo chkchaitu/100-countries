@@ -3709,11 +3709,11 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Ordinary passport. Validity rule beyond the stay UNVERIFIED on an official page; secondary sources say more than 6 months."
+    "note": "Ordinary passport, valid for at least 90 days from the e-visa application date. Upload a clear colour copy of the identity and validity pages."
    },
    {
     "item": "Passport photo",
-    "note": "Digital photo uploaded online. Exact size UNVERIFIED."
+    "note": "Colour photo, 35 x 45 mm, taken within the last 6 months, showing facial features clearly and meeting ICAO standards. Attachments must be JPG, JPEG or PDF and no larger than 1 MB."
    },
    {
     "item": "Return ticket",
@@ -3733,14 +3733,14 @@
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
-   "background": "UNVERIFIED (secondary sources say white)",
-   "format": "Digital upload",
-   "notes": "The portal is a JavaScript app that did not render its requirements to automated tools.",
+   "size": "35 x 45 mm",
+   "background": "UNVERIFIED",
+   "format": "JPG, JPEG or PDF; no larger than 1 MB",
+   "notes": "Colour photo taken within the last 6 months, with clearly visible facial features, meeting ICAO standards. Background not specified in the official briefing note.",
    "status": "unverified"
   },
   "fee": "UNVERIFIED. The portal shows the fee during the application; no official page with the amount could be read.",
-  "processing": "24 to 72 hours, per the Moroccan Embassy in India (as shown in an official search result).",
+  "processing": "Express: 24 working hours; standard: 72 working hours in Morocco. These deadlines do not apply to incomplete applications or false information.",
   "applyEarly": "UNVERIFIED",
   "biometrics": "No in-person visit for the e-visa route, per the official route description. Not otherwise confirmed.",
   "centres": "Not applicable for the e-visa. The Moroccan Embassy is in New Delhi.",
@@ -3752,18 +3752,16 @@
   ],
   "unverified": [
    "Fee",
-   "Photo size and background",
-   "Passport validity rule",
+   "Photo background",
    "Earliest application date",
-   "Maximum stay (embassy page snippet says 30 days, extendable)",
-   "Embassy page and PDF block automated fetches, content taken from search results"
+   "Accommodation booking requirement not listed in the official e-visa briefing note"
   ],
   "sources": [
    "https://www.acces-maroc.ma",
    "https://in.diplomatie.ma/en/e-visa",
    "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20An.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-30",
   "confidence": "partial"
  },
  {
@@ -10376,7 +10374,7 @@
  {
   "country": "Mongolia",
   "route": "online",
-  "summary": "Apply for the tourist e-visa (type K2) at evisa.mn: fill in the form, upload documents, pay online. The Immigration Agency says it reviews applications within 3 working days (72 hours) and emails an ETA, which you print or save on your phone and show at the Mongolian border. Check on the portal that Indian passports are on the eligible list before paying.",
+  "summary": "Indian ordinary passport holders can apply for a tourist K2 e-visa at evisa.mn for a stay up to 30 days. Fill in the online form, upload the requested documents and pay online. The Immigration Agency states processing within 3 working days (72 hours); an undated Indian embassy notice says 48 hours. Carry a digital or printed e-visa for airline and border checks.",
   "applyLinks": [
    {
     "label": "Apply for the Mongolia e-visa",
@@ -10391,7 +10389,7 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid at least 180 days from the date of travel; carry the same passport you applied with"
+    "note": "Valid at least 180 days when applying, and at least 180 days before intended travel per portal terms; carry the same passport used in the application"
    },
    {
     "item": "Passport scan and photo",
@@ -10414,7 +10412,7 @@
    "status": "unverified"
   },
   "fee": "UNVERIFIED (paid online during the application; amount not read)",
-  "processing": "Within 3 working days / 72 hours per the Immigration Agency of Mongolia",
+  "processing": "Within 3 working days (72 hours) per the Immigration Agency; an undated Indian embassy notice says within 48 hours. Allow at least 3 working days.",
   "applyEarly": "UNVERIFIED",
   "biometrics": "No visit in India; biometrics are captured at the Mongolian border on arrival (per evisa.mn notice)",
   "centres": "Not applicable (online)",
@@ -10425,17 +10423,17 @@
    "The host or hotel must register you within 48 hours of arrival"
   ],
   "unverified": [
-   "Whether Indian citizens are on the e-visa eligible list (shown only inside the portal)",
-   "Fee",
-   "Photo specs",
-   "Maximum stay",
-   "Early application window"
+   "Indian visa fee",
+   "Photo specifications and complete upload checklist",
+   "Early application window",
+   "Current processing guarantee: official sources differ between 48 hours and 3 working days"
   ],
   "sources": [
    "https://evisa.mn/en/apply",
-   "https://immigration.gov.mn/articles/124"
+   "https://immigration.gov.mn/en/articles/124",
+   "https://www.eoibahrain.gov.in/pdf/Mongolian%20E-Visa%20(1sda).pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-30",
   "confidence": "partial"
  },
  {
@@ -10446,10 +10444,6 @@
    {
     "label": "Montenegro MFA page: visa rules for Indians and VFS centre addresses",
     "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/india"
-   },
-   {
-    "label": "VFS Global India country list (find Montenegro)",
-    "url": "https://www.vfsglobal.com/en/individuals/countries/india"
    }
   ],
   "formLinks": [],
@@ -10516,47 +10510,64 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Use the passport you will travel with; validity rule not confirmed"
+    "note": "Colour copy of passport bio page; passport valid more than 6 months."
    },
    {
-    "item": "Supporting documents uploaded on the portal",
-    "note": "List depends on visa type; not confirmed"
+    "item": "Passport photo",
+    "note": "Recent frontal, passport-style photo. Exact dimensions and background UNVERIFIED."
    },
    {
-    "item": "Printed eVisa PDF",
-    "note": "Needed for boarding and arrival"
+    "item": "Proof of financial means",
+    "note": "Bank statements or other financial means evidence."
+   },
+   {
+    "item": "Accommodation",
+    "note": "Proof of hotel or other accommodation."
+   },
+   {
+    "item": "Return ticket",
+    "note": "Confirmed return ticket."
+   },
+   {
+    "item": "Printed preliminary eVisa approval",
+    "note": "Print the PDF approval and carry it for boarding and arrival."
    }
   ],
   "photo": {
-   "size": "",
-   "background": "",
-   "format": "",
-   "notes": "Not confirmed",
+   "size": "UNVERIFIED",
+   "background": "UNVERIFIED",
+   "format": "JPEG, PDF or PNG for submitted documents",
+   "notes": "Recent frontal passport-style photo. Exact dimensions and photo-specific file limits not stated on the tourist visa page.",
    "status": "unverified"
   },
   "fee": "UNVERIFIED (paid on the portal; amount not read)",
-  "processing": "UNVERIFIED",
-  "applyEarly": "UNVERIFIED",
+  "processing": "UNVERIFIED. The tourist visa page advises applying 3 to 5 days before travel but gives no guaranteed processing time.",
+  "applyEarly": "The tourist visa page advises applying 3 to 5 days before the trip; this is not a processing guarantee. Entry validity is 2 months from issue.",
   "biometrics": "UNVERIFIED",
   "centres": "Not applicable (online)",
   "warnings": [
    "The old platform was discontinued; if you applied earlier and have no decision, do not file a new application",
-   "Use only evisa.gov.mz; lookalike sites such as mozambique-evisa.com are not the government portal",
-   "Keep a printed copy of the approval",
-   "Check inside the portal that Indian nationals qualify for the eVisa"
+   "Use evisa.gov.mz, independently linked by VFS Global and FCDO; avoid lookalike agent sites.",
+   "Keep a printed copy of the preliminary approval for boarding and arrival.",
+   "India is listed for eVisa, not visa exemption or eTA.",
+   "The approved visa determines whether the stay is 30, 60 or 90 days.",
+   "For minors, the portal lists ID of the person with parental authority and a statement of responsibility; confirm the full requirements for the child before applying."
   ],
   "unverified": [
-   "Fee",
-   "Processing time",
-   "Photo specs",
-   "Document list",
-   "Indian eligibility details",
-   "Early application window"
+   "Indian eVisa fee",
+   "Guaranteed processing time",
+   "Photo dimensions, background and file size limit",
+   "Biometrics",
+   "How early the application can be lodged",
+   "Full supporting requirements for minors"
   ],
   "sources": [
-   "https://evisa.gov.mz/"
+   "https://evisa.gov.mz/",
+   "https://evisa.gov.mz/tourist-visa.html",
+   "https://www.vfsglobal.com/en/PDF/media-releases/2026/Mozambique-evisa-source-market-release-005-AutoRecovered.pdf",
+   "https://www.gov.uk/foreign-travel-advice/mozambique/entry-requirements"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-30",
   "confidence": "partial"
  },
  {
