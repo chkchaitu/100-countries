@@ -1047,17 +1047,25 @@
   "recommendedVaccines": [
    "Hepatitis A",
    "Hepatitis B",
-   "Measles-mumps-rubella (MMR) up to date, per CDC"
+   "Measles-mumps-rubella (MMR) up to date, per CDC",
+   "Routine vaccines up to date, including polio, influenza and tetanus",
+   "COVID-19 for eligible travelers",
+   "Mpox for adults anticipating sexual or intimate contact with new partners or other CDC-defined exposure activities",
+   "Rabies pre-exposure vaccination: discuss with a clinician for animal exposure or limited access to prompt post-exposure care"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "CDC lists a Level 1 global measles notice dated May 28, 2025; international travelers should be fully vaccinated with MMR."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/montenegro"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-30",
   "confidence": "partial",
   "unverified": [
-   "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
+   "WHO ITH and destination health ministry requirements not opened; yellow fever and vaccine advice checked against CDC.",
+   "Malaria none not independently reconfirmed: CDC country data selector did not expose a country-specific malaria result.",
+   "Insurance requirements not checked."
   ]
  },
  {
@@ -1446,15 +1454,18 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "Rabies: dogs infected with rabies are commonly found; CDC advises considering pre-exposure vaccination based on activities."
+   "Rabies: dogs infected with rabies are commonly found; CDC advises considering pre-exposure vaccination based on activities.",
+   "Schistosomiasis is found in Morocco. CDC advises avoiding fresh, unchlorinated lakes, ponds and rivers."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/morocco"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/morocco",
+   "https://www.visitmorocco.com/en/useful-information",
+   "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-30",
   "confidence": "partial",
   "unverified": [
-   "Only the CDC Travelers' Health country page was opened; destination health ministry and WHO ITH country list not checked."
+   "Destination health ministry and WHO ITH entry-rule list not checked. Yellow fever entry rule checked on CDC and the Moroccan tourism board; WHO malaria-free certification also checked."
   ]
  },
  {
@@ -3399,17 +3410,23 @@
    "Typhoid (consider)",
    "Rabies (consider pre-exposure) (dogs with rabies are commonly found; vaccine may be limited outside Ulaanbaatar)",
    "Measles (MMR, up to date)",
-   "Tick-borne encephalitis (for extensive tick exposure)"
+   "Tick-borne encephalitis (for extensive tick exposure)",
+   "Routine vaccines up to date, including polio, influenza and tetanus",
+   "COVID-19 for eligible travelers",
+   "Mpox for adults anticipating sexual or intimate contact with new partners or other CDC-defined exposure activities"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "CDC lists a Level 1 global measles notice dated May 28, 2025; international travelers should be fully vaccinated with MMR."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mongolia"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-11-30",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; facts are from the CDC Travelers' Health page for the country (updated April 2025 for yellow fever entry rules)"
+   "WHO ITH and destination health ministry requirements not opened; yellow fever and vaccine advice checked against CDC.",
+   "Malaria none not independently reconfirmed: CDC country data selector did not expose a country-specific malaria result."
   ]
  },
  {
@@ -3883,6 +3900,11 @@
     "vaccine": "Yellow fever",
     "when": "Only if arriving from or transiting (over 12 hours) a risk country",
     "note": "1 year and older, CDC"
+   },
+   {
+    "vaccine": "Polio (OPV or IPV)",
+    "when": "Indian residents and NRIs travelling from India to Mozambique: at least 4 weeks before departure, regardless of age or vaccination status",
+    "note": "India MoHFW revised advisory lists Mozambique. Carry an authorised vaccination certificate, valid for 1 year. This is an Indian outbound travel requirement."
    }
   ],
   "recommendedVaccines": [
@@ -3890,17 +3912,24 @@
    "Typhoid",
    "Hepatitis B",
    "Rabies (dogs commonly rabid)",
-   "Cholera (active widespread transmission; consider for risk areas)"
+   "Cholera (active widespread transmission; consider for risk areas)",
+   "MMR (measles)",
+   "COVID-19 (up to date)",
+   "Routine vaccines"
   ],
   "malaria": "widespread",
-  "otherHealth": [],
-  "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mozambique"
+  "otherHealth": [
+   "Schistosomiasis is found in Mozambique. CDC advises avoiding fresh, unchlorinated lakes, ponds and rivers."
   ],
-  "lastChecked": "2026-10-16",
+  "sources": [
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mozambique",
+   "https://ihpoe.mohfw.gov.in/assets/pdf/advisory_Poliovirus_guideline_for_travellers_from_Endemic_Countries.pdf",
+   "https://ihpoe.mohfw.gov.in/vaccination.php"
+  ],
+  "lastChecked": "2026-11-30",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"
+   "WHO ITH country entry-rule list and destination health ministry were not opened. Yellow fever entry rule checked on CDC; Indian polio requirements verified from the revised MoHFW advisory."
   ]
  },
  {

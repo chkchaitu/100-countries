@@ -858,14 +858,15 @@
       "name": "Morocco",
       "trip": "J",
       "category": "evisa",
-      "rule": "Official e-visa, 30 days (no visa on arrival for Indians).",
+      "rule": "Indian ordinary passport holders can apply for an e-visa at Acces Maroc. Single entry, stay up to 30 days, visa validity up to 180 days from issue. Passport valid for at least 90 days from application. Standard processing 72 working hours, express 24 working hours; incomplete applications are excluded from these deadlines. Fee UNVERIFIED.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://in.diplomatie.ma/en/e-visa"
+        "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20An.pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-11-30",
+      "note": "Indian eligibility confirmed from the official e-visa terms. Fee remains UNVERIFIED. Confirm current requirements before travel.",
+      "confidence": "partial"
     },
     {
       "country": "Andorra",
@@ -1960,16 +1961,17 @@
       "name": "Mongolia",
       "trip": "AJ",
       "category": "evisa",
-      "rule": "Visa required. Mongolia's official portal evisa.mn issues e-visas (tourist K2 type listed by the Immigration Agency) to nationals of an eligible country list; passport must be valid at least 180 days, the e-visa is non-extendable, and the fee is non-refundable. An aggregator shows an e-visa for Indians at about USD 120 for a single entry and 30 days, and also mentions visa on arrival; both are UNVERIFIED, as is whether India is on the official e-visa list. Otherwise apply at a Mongolian mission. Foreigners must register within the time stated on the portal. No visa from the US, UK, Schengen, Canada, Australia, NZ, Japan or Korea was confirmed to waive or ease the Mongolian visa for Indians.",
+      "rule": "Visa required. Indian ordinary passport holders can apply online at evisa.mn for a tourist K2 e-visa for stays up to 30 days. K4 covers cultural and sports events and film or content creation; K6 transit permits up to 10 days. Passport validity must be at least 180 days. The Immigration Agency states processing within 3 working days (72 hours), while an undated Indian embassy notice says 48 hours. Fees for Indian passports and visa on arrival remain UNVERIFIED. The fee is non-refundable and the e-visa is non-extendable and non-convertible. The host or accommodation provider must register the visitor online within 48 hours of arrival. No third-country visa waiver was confirmed.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
-        "https://evisa.mn/",
+        "https://evisa.mn/en/apply",
         "https://immigration.gov.mn/en/articles/124",
-        "https://apply.joinsherpa.com/visa/mongolia/indian-citizens"
+        "https://www.eoibahrain.gov.in/pdf/Mongolian%20E-Visa%20(1sda).pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: India's eligibility, fee and stay length (portal pages loaded only partly; the fee came from an aggregator). No MEA advisory was checked for Mongolia. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-11-30",
+      "note": "Indian e-visa eligibility and the tourist 30-day and transit 10-day stays are confirmed by an Indian embassy notice and the government portal. UNVERIFIED: Indian fees, visa on arrival, photo specifications and early application window. Official processing statements differ: allow at least 3 working days.",
+      "confidence": "partial"
     },
     {
       "country": "Ghana",
@@ -2206,16 +2208,21 @@
       "name": "Mozambique",
       "trip": "W",
       "category": "evisa",
-      "rule": "Indians are not on the visa exempt or eTA lists seen on the official portal; the portal says travellers not eligible for visa free entry or an eTA apply for an eVisa online at evisa.gov.mz (relaunched February 2026, run with VFS Global). India is not among the six nationalities (Pakistan, Bangladesh, Ethiopia, Nigeria, Nepal, Somalia) barred from the portal and sent to embassies. Tourist stay 30 days. Fee: aggregator says 50 USD (UNVERIFIED); an older Wikipedia figure was 6,250 MT. Passport valid at least 6 months. Older sources say visa on arrival for 50 USD existed; after the February 2026 relaunch one aggregator says almost everyone now arranges permission online first, so do not rely on arrival. Yellow fever: certificate required only if arriving from or transiting over 12 hours in a risk country (India is not one, but Cote d'Ivoire is). Polio: Mozambique is on India's polio list, so a dose of OPV or IPV is needed at least 4 weeks before departure from India (aggregator, UNVERIFIED officially). No US/UK/Schengen visa easing found.",
+      "rule": "Indian ordinary passport holders are listed as eligible for eVisa on evisa.gov.mz and are not listed for visa exemption or eTA. Apply online before departure and carry the printed preliminary approval for boarding and arrival. Tourist visas offer 30, 60 or 90 days as granted on the approval and multiple entry based on the itinerary; eVisa entry validity is 2 months from issue. Passport valid more than 6 months. Fee and routine visa-on-arrival availability UNVERIFIED. India requires Indian residents and NRIs travelling from India to Mozambique to receive OPV or IPV at least 4 weeks before departure and carry the vaccination certificate, valid 1 year. Yellow fever certificate is required for travellers aged 1 year or older arriving from risk countries, including airport transits over 12 hours; not required for direct arrival from India.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
         "https://evisa.gov.mz/",
         "https://evisa.gov.mz/mozambiqu-visa-free-countries-and-eta-list.html",
-        "https://beyondekaya.com/travel-tips/visas-and-entry"
+        "https://evisa.gov.mz/tourist-visa.html",
+        "https://www.vfsglobal.com/en/PDF/media-releases/2026/Mozambique-evisa-source-market-release-005-AutoRecovered.pdf",
+        "https://www.gov.uk/foreign-travel-advice/mozambique/entry-requirements",
+        "https://ihpoe.mohfw.gov.in/assets/pdf/advisory_Poliovirus_guideline_for_travellers_from_Endemic_Countries.pdf",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mozambique"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Portal read but India row, fee and processing time not directly confirmed; eVisa category inferred from portal structure. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-11-30",
+      "note": "India is explicitly included in the eVisa eligibility list read on the portal. Portal identity independently corroborated by the official VFS release and FCDO link. Indian fee and processing guarantee remain UNVERIFIED; confirm before travel.",
+      "confidence": "partial"
     },
     {
       "country": "Malawi",
