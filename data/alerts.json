@@ -1,22 +1,22 @@
 {
   "about": "Active travel alerts for an Indian passport holder: airline suspensions, Indian embassy or MEA advisories, entry restrictions and closures. An alert stays listed until it is lifted. sourceLevel is official (official page read) or news (reported by news, official page not read yet).",
-  "lastChecked": "2026-11-29",
+  "lastChecked": "2026-11-30",
   "alerts": [
     {
       "id": "saudi-arabia-air-india-suspension",
       "country": "Saudi Arabia",
       "type": "flights",
       "severity": "high",
-      "title": "IndiGo resumes select Jeddah and Madinah flights; Riyadh and Dammam cancelled until 7 December",
-      "summary": "IndiGo announced on 27 November 2026 that select flights to and from Jeddah and Madinah are resuming, while flights to and from Riyadh and Dammam remain cancelled until 7 December inclusive. Affected passengers are being notified using the contact details provided when booking. IndiGo asks passengers to check flight status on its website or mobile app before going to the airport. Akasa Air announced on 12 November that all Riyadh and Jeddah flights are suspended until 30 November inclusive; affected passengers can request a full refund or reschedule at no additional cost. Air India announced on 20 November that its flights and Air India Express flights to and from Jeddah are suspended until 24 November, while Riyadh and Dammam remain suspended until 30 November. Passengers with confirmed Jeddah bookings made on or before 20 November for travel up to 24 November can reschedule without charge subject to availability or cancel for a full refund. The same options apply to confirmed Riyadh and Dammam bookings made on or before 10 November for travel up to 30 November. Air India passengers may rebook through an operating Air India station in Saudi Arabia; Air India Express passengers may rebook through an operating Air India Express station in Saudi Arabia or Bahrain. Revised travel can be completed by 8 December for Jeddah bookings, or 14 December for Riyadh and Dammam bookings.",
+      "title": "Air India Saudi flights suspended until 31 December; Akasa suspensions extend into January",
+      "summary": "Air India announced on 29 November 2026 that its flights to and from Jeddah, Dammam and Riyadh remain suspended until 31 December 2026. Passengers with confirmed bookings issued on or before 27 November for travel up to 31 December can request a one-time complimentary date change, subject to availability, or cancel for a full refund. Rescheduled travel may be to or from any operational Air India station in Saudi Arabia and must be completed by 14 January 2027. Akasa Air announced on 28 November that Jeddah flights remain suspended until 10 January 2027 inclusive and Riyadh flights until 31 January 2027 inclusive. Affected Akasa passengers can request a full refund, credited to the original payment source within seven days, or reschedule at no additional cost. Passengers who booked through travel partners should contact them. IndiGo announced on 27 November that select Jeddah and Madinah flights are resuming, while Riyadh and Dammam remain cancelled until 7 December inclusive. IndiGo is notifying affected passengers and asks them to check flight status on its website or mobile app before going to the airport. The latest Air India Express Saudi Arabia schedule has not been verified here.",
       "since": "2026-10-17",
-      "until": "2026-12-07",
-      "lastChecked": "2026-11-28",
+      "until": "2027-01-31",
+      "lastChecked": "2026-11-30",
       "sourceLevel": "official",
       "sources": [
-        "https://x.com/IndiGo6E/status/2126341642131247146",
-        "https://x.com/airindia/status/2123739306900815996",
-        "https://x.com/AkasaAir/status/2120861211374023109"
+        "https://x.com/airindia/status/2126979651050582334",
+        "https://x.com/AkasaAir/status/2126613596646027664",
+        "https://x.com/IndiGo6E/status/2126341642131247146"
       ]
     },
     {
@@ -428,6 +428,21 @@
       "sourceLevel": "official",
       "sources": [
         "https://www.eoibucharest.gov.in/alert_detail/?alertid=118"
+      ]
+    },
+    {
+      "id": "canada-remote-border-telephone-reporting-2026",
+      "country": "Canada",
+      "type": "entry",
+      "severity": "medium",
+      "title": "Remote Canada-US border crossings require reporting from 1 December 2026",
+      "summary": "The Canada Border Services Agency says the Remote Area Border Crossing permit programme is being replaced with telephone reporting from 1 December 2026. Applications are no longer accepted, and existing permits remain valid only until 11:59 pm on 30 November 2026. After that, all travellers entering Canada through remote areas of northern Ontario or from the Northwest Angle into southern Manitoba must report to the agency in person at a port of entry or a designated telephone reporting site. This notice concerns those remote border crossings.",
+      "since": "2026-12-01",
+      "until": "",
+      "lastChecked": "2026-11-30",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.cbsa-asfc.gc.ca/services/travel-voyage/rabc-pfre-1-eng.html"
       ]
     }
   ]
