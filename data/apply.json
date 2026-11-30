@@ -5447,22 +5447,26 @@
  {
   "country": "Namibia",
   "route": "mixed",
-  "summary": "Namibia has a Ministry of Home Affairs online visa portal, and a visa on arrival at some entry points for eligible nationals. Indian eligibility is not confirmed, so check with the Namibia High Commission in New Delhi before booking. Apply in advance with the online portal where it works.",
+  "summary": "Indian ordinary passports are absent from the official visa-free and visa-on-arrival nationality lists. Obtain a visa in advance and confirm the Indian application route with a Namibian mission. Namibia Tourism Board links to the official e-services portal, but its Indian eligibility and application requirements could not be read. Do not rely on visa on arrival.",
   "applyLinks": [
    {
     "label": "Namibian visa information from the tourism board",
     "url": "https://visitnamibia.com.na/visa-information"
+   },
+   {
+    "label": "Official Namibia e-services portal",
+    "url": "https://eservices.mhaiss.gov.na"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid at least 6 months from entry, 3 blank pages (secondary source)"
+    "note": "Valid for at least 6 months from entry, with at least 3 blank pages, per Namibia Tourism Board."
    },
    {
     "item": "Return ticket",
-    "note": "Usually requested"
+    "note": "Required for all visitors, per Namibia Tourism Board."
    },
    {
     "item": "Accommodation booking",
@@ -5490,24 +5494,25 @@
   "biometrics": "UNVERIFIED",
   "centres": "Online; High Commission of Namibia in New Delhi (contact details UNVERIFIED)",
   "warnings": [
-   "Visa on arrival lists are nationality based; confirm India's status before relying on it.",
-   "The portal has had outages.",
+   "India is absent from the official visa-on-arrival lists. Obtain advance approval.",
+   "Indian online application eligibility and the live portal requirements remain UNVERIFIED. Confirm the application route with a Namibian mission.",
    "A visa validity is not the same as the permitted stay; check the entry stamp.",
-   "Visas run up to three months from issue for stays up to three months (tourism board)."
+   "The tourism board states visas can be valid up to 3 months from issue for stays up to 3 months. This does not confirm the duration granted to an individual applicant."
   ],
   "unverified": [
-   "Fee",
-   "Processing",
-   "Indian nationals' route",
-   "Namibia High Commission New Delhi website",
-   "Photo specs",
-   "Portal and ministry sites did not respond from our server"
+   "Indian tourist visa fee",
+   "Processing time",
+   "Indian online application eligibility and complete document requirements",
+   "Namibia High Commission New Delhi website and current application process",
+   "Photo specifications",
+   "Bank statement, accommodation and mission photo requirements remain secondary-source claims"
   ],
   "sources": [
-   "https://visitnamibia.com.na/visa-information"
+   "https://visitnamibia.com.na/visa-information",
+   "https://www.namibia-botschaft.de/list-of-countries-with-visa-exemption-agreements-with-namibia"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-01",
+  "confidence": "partial"
  },
  {
   "country": "Tunisia",
@@ -10573,7 +10578,7 @@
  {
   "country": "Myanmar",
   "route": "online",
-  "summary": "Apply for the tourist e-visa on the official Myanmar eVisa site: create an account, fill in the form, upload a photo and pay online. Official-site search snippets list the tourist visa at US$50 for 28 days. The tourist notice and fee pages returned no readable text to my tools, so details come from those snippets.",
+  "summary": "The official eVisa FAQ confirms account registration, an online application, document upload and online payment. Print the approval letter received by email and show it at immigration. Tourist eVisas allow one entry and a 28-day stay; approval letters are valid for 90 days from issue. The current Indian nationality list and eVisa fee could not be read, so confirm eligibility before paying.",
   "applyLinks": [
    {
     "label": "Apply for the Myanmar e-visa",
@@ -10586,64 +10591,96 @@
    {
     "label": "Visa fees and process",
     "url": "https://evisa.moip.gov.mm/notice/visa-process"
+   },
+   {
+    "label": "Official eVisa FAQ",
+    "url": "https://evisa.moip.gov.mm/common-items/faq"
+   },
+   {
+    "label": "Myanmar Embassy New Delhi visa information",
+    "url": "https://myanmedelhi.com/visa/"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "New Delhi embassy tourist visa form",
+    "url": "https://myanmedelhi.com/tourist-visa-form/"
+   }
+  ],
   "documents": [
    {
-    "item": "Passport",
-    "note": "At least 6 months validity (official snippet)"
+    "item": "Passport and scan",
+    "note": "Upload the passport bio-data page. New Delhi embassy guidance requires at least 6 months validity."
    },
    {
-    "item": "Colour photo",
-    "note": "4.6 cm x 3.8 cm, taken in the last 3 months (official snippet)"
+    "item": "Digital passport photo",
+    "note": "Recent passport-sized photograph. Exact eVisa dimensions, background and format remain UNVERIFIED."
    },
    {
-    "item": "Travel details and accommodation",
-    "note": "Typical; not confirmed"
+    "item": "Hotel booking and return ticket",
+    "note": "Required by the official eVisa FAQ; Kawthaung entrants may submit boat and trip plans instead."
+   },
+   {
+    "item": "Payment card",
+    "note": "Official FAQ accepts Visa, MasterCard or JCB credit cards."
    }
   ],
   "photo": {
-   "size": "4.6 cm x 3.8 cm",
+   "size": "UNVERIFIED",
    "background": "UNVERIFIED",
    "format": "UNVERIFIED",
-   "notes": "Taken within the last 3 months, from official notice snippet",
+   "notes": "The official eVisa FAQ requires a recent digital passport-sized photograph. Do not confuse embassy photos, two 1.5 x 2 inch photos on a white background, with eVisa specifications.",
    "status": "unverified"
   },
-  "fee": "US$50 for a tourist e-visa, 28 days (official site search snippet, seen 2026-10-16; page body did not render)",
-  "processing": "UNVERIFIED (a secondary source says 3 to 5 working days)",
-  "applyEarly": "UNVERIFIED",
+  "fee": "Current eVisa fee UNVERIFIED. The New Delhi embassy publishes a separate tourist visa fee of USD 40 or INR 3,360, subject to exchange-rate changes; this is not the eVisa fee.",
+  "processing": "Minimum 3 working days for a normal tourist eVisa, excluding weekends and Myanmar public holidays. Time starts after the acknowledgement email following submission and payment.",
+  "applyEarly": "The approval letter is valid for 90 days from issue. Allow at least the minimum 3 working days plus time for queries and public holidays.",
   "biometrics": "UNVERIFIED; no centre visit needed for the online route",
   "centres": "Not applicable (online)",
   "warnings": [
    "Check current travel advisories and which entry points accept e-visas before booking",
    "The fee is non-refundable",
    "Use only evisa.moip.gov.mm; many lookalike agent sites exist",
-   "Do not rely on visa on arrival; rules are unclear and change"
+   "Do not rely on visa on arrival; rules are unclear and change",
+   "Print one legible approval letter; electronic-only presentation may delay entry.",
+   "The official FAQ currently lists eVisa entry only at Yangon, Mandalay and Nay Pyi Taw airports and Kawthaung land checkpoint.",
+   "Tourist eVisas cannot be extended.",
+   "New Delhi embassy guidance contains stale pandemic text; confirm current mission procedures."
   ],
   "unverified": [
-   "Full page text (pages did not render for my tools)",
-   "Processing time",
-   "Eligibility of Indian passports for e-visa",
-   "Early application window",
-   "Photo background and format"
+   "Indian nationality eligibility for eVisa",
+   "Current eVisa fee",
+   "Exact eVisa photo dimensions, background and format",
+   "Current tourist visa-on-arrival operation",
+   "Current embassy procedures where its page has stale pandemic text"
   ],
   "sources": [
    "https://evisa.moip.gov.mm/",
    "https://evisa.moip.gov.mm/notice/tourist",
-   "https://evisa.moip.gov.mm/notice/visa-process"
+   "https://evisa.moip.gov.mm/notice/visa-process",
+   "https://evisa.moip.gov.mm/assets/jsondata/faq.json",
+   "https://myanmedelhi.com/visa/",
+   "https://myanmedelhi.com/tourist-visa-form/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-01",
   "confidence": "partial"
  },
  {
   "country": "Nauru",
   "route": "embassy",
-  "summary": "No Nauru mission in India was found. Visitors use the Department of Justice and Border Control visitor visa form, completed in English, with supporting documents and the application fee, submitted to Nauru Immigration or a Nauruan mission. Contact Nauru Immigration before applying to confirm how an applicant in India should submit.",
+  "summary": "Use the Department of Justice and Border Control visitor visa form. Nauru Tourism publishes an email submission route to its tourism office. The form instead describes lodging through an in-person representative or a legacy online address. Confirm the current submission route and the checklist for an applicant in India before paying. Obtain visa approval before travel.",
   "applyLinks": [
    {
     "label": "Visitor visa application form (PDF, Nauru Justice Department)",
     "url": "https://justice.gov.nr/wp-content/uploads/2023/12/Application-Form-Visitor-Visa.pdf"
+   },
+   {
+    "label": "Nauru Tourism visitor visa instructions",
+    "url": "https://naurutourismcom.wordpress.com/apply-for-a-visa"
+   },
+   {
+    "label": "Immigration Division and published visa fees",
+    "url": "https://justice.gov.nr/immigration-division"
    }
   ],
   "formLinks": [
@@ -10655,52 +10692,67 @@
   "documents": [
    {
     "item": "Completed visitor visa application form",
-    "note": "In English, all questions answered"
+    "note": "Complete in English, answer all questions and sign the declaration. Non-English documents need certified English translations."
    },
    {
-    "item": "Supporting documents",
-    "note": "List is on the form; not read in detail"
+    "item": "Passport identity pages",
+    "note": "Form requests certified copies and expiry more than 3 months after application. Tourism says 6 months from arrival; Nauru Airlines says 6 months after the journey finishes. Confirm the stricter travel requirement."
+   },
+   {
+    "item": "Recent passport photograph",
+    "note": "One photograph, 45 mm x 35 mm, with your name printed on the back, per the Justice Department form. Tourism requests a scanned passport photo."
+   },
+   {
+    "item": "Travel, accommodation and occupation documents",
+    "note": "Tourism requests return or onward itinerary, hotel confirmation and proof of employment or occupation, or bank statement if unemployed."
+   },
+   {
+    "item": "Police and medical certificates",
+    "note": "Part E of the form lists police clearance covering the jurisdictions lived in during the previous 12 months and medical fitness including chest X-ray and blood tests. Tourism says simplified visitor applications do not need these. Confirm which checklist applies to an Indian applicant."
    },
    {
     "item": "Proof of fee payment",
-    "note": "Per the form: cash at Nauru Revenue Office or a Nauruan mission, or bank transfer with receipt; non-refundable"
-   },
-   {
-    "item": "Passport",
-    "note": "A secondary source says 3 months validity; unconfirmed"
+    "note": "Non-refundable fee. Form allows cash at the Revenue Office or a Nauruan mission or consular post, or bank transfer with receipt."
    }
   ],
   "photo": {
-   "size": "",
-   "background": "",
-   "format": "",
-   "notes": "Not confirmed",
-   "status": "unverified"
+   "size": "45 mm x 35 mm",
+   "background": "UNVERIFIED",
+   "format": "One recent passport-sized photograph with applicant name printed on the back; tourism requests a scanned passport photo",
+   "notes": "Dimensions are from Part E of the official visitor visa form. Background and digital specifications are not stated.",
+   "status": "confirmed"
   },
-  "fee": "UNVERIFIED (amount not read)",
+  "fee": "Published standard visitor visa fee: A$50 up to 1 month, A$150 up to 2 months, A$250 up to 3 months. Non-refundable. Indian nationality exemption status is UNVERIFIED; confirm before payment.",
   "processing": "UNVERIFIED",
   "applyEarly": "UNVERIFIED",
   "biometrics": "UNVERIFIED",
   "centres": "UNVERIFIED (no Nauru mission in India confirmed)",
   "warnings": [
-   "Flights to Nauru are very limited; confirm the visa before booking",
-   "The application fee is non-refundable",
-   "The form links to old naurugov.nr pages that may be dead; contact Nauru Immigration directly",
-   "Proof of accommodation and onward travel may be required; not confirmed"
+   "Obtain visa approval before travel; the airline checks visa, passport validity and onward or return travel.",
+   "The application fee is non-refundable.",
+   "The form includes legacy online submission links; the tourism page provides an email route. Confirm the working route before submitting.",
+   "The Justice Department form and tourism page disagree on police and medical certificates and passport validity. Confirm the applicable requirements.",
+   "Tourism still lists a COVID-19 vaccination certificate; current enforcement is UNVERIFIED."
   ],
   "unverified": [
-   "Fee",
+   "Indian nationality fee exemption status",
    "Processing time",
-   "Which mission or email accepts applications from India",
-   "Photo specs",
-   "Full document list",
-   "Early application window"
+   "Current submission route for applicants in India",
+   "Photo background and digital file specifications",
+   "Whether police and medical certificates are waived for Indian visitors",
+   "Current COVID-19 certificate requirement",
+   "Early application window",
+   "Biometrics",
+   "Nauru mission or consular centre in India"
   ],
   "sources": [
-   "https://justice.gov.nr/wp-content/uploads/2023/12/Application-Form-Visitor-Visa.pdf"
+   "https://justice.gov.nr/wp-content/uploads/2023/12/Application-Form-Visitor-Visa.pdf",
+   "https://naurutourismcom.wordpress.com/apply-for-a-visa",
+   "https://justice.gov.nr/immigration-division",
+   "https://www.nauruair.com/travel-info/before-you-fly/visa-requirements"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-01",
+  "confidence": "partial"
  },
  {
   "country": "Nicaragua",
@@ -14292,7 +14344,7 @@
  {
   "country": "Nepal",
   "route": "visafree",
-  "summary": "Indian citizens do not need a visa to enter Nepal and can stay without a time limit under the 1950 India-Nepal Treaty. Carry a valid photo ID such as an Indian passport or Election Commission voter card. No online form is needed.",
+  "summary": "Indian citizens do not need a visa to enter Nepal. For air travel between India and Nepal, carry a valid Indian passport or original Election Commission of India voter ID with photograph. Do not rely on a downloaded voter ID or other photo ID. No visa application is needed for visa-exempt Indian entry. The stay limit and long-stay registration requirements were not verified.",
   "applyLinks": [
    {
     "label": "Official entry requirements for Indian nationals (Nepal Tourism Board)",
@@ -14306,16 +14358,16 @@
   "formLinks": [],
   "documents": [
    {
-    "item": "Valid ID",
-    "note": "Indian passport OR Election Commission of India voter card; the NTB page also lists PAN card, driving licence, ration card with photo and age proof for people over 65, and school ID for children under 18"
+    "item": "Air-travel identity document",
+    "note": "Valid Indian passport OR original Indian voter ID with photograph issued by Election Commission of India. Downloaded or online printed voter ID, Aadhaar, PAN, driving licence and Embassy registration are not accepted according to the Indian Embassy."
    },
    {
-    "item": "Passport",
-    "note": "Needed if flying (Embassy page: Indians over 10 years travelling by air must carry an ID document)"
+    "item": "Children, elderly travellers and land entry",
+    "note": "NTB lists age-specific alternatives, but the current Indian Visa Manual and application of exceptions to a specific journey are UNVERIFIED. Confirm with the airline and immigration authorities."
    },
    {
-    "item": "Return ticket, funds, insurance",
-    "note": "Not required by the official pages read; travel insurance is only a good idea"
+    "item": "Third-country itinerary",
+    "note": "For onward travel from Nepal to a third country, the Indian Embassy generally requires a Third Country NOC. Exemptions include departure by air within 24 hours of arrival by air. Carry a valid passport and check the full Embassy checklist."
    }
   ],
   "photo": {
@@ -14331,22 +14383,25 @@
   "biometrics": "UNVERIFIED",
   "centres": "Not applicable",
   "warnings": [
-   "Indians do not get a stamp-limited stay, but residence or work for longer periods follows Nepali rules; check with the Department of Immigration.",
-   "Indian banknotes of Rs 500 and 2000 have had limits on carrying into Nepal; check current rules (UNVERIFIED here).",
-   "Rule is from the NTB and Embassy pages read on 2026-10-16."
+   "The Indian Embassy air-travel page accepts a valid passport or original photo voter ID only. NTB lists broader age-specific alternatives; confirm applicability for children or elderly passengers.",
+   "Check the Indian Embassy Third Country NOC requirement before travelling onward from Nepal.",
+   "Current Indian banknote carry limits, long-stay registration, border fees and biometrics remain UNVERIFIED."
   ],
   "unverified": [
    "Border fees",
    "Currency carry limits",
    "Biometrics",
-   "Nepal Department of Immigration site did not open from this server"
+   "Stay limit and long-stay registration",
+   "Current Indian Visa Manual document list and age-specific exemptions"
   ],
   "sources": [
    "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa",
-   "https://in.nepalembassy.gov.np/pages/Visa-1"
+   "https://in.nepalembassy.gov.np/pages/Visa-1",
+   "https://www.indembkathmandu.gov.in/valid-travel-documents",
+   "https://www.indembkathmandu.gov.in/latest-advisory-regarding-consular-services"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "official"
+  "lastChecked": "2026-12-01",
+  "confidence": "partial"
  },
  {
   "country": "Philippines",

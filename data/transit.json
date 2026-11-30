@@ -2478,7 +2478,7 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Indian citizens need a visa for Namibia (the embassy exemption list covers only Indian diplomatic and official passports). Visa on arrival is issued at Hosea Kutako airport for some nationalities, and an eVisa exists; Indian eligibility for visa on arrival not confirmed.",
+   "rule": "Indian ordinary passport holders need a visa to cross immigration. India is absent from the official ordinary-passport exemption and visa-on-arrival lists; only Indian diplomatic and official passports appear on the exemption list. Obtain a visa in advance and confirm the permitted route with a Namibian mission.",
    "maxHours": "UNVERIFIED",
    "scheme": "none found"
   },
@@ -2487,19 +2487,19 @@
   "howToGet": "Namibia eVisa / Ministry of Home Affairs, Immigration, Safety and Security.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Namibia ended visa exemption for many countries in April 2025.",
-   "Check whether you qualify for visa on arrival or must pre apply.",
-   "No official transit rule located."
+   "Do not use the NAD 1,600 visa-on-arrival fee as a confirmed Indian visa fee.",
+   "India is not listed for visa on arrival on the tourism board and Berlin embassy pages.",
+   "No official airside transit exemption rule was located."
   ],
   "sources": [
    "https://visitnamibia.com.na/visa-information",
    "https://www.namibia-botschaft.de/list-of-countries-with-visa-exemption-agreements-with-namibia"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
-   "Airside rule",
-   "Visa on arrival for Indians"
+   "Airside transit rule",
+   "Indian advance visa fee, processing and online route eligibility"
   ]
  },
  {
@@ -3652,25 +3652,29 @@
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "UNVERIFIED. No official page opened in this pass; check the Nepal Department of Immigration for the current rule for Indian citizens.",
+   "visaNeeded": "no",
+   "rule": "Indian citizens do not need a Nepal visa for entry. Carry the required travel identity document. The Indian Embassy Third Country NOC generally applies to onward travel from Nepal, subject to its exemptions.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none"
+   "scheme": "visa-free entry for Indian citizens"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "UNVERIFIED",
-  "fee": "UNVERIFIED",
+  "howToGet": "No Nepal visa application for Indian citizens. If a Third Country NOC is required, apply in person at the Indian Embassy Kathmandu with original passport, copies of passport identity pages, destination visa or entry permission and latest Indian immigration stamp, flight ticket and two passport-sized photos. Nepal residents also present Embassy registration. The Embassy says submit documents within three working days from departure; confirm appointment timing directly.",
+  "fee": "No Nepal visa fee for Indian citizens. If required, Indian Embassy Third Country NOC fee is NPR 3,290.",
   "warnings": [
-   "Nepal is not a typical connection hub; confirm entry rules directly with the Nepal Department of Immigration."
+   "Third Country NOC is generally required to travel onward from Nepal to a third country. Exemptions include Indian nationals below 10, departure by air within 24 hours of arrival by air, and diplomatic, official or UN passport holders.",
+   "The 24-hour NOC exemption is not an airport airside-transit duration entitlement. Airside facilities and maximum connection time remain UNVERIFIED."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa",
+   "https://www.indembkathmandu.gov.in/valid-travel-documents",
+   "https://www.indembkathmandu.gov.in/latest-advisory-regarding-consular-services"
+  ],
+  "lastChecked": "2026-12-01",
+  "confidence": "partial",
   "unverified": [
-   "airside rule",
-   "landside rule",
-   "easing visas"
+   "Separate airside transit procedure, facilities and maximum connection time",
+   "Current Visa Manual document list and any age-specific identity exceptions"
   ]
  },
  {
@@ -4430,17 +4434,18 @@
   "fee": "USD 20 (transit visa on arrival, per MOFA page)",
   "warnings": [
    "Page may not reflect current practice or security conditions; verify with the airline.",
-   "Ministry page is undated; confirm the e-visa route before travel."
+   "Ministry page is undated; confirm the e-visa route before travel.",
+   "The official eVisa FAQ permits only tourist and business applications online, not a transit eVisa."
   ],
   "sources": [
-   "https://www.mofa.gov.mm/consular-information/on-arrival-visa-information/"
+   "https://www.mofa.gov.mm/consular-information/on-arrival-visa-information/",
+   "https://evisa.moip.gov.mm/assets/jsondata/faq.json"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
-   "airside rule",
-   "whether on-arrival transit visa is currently issued",
-   "e-visa transit category"
+   "Airside exemption rule",
+   "Whether the undated MOFA transit visa-on-arrival scheme is currently issued"
   ]
  },
  {
@@ -6608,29 +6613,30 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Visa required for Indians (secondary source)",
+   "rule": "Indian visitors entering Nauru need a visa approved before arrival. No separate landside transit waiver for Indians was verified.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "none verified"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "UNVERIFIED: apply through Nauru immigration or an overseas mission.",
-  "fee": "UNVERIFIED",
+  "howToGet": "Obtain visitor visa approval in advance through Nauru Immigration; tourism publishes an email application route. Confirm the current India submission process.",
+  "fee": "Published standard visitor fee is A$50 up to 1 month, A$150 up to 2 months or A$250 up to 3 months. Indian exemption status and any separate transit fee are UNVERIFIED.",
   "warnings": [
-   "Very limited flights, mainly Brisbane, Nadi and Tarawa",
-   "Not a connection point from India",
-   "Official page not found"
+   "Airside transit visa exemption, permitted connection time and whether passengers must enter Nauru are UNVERIFIED. Confirm with Nauru Airlines before booking.",
+   "Check transit visa requirements in connecting countries separately."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+   "https://naurutourismcom.wordpress.com/apply-for-a-visa",
+   "https://justice.gov.nr/immigration-division",
+   "https://www.nauruair.com/destinations/naoero"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-01",
+  "confidence": "partial",
   "unverified": [
-   "official rule",
-   "how to apply",
-   "fee",
-   "airside rule"
+   "Airside transit rule and maximum connection time",
+   "Whether an Indian fee exemption or transit-specific fee applies",
+   "Current application submission route from India",
+   "Other-country visa easing"
   ]
  },
  {

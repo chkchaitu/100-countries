@@ -5124,22 +5124,29 @@
    }
   ],
   "cautions": [
-   "A visa for Namibia needs checking in advance"
+   "Indian ordinary passport holders need a visa in advance and are not listed for visa on arrival on the official tourism board and Berlin embassy pages.",
+   "CDC reports rabies in Cape fur seals in Namibia. Do not approach or touch seals; seek medical attention promptly after a bite."
   ],
   "neighbours": [
    "Botswana"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Namibia"
+   "https://visitnamibia.com.na/visa-information",
+   "https://www.namibia-botschaft.de/list-of-countries-with-visa-exemption-agreements-with-namibia",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/namibia",
+   "https://www.bon.com.na/Currency.aspx"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-01",
+  "confidence": "partial",
   "iso": "na",
   "currency": {
    "name": "Namibian dollar",
    "code": "NAD",
    "symbol": "N$"
-  }
+  },
+  "unverified": [
+   "Attraction fees, actual opening status, Fish River Canyon hiking closures, best months, transport times and budgets not verified. Currency name, NAD code and N$ symbol confirmed by Bank of Namibia."
+  ]
  },
  {
   "country": "Seychelles",
@@ -7415,12 +7422,12 @@
    {
     "name": "Kathmandu Durbar Square and Swayambhunath",
     "note": "Old palaces, stupa with monkeys",
-    "fee": "Durbar Square about NPR 1,000 for foreigners (Indians pay SAARC rate about NPR 150 UNVERIFIED)"
+    "fee": "Kathmandu Durbar Square including Tribhuvan Museum: NPR 500 for SAARC/BIMSTEC visitors; Swayambhu Stupa: NPR 50 for SAARC visitors."
    },
    {
     "name": "Pashupatinath and Boudhanath",
     "note": "Cremation ghats and Tibetan stupa",
-    "fee": "Pashupatinath about NPR 100 for Indians UNVERIFIED; Boudhanath about NPR 400 UNVERIFIED"
+    "fee": "Pashupatinath: free for Indian nationals; Boudha Stupa: NPR 100 for SAARC visitors."
    },
    {
     "name": "Pokhara and Phewa lake",
@@ -7430,22 +7437,22 @@
    {
     "name": "Chitwan National Park",
     "note": "Rhinos and jungle safari near Sauraha",
-    "fee": "Park permit about NPR 1,000 for SAARC UNVERIFIED"
+    "fee": "Chitwan park permit: NPR 1,000 per SAARC visitor per day per entry, plus 13 percent VAT per NTB heritage fee table. Safari activities cost extra."
    },
    {
     "name": "Annapurna Poon Hill trek",
     "note": "Short 4 to 5 day trek, tea houses",
-    "fee": "ACAP permit about NPR 1,000 SAARC UNVERIFIED; TIMS rules change, UNVERIFIED"
+    "fee": "Annapurna Conservation Area permit: NPR 1,000 for SAARC visitors. NTB lists Poon Hill-ABC among routes requiring a licensed trekking guide and agency-issued TIMS card; TIMS costs NPR 1,000 for SAARC citizens."
    },
    {
     "name": "Bhaktapur and Patan",
     "note": "Newari medieval towns, pottery",
-    "fee": "Bhaktapur entry about NPR 500 for SAARC UNVERIFIED"
+    "fee": "Bhaktapur Durbar Square: NPR 500 for SAARC visitors. Patan Durbar Square including Patan Museum: NPR 500 for SAARC/BIMSTEC visitors."
    },
    {
     "name": "Lumbini",
     "note": "Buddha birthplace, monastery zone",
-    "fee": "Entry about NPR 200 SAARC UNVERIFIED"
+    "fee": "Lumbini entry: NPR 16 for Indians per NTB; general SAARC rate NPR 400. NTB lists Lumbini Museum as closed."
    },
    {
     "name": "Kathmandu to Nagarkot or Bandipur village",
@@ -7477,17 +7484,25 @@
   ],
   "sources": [
    "https://www.mha.gov.in/PDF_Other/AnnexI_01022018.pdf",
-   "https://www.goindigo.in/information/visa-information/nepal-np-visa.html"
+   "https://www.goindigo.in/information/visa-information/nepal-np-visa.html",
+   "https://ntb.gov.np/plan-your-trip/before-you-come/heritage-site-entry-fees",
+   "https://ntb.gov.np/plan-your-trip/before-you-come/park-entry-fees",
+   "https://ntb.gov.np/plan-your-trip/before-you-come/tims-card",
+   "https://ntb.gov.np/plan-your-trip/about-nepal/climate",
+   "https://www.nrb.org.np/forex/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "research",
+  "lastChecked": "2026-12-01",
+  "confidence": "partial",
   "notes": "Only India border is open by land for ordinary passport holders; Tibet needs Chinese visa and permits (not checked). Easy 'second country' from India by bus or train to border towns. Nepal is the cheapest passport stamp on this list. Best months low budget: [3, 4, 5, 10, 11]; best weather: [10, 11, 3, 4]. Warnings: Monsoon Jun to Sep: landslides on highways, leeches, flight delays at Lukla; heat in Terai Apr to Jun; earthquake zone; trekking cold Dec to Feb above 3,000 m. Budget pieces: Guesthouse INR 700 to 1,800; dal bhat and cafes INR 500 to 1,000; local bus or microbus INR 150 to 400; sights INR 200 to 500 (estimate, Indians pay lower SAARC rates) MEA: UNVERIFIED: no MEA advisory found; Indian Embassy Kathmandu issues notices on border and events. Check mea.gov.in travel advisories.",
   "iso": "np",
   "currency": {
    "name": "Nepalese rupee",
    "code": "NPR",
    "symbol": "Rs"
-  }
+  },
+  "unverified": [
+   "Boat, paragliding, bus prices, full attraction opening status, budget estimates and local transport apps not independently verified."
+  ]
  },
  {
   "country": "Thailand",
@@ -9385,7 +9400,8 @@
   "cautions": [
    "Active armed conflict in many regions",
    "Domestic flights and roads can be disrupted",
-   "Restricted areas require permits"
+   "Restricted areas require permits",
+   "UK FCDO advises against all travel to Rakhine State and several other regions. Check its current regional advice before planning travel."
   ],
   "neighbours": [
    "Bangladesh",
@@ -9395,17 +9411,21 @@
    "Thailand"
   ],
   "sources": [
-   "https://www.mofa.gov.mm/consular-information/on-arrival-visa-information"
+   "https://www.mofa.gov.mm/consular-information/on-arrival-visa-information",
+   "https://www.gov.uk/foreign-travel-advice/myanmar"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-01",
+  "confidence": "partial",
   "trip": "AJ",
   "iso": "mm",
   "currency": {
    "name": "Myanmar kyat",
    "code": "MMK",
    "symbol": "K"
-  }
+  },
+  "unverified": [
+   "Attraction fees, actual attraction opening status, transport timetables, budget, best months and currency were not independently verified."
+  ]
  },
  {
   "country": "Tajikistan",
@@ -14804,7 +14824,9 @@
   "cautions": [
    "Visa approval can take weeks and flights are rare, delays and cancellations are common",
    "Very few hotels and restaurants, book ahead and carry cash in Australian dollars",
-   "Limited healthcare; no MEA advisory found, check mea.gov.in before travel"
+   "Limited healthcare; no MEA advisory found, check mea.gov.in before travel",
+   "Beaches are generally not lifeguarded. Strong currents and riptides occur; ask locally about safe swimming areas and wear reef shoes against coral and stonefish.",
+   "Rainy season is November to April; severe weather can disrupt transport and essential services."
   ],
   "neighbours": [
    "Kiribati",
@@ -14813,17 +14835,23 @@
   ],
   "sources": [
    "https://naurutourismcom.wordpress.com/apply-for-a-visa",
-   "https://www.nauruair.com/"
+   "https://www.nauruair.com/",
+   "https://travel.gc.ca/destinations/nauru",
+   "https://www.nauruair.com/destinations/naoero"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-01",
+  "confidence": "partial",
   "trip": "AB",
   "iso": "nr",
   "currency": {
    "name": "Australian dollar",
    "code": "AUD",
    "symbol": "A$"
-  }
+  },
+  "unverified": [
+   "Attraction entry fees, current individual attraction opening status and seasonal closures not verified. Existing fees remain UNVERIFIED.",
+   "Daily budget, exact flight frequencies, March to August best-month list and rental availability not independently verified."
+  ]
  },
  {
   "country": "Palau",

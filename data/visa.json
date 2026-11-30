@@ -1144,15 +1144,16 @@
       "country": "Namibia",
       "name": "Namibia",
       "trip": "M",
-      "category": "evisa",
-      "rule": "Visa required in advance: e-visa, or online visa on arrival at Windhoek and Walvis Bay airports (about NAD 1,600), up to 90 days.",
+      "category": "visa_required",
+      "rule": "Visa required for Indian ordinary passport holders. India appears only on the diplomatic and official passport exemption list and is absent from both the ordinary-passport exemption and visa-on-arrival lists published by Namibia Tourism Board and the Namibian Embassy in Berlin. Obtain approval in advance through a Namibian mission or the official online service as directed. Do not rely on visa on arrival. The Indian tourist visa fee and processing time remain UNVERIFIED. Passport must be valid at least 6 months from arrival with at least 3 blank pages; a return ticket is required.",
       "easedBy": [],
-      "status": "confirmed",
+      "status": "probable",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://visitnamibia.com.na/visa-information",
+        "https://www.namibia-botschaft.de/list-of-countries-with-visa-exemption-agreements-with-namibia"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-01",
+      "note": "Ordinary Indian passport visa requirement supported by official exemption lists. The previously quoted NAD 1,600 is a visa-on-arrival fee for listed eligible nationalities, not a confirmed Indian fee. Indian online route eligibility, fee and processing remain UNVERIFIED."
     },
     {
       "country": "Seychelles",
@@ -1699,15 +1700,16 @@
       "name": "Nepal",
       "trip": "H",
       "category": "visa_free",
-      "rule": "No visa for Indian citizens. Carry a valid passport or Election Commission voter ID card (government photo ID also accepted per old MHA guidance); persons above 65 and below 15 exempt from ID with other photo document; air entry requires ID. No fee. Stay limit and registration after long stays UNVERIFIED. Nepal bans larger INR notes (INR 200 and above per older guidance, UNVERIFIED): carry INR 100 notes or less, or use cards, UPI is partly usable.",
+      "rule": "Indian citizens do not need a Nepal visa and pay no visa fee. For air travel between India and Nepal, the Indian Embassy lists a valid Indian passport or original Election Commission of India voter ID with photograph. Downloaded or printed online voter ID, Aadhaar, PAN card, driving licence and Indian Embassy registration are not accepted as air-travel documents. Nepal Tourism Board lists broader age-specific alternatives; applicability to an individual child or elderly traveller and the current Visa Manual document list remain UNVERIFIED. For onward travel from Nepal to a third country, check the Indian Embassy Third Country NOC rule and its exemptions. Stay limit, long-stay registration and current Indian banknote carry limits remain UNVERIFIED.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://www.mha.gov.in/PDF_Other/AnnexI_01022018.pdf",
-        "https://www.goindigo.in/information/visa-information/nepal-np-visa.html",
-        "https://www.magicalnepal.com/blog/nepal-visa-requirements"
+        "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa",
+        "https://in.nepalembassy.gov.np/pages/Visa-1",
+        "https://www.indembkathmandu.gov.in/valid-travel-documents",
+        "https://www.indembkathmandu.gov.in/latest-advisory-regarding-consular-services"
       ],
-      "lastChecked": "2026-10-16",
+      "lastChecked": "2026-12-01",
       "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
     },
     {
@@ -2077,16 +2079,16 @@
       "name": "Myanmar",
       "trip": "AJ",
       "category": "evisa",
-      "rule": "E-visa. Official portal evisa.moip.gov.mm exists (page text did not render). Per Myanmar consulate and secondary sources the tourist e-visa is US$50 (about Rs 4,200), 28 days, single entry, valid 90 days from issue, approval letter shown on arrival; express US$56; business US$70 for 70 days. Indians are reported eligible (UNVERIFIED on the official portal). Passport should be valid 6 months. Entry usually through Yangon, Mandalay or Nay Pyi Taw airports; land entry through the India-Myanmar border at Moreh/Tamu and Zokhawthar/Rih is limited and permits and restricted area rules apply (UNVERIFIED). Yellow fever certificate only from risk countries; not checked officially. Indian US/UK/Schengen visas do not ease entry. MEA has long advised caution and avoiding travel to conflict areas in Myanmar; check the current MEA advisory (not read).",
+      "rule": "Tourist eVisa allows a single entry and a 28-day stay; the approval letter is valid for 90 days from issue. Standard processing is a minimum of 3 working days after acknowledgement and payment. Print the approval letter. Indian eVisa eligibility and the current eVisa fee remain UNVERIFIED. The New Delhi embassy publishes a tourist visa fee of USD 40 or INR 3,360, subject to exchange-rate changes, and requires at least 6 months passport validity. Its page contains stale pandemic restrictions, so confirm the current embassy process. The official eVisa FAQ lists entry at Yangon, Mandalay and Nay Pyi Taw airports and Kawthaung land checkpoint, not the India-Myanmar crossings.",
       "easedBy": [],
       "status": "probable",
       "sources": [
-        "https://evisa.moip.gov.mm/",
-        "https://myanmarcgla.org/index.php/visa/e-visa",
-        "https://www.mofa.gov.mm/consular-information/on-arrival-visa-information"
+        "https://evisa.moip.gov.mm/assets/jsondata/faq.json",
+        "https://myanmedelhi.com/visa/",
+        "https://www.mofa.gov.mm/consular-information/on-arrival-visa-information/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: Indian eligibility and current fee on the official portal; MEA advisory text not read. Civil conflict, elections and martial law zones. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-01",
+      "note": "UNVERIFIED: current Indian eVisa eligibility, current eVisa fee and photo dimensions, and current tourist visa-on-arrival operation. Embassy and MOFA pages contain undated or stale material. Confirm the route and travel advisories before booking."
     },
     {
       "country": "Tajikistan",
@@ -3156,15 +3158,17 @@
       "name": "Nauru",
       "trip": "AB",
       "category": "visa_required",
-      "rule": "Visa required in advance for all visitors; no visa on arrival per Nauru's tourism office (a printed visa approval letter is needed to enter). Apply by emailing the Nauru tourism contacts: application form, passport bio page scan, passport photo, flight itinerary to and from Nauru, hotel booking, proof of employment or bank statement. Fee listed A$50 per applicant for a one month single entry visa (listed non-exempt nationalities; Indian status not named). Passport valid at least 6 months. Approved by the Department of Justice and Border Control. Nauru Airlines checks passport and visa at check-in and will not board without them. The tourism page still lists a COVID-19 vaccination certificate; this looks outdated, confirm. Yellow fever: UNVERIFIED. No easing from other country visas known.",
+      "rule": "Visa required before travel for Indian visitors. Obtain approval from the Department of Justice and Border Control and carry the printed approval letter. Tourism guidance requests a completed form, passport bio page, passport photo, return or onward itinerary, hotel confirmation and proof of occupation or a bank statement if unemployed. Published standard visitor fees are A$50 up to 1 month, A$150 up to 2 months and A$250 up to 3 months; Indian fee exemption status is UNVERIFIED. Tourism requires a passport valid for at least 6 months from arrival; Nauru Airlines requires 6 months after the journey finishes. The application form has a shorter 3-month-from-application rule, so confirm the stricter travel requirement with the airline. Processing time is UNVERIFIED. Tourism still lists a COVID-19 vaccination certificate; whether this remains required is UNVERIFIED. CDC says yellow fever vaccination is not required for entry.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
         "https://naurutourismcom.wordpress.com/apply-for-a-visa",
         "https://www.nauruair.com/travel-info/before-you-fly/visa-requirements",
-        "https://justice.gov.nr/immigration-division"
+        "https://justice.gov.nr/immigration-division",
+        "https://www.nauruair.com/destinations/naoero",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nauru"
       ],
-      "lastChecked": "2026-10-16",
+      "lastChecked": "2026-12-01",
       "note": "passportindex.org lists Nauru as visa on arrival for Marshall Islands passport holders, not for Indians; Nauru tourism site and Nauru Airlines say visa needed before travel. Allow weeks for replies. Indian-specific fee not verified. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
     },
     {
