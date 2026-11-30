@@ -2061,12 +2061,14 @@
   "malaria": "some areas (northern regions: Kavango, Kunene, Ohangwena, Omusati, Oshana, Oshikoto, Zambezi, Omaheke, Otjozondjupa; none in Windhoek; prophylaxis advised there)",
   "otherHealth": [
    "CDC Level 2 notice (updated Sep 23, 2026): global polio, be up to date on polio vaccine",
-   "CDC notes localised cholera in Kunene and Otjozondjupa"
+   "CDC notes localised cholera in Kunene and Otjozondjupa",
+   "CDC reports a rabies outbreak in Cape fur seals in South Africa and Namibia. Do not approach or touch seals. Seek immediate medical attention after a bite, even if vaccinated. Watersports travellers should discuss rabies pre-exposure vaccination with a clinician.",
+   "CDC says poliovirus has been identified in Namibia in the past year. Fully vaccinated adults may receive a single lifetime IPV booster; incomplete vaccination should be completed before travel."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/namibia"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)"
@@ -2985,7 +2987,7 @@
    "Cholera (may be considered, active transmission widespread)",
    "Chikungunya (generally not recommended)"
   ],
-  "malaria": "some areas (Sudurpashchim and Karnali provinces below 2,000 m, rare cases elsewhere below 2,000 m; prophylaxis advised there)",
+  "malaria": "CDC recommends preventive medicine below 2,000 m in Sudurpashchim and Karnali provinces. Rare cases occur elsewhere below 2,000 m, where CDC recommends mosquito precautions rather than routine preventive medicine. No malaria transmission in Kathmandu, Pokhara or on typical Himalayan treks.",
   "otherHealth": [
    "CDC notes dengue risk in Asia",
    "CDC notes active cholera transmission is widespread in Nepal; rabies vaccines may only be available in larger urban facilities"
@@ -2993,7 +2995,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nepal"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; facts are from the CDC Travelers' Health page for the country (updated April 2025 for yellow fever entry rules)"
@@ -3661,17 +3663,19 @@
    "Hepatitis B",
    "Japanese encephalitis (long stays or rural)",
    "Rabies (dogs commonly rabid)",
-   "Cholera (active transmission widespread; consider for risk areas)"
+   "Cholera (active transmission widespread; consider for risk areas)",
+   "Measles (MMR, up to date)",
+   "Routine vaccines, including polio, and COVID-19 (up to date)"
   ],
-  "malaria": "some areas",
+  "malaria": "CDC lists malaria transmission in all areas. It recommends prescription prevention medicine, with drug choices differing for Bago, Tanintharyi, Kachin, Kayah, Kayin and Shan because of resistance. Consult a travel-health clinician.",
   "otherHealth": [
-   "CDC page is titled Burma (the atlas name is Myanmar)",
-   "CDC malaria: certain areas, prophylaxis advised there"
+   "CDC page is titled Burma (Myanmar).",
+   "CDC lists widespread active cholera transmission and a Level 1 Global Measles notice dated May 28, 2025."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burma"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"
@@ -5819,10 +5823,11 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nauru"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only"
+   "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only",
+   "CDC country page does not explicitly state malaria status; existing malaria none not independently reconfirmed. WHO ITH and Nauru health ministry not checked."
   ]
  },
  {
