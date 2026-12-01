@@ -1350,7 +1350,8 @@
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Armenia"
+   "https://en.wikipedia.org/wiki/Armenia",
+   "https://armenia.travel/"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "plan",
@@ -1359,7 +1360,13 @@
    "name": "Armenian dram",
    "code": "AMD",
    "symbol": "֏"
-  }
+  },
+  "unverified": [
+   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained.",
+   "The attempted Wings of Tatev pricing URL returned 404; the existing INR ride estimate was not confirmed."
+  ]
  },
  {
   "country": "Japan",
@@ -2440,7 +2447,8 @@
    "Italy"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Austria"
+   "https://en.wikipedia.org/wiki/Austria",
+   "https://www.austria.info/en-us/"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "plan",
@@ -2449,7 +2457,13 @@
    "name": "Euro",
    "code": "EUR",
    "symbol": "€"
-  }
+  },
+  "unverified": [
+   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained.",
+   "The tourism board confirms spring-to-autumn city travel and rail access, but current Schonbrunn tour prices and Grossglockner seasonal opening were not confirmed."
+  ]
  },
  {
   "country": "Czechia",
@@ -2836,7 +2850,7 @@
    {
     "name": "Butrint",
     "note": "Add if time allows",
-    "fee": "about ₹1,000"
+    "fee": "UNVERIFIED current admission price; consult the Butrint operator ticket page."
    }
   ],
   "bestMonths": [
@@ -2876,7 +2890,10 @@
    "Kosovo"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Albania"
+   "https://en.wikipedia.org/wiki/Albania",
+   "https://butrint.al/",
+   "https://albania.al/",
+   "https://www.bankofalbania.org/Banknotes_and_Coins/"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "plan",
@@ -2885,7 +2902,12 @@
    "name": "Albanian lek",
    "code": "ALL",
    "symbol": "L"
-  }
+  },
+  "unverified": [
+   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
+  ]
  },
  {
   "country": "North Macedonia",
@@ -3833,7 +3855,7 @@
    {
     "name": "Caldea spa",
     "note": "",
-    "fee": "about ₹4,000"
+    "fee": "UNVERIFIED current price; the Caldea ticket site blocked automated access."
    },
    {
     "name": "Andorra la Vella",
@@ -3853,9 +3875,9 @@
   "transport": "Reached by road from Spain or France; bus Andorra la Vella to Barcelona about 3h, about ₹1,200 to ₹2,000.",
   "experiences": [
    {
-    "name": "Tobotronc alpine slide at Naturlandia",
-    "note": "About 5.3 km",
-    "priceInr": 3000
+    "name": "Tobotronc alpine slide at Naturland",
+    "note": "5.3 km ride. Included in the park general-entry ticket; prices vary by age and season. May close without notice in adverse weather; check with the operator.",
+    "priceInr": null
    },
    {
     "name": "Ski slopes",
@@ -3864,14 +3886,17 @@
    }
   ],
   "cautions": [
-   "Avoid Jul and Aug (hot, peak prices), Easter week and Christmas"
+   "Avoid Jul and Aug (hot, peak prices), Easter week and Christmas",
+   "From 1 November to 15 May, carry snow chains or equivalent equipment unless the car has snow or M/S tyres, per Andorra Tourism."
   ],
   "neighbours": [
    "Spain",
    "France"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Andorra"
+   "https://en.wikipedia.org/wiki/Andorra",
+   "https://visitandorra.com/en/activities/tobotronc-at-naturland",
+   "https://visitandorra.com/en/visitor-information"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "plan",
@@ -3880,7 +3905,12 @@
    "name": "Euro",
    "code": "EUR",
    "symbol": "€"
-  }
+  },
+  "unverified": [
+   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
+  ]
  },
  {
   "country": "Malta",
@@ -5381,7 +5411,7 @@
    {
     "name": "Uluru",
     "note": "",
-    "fee": "about ₹2,200 for a 3 day pass"
+    "fee": "AUD 38 for an adult 3-day park pass; under-18s free (Parks Australia)."
    },
    {
     "name": "Bondi Beach",
@@ -5424,13 +5454,14 @@
    }
   ],
   "cautions": [
-   "Visitor visa subclass 600, AUD 250 (about ₹14,300), apply 1 to 2 months ahead"
+   "Indian ordinary passport holders need an appropriate visa. Current Visitor 600 fee and processing time are UNVERIFIED here; check Home Affairs before paying or booking."
   ],
   "neighbours": [
    "New Zealand"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Australia"
+   "https://en.wikipedia.org/wiki/Australia",
+   "https://parksaustralia.gov.au/uluru/plan/passes"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "plan",
@@ -5439,7 +5470,12 @@
    "name": "Australian dollar",
    "code": "AUD",
    "symbol": "A$"
-  }
+  },
+  "unverified": [
+   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
+  ]
  },
  {
   "country": "New Zealand",
@@ -6607,7 +6643,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Argentina",
-   "https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/tarifas"
+   "https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/tarifas",
+   "https://www.indembarg.gov.in/"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "plan",
@@ -6616,7 +6653,13 @@
    "name": "Argentine peso",
    "code": "ARS",
    "symbol": "AR$"
-  }
+  },
+  "unverified": [
+   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained.",
+   "Iguazu general admission remains ARS 60,000, effective 1 June 2026, on the official parks page. The old INR conversion was not rechecked."
+  ]
  },
  {
   "country": "Brazil",
@@ -10373,7 +10416,8 @@
   ],
   "sources": [
    "https://www.mea.gov.in/vffin",
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Angola"
+   "https://en.wikipedia.org/wiki/Visa_policy_of_Angola",
+   "https://www.indembangola.gov.in/"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "thin",
@@ -10383,7 +10427,12 @@
    "name": "Angolan kwanza",
    "code": "AOA",
    "symbol": "Kz"
-  }
+  },
+  "unverified": [
+   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
+  ]
  },
  {
   "country": "Algeria",
@@ -10460,7 +10509,8 @@
   ],
   "sources": [
    "https://embnewdelhi.mfa.gov.dz/en/consular-services/civil-status-1/entry-visa-to-algeria-1",
-   "https://www.mfa.gov.dz/services-for-foreigners/entry-visa-to-algeria"
+   "https://www.mfa.gov.dz/services-for-foreigners/entry-visa-to-algeria",
+   "https://embnewdelhi.mfa.gov.dz/en/discover-algeria/about-algeria"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "thin",
@@ -10470,7 +10520,12 @@
    "name": "Algerian dinar",
    "code": "DZD",
    "symbol": "د.ج"
-  }
+  },
+  "unverified": [
+   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
+  ]
  },
  {
   "country": "Papua New Guinea",
@@ -10968,8 +11023,7 @@
    "China"
   ],
   "sources": [
-   "https://www.peninsulavisa.com/visa-requirements/india-to-afghanistan",
-   "https://indianvisaonline.gov.in/avisa"
+   "https://islamabad.mfa.gov.af/tourism-in-afghanistan/"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "thin",
@@ -10979,7 +11033,13 @@
    "name": "Afghan afghani",
    "code": "AFN",
    "symbol": "؋"
-  }
+  },
+  "unverified": [
+   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained.",
+   "Official tourism text contains historical descriptions and does not establish current safe access or opening status. Current Indian travel advice and airline schedules could not be verified."
+  ]
  },
  {
   "country": "Iran",
@@ -14345,7 +14405,7 @@
    {
     "name": "Nelson's Dockyard National Park",
     "note": "UNESCO Georgian naval dockyard at English Harbour",
-    "fee": "About USD 8 (INR 700), UNVERIFIED"
+    "fee": "UNVERIFIED current admission price; National Parks Authority lists tours but no price was confirmed."
    },
    {
     "name": "Shirley Heights",
@@ -14409,7 +14469,8 @@
   ],
   "sources": [
    "https://antigua-barbuda.com/ova_sev/visas",
-   "https://abevisa.com/"
+   "https://abevisa.com/",
+   "https://www.nationalparksantigua.com/"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "thin",
@@ -14419,7 +14480,12 @@
    "name": "East Caribbean dollar",
    "code": "XCD",
    "symbol": "EC$"
-  }
+  },
+  "unverified": [
+   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
+  ]
  },
  {
   "country": "Saint Kitts and Nevis",

@@ -532,7 +532,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/armenia"
   ],
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
@@ -920,8 +920,7 @@
   },
   "requiredVaccines": [],
   "recommendedVaccines": [
-   "Hepatitis A",
-   "Hepatitis B",
+   "Hepatitis B (unvaccinated travellers younger than 60; those 60 or older may also be vaccinated)",
    "Tick-borne encephalitis (only for extensive tick exposure, e.g. hiking or camping in endemic areas)",
    "Measles-mumps-rubella (MMR) up to date, per CDC"
   ],
@@ -930,7 +929,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/austria"
   ],
-  "lastChecked": "2026-11-04",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
    "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
@@ -1071,7 +1070,7 @@
  {
   "country": "Albania",
   "yellowFever": {
-   "entryRule": "Required only if arriving from or transiting a risk country (travelers 1 year or older). Not required from India (India is not a risk country).",
+   "entryRule": "Required for travellers aged 1 year or older arriving from a yellow fever risk country. Not required on a direct itinerary from India with no risk-country exposure. The airport-transit trigger is UNVERIFIED on the CDC page read.",
    "riskInCountry": "no",
    "vaccineAdvised": "no"
   },
@@ -1086,10 +1085,11 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/albania"
   ],
-  "lastChecked": "2026-11-02",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
-   "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
+   "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked.",
+   "Whether airport transit through a yellow fever risk country triggers the certificate requirement."
   ]
  },
  {
@@ -1490,7 +1490,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/andorra"
   ],
-  "lastChecked": "2026-11-02",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
    "Only the CDC Travelers' Health country page was opened; destination health ministry and WHO ITH country list not checked."
@@ -2173,7 +2173,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/australia"
   ],
-  "lastChecked": "2026-11-04",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)",
@@ -2622,19 +2622,20 @@
    "Yellow fever (Corrientes and Misiones provinces; Iguazu area)",
    "Measles (MMR), if not fully vaccinated"
   ],
-  "malaria": "some areas",
+  "malaria": "none",
   "otherHealth": [
-   "CDC lists dengue, leishmaniasis"
+   "CDC lists dengue, leishmaniasis",
+   "WHO lists Argentina as certified malaria-free in 2019. CDC lists no malaria prophylaxis recommendation on its current Argentina country page."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/argentina"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/argentina",
+   "https://www.who.int/news-room/fact-sheets/detail/malaria"
   ],
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
-   "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
-   "CDC lists no entry rule for travellers from India specifically; India is not a yellow fever risk country",
-   "CDC malaria wording is a general note that some parts of Argentina carry risk; the risk areas were not extracted"
+   "Yellow fever guidance is from CDC; the WHO malaria fact sheet was also read. WHO ITH country list and destination health ministry were not checked.",
+   "CDC lists no entry rule for travellers from India specifically; India is not a yellow fever risk country"
   ]
  },
  {
@@ -4036,16 +4037,18 @@
    "Hepatitis B",
    "Yellow fever",
    "Rabies (dogs commonly rabid)",
-   "Cholera (active widespread transmission)"
+   "Cholera (active widespread transmission)",
+   "Polio (complete the primary series; a single lifetime IPV booster may be offered to fully vaccinated adults, per CDC)"
   ],
   "malaria": "widespread",
   "otherHealth": [
-   "CDC lists a global polio notice (Level 2, updated September 23, 2026): make sure polio vaccines are up to date before any international travel."
+   "CDC lists a global polio notice (Level 2, updated September 23, 2026): make sure polio vaccines are up to date before any international travel.",
+   "CDC reports poliovirus identified in this country in the past year, with increased exposure risk for travellers. This does not by itself change India's notified polio-country list."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/angola"
   ],
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"
@@ -4069,18 +4072,20 @@
    "Hepatitis A",
    "Typhoid",
    "Hepatitis B",
-   "Rabies (dogs commonly rabid)"
+   "Rabies (dogs commonly rabid)",
+   "Polio (complete the primary series; a single lifetime IPV booster may be offered to fully vaccinated adults, per CDC)"
   ],
   "malaria": "none",
   "otherHealth": [
    "CDC: no active cholera transmission",
    "CDC lists a global polio notice (Level 2, updated September 23, 2026): make sure polio vaccines are up to date before any international travel.",
-   "CDC lists a global measles notice (Level 1, updated May 28, 2025): be fully vaccinated against measles (MMR)."
+   "CDC lists a global measles notice (Level 1, updated May 28, 2025): be fully vaccinated against measles (MMR).",
+   "CDC reports poliovirus identified in this country in the past year, with increased exposure risk for travellers. This does not by itself change India's notified polio-country list."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/algeria"
   ],
-  "lastChecked": "2026-11-02",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"
@@ -4252,14 +4257,21 @@
    "riskInCountry": "no",
    "vaccineAdvised": "no"
   },
-  "requiredVaccines": [],
+  "requiredVaccines": [
+   {
+    "vaccine": "Polio (OPV or IPV)",
+    "when": "Indian residents and NRIs travelling from India to Afghanistan",
+    "note": "India's June 2024 MoHFW advisory requires a dose at least four weeks before departure, regardless of age or previous vaccination. Obtain a certificate from a designated centre; it is valid for one year."
+   }
+  ],
   "recommendedVaccines": [
    "Hepatitis A",
    "Hepatitis B (under 60)",
    "Typhoid",
    "Rabies (consider, vaccine hard to get locally)",
    "Measles (MMR)",
-   "Cholera (may be considered, widespread transmission)"
+   "Cholera (may be considered, widespread transmission)",
+   "Polio (complete the primary series; a single lifetime IPV booster may be offered to fully vaccinated adults, per CDC)"
   ],
   "malaria": "widespread (all areas below 2,500 m, April to December; prophylaxis advised)",
   "otherHealth": [
@@ -4268,13 +4280,14 @@
    "CDC global measles notice: be fully vaccinated with MMR"
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/afghanistan"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/afghanistan",
+   "https://ihpoe.mohfw.gov.in/assets/pdf/advisory_Poliovirus_guideline_for_travellers_from_Endemic_Countries.pdf"
   ],
-  "lastChecked": "2026-11-02",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC yellow fever table dated April 23, 2025)",
-   "Whether Afghanistan requires a polio certificate for departing or entering travellers is not verified"
+   "WHO ITH country list and Afghanistan health ministry not checked; destination yellow fever and malaria guidance is from CDC.",
+   "Any Afghan entry or departure polio-certificate rule separate from India's requirements remains UNVERIFIED."
   ]
  },
  {
@@ -5674,7 +5687,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/antigua-and-barbuda"
   ],
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only"
