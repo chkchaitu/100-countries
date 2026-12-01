@@ -1,6 +1,6 @@
 {
   "about": "Active travel alerts for an Indian passport holder: airline suspensions, Indian embassy or MEA advisories, entry restrictions and closures. An alert stays listed until it is lifted. sourceLevel is official (official page read) or news (reported by news, official page not read yet).",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-01",
   "alerts": [
     {
       "id": "saudi-arabia-air-india-suspension",
@@ -443,6 +443,21 @@
       "sourceLevel": "official",
       "sources": [
         "https://www.cbsa-asfc.gc.ca/services/travel-voyage/rabc-pfre-1-eng.html"
+      ]
+    },
+    {
+      "id": "saudi-arabia-etihad-riyadh-dammam-suspension",
+      "country": "Saudi Arabia",
+      "type": "flights",
+      "severity": "medium",
+      "title": "Etihad Abu Dhabi flights to Riyadh and Dammam cancelled through 31 December",
+      "summary": "Etihad Airways says all passenger and cargo flights between Abu Dhabi and Riyadh and between Abu Dhabi and Dammam are cancelled through 31 December 2026 because of ongoing regional disruption. All other Etihad flights between Abu Dhabi and Saudi Arabia continue to operate as scheduled. The airline says further changes are possible and asks passengers to check their latest flight status.",
+      "since": "2026-12-01",
+      "until": "2026-12-31",
+      "lastChecked": "2026-12-01",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.etihad.com/en/manage/flight-status"
       ]
     }
   ]
