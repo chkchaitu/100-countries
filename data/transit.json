@@ -596,24 +596,30 @@
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Not found.",
-   "maxHours": "UNVERIFIED",
-   "scheme": "UNVERIFIED"
+   "visaNeeded": "depends",
+   "rule": "Landside transit requires entry permission. Indian ordinary passport holders may apply for an eVisa or use visa on arrival with a qualifying foreign visa or residence permit. From 1 July 2026 to 1 July 2027, Indians with a qualifying residence permit from the US, EU, Schengen area or listed Gulf states can enter visa-free for up to 180 days in one year. The physical residence card or passport sticker must have at least 6 months validity from entry and the required identifying details in Latin script.",
+   "maxHours": "Up to 180 days in one year under the temporary exemption; otherwise per visa",
+   "scheme": "Entry visa or applicable exemption"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Not applicable",
-  "fee": "UNVERIFIED",
+  "howToGet": "For entry, follow the Embassy of Armenia in India checklist and the official eVisa portal. A separate airside transit rule for Indian passports was not found on the official pages read.",
+  "fee": "Published MFA transit-visa fees: single entry AMD 10,000 (USD 26); multiple entry with one-year validity AMD 18,000 (USD 47). Non-refundable.",
   "warnings": [
-   "No published transit rule found; treat as needing the entry visa rule for Indians",
-   "Check with the airline before booking"
+   "Airside transit rules and any dedicated transit visa remain UNVERIFIED.",
+   "A foreign visit visa and a foreign residence permit are not interchangeable for the temporary exemption."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://india.mfa.am/en/visaforindians",
+   "https://www.mfa.am/en/visa",
+   "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
+   "https://www.mfa.am/en/fees/"
+  ],
+  "lastChecked": "2026-12-01",
+  "confidence": "partial",
   "unverified": [
-   "Everything: searches returned nothing usable"
+   "Airside visa requirement for Indian passport holders",
+   "Dedicated transit stay duration and application procedure for an Indian resident"
   ]
  },
  {
@@ -1114,9 +1120,10 @@
   ],
   "sources": [
    "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
-   "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/entry-and-residence/how-to-apply"
+   "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/entry-and-residence/how-to-apply",
+   "https://www.bmeia.gv.at/en/travel-stay/entrance-and-residence-in-austria/visa"
   ],
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "confidence": "official",
   "unverified": [
    "Maximum airside layover length",
@@ -1876,28 +1883,25 @@
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "yes",
-   "rule": "No published transit rule found. Entry is overland through Spain or France and needs a Schengen visa for Indian passport holders.",
-   "maxHours": "UNVERIFIED",
-   "scheme": "none"
+   "visaNeeded": "no",
+   "rule": "Andorra requires no national visa and is outside Schengen. Indian passport holders need a Schengen visa allowing at least two entries to reach Andorra through Spain or France and then re-enter Schengen; repeated trips require multiple entry.",
+   "maxHours": "Not applicable to a separate transit scheme",
+   "scheme": "No separate Andorran transit visa"
   },
   "easedBy": [],
-  "landTransit": "Entry is only by road via Spain or France, so a Schengen visa for the country you cross is needed.",
-  "howToGet": "Not applicable",
-  "fee": "UNVERIFIED",
+  "landTransit": "Road access is through Spain or France. Check Schengen entry and re-entry permission before travelling; a single-entry Schengen visa is insufficient.",
+  "howToGet": "No Andorran visa application. Apply to the competent French or Spanish mission for the Schengen visa needed for the surrounding journey.",
+  "fee": "No Andorran visa fee. Any Schengen application fee is separate.",
   "warnings": [
-   "No airport in Andorra; flights use Barcelona, Toulouse or similar.",
-   "Not checked against an Andorran official source."
+   "Entering Andorra means leaving Schengen; ensure the visa allows re-entry.",
+   "Check Spanish or French airport transit rules separately for your flights."
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en"
+   "https://visitandorra.com/en/visitor-information/passports-visas-and-customs/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
-  "unverified": [
-   "Any Andorran national transit rule",
-   "Whether Andorra applies Schengen rules to Indians directly"
-  ]
+  "lastChecked": "2026-12-01",
+  "confidence": "official",
+  "unverified": []
  },
  {
   "country": "United Kingdom",
@@ -2608,7 +2612,7 @@
   "country": "Australia",
   "airside": {
    "visaNeeded": "yes",
-   "rule": "Required (Transit visa subclass 771). India is not on the Transit Without Visa list, so even staying airside or on the same plane needs a visa (per Australian embassy page).",
+   "rule": "Indian ordinary passport holders are not on the Home Affairs Transit Without Visa eligibility list and need an appropriate Australian visa even for an airside stop. Indian official passport holders are separately listed as eligible if they meet every TWOV condition.",
    "maxHours": "72 (visa validity)",
    "conditions": [
     "onward ticket"
@@ -2625,9 +2629,9 @@
   "howToGet": "Apply online via ImmiAccount with Form 876 (Department of Home Affairs).",
   "fee": "Free (Australian embassy pages)",
   "warnings": [
-   "Even a same plane stopover needs the 771.",
-   "TWOV requires eligible nationality and onward flight within 8 hours; India is not listed.",
-   "Apply before travel."
+   "This record concerns ordinary Indian passports. Official passport holders have a separate TWOV exception.",
+   "TWOV requires an eligible document, onward flight within 8 hours, destination documents and no immigration clearance.",
+   "Apply for the appropriate visa before travelling."
   ],
   "sources": [
    "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/transit-771/travellers-eligible-to-transit-without-visa",
@@ -2636,7 +2640,8 @@
   "lastChecked": "2026-11-01",
   "confidence": "official",
   "unverified": [
-   "Whether a US, UK or Canadian visa eases it"
+   "Whether a US, UK or Canadian visa eases it",
+   "Subclass 771 detail page returned a JavaScript shell; current 72-hour stay, fee and submission instructions were not fully reverified."
   ]
  },
  {
@@ -3178,36 +3183,41 @@
  {
   "country": "Argentina",
   "airside": {
-   "visaNeeded": "yes",
-   "rule": "Secondary source says a transit passenger must hold an Argentine consular visa as transit status; Indian ordinary passports need a visa unless a valid US visa applies (see landside). Airside exemption not confirmed",
-   "maxHours": "UNVERIFIED",
-   "conditions": []
+   "visaNeeded": "no",
+   "rule": "The Argentine Consulate General in Mumbai says passengers transiting to other destinations who stay on the premises of an Argentine international airport for less than 6 hours do not need a visa stamped in their passport. Whether a longer connection qualifies is UNVERIFIED.",
+   "maxHours": "Less than 6 hours",
+   "conditions": [
+    "Remain on the international airport premises",
+    "Continue to another destination",
+    "Confirm baggage and terminal arrangements do not require immigration entry"
+   ]
   },
   "landside": {
    "visaNeeded": "depends",
-   "rule": "Indians may enter for up to 90 days without a visa with a valid US visa in categories B1/B2, J, O, P, E or H-1B or a US green card (secondary source); US C1 excluded",
-   "maxHours": "UNVERIFIED",
-   "scheme": "none"
+   "rule": "Leaving the international transit area requires entry permission. For tourism, Indians holding a valid US B1/B2, B2, J, B1, O, P1/P2/P3, E or H-1B visa or Green Card are exempt from the Argentine visa and AVE for up to 90 days. The Argentine Embassy in India page says at least 90 days remaining validity may be required. Other US visa categories do not qualify.",
+   "maxHours": "Up to 90 days for eligible tourist entry",
+   "scheme": "Conditional tourism exemption; otherwise consular visa"
   },
   "easedBy": [
    "US"
   ],
   "landTransit": "Not applicable",
-  "howToGet": "Argentine embassy or consulate; official site did not open",
-  "fee": "UNVERIFIED",
+  "howToGet": "Apply through an Argentine mission if a visa is needed. Mumbai accepts email document submission for verification, followed by an appointment and mandatory interview; apply at least 6 weeks before travel.",
+  "fee": "Tourist consular visa: free for Indian nationals, per the Embassy in New Delhi. Dedicated transit-visa fee UNVERIFIED.",
   "warnings": [
-   "Not a typical connection from India",
-   "US category matters: other categories do not qualify"
+   "The airport exemption is strictly less than 6 hours.",
+   "Airport changes, baggage collection or immigration entry need separate entry eligibility.",
+   "The US-document exemption is for tourism only; US C1 transit visas are not included."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Argentina"
+   "https://cgmum.cancilleria.gob.ar/en/how-obtain-visa-visit-argentina",
+   "https://eindi.cancilleria.gob.ar/en/01-tourist-visa"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-01",
+  "confidence": "partial",
   "unverified": [
-   "Official page blocked or not reachable; only Wikipedia visa-policy summary read, so rule is secondary evidence",
-   "Airside exemption",
-   "Fee"
+   "Airside transit of 6 hours or longer",
+   "Dedicated transit-visa fee"
   ]
  },
  {
@@ -4795,41 +4805,42 @@
   "country": "Angola",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No airside exemption found. Angola issues a Transit Visa to foreigners who must stop in Angola to reach their destination; treat as visa required.",
+   "rule": "Whether an Indian passport holder needs a visa while remaining airside is UNVERIFIED. The Lisbon consulate publishes a separate transit-visa category, while the migration service separately confirms visa-free tourist visits for Indian nationals.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "yes",
-   "rule": "Transit visa valid for use within 60 days of issue, allowing stay up to 5 days, one or two entries, not extendable (Angolan consulate in Lisbon page).",
-   "maxHours": "120 (up to 5 days)",
-   "scheme": "none found"
+   "visaNeeded": "depends",
+   "rule": "Indian tourists are visa-exempt for up to 30 days per entry and 90 days per year. A separate transit visa allows up to 5 days, must be used within 60 days of issue and permits one or two entries without extension. Whether a transit-only landside stop can use the tourism exemption is UNVERIFIED; confirm with the migration service or mission.",
+   "maxHours": "Tourism waiver: up to 30 days; transit visa: up to 5 days",
+   "scheme": "Tourism waiver or consular transit visa, subject to purpose"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
   "howToGet": "Through an Angolan consulate or embassy; the Lisbon consulate page was the only official page seen. Check the Angolan mission serving India.",
   "fee": "UNVERIFIED (price on request at the Lisbon consulate)",
   "warnings": [
-   "Minimum processing time quoted by the Lisbon consulate is 8 working days.",
-   "Angola has recently opened visa-free and e-visa schemes for many countries; whether India is covered was not checked."
+   "Do not assume the tourism waiver covers every transit purpose.",
+   "Lisbon consulate quotes a minimum 8 working days for its transit visa; this is not a verified New Delhi processing time."
   ],
   "sources": [
-   "https://consuladogeral-angola.pt/servicos/visto/visto-de-transito/"
+   "https://consuladogeral-angola.pt/servicos/visto/visto-de-transito/",
+   "https://evisa.ao/ao/",
+   "https://www.mea.gov.in/vffin"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
-   "airside exemption",
-   "fee",
-   "Indian route",
-   "e-visa scheme"
+   "Airside transit exemption for Indians",
+   "Whether tourism waiver covers a transit-only landside stop",
+   "Indian transit-visa fee and submission route"
   ]
  },
  {
   "country": "Algeria",
   "airside": {
-   "visaNeeded": "yes",
-   "rule": "Algerian consulates issue a transit visa for travellers whose ticket transits an Algerian airport; no airside exemption found for Indian citizens. The Algiers airport page says non-exempt nationalities must hold a visa to enter. Treat as visa required unless airline confirms otherwise.",
+   "visaNeeded": "unverified",
+   "rule": "The Algerian Embassy in The Hague publishes a transit-visa checklist for transit through Algerian international airports. That checklist does not establish whether an Indian passport holder remaining airside is exempt. Airside visa requirement UNVERIFIED; confirm the itinerary with the airline and Algerian mission.",
    "maxHours": "UNVERIFIED",
    "conditions": [
     "copy of ticket via an Algerian airport",
@@ -4855,12 +4866,12 @@
    "https://embthehague.mfa.gov.dz/fr/services-for-foreigners-1/transit-visa",
    "https://www.aeroport-alger.com/fr/formalites_visa_algerie.php"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "unverified": [
-   "airside exemption",
-   "fee",
-   "Indian application route"
+   "Airside visa requirement or exemption for Indian passport holders",
+   "Transit visa fee for an applicant in India",
+   "Transit-specific submission requirements in New Delhi"
   ]
  },
  {
@@ -5037,32 +5048,34 @@
   "country": "Afghanistan",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No published transit rule found; treat as needing the entry visa rule. Not a realistic connection point; many governments advise against travel here and commercial flights are limited or suspended.",
+   "rule": "The Afghan Consulate in Mumbai publishes a transit visa allowing 3 days for air transit. It does not explain an airside visa exemption for Indian passports, so whether a visa is needed when remaining in the international transit area is UNVERIFIED.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "No published transit rule found; treat as needing the entry visa rule for Indian citizens. Check the entry visa requirement before planning a city stay.",
-   "maxHours": "UNVERIFIED",
-   "scheme": "UNVERIFIED"
+   "visaNeeded": "yes",
+   "rule": "The Mumbai consulate lists a transit visa, valid for one month, allowing 3 days for air transit or 6 days for land transit, with single or double entry.",
+   "maxHours": "72 for air transit; 144 for land transit",
+   "scheme": "Consular transit visa"
   },
   "easedBy": [],
-  "landTransit": "Not applicable",
-  "howToGet": "Not applicable",
-  "fee": "UNVERIFIED",
+  "landTransit": "The Mumbai consulate lists up to 6 days for land transit; border opening status and crossing eligibility are UNVERIFIED.",
+  "howToGet": "Complete the official E-Consulate application, print it and submit it with passport, two white-background photographs, national ID copy, next-destination visa and travel reservation to the Mumbai consulate.",
+  "fee": "Standard transit visa: free for Indian citizens. Expedited service: USD 50 for Indian citizens, per the Mumbai consulate Indian fee row.",
   "warnings": [
-   "Not a realistic connection point for Indian travellers; check Indian MEA travel advisories before any plan.",
-   "Official sources could not be reached, so nothing here is confirmed."
+   "Airside exemption and current border operations are UNVERIFIED.",
+   "The E-Consulate form endpoint failed a TLS connection; confirm access with the Consulate.",
+   "Check Indian government travel advisories before planning travel."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://mumbai.mfa.gov.af/visa-services/"
+  ],
+  "lastChecked": "2026-12-01",
+  "confidence": "partial",
   "unverified": [
-   "Airside transit rule for Indian passport holders",
-   "Maximum airside hours",
-   "Transit visa fee",
-   "Official application route"
+   "Airside transit visa exemption for Indian passport holders",
+   "Processing time",
+   "Border opening status and crossing eligibility"
   ]
  },
  {
@@ -6422,7 +6435,7 @@
   "country": "Antigua and Barbuda",
   "airside": {
    "visaNeeded": "no",
-   "rule": "In-transit passengers travelling within the same day who normally need a visa do not need one, provided they have proof of onward journey and do not leave the controlled space of the airport (Antigua and Barbuda High Commission page). Applies to passengers who normally require a visa, which includes Indians.",
+   "rule": "Passengers who normally need a visa, including Indian passport holders, can transit within the same day without one if they have proof of onward travel and remain in the controlled airport area. The Immigration Department describes this as same day (24 hours); confirm any overnight connection.",
    "maxHours": "same day",
    "conditions": [
     "Proof of onward journey",
@@ -6431,7 +6444,7 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Leaving the airport needs an eVisa. The Immigration Department issues transit visas for stays up to 24 hours for nationals who need an entry visa. Visa on arrival (USD 100, 30 days) only for holders of valid US, UK, Canada or Schengen visas or residence cards.",
+   "rule": "Leaving the controlled airport area requires entry permission. The High Commission lists transit visas for a maximum of 24 hours. Eligible holders of valid US, Canadian, UK or Schengen visas or residence cards may instead obtain a tourist visa on arrival for up to 30 days, subject to tourism-purpose and other entry conditions.",
    "maxHours": "24",
    "scheme": "transit visa up to 24 hours"
   },
@@ -6441,22 +6454,23 @@
    "CA"
   ],
   "landTransit": "Not applicable",
-  "howToGet": "Apply for the e-visa on the Antigua and Barbuda immigration portal (evisa.immigration.gov.ag); the site did not respond when checked.",
-  "fee": "UNVERIFIED",
+  "howToGet": "Use the eVisa application linked from the official High Commission at https://antigua-barbuda.com/ova_sev/visas . The linked abevisa.com portal blocked automated access.",
+  "fee": "Same-day controlled-area transit: no visa application. Eligible tourist visa on arrival: USD 100 per passenger, including children. eVisa and dedicated transit-visa fees UNVERIFIED.",
   "warnings": [
-   "Connections via Antigua are mostly from the UK, US or Caribbean, not from India",
-   "Visa on arrival conditions come from a secondary source",
-   "Airline will check entry documents at check-in"
+   "Stay in the controlled airport area for the same-day airside exemption.",
+   "Tourist visa on arrival has eligibility and purpose conditions; do not treat it as unconditional entry.",
+   "Confirm overnight connections with the airline because the source uses both same day and 24 hours."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+   "https://immigration.gov.ag/visa-services/visa-application-process",
+   "https://immigration.gov.ag/visa-services/visa-on-arrival",
    "https://antigua-barbuda.com/ova_sev/visas"
   ],
-  "lastChecked": "2026-11-03",
-  "confidence": "thin",
+  "lastChecked": "2026-12-01",
+  "confidence": "partial",
   "unverified": [
-   "official portal text",
-   "fee"
+   "Dedicated transit-visa and eVisa fees",
+   "Overnight interpretation of the same-day airside exemption"
   ]
  },
  {

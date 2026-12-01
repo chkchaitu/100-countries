@@ -336,7 +336,8 @@
    "Processing time",
    "Photo specification",
    "Biometrics centre cities and VFS service fee",
-   "How early you can apply"
+   "How early you can apply",
+   "Home Affairs visitor and transit visa detail pages returned a JavaScript shell on 1 December 2026; the full document checklist was not reverified."
   ],
   "sources": [
    "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
@@ -1562,7 +1563,7 @@
    },
    {
     "item": "Proof of funds",
-    "note": "Recent bank statements. Sweden states a guide of SEK 700 per day of stay."
+    "note": "Proof of sufficient funds for living and travel expenses. If own funds are insufficient, an eligible host may provide an Electronic Declaration of Sponsorship. No Austrian daily amount was verified."
    },
    {
     "item": "Proof of employment or business and ties to India",
@@ -1584,7 +1585,7 @@
    "notes": "The embassy page says passport photo according to ICAO criteria, colour, 35x45 mm. A photo criteria PDF is linked on the same page.",
    "status": "verified"
   },
-  "fee": "UNVERIFIED. The embassy says consular fees are paid in INR at the current exchange rate and points to the VFS Fees section; the amount was not read.",
+  "fee": "Standard Schengen visa: EUR 90; children aged 6 to under 12: EUR 45; under 6: no visa fee. Other exemptions may apply. Pay the INR equivalent as instructed by the mission or VFS; current conversion and VFS service charge UNVERIFIED.",
   "processing": "Up to 15 calendar days after receipt, can extend to 45 calendar days in individual cases (embassy checklist).",
   "applyEarly": "No earlier than 6 months and no later than 15 days before departure (Austrian Embassy New Delhi). The embassy warns of longer waits for appointments and processing because of high demand, so apply as early as possible.",
   "biometrics": "Yes, in person at a VFS centre: ten fingerprints and a photo, unless fingerprints were taken within the last 59 months. Children under 12 are exempt.",
@@ -1596,7 +1597,6 @@
    "A Schengen visa issued by Austria is meant for trips where Austria is the main destination."
   ],
   "unverified": [
-   "Visa fee amount",
    "VFS service fee",
    "Photo background colour",
    "Contents of the tourism checklist PDF",
@@ -1606,9 +1606,10 @@
    "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/entry-and-residence/how-to-apply",
    "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi",
    "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/entry-and-residence/visa",
-   "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/entry-and-residence/ees-and-etias"
+   "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/entry-and-residence/ees-and-etias",
+   "https://www.bmeia.gv.at/en/travel-stay/entrance-and-residence-in-austria/visa"
   ],
-  "lastChecked": "2026-11-04",
+  "lastChecked": "2026-12-01",
   "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
@@ -4233,10 +4234,10 @@
    "status": "verified"
   },
   "fee": "Free for Indian nationals under a bilateral agreement (Embassy page updated 2026-03-02)",
-  "processing": "UNVERIFIED",
-  "applyEarly": "UNVERIFIED",
+  "processing": "Mumbai consulate says generally 8 business days, varying with visa type, completion of requirements and tourist-season workload. New Delhi processing time remains UNVERIFIED.",
+  "applyEarly": "Mumbai consulate requires applications at least 6 weeks before expected travel. New Delhi lead time remains UNVERIFIED.",
   "biometrics": "Hard-copy submission and interview at the Consular Section in New Delhi; fingerprints UNVERIFIED",
-  "centres": "Embassy of Argentina, F-3/3 Vasant Vihar, New Delhi. Tourist visas can be applied for at any Argentine consulate worldwide. Mumbai consulate: UNVERIFIED on official page.",
+  "centres": "Embassy of Argentina in New Delhi. The Consulate General in Mumbai also accepts transitory-category applications from Indians residing anywhere in India, by appointment after email document verification.",
   "warnings": [
    "The US visa exemption covers only the listed US visa types and may need 90 days validity left at entry.",
    "Using the exemption for anything other than tourism can lead to refusal at the border.",
@@ -4244,17 +4245,16 @@
    "Documents often need notarization and Spanish translation."
   ],
   "unverified": [
-   "Processing time",
-   "How early to apply",
-   "Form download link",
-   "Appointment booking method",
+   "New Delhi processing time and lead time",
+   "New Delhi form download and appointment booking method",
    "Fingerprints"
   ],
   "sources": [
    "https://eindi.cancilleria.gob.ar/en/01-tourist-visa",
-   "https://eindi.cancilleria.gob.ar/en/consular-services"
+   "https://eindi.cancilleria.gob.ar/en/consular-services",
+   "https://cgmum.cancilleria.gob.ar/en/how-obtain-visa-visit-argentina"
   ],
-  "lastChecked": "2026-11-03",
+  "lastChecked": "2026-12-01",
   "confidence": "official"
  },
  {
@@ -4809,11 +4809,15 @@
  {
   "country": "Armenia",
   "route": "online",
-  "summary": "Apply for the Armenian e-visa on the official portal evisa.mfa.am. The Embassy of Armenia to India says an Indian ordinary passport holder can use it with either (a) travel insurance plus a valid visa or residence permit from the EU/Schengen, USA, UK, Canada, Australia, NZ, South Korea, Russia, Japan or a Gulf state, or (b) insurance, a return air ticket reservation, an invitation from a local party and 3 months of bank statements. The embassy says e-visa processing is three working days.",
+  "summary": "Indian ordinary passport holders can apply for an Armenian eVisa at evisa.mfa.am using the Embassy in India checklist, or use visa on arrival if they hold a qualifying foreign visa or residence permit. A separate exemption from 1 July 2026 to 1 July 2027 lets Indians with a qualifying physical residence permit valid for at least 6 months from entry stay visa-free for up to 180 days in one year. India is expressly included in the official list of 111 eligible nationalities.",
   "applyLinks": [
    {
     "label": "Embassy of Armenia to India: visa rules for Indian citizens",
     "url": "https://india.mfa.am/en/visaforindians"
+   },
+   {
+    "label": "Official Armenian eVisa application portal",
+    "url": "https://evisa.mfa.am/"
    }
   ],
   "formLinks": [],
@@ -4854,7 +4858,7 @@
    "notes": "The e-visa portal is a JavaScript app and could not be read",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED. The portal lists a non-refundable fee in USD for a visitor visa up to 21 days of stay, but the amounts did not load without JavaScript.",
+  "fee": "Published MFA visitor-visa fees: up to 21 days AMD 3,000 (USD 8); up to 120 days AMD 15,000 (USD 39). Fees are non-refundable. The eVisa checkout total and any payment surcharge remain UNVERIFIED.",
   "processing": "Up to 3 working days (evisa.mfa.am and the Embassy of Armenia to India)",
   "applyEarly": "UNVERIFIED. Apply well before travel; processing is up to 3 working days.",
   "biometrics": "None for the e-visa. Embassy route applications are made at an Armenian embassy; the Embassy of Armenia to India is in New Delhi.",
@@ -4863,19 +4867,21 @@
    "Without a valid Western or Gulf visa or residence permit you need insurance, return ticket, invitation and funds proof, so prepare all of them.",
    "Apply only on evisa.mfa.am; look-alike agent sites charge extra.",
    "Passport must be valid for the whole stay.",
-   "Visa exemption for residence permit holders applies from 1 July 2026 to 1 July 2027 only (embassy page)."
+   "Temporary exemption runs from 1 July 2026 to 1 July 2027 and includes India. It requires a physical residence card or passport sticker from the US, EU, Schengen area, UAE, Bahrain, Qatar, Saudi Arabia, Kuwait or Oman, valid at least 6 months from entry. Required identifying details must be in Latin script."
   ],
   "unverified": [
-   "e-visa fee amounts",
-   "e-visa photo and upload specs",
-   "how early to apply",
-   "portal page content (JavaScript)"
+   "eVisa checkout total and any payment surcharge",
+   "eVisa photo and upload specifications",
+   "How early to apply",
+   "Portal content requires JavaScript"
   ],
   "sources": [
    "https://india.mfa.am/en/visaforindians",
-   "https://evisa.mfa.am/"
+   "https://evisa.mfa.am/",
+   "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
+   "https://www.mfa.am/en/fees/"
   ],
-  "lastChecked": "2026-11-03",
+  "lastChecked": "2026-12-01",
   "confidence": "partial"
  },
  {
@@ -5581,63 +5587,76 @@
  },
  {
   "country": "Afghanistan",
-  "route": "online",
-  "summary": "Afghanistan has introduced a single-entry tourist e-visa (30 days) through the E-Afghans portal, according to the portal's own page. Apply online, wait for approval by email, download and print the e-visa. Check the Indian government travel advisory and the current status of Afghan consular services in India before planning, as this could not be verified.",
+  "route": "embassy",
+  "summary": "Indian citizens must use the consular visa application route. The Afghan Consulate General in Mumbai explicitly excludes Indian citizens from its fully online e-visa service. Complete the form on the official E-Consulate site, print it, and submit it with your passport and supporting documents to the Consulate. Its tourist visa allows a single entry and a 30-day stay within three months of issue.",
   "applyLinks": [
    {
-    "label": "E-Afghans portal: apply for the tourist e-visa",
-    "url": "https://eafghans.com/e-visa/"
+    "label": "Afghan Consulate General in Mumbai: Indian visa requirements and fees",
+    "url": "https://mumbai.mfa.gov.af/visa-services/"
+   },
+   {
+    "label": "Official E-Consulate application form",
+    "url": "https://econsulate.mfa.gov.af/InfoVisa.aspx"
    }
   ],
   "formLinks": [],
   "documents": [
    {
-    "item": "Passport",
-    "note": "Validity and blank pages not verified"
+    "item": "Original passport and copy",
+    "note": "Exact minimum validity and blank-page rule UNVERIFIED on the Mumbai page."
    },
    {
-    "item": "Passport-style photo",
-    "note": "Upload spec not verified"
+    "item": "Completed visa application form",
+    "note": "Print and bring it to the Consulate."
    },
    {
-    "item": "Itinerary and accommodation or tour operator details",
-    "note": "Likely required, not verified"
+    "item": "Two passport-size photographs",
+    "note": "White background; exact dimensions UNVERIFIED."
    },
    {
-    "item": "Working email address",
-    "note": "Needed to receive the e-visa"
+    "item": "National ID copy",
+    "note": "Listed by the Consulate."
+   },
+   {
+    "item": "Travel purpose letter, hotel reservation and flight ticket",
+    "note": "Listed for tourist visa applications."
+   },
+   {
+    "item": "Invitation or reference from a person in Afghanistan",
+    "note": "Include full name, Afghan ID or passport copy, contact details and address."
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
-   "background": "UNVERIFIED",
-   "format": "UNVERIFIED",
-   "notes": "Portal form was not readable without JavaScript.",
+   "size": "Passport size; exact dimensions UNVERIFIED",
+   "background": "White",
+   "format": "Two printed photographs",
+   "notes": "Mumbai consulate tourist visa checklist. Digital upload specifications UNVERIFIED.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED (a secondary source says about USD 128)",
-  "processing": "UNVERIFIED (a secondary source says about 1 to 3 weeks)",
+  "fee": "Free for Indian citizens for the standard tourist visa. Expedited service: USD 50 for Indian citizens. The general USD 80 tourist visa fee does not apply to the Indian row on the Mumbai consulate page.",
+  "processing": "UNVERIFIED. The Mumbai page lists expedited service but does not state a processing time.",
   "applyEarly": "UNVERIFIED",
-  "biometrics": "None stated for the e-visa; UNVERIFIED",
-  "centres": "UNVERIFIED. No visa centre found in India.",
+  "biometrics": "Submit the printed application and original passport at the Consulate; fingerprints UNVERIFIED.",
+  "centres": "Consulate General of Afghanistan, 115 Walkeshwar Road, Malabar Hill, Mumbai. Current New Delhi and Hyderabad application arrangements UNVERIFIED.",
   "warnings": [
-   "Check the Indian Ministry of External Affairs travel advisory for Afghanistan before booking; there is no Indian consular help in the usual sense.",
-   "Only the single-entry 30 day tourist e-visa is reported; other visa types go through an Afghan mission.",
-   "Whether eafghans.com is the government's own portal could not be confirmed from a government page, so treat it carefully and avoid agents charging extra."
+   "The fully online e-visa option on the Mumbai consulate website is explicitly not for Indian citizens.",
+   "Use the official consular instructions and check Indian government travel advisories before planning travel.",
+   "The official E-Consulate endpoint failed a TLS connection during this check; confirm application access with the Consulate."
   ],
   "unverified": [
-   "Official ownership of eafghans.com from a government page",
-   "Fee",
    "Processing time",
-   "Photo rules",
-   "Documents list",
-   "Afghan embassy status in New Delhi"
+   "Exact photo dimensions",
+   "Minimum passport validity and blank-page rule",
+   "Fingerprint requirement",
+   "Current New Delhi and Hyderabad application arrangements",
+   "Official E-Consulate form could not be opened due to a TLS connection failure."
   ],
   "sources": [
-   "https://eafghans.com/e-visa/"
+   "https://mumbai.mfa.gov.af/visa-services/",
+   "https://mfa.gov.af/en/tourist-visa/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-01",
+  "confidence": "partial"
  },
  {
   "country": "Albania",
@@ -5761,7 +5780,7 @@
    "notes": "Recent, unaltered, no glasses unless medically required.",
    "status": "verified"
   },
-  "fee": "Indian nationals: single entry (30 days) INR 8,100; 90 day visa INR 9,700. Payment by bank cheque in INR only (embassy page, read 2026-10-16)",
+  "fee": "Indian nationals: single entry (30 days) INR 8,100; 90-day visa INR 9,700. Payment only by bank cheque in INR payable to Embassy of Algeria in New Delhi (embassy page read 1 December 2026).",
   "processing": "UNVERIFIED (embassy says times vary and may be longer if approval from Algerian authorities is needed)",
   "applyEarly": "UNVERIFIED",
   "biometrics": "Application is submitted in person in New Delhi; an interview may be requested. Fingerprints UNVERIFIED.",
@@ -5781,17 +5800,17 @@
   "sources": [
    "https://embnewdelhi.mfa.gov.dz/en/consular-services/civil-status-1/entry-visa-to-algeria-1"
   ],
-  "lastChecked": "2026-11-02",
+  "lastChecked": "2026-12-01",
   "confidence": "official"
  },
  {
   "country": "Andorra",
-  "route": "agency",
+  "route": "embassy",
   "summary": "Andorra has no visa of its own and no border visa. You reach it only through France or Spain, so Indian citizens need a Schengen visa valid for at least two entries (multiple entry if you enter and leave several times). Apply for it with the French or Spanish mission, for example via France-Visas and VFS France in India.",
   "applyLinks": [
    {
-    "label": "Andorra government: travel to Andorra and visa rules",
-    "url": "https://www.govern.ad/en/ministries-and-secretaries-of-state/ministry-of-foreign-affairs/travel-to-andorra"
+    "label": "Andorra Tourism: passports, visas and customs",
+    "url": "https://visitandorra.com/en/visitor-information/passports-visas-and-customs/"
    },
    {
     "label": "France-Visas: apply for a Schengen visa",
@@ -5830,9 +5849,9 @@
   "biometrics": "For the Schengen visa, fingerprints at the VFS centre. Not verified here.",
   "centres": "Per VFS France or Spanish visa centres in India. UNVERIFIED",
   "warnings": [
-   "Entering Andorra means leaving Schengen, so a single-entry Schengen visa is not enough.",
-   "Tell the French or Spanish mission that Andorra is part of the trip.",
-   "Spain's BLS and ministry pages blocked automated checks and are not linked."
+   "Andorra is outside Schengen. Your Schengen visa must allow at least two entries so that you can re-enter Spain or France.",
+   "For repeated crossings, obtain a multiple-entry Schengen visa.",
+   "The Andorran government page was under maintenance; the official tourism board confirms the entry rule. French and VFS links blocked automated access."
   ],
   "unverified": [
    "Schengen fee",
@@ -5845,7 +5864,7 @@
    "https://www.govern.ad/en/ministries-and-secretaries-of-state/ministry-of-foreign-affairs/travel-to-andorra",
    "https://visitandorra.com/en/visitor-information/passports-visas-and-customs/"
   ],
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "confidence": "partial"
  },
  {
@@ -5892,13 +5911,13 @@
    "notes": "No visa photo needed for the visa-free tourist entry. eVisa photo rules not read.",
    "status": "unverified"
   },
-  "fee": "No fee for visa-free tourist entry (per evisa.ao waiver notice, read 2026-10-16). eVisa fee UNVERIFIED.",
-  "processing": "eVisa portal states processing in 72 hours (page read 2026-10-16). Visa-free entry needs no processing.",
+  "fee": "No visa application is needed for eligible visa-free tourist entry. Fees for other visa categories remain UNVERIFIED.",
+  "processing": "The official eVisa portal states 72 hours for eVisa processing. Visa-free tourist entry needs no visa application.",
   "applyEarly": "UNVERIFIED for eVisa; visa-free entry needs no application",
   "biometrics": "None for visa-free entry; eVisa is fully online per portal. Entry checks at the Angolan border.",
   "centres": "Not needed for tourism. Embassy of Angola in New Delhi for other visa types (UNVERIFIED which services).",
   "warnings": [
-   "The waiver is for tourism only; business, work or study travel can be refused at the border without the proper visa.",
+   "The migration service confirms a tourism waiver. The India embassy page also mentions business visits, but business eligibility was not reconciled with current legislation; confirm it before business travel.",
    "Stay is 30 days per entry and 90 days per calendar year.",
    "Yellow fever certificate is expected on arrival.",
    "Use only the official evisa.ao portal; many agent sites charge extra."
@@ -5914,7 +5933,7 @@
    "https://www.angolaembassyindia.in/visa-services",
    "https://www.mea.gov.in/vffin"
   ],
-  "lastChecked": "2026-11-03",
+  "lastChecked": "2026-12-01",
   "confidence": "partial"
  },
  {
@@ -5934,63 +5953,64 @@
   "formLinks": [],
   "documents": [
    {
-    "item": "Passport",
-    "note": "Valid at least 6 months from departure date"
+    "item": "Passport bio page",
+    "note": "Immigration Department requires at least 6 months validity from arrival. The High Commission page uses departure instead, so meeting the stricter departure-based validity avoids that discrepancy."
    },
    {
-    "item": "Recent digital photograph",
-    "note": "Upload"
+    "item": "Recent colour passport photograph",
+    "note": "45 x 35 mm, white background, unaltered."
    },
    {
-    "item": "Supporting documents (scanned)",
-    "note": "Typically employment letter, itinerary, accommodation; exact list UNVERIFIED"
-   },
-   {
-    "item": "Onward or return ticket",
-    "note": "Required by High Commission page"
-   },
-   {
-    "item": "Confirmation of accommodation",
-    "note": "Required by High Commission page"
+    "item": "Journey and accommodation evidence",
+    "note": "Ticket or booking confirmation and accommodation for the full stay, or a sponsor invitation."
    },
    {
     "item": "Proof of funds",
-    "note": "Evidence you can maintain yourself"
+    "note": "Bank statements for the previous two months."
    },
    {
-    "item": "Credit card for payment",
-    "note": "Required for the online application"
+    "item": "Recent police record and birth certificate",
+    "note": "The visa-issuing office may exercise discretion on the police record."
+   },
+   {
+    "item": "Immigration status or residence permit",
+    "note": "Listed in the online checklist; include relevant permits."
+   },
+   {
+    "item": "Credit or debit card",
+    "note": "Mastercard or Visa for advance payment."
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
-   "background": "UNVERIFIED",
-   "format": "digital photo upload",
-   "notes": "Portal blocks automated access; specs not read",
-   "status": "unverified"
+   "size": "45 x 35 mm",
+   "background": "White",
+   "format": "Recent colour photograph uploaded online",
+   "notes": "Unaltered photo. Supporting documents must be scanned in full colour from originals; photocopies are not accepted.",
+   "status": "verified"
   },
-  "fee": "UNVERIFIED (portal blocked automated access)",
-  "processing": "UNVERIFIED",
-  "applyEarly": "UNVERIFIED",
-  "biometrics": "No in-India visit; High Commission does not issue visas. Any biometrics on arrival UNVERIFIED.",
+  "fee": "eVisa amount UNVERIFIED because the portal blocked access. A separate tourist visa on arrival for eligible holders of valid US, Canadian, UK or Schengen visas or residence cards costs USD 100 per person, including children.",
+  "processing": "Normally 7 working days; may extend to 15 days and, exceptionally, 30 days, per the Immigration Department FAQ.",
+  "applyEarly": "The Immigration Department advises applying at least 7 working days before departure; allow longer if extra checks are needed.",
+  "biometrics": "The Immigration Department FAQ says fingerprints are taken on arrival. Upload the required photograph with the application.",
   "centres": "None in India; online only.",
   "warnings": [
-   "Holders of a valid US, Canadian, UK or Schengen visa or resident card can get a visa on arrival (High Commission page; the page notes a fee of US$100 on a New York consulate page).",
-   "Passport needs 6 months validity from departure.",
-   "Apply only on the official eVisa portal, not agent sites.",
-   "The abevisa.com portal blocks scripts, so check it in a normal browser."
+   "Visa on arrival is conditional on a qualifying valid US, Canadian, UK or Schengen visa or residence card, a tourism or casual visit purpose, funds and a return ticket. It permits a single-entry stay up to 30 days.",
+   "The Immigration Department requires passport validity for 6 months from arrival; the High Commission page says from departure. Confirm the discrepancy or meet the stricter wording.",
+   "Apply through the portal linked from the official High Commission; abevisa.com blocked automated access.",
+   "The eVisa fee is non-refundable. Supporting documents must be full-colour scans of originals."
   ],
   "unverified": [
-   "eVisa fee",
-   "Processing time",
-   "Photo specification",
-   "Full document list",
-   "Whether the portal site abevisa.com is linked directly from the High Commission page (found as an official search result)"
+   "Current eVisa fee and portal payment screen",
+   "Digital photo file format and file-size limits",
+   "Conflicting passport-validity wording between Immigration Department and High Commission"
   ],
   "sources": [
-   "https://antigua-barbuda.com/ova_sev/visas"
+   "https://antigua-barbuda.com/ova_sev/visas",
+   "https://immigration.gov.ag/visa-services/visa-application-process",
+   "https://immigration.gov.ag/faqs/visa-faqs",
+   "https://immigration.gov.ag/visa-services/visa-on-arrival"
   ],
-  "lastChecked": "2026-11-03",
+  "lastChecked": "2026-12-01",
   "confidence": "partial"
  },
  {
