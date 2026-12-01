@@ -2189,19 +2189,23 @@
   },
   "requiredVaccines": [],
   "recommendedVaccines": [
-   "Hepatitis A (consider, for higher risk activities)",
-   "Hepatitis B (unvaccinated, under 60 years)",
+   "Routine vaccines and COVID-19 (up to date)",
+   "Hepatitis A (consider, particularly for higher-risk food or rural exposure)",
+   "Hepatitis B (unvaccinated travellers under 60; older travellers may also be vaccinated)",
    "Measles (MMR, up to date)"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "CDC lists a Level 1 global measles notice dated 28 May 2025."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/new-zealand"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-02",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)"
+   "WHO country list and destination health ministry were not opened. Yellow fever entry requirement and vaccination recommendations were checked on CDC.",
+   "Malaria none was not independently reconfirmed: the CDC Yellow Book country table returned HTTP 403."
   ]
  },
  {
@@ -3260,21 +3264,26 @@
   },
   "requiredVaccines": [],
   "recommendedVaccines": [
-   "Hepatitis A (consider)",
-   "Hepatitis B",
+   "Routine vaccines and COVID-19 (up to date)",
+   "Hepatitis A (consider, particularly for higher-risk food or rural exposure)",
+   "Hepatitis B (unvaccinated travellers under 60; older travellers may also be vaccinated)",
    "Measles (MMR, up to date)",
-   "Mpox (only for certain activities)",
-   "Tick-borne encephalitis (CDC page lists it for tick exposure)"
+   "Mpox (only for certain activities)"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "CDC lists tick-borne encephalitis with advice to avoid bug bites; the opened country table does not itself recommend vaccination for all tick exposure.",
+   "CDC lists a Level 1 global measles notice dated 28 May 2025."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/netherlands"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-02",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; facts are from the CDC Travelers' Health page for the country (updated April 2025 for yellow fever entry rules)"
+   "WHO country list and destination health ministry were not opened. Yellow fever entry requirement and vaccination recommendations were checked on CDC.",
+   "Malaria none was not independently reconfirmed: the CDC Yellow Book country table returned HTTP 403.",
+   "The existing activity-specific mpox recommendation was not reconfirmed on the current CDC country page."
   ]
  },
  {
@@ -4651,12 +4660,14 @@
    "CDC Level 2 notice (Sept 23, 2026): circulating poliovirus, be up to date on polio vaccine",
    "CDC global measles notice: be fully vaccinated with MMR",
    "CDC: vaccine recommended for areas south of the Sahara, not for travel limited to the Sahara",
-   "CDC: active cholera transmission localised to Tahoua and Zinder divisions"
+   "CDC says there is no longer active cholera transmission and cholera vaccination is not recommended.",
+   "CDC Level 1 Diphtheria in Sub-Saharan Africa notice, updated 25 August 2026, is listed for Niger; be up to date on diphtheria vaccination."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/niger"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/niger",
+   "https://niger.dk/visa-application"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-02",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC yellow fever table dated April 23, 2025)"
@@ -5659,7 +5670,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nicaragua"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-02",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only"

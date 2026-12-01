@@ -5485,8 +5485,8 @@
   "places": [
    {
     "name": "Hobbiton",
-    "note": "",
-    "fee": "about ₹6,600"
+    "note": "Signature Tour, 2.5 hours; guided tours only, check in at least 20 minutes before departure",
+    "fee": "NZD 130 adult (18+), NZD 65 youth (11 to 17), children 0 to 10 free but need a ticket; listed for departures until 31 March 2028"
    },
    {
     "name": "Sky Tower",
@@ -5540,10 +5540,11 @@
    "Australia"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/New_Zealand"
+   "https://en.wikipedia.org/wiki/New_Zealand",
+   "https://www.hobbitontours.com/experiences/hobbiton-movie-set-tour/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-02",
+  "confidence": "partial",
   "iso": "nz",
   "currency": {
    "name": "New Zealand dollar",
@@ -8339,8 +8340,8 @@
   "places": [
    {
     "name": "Amsterdam canals, Anne Frank House (book weeks ahead), Jordaan",
-    "note": "Canal ring walk",
-    "fee": "Anne Frank House about EUR 16 UNVERIFIED"
+    "note": "Canal ring walk; Anne Frank House tickets online only for a timed entry",
+    "fee": "Anne Frank House adult EUR 16.50 including booking fee; EUR 17 from 2027"
    },
    {
     "name": "Rijksmuseum and Van Gogh Museum",
@@ -8349,8 +8350,8 @@
    },
    {
     "name": "Keukenhof gardens",
-    "note": "Tulips Mar to May",
-    "fee": "About EUR 20 UNVERIFIED"
+    "note": "Seasonal: closed now; next opening 18 March to 9 May 2027, daily 08:00 to 19:00",
+    "fee": "Adult online from EUR 21; ticket office EUR 27; date-specific prices"
    },
    {
     "name": "Kinderdijk windmills",
@@ -8407,10 +8408,14 @@
   ],
   "sources": [
    "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
-   "https://www.atlys.com/blog/schengen-visa-fees-2026"
+   "https://www.atlys.com/blog/schengen-visa-fees-2026",
+   "https://www.annefrank.org/en/museum/tickets/",
+   "https://keukenhof.nl/en/",
+   "https://www.keukenhof.nl/en/visit/order-your-tickets",
+   "https://www.ecb.europa.eu/euro/intro/html/index.en.html"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "research",
+  "lastChecked": "2026-12-02",
+  "confidence": "partial",
   "notes": "Train from Amsterdam to Brussels (about 2 hours), Cologne (3 hours), Antwerp. Netherlands Schengen visa processed via VFS Global in India (not verified today). Dutch overseas parts (Aruba, Curacao) separate visa rules not checked. Best months low budget: [3, 4, 10, 11]; best weather: [5, 6, 7, 8, 9]. Warnings: Rain and wind year round; cool winters; tulips Apr; storms Oct to Mar; heatwaves Jul; cycling season peak. Budget pieces: Hostel or budget hotel INR 5,000 to 8,000; food INR 2,000 to 3,500; OV-chipkaart transit INR 700 to 1,200; sights INR 500 to 1,000 (estimate; Amsterdam high) MEA: UNVERIFIED: no MEA advisory for Netherlands found; Indian Embassy The Hague.",
   "iso": "nl",
   "currency": {
@@ -11917,7 +11922,7 @@
    "Wodaabe Gerewol festival (September, in remote areas, not recommended now)"
   ],
   "cautions": [
-   "Jihadist attacks, kidnapping and border closures; the MEA has advised Indians to avoid travel or leave non-essential presence (check current MEA advisory)",
+   "Serious security risks remain. The MEA advisory listing marks its 11 August 2023 Niger advisory as withdrawn; do not treat the old instruction to leave non-essential presence as a current advisory. Check current official advice before travel.",
    "Agadez, Air and Tenere and the border regions are off limits in practice",
    "Yellow fever certificate checked and malaria risk high; extreme heat March to June"
   ],
@@ -11931,11 +11936,14 @@
    "Mali"
   ],
   "sources": [
-   "https://btwvisas.com/visa-guide/niger-visa",
-   "https://indembniamey.gov.in/pages/MTQ,"
+   "https://niger.dk/visa-application",
+   "https://www.mea.gov.in/FrontEnd/GetUserTravelAdvisoryListing?PLngId=1&countryId=156",
+   "https://www.mea.gov.in/advisories-details?51",
+   "https://niger.dk/discover-niger/",
+   "https://www.bceao.int/fr/content/billets-et-pieces"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-02",
+  "confidence": "partial",
   "trip": "Y",
   "iso": "ne",
   "currency": {
@@ -14347,7 +14355,7 @@
    {
     "name": "Masaya Volcano National Park",
     "note": "Active crater viewed from the rim",
-    "fee": "UNVERIFIED"
+    "fee": "Foreign visitors: C$180 daytime tour or C$370 nighttime tour. Tourism board lists daily hours 8:30 am to 7:00 pm; rates may be updated by MARENA."
    },
    {
     "name": "Somoto Canyon",
@@ -14385,10 +14393,12 @@
   ],
   "sources": [
    "https://indianembassypanama.gov.in/eoipa_pages/MzEz",
-   "https://visasnews.com/en/nicaragua-overhauls-its-visa-policy"
+   "https://visitanicaragua.com/en/volcanoes/masaya-volcano/",
+   "https://www.visitanicaragua.com/wp-content/uploads/2026/08/Guia-Practica-Nicaragua.pdf",
+   "https://www.bcn.gob.ni/monedas-actuales"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-02",
+  "confidence": "partial",
   "trip": "AD",
   "iso": "ni",
   "currency": {
