@@ -4022,7 +4022,7 @@
   "country": "Netherlands",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Not required in the normal case. Secondary sources say Indian passport holders do not need an airport transit visa at Schiphol if they stay airside, but this was not confirmed on the Dutch government list. The Dutch Marechaussee confirms an airport transit visa may be needed depending on nationality and destination, and that you must stay in the international transit zone.",
+   "rule": "An airport transit visa is not indicated for India in the European Commission national airport-transit-requirements table for the Netherlands. The complete common EU nationality list was not readable in this check, so normal airside exemption for Indian passports remains UNVERIFIED here. Stay in the international transit zone with an onward destination outside Schengen; use the official Dutch visa checker for the itinerary.",
    "maxHours": "UNVERIFIED",
    "conditions": [
     "stay in international transit zone",
@@ -4045,13 +4045,16 @@
   ],
   "sources": [
    "https://english.marechaussee.nl/topics/v/visa/transit-at-a-dutch-airport",
-   "https://www.netherlandsworldwide.nl/visa-the-netherlands/airport-transit-visa/apply-india"
+   "https://www.netherlandsworldwide.nl/visa-the-netherlands/airport-transit-visa/apply-india",
+   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
+   "https://www.netherlandsworldwide.nl/consular-fees/india"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-02",
   "confidence": "partial",
   "unverified": [
-   "India's status on the Dutch list (not opened)",
-   "fee"
+   "India absence from the Dutch national additional-airport-transit list was confirmed, but the common EU Annex IV list and interactive Dutch checker were not readable.",
+   "Exact airside time limit",
+   "Airport transit visa costs EUR 90 on the India consular-fee page if required; applicability to this traveller must be checked."
   ]
  },
  {
@@ -6406,29 +6409,32 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Visa required for Indians. A source citing the Indian Embassy in Panama says Nicaragua ended visa on arrival and the substitute-visa scheme from February 2026 and Indians need a visa in advance (not confirmed on the Nicaraguan portal, which returned 403)",
+   "rule": "Indian ordinary passport holders need a visa before entering Nicaragua. The Indian Embassy in Panama confirms electronic or email application routes from 14 February 2026. No airside exemption or third-country visa waiver was confirmed.",
    "maxHours": "UNVERIFIED",
    "scheme": "none found"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "E-visa application is at tramitesconsulares.mint.gob.ni (listed by a secondary source; the site returned 403 when checked).",
+  "howToGet": "Apply through tramitesconsulares.mint.gob.ni or email the Category C form to solicitudes@mint.gob.ni, as specified by the Indian Embassy in Panama from 14 February 2026. The form includes Transit and Transit and return options, but does not state any airside exemption.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Rule changed in February 2026; check the Indian embassy advisory",
-   "Not a realistic connection from India",
-   "Birth-country exemption listed for El Salvador, Guatemala, Honduras and Nicaragua birth only"
+   "Indian Embassy application instructions changed from 14 February 2026.",
+   "Airside transit requirements and any maximum stay remain UNVERIFIED.",
+   "The electronic portal returned 403; the embassy-hosted form opened."
   ],
   "sources": [
    "https://indianembassypanama.gov.in/eoipa_pages/MzEz",
-   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+   "https://indianembassypanama.gov.in/public_files/assets/pdf/(ENG)_APPLICATION_FORM_FOR_A_VISA_TO_NICARAGUA_CATEGORY_C.docx",
+   "https://tramitesconsulares.mint.gob.ni/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-02",
   "confidence": "partial",
   "unverified": [
-   "Nicaraguan official page",
-   "airside rule",
-   "fee"
+   "Airside rule",
+   "Maximum transit stay",
+   "Transit visa fee",
+   "Any third-country visa exemption",
+   "Nicaraguan portal application flow"
   ]
  },
  {

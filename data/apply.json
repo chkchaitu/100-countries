@@ -1361,11 +1361,20 @@
     "url": "https://www.netherlandsworldwide.nl/"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Official online Schengen application form",
+    "url": "https://consular.mfaservices.nl/schengen-visa/short-stay?lang=en"
+   },
+   {
+    "label": "Official India tourism checklist",
+    "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/checklist-schengen-visa-tourism/india"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
-    "note": "Typically valid at least 3 months beyond the planned departure from Schengen, issued within the last 10 years, with at least 2 blank pages. Check the mission checklist."
+    "note": "Issued within the last 10 years, at least 2 blank visa pages, valid at least 3 months after departure from Schengen, and signed. Include colour copies of the biometric page, last page for Indian nationals, and previous Schengen entry or exit stamps if held."
    },
    {
     "item": "Completed and signed visa application form",
@@ -1373,11 +1382,11 @@
    },
    {
     "item": "Recent passport photos",
-    "note": "See photo rules; follow the mission checklist"
+    "note": "Through an external service provider such as VFS, a digital photo is taken at the appointment and you do not need to submit a photo. Otherwise follow the Dutch photo requirements."
    },
    {
     "item": "Travel medical insurance",
-    "note": "Schengen-wide cover, typically at least EUR 30,000, for the whole stay"
+    "note": "Cover all Schengen countries for the full stay with at least EUR 30,000 for medical expenses, emergency care and repatriation, including in the event of death."
    },
    {
     "item": "Return flight booking and day-by-day itinerary",
@@ -1389,7 +1398,7 @@
    },
    {
     "item": "Bank statements and proof of funds",
-    "note": "Typically last 3 to 6 months"
+    "note": "Personal bank statements for the past 3 months, stamped and signed by the bank, or Indian income tax returns for the last 2 tax years, as listed in the tourism checklist."
    },
    {
     "item": "Employment or business proof, and income tax returns",
@@ -1402,20 +1411,24 @@
    {
     "item": "Invitation or sponsor documents",
     "note": "Only sometimes required, for visits to family or friends"
+   },
+   {
+    "item": "Cover letter",
+    "note": "State the reason for the visit, length of stay, fellow travellers if applicable, and transportation and accommodation details."
    }
   ],
   "photo": {
-   "size": "35 x 45 mm (standard Schengen size, not confirmed on an official page opened for this entry)",
-   "background": "Plain light background, typically",
-   "format": "Printed, recent, face clearly visible",
-   "notes": "Confirm on the mission or visa centre checklist",
-   "status": "unverified"
+   "size": "35 x 45 mm",
+   "background": "White or light-coloured",
+   "format": "Colour photo no more than 6 months old; VFS takes a digital photo at the appointment",
+   "notes": "The official India checklist says a photo does not need to be submitted when applying through an external service provider.",
+   "status": "verified"
   },
-  "fee": "UNVERIFIED (not read on an official page during this check)",
-  "processing": "UNVERIFIED",
-  "applyEarly": "UNVERIFIED (Schengen rules usually allow applying up to 6 months before travel, but not confirmed on an official page here)",
-  "biometrics": "Fingerprints normally taken in person, not confirmed here",
-  "centres": "UNVERIFIED",
+  "fee": "Adult Schengen visa EUR 90; children aged 6 to 11 EUR 45; under 6 free. Separate VFS service costs apply; exact India service charge UNVERIFIED.",
+  "processing": "Current listed Dutch processing time: 18 to 21 calendar days from receipt by the Consular Service Organisation. Some applications take up to 45 calendar days; peak-season delays are possible.",
+  "applyEarly": "Apply up to 6 months before travel and at least 15 calendar days before departure; allow for appointment availability and current processing times.",
+  "biometrics": "Fingerprints are normally taken at the appointment. Exemptions include children under 12 and applicants whose fingerprints were taken for a Schengen or entry visa within the past 59 months, subject to reuse being possible.",
+  "centres": "VFS Global in Ahmedabad, Bangalore, Chandigarh, Chennai, Cochin, Hyderabad, Jalandhar, Kolkata, Lucknow, Mumbai, Pune and New Delhi.",
   "warnings": [
    "Apply to the mission responsible for your main destination (the country where you spend the most nights), not just any Schengen country.",
    "Visa centres charge a separate service fee on top of the visa fee.",
@@ -1423,20 +1436,21 @@
    "Use only the official portal or visa centre; avoid look-alike agent sites."
   ],
   "unverified": [
-   "Deep Dutch short stay visa page (guessed URL returned 404, not included)",
-   "VFS page content (JavaScript)",
-   "Current fee",
-   "Processing time",
-   "Exact document checklist",
-   "Photo rules"
+   "Exact VFS India service charge",
+   "VFS booking page content was blocked with HTTP 403; not a dead link",
+   "The application form URL is linked by the Dutch government but the interactive form was not completed"
   ],
   "sources": [
    "https://www.netherlandsandyou.nl/web/india",
    "https://visa.vfsglobal.com/ind/en/nld/book-an-appointment",
-   "https://www.netherlandsworldwide.nl/"
+   "https://www.netherlandsworldwide.nl/",
+   "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-india",
+   "https://www.netherlandsworldwide.nl/visa-the-netherlands/checklist-schengen-visa-tourism/india",
+   "https://www.netherlandsworldwide.nl/consular-fees/india",
+   "https://www.netherlandsworldwide.nl/visa-the-netherlands/waiting-time-after-visa-application"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-02",
+  "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
  {
@@ -4026,7 +4040,7 @@
    },
    {
     "label": "New Zealand Visa Application Centres (VFS Global), India",
-    "url": "https://www.vfsglobal.com/nzimmigration/india/"
+    "url": "https://visa.vfsglobal.com/ind/en/nzl"
    }
   ],
   "formLinks": [
@@ -4066,10 +4080,10 @@
    }
   ],
   "photo": {
-   "size": "Passport-sized (exact size UNVERIFIED)",
-   "background": "Any background (India paper checklist)",
-   "format": "Two printed colour photos on paper applications; online digital rules UNVERIFIED",
-   "notes": "Photos under 6 months old. INZ has a separate acceptable photos page that I could not open.",
+   "size": "Digital photo 900 x 1200 to 2250 x 3000 pixels, per official photographer PDF; printed dimensions UNVERIFIED",
+   "background": "Digital photographer guidance: plain light-coloured, not white. The July 2024 India paper checklist says any background for its printed photos.",
+   "format": "Digital JPG or JPEG, 500 KB to 3 MB per official photographer PDF; paper applications need 2 recent colour passport-sized photos",
+   "notes": "Paper photos must be less than 6 months old. The current HTML photo page was blocked; follow the live upload requirements if they differ from the photographer PDF.",
    "status": "unverified"
   },
   "fee": "From NZD 441 (shown on the official Visitor Visa page, checked 2026-10-16). VFS service fee: UNVERIFIED.",
@@ -4084,18 +4098,20 @@
    "Use only immigration.govt.nz or the VFS centre; beware of agents adding fees."
   ],
   "unverified": [
-   "Exact online portal URL (apply.immigration.govt.nz returned 404)",
+   "Current Visitor Visa fee and processing time could not be re-read because the INZ page returned an Incapsula block with HTTP 200. Existing fee and processing fields are not restamped as independently confirmed.",
    "VFS service fee",
    "Biometrics requirement",
-   "Digital photo rules",
-   "Application centre cities"
+   "Current HTML digital-photo rules and printed dimensions; official photographer PDF was readable",
+   "Application centre cities",
+   "Interactive online application URL was cited by the official India checklist but not tested beyond the public information pages"
   ],
   "sources": [
    "https://www.immigration.govt.nz/visas/visitor-visa/",
    "https://www.immigration.govt.nz/assets/inz/documents/checklists/india/inz-11223.pdf",
-   "https://www.vfsglobal.com/nzimmigration/india/"
+   "https://www.immigration.govt.nz/assets/inz/documents/apply-for-a-visa/Taking-acceptable-visa-photos.pdf",
+   "https://visa.vfsglobal.com/ind/en/nzl"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-02",
   "confidence": "partial"
  },
  {
@@ -10776,19 +10792,28 @@
  },
  {
   "country": "Nicaragua",
-  "route": "embassy",
-  "summary": "Indian citizens need a visa before travel. The Indian Embassy in Panama advisory says to apply at the nearest Nicaraguan consular representative, in India or a country of residence. The Nicaraguan Embassy in Tokyo is accredited to India, and Nicaragua has honorary consuls general in Delhi and Mumbai. Contact the Tokyo embassy or an honorary consul first to confirm the current process.",
+  "route": "evisa",
+  "summary": "The Indian Embassy in Panama says that from 14 February 2026 Indian citizens have only two options: apply for an electronic visa at tramitesconsulares.mint.gob.ni, or email the Category C application form to solicitudes@mint.gob.ni. Obtain the visa before travel. The portal returned 403 when checked, but the embassy page and its downloadable form opened.",
   "applyLinks": [
+   {
+    "label": "Nicaragua electronic visa portal, linked by the Indian Embassy",
+    "url": "https://tramitesconsulares.mint.gob.ni/"
+   },
    {
     "label": "Indian Embassy Panama advisory on Nicaragua visa for Indians",
     "url": "https://indianembassypanama.gov.in/eoipa_pages/MzEz"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Category C visa application form, English translation on Indian Embassy website",
+    "url": "https://indianembassypanama.gov.in/public_files/assets/pdf/(ENG)_APPLICATION_FORM_FOR_A_VISA_TO_NICARAGUA_CATEGORY_C.docx"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid at least 6 months (secondary sources); blank pages not confirmed"
+    "note": "Valid for at least 6 months, per the Nicaraguan tourism board practical guide; blank-page requirement UNVERIFIED"
    },
    {
     "item": "Application form and photo",
@@ -10810,49 +10835,62 @@
   "processing": "UNVERIFIED",
   "applyEarly": "UNVERIFIED",
   "biometrics": "UNVERIFIED",
-  "centres": "No full visa centre in India. Honorary consuls in Delhi and Mumbai (per the Indian Embassy advisory); Embassy of Nicaragua in Tokyo is accredited.",
+  "centres": "The dated Indian Embassy instruction specifies the electronic portal or email application. The same page lists the Nicaraguan Embassy in Tokyo as accredited to India and honorary consuls in Delhi and Mumbai for enquiries.",
   "warnings": [
-   "Indian embassy advisory says category C: visa from a Nicaraguan consulate, 30 days, extendable to 90.",
-   "Some agent sites mention an e-visa; this was not confirmed on an official Nicaraguan page.",
-   "Honorary consuls may not issue visas themselves; confirm before paying anyone."
+   "The Indian Embassy specifies only electronic or email applications from 14 February 2026.",
+   "The portal returned 403, a probable bot block, not proof that the service is unavailable.",
+   "The embassy-hosted Category C form is labelled an unofficial English translation.",
+   "Visa fee, processing time and complete supporting-document and photo requirements remain UNVERIFIED."
   ],
   "unverified": [
-   "Fee",
+   "Visa fee",
    "Processing time",
    "Photo rules",
-   "Document list",
-   "Online e-visa availability",
-   "Official Nicaraguan government visa page"
+   "Complete supporting-document list",
+   "Live application flow on the Nicaraguan portal",
+   "Biometrics"
   ],
   "sources": [
-   "https://indianembassypanama.gov.in/eoipa_pages/MzEz"
+   "https://indianembassypanama.gov.in/eoipa_pages/MzEz",
+   "https://tramitesconsulares.mint.gob.ni/",
+   "https://indianembassypanama.gov.in/public_files/assets/pdf/(ENG)_APPLICATION_FORM_FOR_A_VISA_TO_NICARAGUA_CATEGORY_C.docx",
+   "https://www.visitanicaragua.com/wp-content/uploads/2026/08/Guia-Practica-Nicaragua.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-02",
+  "confidence": "partial"
  },
  {
   "country": "Niger",
   "route": "embassy",
-  "summary": "Indian citizens need a visa from the Embassy of Niger in New Delhi (per secondary sources). No e-visa was found. Check current status with the embassy before planning, since several sources say Niger visa issuing has been disrupted since 2023.",
+  "summary": "A visa must be arranged before entry. Niger's embassy in Copenhagen publishes an official process, normally for Nordic citizens or people with Nordic residence or business relations. It says some people outside that area may apply because several embassies are not issuing visas, but eligibility must be confirmed first. Current visa issuing arrangements in New Delhi remain UNVERIFIED.",
   "applyLinks": [
    {
     "label": "Niger embassy in Denmark visa page (example of the embassy process, not for India)",
     "url": "https://niger.dk/visa-application"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Copenhagen visa form DK01072018, use only if that embassy accepts your application",
+    "url": "https://niger.dk/wp-content/uploads/2018/07/VisaApplicationFormDK01072018.pdf"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid 6 months (secondary source)"
+    "note": "Minimum validity 6 months on the Copenhagen embassy page; India-specific checklist not confirmed"
    },
    {
     "item": "Yellow fever certificate",
-    "note": "Reported as mandatory"
+    "note": "Required at entry according to the Copenhagen embassy and CDC"
    },
    {
-    "item": "Photos, form, accommodation or invitation",
-    "note": "Not confirmed on an official page"
+    "item": "Form, colour passport photos, invitation and host identity or residence document",
+    "note": "Copenhagen private-visit checklist, not confirmed as the New Delhi checklist"
+   },
+   {
+    "item": "Return ticket, accommodation and work/leave certificate or retirement proof",
+    "note": "Copenhagen tourist checklist, not confirmed as the New Delhi checklist"
    }
   ],
   "photo": {
@@ -10862,29 +10900,33 @@
    "notes": "",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED (a secondary source says INR 5,000 single entry)",
-  "processing": "UNVERIFIED (secondary source says 2 to 3 working days)",
-  "applyEarly": "UNVERIFIED",
-  "biometrics": "In person at the embassy in New Delhi (secondary source)",
-  "centres": "New Delhi (secondary source)",
+  "fee": "UNVERIFIED for applications in India. Copenhagen publishes DKK 550 single entry and DKK 850 multiple entry, but those are not confirmed as Indian/New Delhi fees.",
+  "processing": "UNVERIFIED. Copenhagen asks applicants to apply at least 3 to 4 weeks before departure; that is advice on when to apply, not a processing guarantee.",
+  "applyEarly": "For Copenhagen applications only, at least 3 to 4 weeks before departure; confirm that embassy accepts your case first.",
+  "biometrics": "UNVERIFIED for applications in India.",
+  "centres": "Current New Delhi issuing arrangements, address and hours UNVERIFIED. Confirm with the relevant embassy before applying.",
   "warnings": [
-   "Niger visa issuing and travel conditions are unstable; check your government's travel advice.",
-   "Yellow fever vaccination is reportedly required.",
-   "No official Indian-based Niger page was found, so do not pay agents blindly."
+   "Current New Delhi issuing arrangements and Indian passport fees remain UNVERIFIED.",
+   "The Copenhagen embassy says several Niger embassies are not currently issuing visas and some applicants outside its normal jurisdiction may be accepted after enquiry.",
+   "Yellow fever certificate is required at entry.",
+   "The official Copenhagen page and form are not an India-specific checklist."
   ],
   "unverified": [
    "Official Niger embassy India page",
-   "Fee",
-   "Processing",
-   "Photo",
-   "Documents",
-   "Embassy address and hours"
+   "India-specific fee",
+   "India-specific processing",
+   "Exact photo dimensions",
+   "India-specific documents",
+   "Current New Delhi address, hours and visa issuing status",
+   "Biometrics for applications in India"
   ],
   "sources": [
-   "https://niger.dk/visa-application"
+   "https://niger.dk/visa-application",
+   "https://niger.dk/wp-content/uploads/2018/07/VisaApplicationFormDK01072018.pdf",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/niger"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-02",
+  "confidence": "partial"
  },
  {
   "country": "Nigeria",

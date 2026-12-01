@@ -1879,16 +1879,17 @@
       "name": "Netherlands",
       "trip": "H",
       "category": "visa_required",
-      "rule": "Schengen short stay (type C) visa required, up to 90 days in any 180 days. Fee EUR 90 (about INR 9,590) plus visa centre service charge about INR 400 to 3,125 and travel insurance (about EUR 30,000 cover). Apply 6 months to 15 days before travel at the consulate or VFS/other centre; apply at the country of main destination. A US, UK or Canada visa does NOT waive the Schengen visa for Indians. ETIAS does not apply to Indians (visa required nationals). EES biometric entry system live since 10 Apr 2026 per a secondary source (probable).",
+      "rule": "Schengen short-stay visa required for Indian ordinary passport holders, for up to 90 days in any 180-day period. Adult visa fee EUR 90 plus a separate VFS service charge. Apply through VFS Global in India for the country of main destination, up to 6 months before travel and at least 15 calendar days before departure. Passport must have been issued within the last 10 years, have at least 2 blank visa pages and remain valid for at least 3 months after leaving Schengen. Travel medical insurance must cover at least EUR 30,000 throughout Schengen for the full stay.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
-        "https://www.atlys.com/blog/schengen-visa-fees-2026",
-        "https://www.atlys.com/blog/schengen-visa"
+        "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-india",
+        "https://www.netherlandsworldwide.nl/visa-the-netherlands/checklist-schengen-visa-tourism/india",
+        "https://www.netherlandsworldwide.nl/consular-fees/india",
+        "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-02",
+      "note": "Official Dutch India application and tourism checklist pages confirm the route and requirements. Exact VFS service charge and current EES or ETIAS operational dates were not verified in this check."
     },
     {
       "country": "Qatar",
@@ -2577,14 +2578,14 @@
       "name": "Niger",
       "trip": "Y",
       "category": "visa_required",
-      "rule": "Visa required in advance, applied at the Embassy of Niger in New Delhi in person (reported by an aggregator, not an official page I could open): tourist single-entry about INR 5,000, processing 2 to 3 working days, cash or demand draft, yellow fever certificate checked. These figures and any e-visa are UNVERIFIED. Stay length UNVERIFIED. Niger's official immigration and embassy pages were not found or read. A US/UK/Schengen/Canada/Australia/NZ/Japan/Korea visa is not known to ease entry.",
+      "rule": "Visa required in advance. Niger's embassy in Copenhagen publishes an entry-visa application process and requires a passport valid for at least 6 months and a yellow fever certificate at entry. Its normal jurisdiction is the Nordic countries, but it says some applicants elsewhere may be accepted because several Niger embassies are not issuing visas; applicants must first confirm eligibility. The current New Delhi application route, Indian passport fee, processing time and permitted stay remain UNVERIFIED. No third-country visa exemption was confirmed.",
       "easedBy": [],
       "status": "probable",
       "sources": [
-        "https://btwvisas.com/visa-guide/niger-visa"
+        "https://niger.dk/visa-application"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Check the Ministry of External Affairs advisory before any travel; it could not be read. UNVERIFIED: only an aggregator was read; no official Niger source. A search snippet pointed to an older MEA advisory asking non-essential Indians to leave Niger (2023 era, original not read). Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-02",
+      "note": "Partial official verification from Niger's Copenhagen embassy. Its fees and application timing must not be presented as the Indian/New Delhi fees or processing time. Current India-specific arrangements remain UNVERIFIED. The MEA listing marks the 11 August 2023 Niger advisory withdrawn; this does not establish that travel is safe."
     },
     {
       "country": "Togo",
@@ -3051,16 +3052,16 @@
       "name": "Nicaragua",
       "trip": "AD",
       "category": "evisa",
-      "rule": "Visa required. Nicaragua's Disposicion 002-2026 (in force 16 Feb 2026) ended visa on arrival and put India in Category C, a consulted visa that must be approved before departure. The Indian embassy in Panama advisory says Indians need a visa and that Nicaragua's embassy in Tokyo covers India, with honorary consuls in Delhi and Mumbai; the older 30 day visa extendable to 90 days is described. Wikipedia lists an e-visa portal at tramitesconsulares.mint.gob.ni. Fee UNVERIFIED. Passport validity about 6 months, proof of funds and onward ticket expected (UNVERIFIED). Tourist card USD 10 (about INR 880) is charged to visa-free nationals. No official page found saying a US, UK, Schengen, Canada, Australia, NZ, Japan or Korea visa waives the visa; older lists claiming a Canada visa waiver predate the Feb 2026 change, so treat as not eased. Yellow fever: certificate asked of arrivals from endemic countries (UNVERIFIED), India is not endemic.",
+      "rule": "Visa required before travel for Indian ordinary passport holders, classified as Category C (consulted visa). The Indian Embassy in Panama says that from 14 February 2026 Indians have only two application options: the electronic visa portal at tramitesconsulares.mint.gob.ni, or sending the visa application form to solicitudes@mint.gob.ni. The same advisory describes a 30 day visa extendable by a further 60 days to 90 days. The tourism board requires a passport valid for at least 6 months and lists a USD 10 tourist card on arrival by air or land, separate from the visa. Visa fee, processing time and any exemption based on a third-country visa remain UNVERIFIED.",
       "easedBy": [],
       "status": "probable",
       "sources": [
         "https://indianembassypanama.gov.in/eoipa_pages/MzEz",
-        "https://visasnews.com/en/nicaragua-overhauls-its-visa-policy",
-        "https://en.wikipedia.org/wiki/Visa_policy_of_Nicaragua"
+        "https://tramitesconsulares.mint.gob.ni/",
+        "https://www.visitanicaragua.com/wp-content/uploads/2026/08/Guia-Practica-Nicaragua.pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: mint.gob.ni decree page and e-visa portal not read; fee, processing time and any ease for US/Schengen visa holders. Indian embassy page is official but predates 2026. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-02",
+      "note": "Electronic and email application routes are confirmed by the Indian Embassy in Panama. The Nicaraguan portal returned 403, a probable bot block, so its application flow, visa fee and processing time could not be read. The embassy advisory also retains older consular information; its dated instruction specifies only the electronic or email routes from 14 February 2026. Confirm current conditions before travel."
     },
     {
       "country": "Antigua and Barbuda",

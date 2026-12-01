@@ -459,6 +459,22 @@
       "sources": [
         "https://www.etihad.com/en/manage/flight-status"
       ]
+    },
+    {
+      "id": "nicaragua-indian-online-email-visa-2026",
+      "country": "Nicaragua",
+      "type": "entry",
+      "severity": "medium",
+      "title": "Indians must apply for Nicaragua visa electronically or by email",
+      "summary": "The Indian Embassy in Panama says the Government of Nicaragua allows Indian citizens only two visa application options from 14 February 2026: the electronic visa portal at tramitesconsulares.mint.gob.ni or sending the visa application form to solicitudes@mint.gob.ni. Indian ordinary passport holders require a visa before entry. The embassy hosts the Category C application form.",
+      "since": "2026-02-14",
+      "until": "",
+      "lastChecked": "2026-12-02",
+      "sourceLevel": "official",
+      "sources": [
+        "https://indianembassypanama.gov.in/eoipa_pages/MzEz",
+        "https://indianembassypanama.gov.in/public_files/assets/pdf/(ENG)_APPLICATION_FORM_FOR_A_VISA_TO_NICARAGUA_CATEGORY_C.docx"
+      ]
     }
   ]
 }
