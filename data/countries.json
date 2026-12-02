@@ -2965,7 +2965,9 @@
    }
   ],
   "cautions": [
-   "Needs a multiple entry Schengen C visa; a US, UK or Canada visa works only until 31 Dec 2026 (temporary decision)"
+   "A multiple-entry Schengen C visa must remain valid at least 5 days beyond the stay; the UK, US and Canada visa exemption is temporary and expires on 31 December 2026.",
+   "The Indian embassy warns against single-entry or fully used Schengen visas. Its warning on temporary residence permits conflicts with the North Macedonian MFA exemption; confirm documents with a North Macedonian embassy.",
+   "Winter smog can disrupt flights at Skopje airport, especially from November to February."
   ],
   "neighbours": [
    "Albania",
@@ -2973,10 +2975,12 @@
    "Serbia"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/North_Macedonia"
+   "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm",
+   "https://www.indembsofia.gov.in/page/travel-advisory/",
+   "https://www.trade.gov/country-commercial-guides/north-macedonia-business-travel"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-03",
+  "confidence": "partial",
   "iso": "mk",
   "currency": {
    "name": "Macedonian denar",
@@ -3476,7 +3480,7 @@
    },
    {
     "name": "Viking Ship Museum",
-    "note": "",
+    "note": "Closed during rebuilding. The new Museum of the Viking Age is postponed to 2028; an exact opening date has not been announced.",
     "fee": ""
    },
    {
@@ -3521,10 +3525,11 @@
    "Finland"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Norway"
+   "https://en.wikipedia.org/wiki/Norway",
+   "https://www.vikingtidsmuseet.no/english/news/museum-of-the-viking-age-opens-in-2028.html"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-03",
+  "confidence": "partial",
   "iso": "no",
   "currency": {
    "name": "Norwegian krone",
@@ -9038,9 +9043,9 @@
    "Markets and Afrobeats nightlife"
   ],
   "cautions": [
-   "Security: UK FCDO advises against all travel to parts of the north east and north west and against all but essential travel to many other states; US says reconsider travel; follow India MEA and High Commission advice (MEA status UNVERIFIED)",
+   "Indian High Commission Abuja security advisory, May 2026: caution and prudence for travel in Northern Nigeria; avoid high-risk areas affected by terrorism and banditry and unnecessary movement during unrest. UK FCDO also advises against travel to several states and riverine areas.",
    "Kidnapping, armed robbery and scams including fake officials and advance fee fraud; avoid night road travel and street taxis",
-   "Yellow fever certificate expected, malaria is common, Ebola screening notice updated Sept 2026; same sex relations are criminalised"
+   "Nigeria Foreign Ministry lists a yellow fever card for foreign visitors; CDC gives a risk-country-based entry rule. Malaria occurs throughout Nigeria. Same sex relations are criminalised."
   ],
   "neighbours": [
    "Benin",
@@ -9051,10 +9056,12 @@
   "sources": [
    "https://immigration.gov.ng/nigerian-visa",
    "https://www.gov.uk/foreign-travel-advice/nigeria",
-   "https://www.foreignaffairs.gov.ng/travel-advisory"
+   "https://www.foreignaffairs.gov.ng/travel-advisory",
+   "https://www.hciabuja.gov.in/content/Security_Advisory_May_2026_1.pdf",
+   "https://www.cbn.gov.ng/Currency/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-03",
+  "confidence": "partial",
   "trip": "T",
   "iso": "ng",
   "currency": {
@@ -11610,9 +11617,10 @@
    "DMZ visit from the north side"
   ],
   "cautions": [
-   "Closed to tourists at present, no reopening date announced",
+   "Closed to general entry, with some limited tourism restarted according to UK FCDO. Access for Indian ordinary passport holders remains UNVERIFIED. Canada advises against all travel; UK FCDO advises against all but essential travel.",
    "Strict laws on photography, religion and political behaviour, with serious penalties",
-   "No independent movement, limited consular help, and phones and internet are restricted"
+   "No independent movement, limited consular help, and phones and internet are restricted",
+   "It is illegal to import or export North Korean won. Foreign visitors are usually charged in foreign currency; credit cards and international mobile payments are not accepted, according to UK FCDO."
   ],
   "neighbours": [
    "China",
@@ -11620,11 +11628,12 @@
    "Russia"
   ],
   "sources": [
-   "https://www.youngpioneertours.com/north-korea-open-for-tourism",
-   "https://travel.gc.ca/destinations/north-korea"
+   "https://travel.gc.ca/destinations/north-korea",
+   "https://www.gov.uk/foreign-travel-advice/north-korea",
+   "https://www.gov.uk/foreign-travel-advice/north-korea/entry-requirements"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-03",
+  "confidence": "partial",
   "trip": "AJ",
   "iso": "kp",
   "currency": {

@@ -671,7 +671,7 @@
       "name": "North Macedonia",
       "trip": "FGH",
       "category": "conditional",
-      "rule": "Visa required. Exempt (15 days per entry, 90 in 180) with a multiple-entry Schengen C sticker visa; a multiple-entry US, UK or Canadian visa also works, but only until 31 Dec 2026 (temporary decision).",
+      "rule": "Visa required unless exempt. A multiple-entry Schengen C visa valid at least 5 days beyond the stay allows up to 15 days per entry, maximum 90 days in any 180 days. Multiple-entry UK, US or Canadian visas inserted in the passport also allow up to 15 days, with at least 5 days extra validity, under a temporary decision valid only from 1 January to 31 December 2026.",
       "easedBy": [
         "US",
         "SC",
@@ -680,10 +680,12 @@
       ],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm",
+        "https://www.indembsofia.gov.in/page/travel-advisory/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-03",
+      "note": "The MFA also lists EU/Schengen temporary and permanent residence exemptions, but the Indian embassy warns that Indian temporary residence permit holders have been refused entry. This conflict is UNVERIFIED for Indian travellers; check documents with a North Macedonian embassy before travel.",
+      "confidence": "partial"
     },
     {
       "country": "Turkey",
@@ -798,14 +800,15 @@
       "name": "Norway",
       "trip": "I",
       "category": "visa_required",
-      "rule": "Schengen visa required.",
+      "rule": "Schengen visitor visa required for Indian ordinary passport holders, for stays of up to 90 days in any 180-day period.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.norway.no/en/india/services-info/visitors-visa-res-permit/visitors-visa"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-03",
+      "note": "Confirmed on the Norwegian embassy in India website. Apply to the country that is your main destination; if no main destination can be determined, apply to the first Schengen country of entry.",
+      "confidence": "partial"
     },
     {
       "country": "Iceland",
@@ -1998,17 +2001,19 @@
       "name": "Nigeria",
       "trip": "T",
       "category": "evisa",
-      "rule": "Indian citizens need a visa before travel; no visa on arrival was found for Indians. Nigeria Immigration Service offers a Tourism Visa (F5A) through its e-Visa portal: single entry, 30 days, not extendable. Requirements per NIS: passport valid at least 6 months, passport photo, return ticket, hotel booking or host address, and 180 days bank statement. Business single entry visa is also 30 days. Visas over 90 days or other classes are through an embassy. Landing and exit cards are mandatory for all passengers (from 1 May 2025). Fee: UNVERIFIED. Yellow fever card: listed as an entry document on Nigeria's Foreign Ministry travel advisory page, so carry it. Ebola screening info was updated on the UK FCDO page on 28 September 2026 (details not read). An Indian's US, UK, Schengen, Canada, Australia, NZ, Japan or Korea visa does not waive or ease the Nigerian visa; it is only useful as supporting evidence.",
+      "rule": "Indian citizens need a visa before travel. Nigeria Immigration Service offers the Tourism Visa (F5A) online: single entry, 30 days stay, valid for entry within 90 days of issuance and not extendable. Requirements: passport valid at least 6 months, passport photo, return ticket, hotel booking or host address, and 180 days bank statement. Minors below 18 travelling with an adult need a birth certificate and parental consent. The NIS 2026 Service Level Agreement lists India at US$253 for a single-entry visa and a 48-hour F5A service standard if there is No Local Objection. Nigeria Foreign Ministry lists a yellow fever card among documents for foreign visitors; confirm the requirement for your itinerary because CDC gives a risk-country-based rule. No third-country visa waiver for Indian passports was confirmed.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
         "https://immigration.gov.ng/nigerian-visa",
         "https://immigration.gov.ng/info-center/tourism-visa-f5a",
         "https://www.foreignaffairs.gov.ng/travel-advisory",
-        "https://www.gov.uk/foreign-travel-advice/nigeria"
+        "https://www.gov.uk/foreign-travel-advice/nigeria",
+        "https://immigration.gov.ng/wp-content/uploads/2026/04/SERVICE-LEVEL-AGREEMENT-2026_.pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Fee and Indian specific processing time UNVERIFIED; e-visa portal needs login so not read. India MEA advisory for Nigeria not found on the MEA list snippet; UK FCDO advises against all travel to parts of Nigeria and US says reconsider travel. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-03",
+      "note": "Official NIS F5A requirements and the India fee row in Appendix I of the 2026 Service Level Agreement were read. The 48-hour standard is conditional, not a guaranteed approval time. Additional online payment charges, precise photo specs and Indian-specific airside exemption remain UNVERIFIED. The Indian High Commission May 2026 security advisory was read.",
+      "confidence": "partial"
     },
     {
       "country": "Bolivia",
@@ -2512,16 +2517,17 @@
       "name": "North Korea",
       "trip": "AJ",
       "category": "visa_required",
-      "rule": "Visa required, but North Korea is closed to international tourism. A tour operator (Young Pioneer Tours, updated 1 Oct 2026) says the country is closed to all tourists except a limited number of Russians; a brief Rason opening in Feb to Mar 2025 for most nationalities ended on 5 March 2025. Tourist visas, when open, are arranged by an approved tour agency with a tourist card, often collected in Beijing (operator sources). Beijing to Pyongyang train resumed 12 March 2026 and Air China flights were announced weekly from 30 March 2026, but these serve official and business travel. Fee, stay, yellow fever rules and Indian specific rules: UNVERIFIED. Canada's advisory (26 May 2026) says avoid all travel and mentions possible Ebola related entry measures. No official North Korean source or MEA page was read. No easing from US/UK/Schengen visas.",
+      "rule": "Visa required. UK FCDO says North Korea remains closed to general entry, but some limited tourism has restarted; not all passenger routes have resumed. Canada says borders have been closed to travellers from most countries since 2020. These statements do not confirm tourist admission for Indian ordinary passport holders, which remains UNVERIFIED. No current Indian-specific official fee, stay limit, processing time, passport-validity requirement or application route was found. A yellow fever certificate is required for arrivals from yellow fever risk countries according to UK FCDO and CDC. No third-country visa waiver for Indian passport holders was confirmed.",
       "easedBy": [],
       "status": "probable",
       "sources": [
-        "https://www.youngpioneertours.com/north-korea-open-for-tourism",
         "https://travel.gc.ca/destinations/north-korea",
-        "https://www.koreakonsult.com/visa_eng.html"
+        "https://www.gov.uk/foreign-travel-advice/north-korea",
+        "https://www.gov.uk/foreign-travel-advice/north-korea/entry-requirements"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Check the Ministry of External Affairs advisory before any travel; it could not be read. Effectively closed to tourists at the time of research. UNVERIFIED: no official source read. Effectively not available to Indian tourists now. India has an embassy in Pyongyang, MEA position not checked. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-03",
+      "note": "UK FCDO and Canadian official advisories were read. Their nationality-specific visa and passport details must not be presented as Indian rules. Do not describe North Korea as closed to every international tourist: FCDO confirms limited tourism, but Indian eligibility and exact access remain UNVERIFIED. Indian embassy websites attempted could not resolve.",
+      "confidence": "partial"
     },
     {
       "country": "Benin",

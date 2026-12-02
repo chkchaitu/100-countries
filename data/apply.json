@@ -1997,11 +1997,11 @@
    },
    {
     "item": "Passport",
-    "note": "Must be valid at least three months after planned departure from the Schengen area. Blank pages not stated on the page read; the checklist PDF should be checked."
+    "note": "Valid at least three months beyond intended travel, issued within the previous 10 years and with at least two blank pages. Submit current and previous passports, with copies of biodata and all used pages."
    },
    {
     "item": "Photograph",
-    "note": "Must comply with international (ICAO) standards."
+    "note": "White background, not older than six months. The checklist prints an ambiguous size as 35-40MM; confirm exact dimensions with VFS and follow ICAO guidance."
    },
    {
     "item": "Travel health insurance",
@@ -2009,7 +2009,7 @@
    },
    {
     "item": "Tourist visa checklist documents",
-    "note": "Fill in and bring the tourist checklist (flights, accommodation, funds, employment proof and so on). The PDF text could not be extracted, so the exact items are UNVERIFIED here."
+    "note": "Signed checklist; round-trip flight reservation, itinerary or detailed independent travel plan, accommodation for all Schengen countries, employment or study proof and leave permission, bank statements for the last three months, and payment confirmation for cruises or package tours. Bring originals or certified copies plus unstapled A4 copies. Documents must be in English or Norwegian, or translated by an authorized translator. Minors need the applicable legalized parental consent or custody documents."
    },
    {
     "item": "Group applications",
@@ -2021,14 +2021,14 @@
    }
   ],
   "photo": {
-   "size": "UNVERIFIED (page says international standards, ICAO)",
-   "background": "UNVERIFIED",
-   "format": "Printed photo per ICAO guidelines",
-   "notes": "The embassy page only says the photo must comply with international standards and links the ICAO guidelines.",
+   "size": "UNVERIFIED: checklist prints 35-40MM without clear width and height",
+   "background": "White",
+   "format": "Printed passport photograph meeting ICAO standards",
+   "notes": "Photo must be no more than six months old. Exact dimensions remain UNVERIFIED; confirm with VFS.",
    "status": "unverified"
   },
-  "fee": "EUR 90 visa fee (children 6 to under 12: EUR 45; under 6: free), paid online at registration; plus VFS service fee EUR 20 per applicant paid at the VFS counter. As stated on the embassy page read 2026-10-16.",
-  "processing": "Normally 15 working days after the embassy receives the application; some cases go to UDI and take up to 45 working days. Allow 2 more days for courier to Delhi VFS and 4 to 6 days for other cities.",
+  "fee": "EUR 90 visa fee (children 6 to under 12: EUR 45; under 6: free), paid online at registration; plus VFS service fee EUR 20 per applicant paid at the VFS counter. Confirmed on the Norway embassy India page on 2026-12-03.",
+  "processing": "UDI guidance updated 26 November 2026 gives 15 days for an embassy in the country of residence, 15 to 29 days if processed in another country, and 45 days for UDI. The India embassy page is internally inconsistent: its introduction says working days but section 5 says calendar days. Apply at least four weeks before departure and allow for courier time.",
   "applyEarly": "Up to 6 months before departure (the checklist page mentions 3 months for registration); apply at least 4 weeks before travel and never later than 15 days before.",
   "biometrics": "Yes. Applicants appear in person at a VFS centre in India for photo and fingerprints on the first application (fingerprints reused if taken within 59 months).",
   "centres": "VFS centres in Delhi, Mumbai, Chandigarh, Kolkata, Ahmedabad, Hyderabad, Chennai, Pune and Bangalore (cities named for courier times on the embassy page).",
@@ -2039,18 +2039,19 @@
    "Do not ask for a multiple entry visa unless needed; it can lead to a partly rejected application."
   ],
   "unverified": [
-   "Exact tourist checklist items (PDF text not readable by our tools)",
-   "Photo size and background",
-   "Application Portal Norway address (selfservice.udi.no did not load for our check)",
-   "UDI application form PDF (blocks automated checks)",
-   "VFS page content (JavaScript site)"
+   "Exact photo width and height: checklist wording is ambiguous",
+   "Application Portal Norway connectivity: curl HEAD returned no headers",
+   "UDI application form PDF not rechecked",
+   "VFS booking page returns HTTP 403, probable bot block",
+   "Embassy page conflicts on working versus calendar days; use current UDI waiting-time guidance"
   ],
   "sources": [
    "https://www.norway.no/en/india/services-info/visitors-visa-res-permit/visitors-visa",
    "https://www.norway.no/contentassets/3dbfe5adb1e441fda67722af6fc743e8/tourist-visa-document-checklist-january-2024.pdf",
-   "https://visa.vfsglobal.com/ind/en/nor"
+   "https://visa.vfsglobal.com/ind/en/nor",
+   "https://www.udi.no/en/waiting-time/visitor-visa/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-03",
   "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
@@ -10984,8 +10985,8 @@
    "notes": "NIS page says passport size photo; exact specs not stated.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED on official pages (secondary sources say US$253 for Indians)",
-  "processing": "UNVERIFIED on official pages (secondary sources say 24 to 48 hours)",
+  "fee": "US$253 for Indian passport holders, single entry, in Appendix I of the NIS Service Level Agreement 2026. Additional portal or payment charges UNVERIFIED.",
+  "processing": "NIS Service Level Agreement 2026: 48 hours for F5A tourism e-Visa if there is No Local Objection. This is a service standard, not a guaranteed approval time.",
   "applyEarly": "UNVERIFIED",
   "biometrics": "Not confirmed; the e-Visa is online. Embassy route may need in-person submission.",
   "centres": "No application centre needed for the e-Visa; High Commission of Nigeria, New Delhi for the embassy route (secondary source)",
@@ -10995,18 +10996,18 @@
    "Payment must be made before the application is processed (portal text)."
   ],
   "unverified": [
-   "Fee",
-   "Processing time",
+   "Additional portal or payment charges",
    "Photo specs",
    "Biometrics",
-   "Validity and stay length"
+   "How early an application may be lodged"
   ],
   "sources": [
    "https://evisa.immigration.gov.ng/",
    "https://immigration.gov.ng/info-center/tourism-visa-f5a",
-   "https://immigration.gov.ng/knowledge-base"
+   "https://immigration.gov.ng/knowledge-base",
+   "https://immigration.gov.ng/wp-content/uploads/2026/04/SERVICE-LEVEL-AGREEMENT-2026_.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-03",
   "confidence": "partial"
  },
  {
@@ -11068,56 +11069,81 @@
  {
   "country": "North Macedonia",
   "route": "embassy",
-  "summary": "Indian citizens need a short stay visa (type C) unless they qualify for the facilitation for holders of a valid multiple entry Schengen, UK, US or Canadian visa, which allows up to 15 days per entry. Otherwise apply at a North Macedonian mission covering India; check the Ministry of Foreign Affairs consular page for the mission and requirements.",
+  "summary": "If not exempt, apply in person for a short-stay C visa at the competent resident or non-resident North Macedonian diplomatic or consular mission. The MFA permits submission from six months to at least 15 days before travel. The mission serving Indian applicants remains UNVERIFIED.",
   "applyLinks": [
    {
     "label": "North Macedonia MFA: entry requirements and visa exemptions",
     "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm"
+   },
+   {
+    "label": "North Macedonia MFA: visa application procedure",
+    "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/postapka-za-izdavanje-na-viza"
+   },
+   {
+    "label": "North Macedonia MFA: C visa documents, photo and standard fee",
+    "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/vidovi-vizi-za-vlez-vo-rsm"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Validity and pages not confirmed"
+    "note": "Issued within the last 10 years, with at least two blank visa pages. Validity must exceed the visa by at least three months; the C visa page also says at least three months beyond the intended stay."
    },
    {
-    "item": "Multiple entry Schengen, UK, US or Canadian visa",
-    "note": "If you use the 15 day visa-free facilitation, it must be valid 5 days beyond your stay"
+    "item": "Completed visa application and photograph",
+    "note": "One colour 35 x 45 mm photo with a white background; application must be filled out neatly and legibly."
    },
    {
-    "item": "Itinerary, accommodation, funds, insurance",
-    "note": "Typical, not confirmed"
+    "item": "Travel medical insurance",
+    "note": "Valid for the whole stay, including emergency medical and hospital treatment and medical repatriation."
+   },
+   {
+    "item": "Purpose, accommodation, funds and travel",
+    "note": "Evidence of the purpose of travel, accommodation, funds for the stay and return or onward travel, transport and intention to leave. The C visa page also lists a notarized guarantee or invitation letter."
+   },
+   {
+    "item": "Proof of visa fee payment",
+    "note": "Submit with the application."
+   },
+   {
+    "item": "Qualifying visa if claiming an exemption",
+    "note": "Multiple-entry Schengen C visa, or a multiple-entry UK, US or Canadian visa inserted in the passport under the 2026 temporary decision; must remain valid at least 5 days beyond the planned stay."
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
-   "background": "UNVERIFIED",
-   "format": "UNVERIFIED",
-   "notes": "",
-   "status": "unverified"
+   "size": "35 x 45 mm",
+   "background": "White",
+   "format": "One colour photograph",
+   "notes": "Face clearly visible, per the MFA C visa requirements.",
+   "status": "verified"
   },
-  "fee": "UNVERIFIED",
+  "fee": "MFA standard short-stay C and transit visa fee: EUR 60, or EUR 35 for children aged 6 to 12. India-specific mission payment instructions and any local charges remain UNVERIFIED.",
   "processing": "UNVERIFIED",
-  "applyEarly": "UNVERIFIED",
+  "applyEarly": "Submit no earlier than six months and at least 15 days before the intended trip.",
   "biometrics": "UNVERIFIED",
   "centres": "No mission in India confirmed on an official page.",
   "warnings": [
-   "The facilitation decision for UK, US, Canada visas was stated valid to 31 December 2026 (secondary summary); check the MFA page.",
-   "Stay under the facilitation is up to 15 days per entry, within 90 in 180 days.",
-   "Foreigners must register with local police within 24 hours of arrival (per a Serbian MFA note)."
+   "The UK, US and Canadian visa exemption is confirmed by the MFA only through 31 December 2026.",
+   "A qualifying multiple-entry visa must remain valid at least 5 days beyond the stay. The Schengen C route is limited to 15 days per entry and 90 in any 180 days.",
+   "The Indian embassy warns that single-entry or fully used Schengen visas do not qualify. Its warning on temporary residence permits conflicts with the MFA exemption; confirm documents with a North Macedonian embassy.",
+   "Police registration requirements remain UNVERIFIED; the earlier 24-hour claim was not confirmed."
   ],
   "unverified": [
-   "Mission and process for Indian applicants",
-   "Fee",
-   "Processing",
-   "Photo",
-   "Documents"
+   "Competent mission and appointment process for Indian applicants",
+   "India-specific payment method and local charges",
+   "Processing time",
+   "Biometrics",
+   "Official downloadable application form",
+   "Police registration requirements"
   ],
   "sources": [
-   "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm"
+   "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm",
+   "https://mfa.gov.mk/en-GB/konzularni-uslugi/vidovi-vizi-za-vlez-vo-rsm",
+   "https://mfa.gov.mk/en-GB/konzularni-uslugi/postapka-za-izdavanje-na-viza",
+   "https://www.indembsofia.gov.in/page/travel-advisory/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-03",
   "confidence": "partial"
  },
  {

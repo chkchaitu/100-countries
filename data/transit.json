@@ -1351,13 +1351,13 @@
   "country": "North Macedonia",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No published airside transit rule for Indians found. North Macedonia issues airport transit (A) visas, but whether Indians need one was not confirmed. Treat as needing the entry visa rule.",
+   "rule": "North Macedonia issues airport transit A visas, but the official pages read did not establish whether Indian ordinary passport holders need one. UNVERIFIED; confirm with the mission and airline before booking.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
    "visaNeeded": "depends",
-   "rule": "Per the MFA, third-country nationals with a multiple-entry Schengen C visa valid at least 5 days beyond the stay may stay up to 15 days per entry (max 90 in 180). A temporary decision for 2026 only extends the same to multiple-entry UK, US or Canadian visas. Otherwise a visa is needed.",
+   "rule": "Leaving the transit area requires entry permission. A multiple-entry Schengen C visa valid 5 days beyond the stay permits up to 15 days per entry and 90 in any 180 days. The temporary 2026 decision also accepts multiple-entry UK, US or Canadian visas inserted in the passport, valid 5 days beyond the stay, for up to 15 days. Otherwise obtain a visa.",
    "maxHours": "Up to 15 days per entry",
    "scheme": "none"
   },
@@ -1367,21 +1367,25 @@
    "CA",
    "SC"
   ],
-  "landTransit": "Not applicable",
+  "landTransit": "The MFA lists a short-stay and transit C visa, with transit of up to 5 days. Entry exemptions may apply.",
   "howToGet": "Apply at a North Macedonian embassy or consulate; see https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm .",
-  "fee": "UNVERIFIED",
+  "fee": "MFA standard C visa fee, including transit: EUR 60, or EUR 35 for children aged 6 to 12. Airport transit A visa fee and India-specific payment details are UNVERIFIED.",
   "warnings": [
    "The UK, US and Canada waiver is valid only 1 January to 31 December 2026.",
    "The visa must be multiple-entry and valid 5 days beyond the stay."
   ],
   "sources": [
-   "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm"
+   "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm",
+   "https://mfa.gov.mk/en-GB/konzularni-uslugi/vidovi-vizi-za-vlez-vo-rsm",
+   "https://www.indembsofia.gov.in/page/travel-advisory/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-03",
   "confidence": "partial",
   "unverified": [
-   "Airside transit rule",
-   "Fee"
+   "Airside airport transit A visa requirement for Indian nationals",
+   "Airport transit A visa fee",
+   "Maximum airside transit duration",
+   "Temporary EU/Schengen residence exemption for Indian nationals, due to conflicting MFA and Indian embassy guidance"
   ]
  },
  {
@@ -1650,7 +1654,7 @@
   "country": "Norway",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Not required on the common Schengen list: India is not among the 12 nationalities (Afghanistan, Bangladesh, DR Congo, Eritrea, Ethiopia, Ghana, Iran, Iraq, Nigeria, Pakistan, Somalia, Sri Lanka) that need an airport transit visa everywhere in Schengen. Staying airside without entering is allowed. No official page for Norway itself could be opened to confirm there is no extra national requirement for Indians.",
+   "rule": "India is not on UDI's published list of nationalities requiring an airport transit visa to change planes at Oslo Airport. This applies only to a connection remaining in the international transit area, without entering Schengen.",
    "maxHours": "UNVERIFIED",
    "conditions": [
     "stay in the international transit area",
@@ -1672,15 +1676,14 @@
    "Transiting a second Schengen airport on the same trip can also need checking with the airline; the airside exemption applies only while you stay in the international area."
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en",
-   "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa"
+   "https://www.udi.no/en/word-definitions/airport-transit-visa/",
+   "https://www.norway.no/en/india/services-info/visitors-visa-res-permit/visitors-visa"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-03",
+  "confidence": "partial",
   "unverified": [
-   "Whether this country adds its own national airport transit visa requirement for Indian nationals (checked official lists of other states only)",
    "Maximum airside layover hours",
-   "Transit visa fee"
+   "Airport transit visa fee, not applicable to Indian nationals remaining airside on the published nationality list"
   ]
  },
  {
@@ -4261,12 +4264,13 @@
  {
   "country": "Nigeria",
   "airside": {
-   "visaNeeded": "no",
-   "rule": "Not required if staying in the airport transit zone with a confirmed onward itinerary out of Nigeria within 48 hours (Nigeria Immigration Service 'Transit Without Visa F3A'). The page says some nationalities may still need a transit visa, and does not list Indian citizens either way.",
+   "visaNeeded": "unverified",
+   "rule": "NIS Transit Without Visa F3A permits airside transit up to 48 hours with a confirmed onward itinerary and no entry into Nigeria. NIS cautions that some nationalities may still need a transit visa and does not identify whether Indian passport holders qualify. Indian eligibility is UNVERIFIED.",
    "maxHours": "48",
    "conditions": [
     "confirmed onward ticket out of Nigeria within 48 hours",
-    "stay in the transit zone"
+    "stay in the transit zone",
+    "confirm Indian passport eligibility with the airline and Nigerian authorities"
    ]
   },
   "landside": {
@@ -4277,7 +4281,7 @@
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Apply online through the Nigeria Immigration Service e-Visa portal (portal.immigration.gov.ng, linked from immigration.gov.ng) with onward ticket, 30 day bank statement, final destination visa where applicable and hotel or host address.",
+  "howToGet": "For landside transit, apply for F3B through the official Nigeria Immigration Service e-Visa portal, https://evisa.immigration.gov.ng/, with a passport valid at least 6 months, passport photo, onward ticket, 30 days bank statement, final destination visa where applicable, and hotel or host address if staying overnight.",
   "fee": "UNVERIFIED",
   "warnings": [
    "The official page does not confirm Indian citizens are exempt from the airside rule; check with the airline.",
@@ -4286,13 +4290,15 @@
   ],
   "sources": [
    "https://immigration.gov.ng/info-center/transit-without-visa-f3a/",
-   "https://immigration.gov.ng/info-center/transit-visa-f3b/"
+   "https://immigration.gov.ng/info-center/transit-visa-f3b/",
+   "https://immigration.gov.ng/wp-content/uploads/2026/04/SERVICE-LEVEL-AGREEMENT-2026_.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "official",
+  "lastChecked": "2026-12-03",
+  "confidence": "partial",
   "unverified": [
-   "fee",
-   "whether Indian citizens are among nationalities needing an airside transit visa"
+   "Whether Indian citizens qualify for airside transit without a visa",
+   "Additional portal or payment charges",
+   "F3B-specific applicability of the general single-entry visa fee"
   ]
  },
  {
