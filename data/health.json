@@ -1101,19 +1101,26 @@
   },
   "requiredVaccines": [],
   "recommendedVaccines": [
-   "Hepatitis A",
-   "Hepatitis B",
-   "Measles-mumps-rubella (MMR) up to date, per CDC"
+   "Routine vaccines, including MMR, up to date",
+   "COVID-19 for eligible travellers",
+   "Hepatitis A for unvaccinated travellers",
+   "Hepatitis B for unvaccinated travellers",
+   "Rabies pre-exposure vaccine for selected animal-exposure itineraries or poor access to prompt treatment; discuss with a clinician",
+   "Mpox vaccine for adults anticipating higher-risk sexual contact, per CDC"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "CDC lists a Level 1 global measles notice.",
+   "Rabies occurs in some wildlife; vaccines after exposure may only be available in larger suburban or urban medical facilities."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/north-macedonia"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-03",
   "confidence": "partial",
   "unverified": [
-   "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
+   "Destination health ministry and WHO ITH country list not opened. Yellow fever entry requirement is confirmed from CDC, whose country entry is dated April 23, 2025.",
+   "Malaria absence not independently revalidated; no malaria prophylaxis entry appears on the CDC destination page."
   ]
  },
  {
@@ -1331,24 +1338,27 @@
   "requiredVaccines": [],
   "recommendedVaccines": [
    "Hepatitis A (consider for most travellers, mainly rural or street food)",
-   "Hepatitis B",
+   "Hepatitis B for unvaccinated travellers under 60; travellers 60 and older may also be vaccinated",
    "MMR (measles)",
    "COVID-19 (up to date)",
    "Routine vaccines",
-   "Tick-borne encephalitis (for extensive tick exposure, per CDC)"
+   "Tick-borne encephalitis (for extensive tick exposure, per CDC)",
+   "Mpox vaccine for adults anticipating higher-risk sexual contact, per CDC"
   ],
   "malaria": "none",
   "otherHealth": [
-   "Tick-borne encephalitis: CDC recommends vaccine for people with extensive tick exposure.",
-   "Rabies is present in some wildlife on Svalbard, where vaccine is not readily available."
+   "Tick-borne encephalitis vaccine is recommended for extensive tick exposure in endemic areas; it may be considered for other outdoor exposure.",
+   "Rabies occurs in some wildlife on Svalbard, where vaccine availability may be limited.",
+   "CDC lists a Level 1 global measles notice."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/norway"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-03",
   "confidence": "partial",
   "unverified": [
-   "Only the CDC Travelers' Health country page was opened; destination health ministry and WHO ITH country list not checked."
+   "Destination health ministry and WHO ITH country list not opened. Yellow fever entry requirement is confirmed from CDC, whose country entry is dated April 23, 2025.",
+   "Malaria absence not independently revalidated; no malaria prophylaxis entry appears on the CDC destination page."
   ]
  },
  {
@@ -3483,7 +3493,7 @@
  {
   "country": "Nigeria",
   "yellowFever": {
-   "entryRule": "Required only if arriving from or transiting a risk country: CDC says vaccine is required for travellers 9 months and older arriving from countries with yellow fever transmission risk, including airport transits or layovers in risk countries. Not required from India",
+   "entryRule": "UNVERIFIED for direct arrivals from India because official sources differ in scope. CDC requires vaccination for travellers aged 9 months and older arriving from or transiting yellow fever risk countries. Nigeria Foreign Ministry lists a yellow fever card among documents for foreign visitors without specifying an origin exemption. Confirm with Nigerian authorities before travel.",
    "riskInCountry": "yes",
    "vaccineAdvised": "yes"
   },
@@ -3506,15 +3516,19 @@
   "otherHealth": [
    "CDC notes widespread cholera transmission",
    "CDC notes elevated chikungunya risk",
-   "CDC lists a global polio notice (Level 2, updated September 23, 2026): make sure polio vaccines are up to date before any international travel."
+   "CDC lists a global polio notice (Level 2, updated September 23, 2026): make sure polio vaccines are up to date before any international travel.",
+   "CDC lists Diphtheria in Sub-Saharan Africa, Level 1, dated 25 August 2026; diphtheria vaccination is essential.",
+   "CDC identifies poliovirus in Nigeria in the past year. Fully vaccinated adults may receive one lifetime IPV booster; incomplete vaccination should be completed before travel."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nigeria"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nigeria",
+   "https://www.foreignaffairs.gov.ng/travel-advisory"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-03",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"
+   "Direct-from-India yellow fever exemption: Nigeria Foreign Ministry document list is broader than CDC entry summary.",
+   "WHO ITH country list and Nigerian health ministry entry rules were not read."
   ]
  },
  {
@@ -4483,11 +4497,17 @@
  {
   "country": "North Korea",
   "yellowFever": {
-   "entryRule": "Required only if arriving from or transiting a risk country (age 1 year or older). Not required for travellers arriving directly from India",
+   "entryRule": "Required for travellers aged 1 year or older coming from yellow fever risk countries, according to CDC. Direct arrivals from India do not trigger this risk-country rule. The official sources read did not specify an airport-transit threshold; transit-related requirements remain UNVERIFIED.",
    "riskInCountry": "no",
    "vaccineAdvised": "no"
   },
-  "requiredVaccines": [],
+  "requiredVaccines": [
+   {
+    "vaccine": "Yellow fever",
+    "when": "Arriving from a country with yellow fever transmission risk",
+    "note": "Age 1 year or older, CDC; airport-transit details UNVERIFIED"
+   }
+  ],
   "recommendedVaccines": [
    "Hepatitis A",
    "Hepatitis B",
@@ -4501,13 +4521,16 @@
    "CDC global measles notice: be fully vaccinated with MMR"
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/north-korea"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/north-korea",
+   "https://www.gov.uk/foreign-travel-advice/north-korea/entry-requirements",
+   "https://travel.gc.ca/destinations/north-korea"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-03",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC yellow fever table dated April 23, 2025)",
-   "North Korea entry is tightly controlled and health rules for foreign visitors may differ from the CDC summary"
+   "Airport-transit yellow fever requirement or duration threshold was not specified by the official sources read.",
+   "WHO ITH country list and destination health ministry entry rules were not read.",
+   "Entry and additional health requirements for Indian tourists remain UNVERIFIED."
   ]
  },
  {

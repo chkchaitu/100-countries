@@ -475,6 +475,22 @@
         "https://indianembassypanama.gov.in/eoipa_pages/MzEz",
         "https://indianembassypanama.gov.in/public_files/assets/pdf/(ENG)_APPLICATION_FORM_FOR_A_VISA_TO_NICARAGUA_CATEGORY_C.docx"
       ]
+    },
+    {
+      "id": "nigeria-hci-security-advisory-2026",
+      "country": "Nigeria",
+      "type": "advisory",
+      "severity": "high",
+      "title": "Indian High Commission security advisory for Northern Nigeria",
+      "summary": "The High Commission of India in Abuja advises Indian nationals that the security situation in Northern Nigeria warrants caution and prudence when planning travel. Its May 2026 advisory asks people to avoid high-risk areas affected by terrorism and banditry, avoid unnecessary movement during unrest, carry valid identification, use main roads and follow employer and local-authority security instructions. The advisory remains listed on the High Commission website. This is a May 2026 advisory, listed by the High Commission on 21 September 2026, not a newly issued warning.",
+      "since": "2026-09-21",
+      "until": "",
+      "lastChecked": "2026-12-03",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.hciabuja.gov.in/content/Security_Advisory_May_2026_1.pdf",
+        "https://www.hciabuja.gov.in/section/home-page-ticker/"
+      ]
     }
   ]
 }
