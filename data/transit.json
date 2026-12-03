@@ -332,27 +332,30 @@
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Not confirmed from an official source (Royal Oman Police e-visa).",
+   "visaNeeded": "conditional",
+   "rule": "Muscat Airport says entering Oman during a connection is possible with at least 6 hours between flights, subject to Royal Oman Police visa eligibility and entry requirements. Eligible Indians may use the conditional 14-day visa exemption; other travellers must obtain the appropriate visa. This is not a blanket transit visa waiver.",
    "maxHours": "UNVERIFIED",
-   "scheme": "UNVERIFIED"
+   "scheme": "Normal entry visa or conditional 14-day visa exemption"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Royal Oman Police e-visa portal (not opened).",
+  "howToGet": "Check eligibility and apply for the appropriate visa through the Royal Oman Police e-visa portal if not eligible for the conditional 14-day exemption.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Agency claims only",
-   "Confirm with the airline or Royal Oman Police"
+   "Official airside visa requirements and any maximum visa-free connection time remain UNVERIFIED.",
+   "The airport minimum of 6 hours for a landside visit does not waive normal entry requirements. Confirm your connection with the airline and Royal Oman Police."
   ],
   "sources": [
-   "https://www.akbartravels.com/in/visas/oman-transit-visa"
+   "https://www.akbartravels.com/in/visas/oman-transit-visa",
+   "https://www.muscatairport.co.om/en/content/faq",
+   "https://www.fm.gov.om/visitors/entry-visas/",
+   "https://evisa.rop.gov.om/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-04",
+  "confidence": "partial",
   "unverified": [
    "Official airside rule and 24 hour limit",
-   "Landside options and fee"
+   "Transit visa category, maximum stay and fee"
   ]
  },
  {
@@ -2960,42 +2963,48 @@
   "country": "Panama",
   "airside": {
    "visaNeeded": "depends",
-   "rule": "Not required if staying airside for up to 12 hours with a confirmed onward ticket (secondary source; only Cuba and Haiti named as needing a visa)",
-   "maxHours": "12 hours (secondary source)",
+   "rule": "The Panama Consulate Mumbai names India among restricted nationalities. Transit without a Panama visa or entry permit is allowed for at most 12 hours only when at least one of seven listed conditions is met, including valid Panama visa/residency; residence or multiple-entry visa from Canada, US, Australia, South Korea, Japan, UK, Singapore or an EU state; a valid visa/residence permit or nationality of the final destination; or travel to the country of origin. Diplomatic officials, seafarers and identified transport crew have separate qualifying conditions.",
+   "maxHours": "12 hours",
    "conditions": [
-    "confirmed onward ticket"
+    "Meet at least one of the seven conditions in Resolution 24430 of 9 August 2023",
+    "Coordinate baggage transfer with the airline",
+    "If destination is visa exempt or visa on arrival and no listed condition is met, contact the consulate before travel"
    ]
   },
   "landside": {
    "visaNeeded": "depends",
-   "rule": "Indians generally need a visa to enter; secondary source lists entry for up to 30 days with a valid multiple-entry visa or residence permit from certain countries (visa and permit must be valid at least 6 months). Exact eligible list not confirmed",
+   "rule": "Leaving the airport requires satisfying Panama entry rules. Indians generally require a visa unless covered by an accepted residence card or a previously used multiple-entry foreign visa with at least 6 months remaining. The consulate lists Canada, US, Australia, South Korea, Japan, UK, Singapore and EU states; Singapore is omitted from the Indian Embassy displayed list, so confirm that case.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "none confirmed"
   },
   "easedBy": [
    "US",
    "UK",
    "CA",
    "AU",
-   "JP"
+   "JP",
+   "KR",
+   "SC"
   ],
   "landTransit": "Not applicable",
-  "howToGet": "Panama consulate or the Servicio Nacional de Migracion",
+  "howToGet": "Contact the Panama Consulate Mumbai for unresolved transit cases. Its website currently lists visa services in India as temporarily suspended.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Tocumen is a Copa hub but India to Panama is not a normal routing",
-   "Leaving the airport needs a valid entry visa or an accepted foreign visa",
-   "Easedby list is a best-guess reading of a secondary page; confirm"
+   "India is expressly covered by conditional transit boarding rules; a short airside connection is not automatically visa exempt",
+   "For transit longer than 12 hours, the consulate says to make arrangements with the airline or travel agency",
+   "Luggage transfer must be coordinated with the airline",
+   "Confirm Singapore-based entry exemption because displayed official lists differ"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Panama"
+   "https://panamamissionindia.com/visa/visa-information",
+   "https://indianembassypanama.gov.in/eoipa_pages/MzEz"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-04",
+  "confidence": "partial",
   "unverified": [
-   "Official page blocked or not reachable; only Wikipedia visa-policy summary read, so rule is secondary evidence",
-   "Which foreign visas Panama accepts for Indians",
-   "Official transit hours"
+   "Exact permitted entry stay for landside transit",
+   "Singapore-based entry exemption conflict",
+   "Independent text of Resolution 24430 PDF not read; the official consulate explanation was read"
   ]
  },
  {
@@ -6668,35 +6677,38 @@
  {
   "country": "Palau",
   "airside": {
-   "visaNeeded": "unverified",
-   "rule": "UNVERIFIED: no published airside transit rule confirmed. Treat as needing the entry rule unless the airline confirms otherwise",
-   "maxHours": "UNVERIFIED",
-   "conditions": []
+   "visaNeeded": "no",
+   "rule": "Palau immigration says no transit visa is required for passengers staying in the airport terminal or transit area for up to 24 hours. Hold a passport valid at least 6 months and a confirmed flight leaving within 24 hours. A delay beyond 24 hours ends transit eligibility.",
+   "maxHours": "24 hours",
+   "conditions": [
+    "Passport valid at least 6 months",
+    "Confirmed onward flight within 24 hours",
+    "Remain in the airport terminal or transit area"
+   ]
   },
   "landside": {
-   "visaNeeded": "no",
-   "rule": "Free visa on arrival for 30 days listed for Indians (secondary source, with a June 2025 news report of a 30 day visa-free scheme)",
+   "visaNeeded": "depends",
+   "rule": "For airport exit, confirm the applicable status with Palau immigration. The page says a transit passenger may be allowed to leave if departing within 24 hours, but also says leaving the terminal requires an appropriate visa category. Indians are eligible for a 30 day tourist visa on arrival subject to normal entry requirements.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "UNVERIFIED: official page has conflicting airport-exit wording"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Not applicable",
-  "fee": "Not applicable",
+  "howToGet": "No application for qualifying airside transit. Tourist visa on arrival for entry, subject to normal entry requirements.",
+  "fee": "No fee for qualifying transit; initial tourist visa fee UNVERIFIED",
   "warnings": [
-   "Palau is a destination, reached via Guam, Manila, Taipei or Seoul; not a connection from India",
-   "Check pre-arrival and environmental pledge requirements on official sites",
-   "Entry conditions not confirmed officially"
+   "Check entry and transit requirements of any connection country on the way to Palau",
+   "Transit passengers are exempt from the USD 100 environmental fee and may request a refund on arrival if it was included in their ticket",
+   "Airport-exit wording on the immigration page is inconsistent; confirm with immigration before planning a landside stopover"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+   "https://bcbp.pw/?page_id=165"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-04",
+  "confidence": "partial",
   "unverified": [
-   "official rule",
-   "airside rule",
-   "pre-arrival requirements"
+   "Landside transit permission: the official page both allows possible exit and says airport exit requires an appropriate visa category",
+   "Initial tourist visa fee"
   ]
  },
  {

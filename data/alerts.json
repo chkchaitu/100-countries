@@ -491,6 +491,21 @@
         "https://www.hciabuja.gov.in/content/Security_Advisory_May_2026_1.pdf",
         "https://www.hciabuja.gov.in/section/home-page-ticker/"
       ]
+    },
+    {
+      "id": "panama-malaria-new-risk-areas-2026",
+      "country": "Panama",
+      "type": "other",
+      "severity": "medium",
+      "title": "CDC issues malaria notice for newly affected areas in Panama",
+      "summary": "CDC issued a Level 2 travel health notice on 17 November 2026 after increased malaria cases were reported in areas previously considered no-risk. Antimalarial medication in addition to mosquito-bite prevention is now recommended for Merca Panama and Camino de Cruces National Park. Mosquito-bite prevention for malaria is now recommended in Panama City and while transiting the Panama Canal.",
+      "since": "2026-11-17",
+      "until": "",
+      "lastChecked": "2026-12-04",
+      "sourceLevel": "official",
+      "sources": [
+        "https://wwwnc.cdc.gov/travel/notices/level2/malaria-panama"
+      ]
     }
   ]
 }

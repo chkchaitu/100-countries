@@ -6176,17 +6176,21 @@
    }
   ],
   "cautions": [
-   "Hurricane season Jun to Nov, highest risk Aug to Oct: buy flexible tickets and insurance",
-   "Entry rules depend on your US and Canada visa history"
+   "Rainy season runs April to December; flooding can make roads impassable and damage bridges. Atlantic hurricane season is June to November",
+   "Entry exemption depends on the type, remaining validity and prior use of an accepted foreign visa or residence status, not merely US or Canada visa history",
+   "Canada advises against all travel south of Meteti in Darien Province to the Colombian border and to the Mosquito Gulf because of violent crime and illegal activity",
+   "CDC issued a Level 2 malaria notice on 17 November 2026 covering newly affected areas, including prevention advice for Panama City and the Canal"
   ],
   "neighbours": [
    "Costa Rica"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Panama"
+   "https://en.wikipedia.org/wiki/Panama",
+   "https://travel.gc.ca/destinations/panama",
+   "https://wwwnc.cdc.gov/travel/notices/level2/malaria-panama"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-04",
+  "confidence": "partial",
   "iso": "pa",
   "currency": {
    "name": "Panamanian balboa and US dollar",
@@ -14946,12 +14950,12 @@
    {
     "name": "Rock Islands Southern Lagoon",
     "note": "UNESCO site, 300+ limestone islets, snorkelling and kayaking",
-    "fee": "UNVERIFIED"
+    "fee": "USD 50 for a Rock Islands permit, valid 5 days"
    },
    {
     "name": "Jellyfish Lake",
-    "note": "Stingless jellyfish swim, check if reopened and permitted",
-    "fee": "UNVERIFIED"
+    "note": "Jellyfish Lake access is included in the permit; confirm current lake conditions with the Koror State Ranger office or tour operator",
+    "fee": "USD 100 for a Jellyfish Lake permit including Rock Islands, valid 5 days"
    },
    {
     "name": "Blue Corner",
@@ -15005,8 +15009,9 @@
   ],
   "cautions": [
    "Very expensive for an Indian budget, USD is the currency",
-   "Unexploded WWII ordnance in places, stay on paths when diving and caving",
-   "Typhoon and cyclone season June to December can disrupt flights"
+   "Unexploded WWII ordnance remains in some areas; take care when diving, walking in nature or visiting caves",
+   "Rain is more frequent July to October. The Palau Visitors Authority says typhoons are rare because Palau is outside the typhoon zone",
+   "Reef-toxic sunscreen is banned. The tourism board permits mineral sunscreen using zinc oxide and/or titanium dioxide, without the prohibited additives"
   ],
   "neighbours": [
    "Indonesia",
@@ -15015,10 +15020,11 @@
   ],
   "sources": [
    "https://bcbp.pw/?page_id=165",
-   "https://www.mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/palau"
+   "https://www.mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/palau",
+   "https://pristineparadisepalau.com/travelers-tips/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-04",
+  "confidence": "partial",
   "trip": "AB",
   "iso": "pw",
   "currency": {
