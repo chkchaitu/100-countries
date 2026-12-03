@@ -154,7 +154,7 @@
       "name": "Oman",
       "trip": "C",
       "category": "conditional",
-      "rule": "Visa required. 14-day visa on arrival only with a valid US, UK, Canada, Australia, Japan or Schengen visa; otherwise e-visa. Needs return ticket, hotel booking and health insurance.",
+      "rule": "Visa required unless eligible for the conditional 14-day visa exemption. Indian passport holders qualify if they are residents of, or hold a valid entry visa for, the US, UK, Canada, Australia, Japan or a Schengen country, or are GCC residents in an eligible profession. Passport must be valid at least 6 months. Carry a return ticket, confirmed hotel reservation, health insurance and sufficient funds. The 14-day stay cannot be extended or converted to a residence visa. Otherwise check the Royal Oman Police portal for the appropriate visa.",
       "easedBy": [
         "US",
         "UK",
@@ -165,11 +165,12 @@
       ],
       "status": "confirmed",
       "sources": [
-        "https://www.mea.gov.in/vffin",
-        "https://www.goindigo.in/information/visa-information/oman-om-visa.html"
+        "https://www.fm.gov.om/visitors/entry-visas/",
+        "https://evisa.rop.gov.om/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-04",
+      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel.",
+      "confidence": "official"
     },
     {
       "country": "Bahrain",
@@ -1363,7 +1364,7 @@
       "name": "Panama",
       "trip": "P",
       "category": "conditional",
-      "rule": "Visa required, but exempt with a valid multiple-entry US, UK, Canada, Australia, Japan, South Korea, Singapore or EU visa that has been used once and has a year left.",
+      "rule": "Indian ordinary passport holders require a Panama visa unless exempt. The Panama Consulate Mumbai says a valid residence card or a previously used multiple-entry visa from Canada, the US, Australia, South Korea, Japan, the UK, Singapore or an EU state can qualify. For the visa exemption, the visa must have at least 6 months remaining and have been used in its issuing country. Carry a passport valid at least 6 months and proof of at least USD 500. The Indian Embassy confirms the 6 month visa validity and prior-use conditions, but omits Singapore from its current displayed list. Confirm Singapore-based eligibility before travel. Visa services in India are currently listed as temporarily suspended.",
       "easedBy": [
         "US",
         "UK",
@@ -1375,10 +1376,12 @@
       ],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://panamamissionindia.com/visa/visa-information",
+        "https://indianembassypanama.gov.in/eoipa_pages/MzEz"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-04",
+      "note": "Accepted foreign visas must have at least six months remaining and have been used in their issuing country. UNVERIFIED: Singapore is included by the Panama consulate but omitted from the Indian Embassy list; residence-card validity and permitted tourist stay. The consulate gives conflicting passport-validity notes of three and six months; confirm before travel.",
+      "confidence": "partial"
     },
     {
       "country": "Costa Rica",
@@ -2069,16 +2072,17 @@
       "name": "Pakistan",
       "trip": "AI",
       "category": "visa_required",
-      "rule": "Visa required, and no general tourist visa for Indian passport holders. Per secondary sources (Wikipedia, easyvisa.pk) Indians are not eligible for the online e-visa and must apply through a Pakistani mission; only family and friends visit, business, transit and pilgrimage categories are available. Indians are limited to designated entry points (Wagah land border, Islamabad, Lahore and Karachi airports), usually enter and exit by the same point, and no extensions. Passport validity and fees not confirmed. Indian direct travel by land and air has been heavily affected by India-Pakistan tensions since 2025 and Wagah/Attari crossings were suspended in 2025; current status UNVERIFIED. Polio vaccination certificate is generally asked of long stayers; yellow fever only from risk countries. Third country visas (US, UK, Schengen etc.) do not ease entry. MEA advises against travel to Pakistan border areas and Indians should check current MEA advisories.",
+      "rule": "Visa required. The Pakistan High Commission in New Delhi publishes an Indian visitor visa checklist requiring a sponsor invitation and city-by-city sponsor details; it also lists business, conference, student, journalist and pilgrim categories. Its visitor checklist states INR 120 per entry for Indian citizens and at least 6 months passport validity on the application date for short visits. No general Indian tourist visa or Indian e-visa eligibility was confirmed. Current visa issuance, permitted entry points and border availability remain UNVERIFIED; confirm with the High Commission before planning or paying.",
       "easedBy": [],
       "status": "probable",
       "sources": [
-        "https://visa.nadra.gov.pk/",
-        "https://en.wikipedia.org/wiki/Visa_policy_of_Pakistan",
-        "https://easyvisa.pk/pakistan-new-visa-policy"
+        "https://pakhcnewdelhi.org.pk/visa-services/",
+        "https://pakhcnewdelhi.org.pk/requirements-for-visit-visa/",
+        "https://pakhcnewdelhi.org.pk/wp-content/uploads/2023/03/visit-visa-application-1.pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: official NADRA portal returned Access Denied; facts come from secondary sources. Practically not open for tourism. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-04",
+      "note": "Official mission requirements were read, but publication does not prove that visas are currently being issued. Indian tourist eligibility, current operational availability, processing time, entry-point restrictions and border status remain UNVERIFIED.",
+      "confidence": "partial"
     },
     {
       "country": "Myanmar",
@@ -3183,15 +3187,16 @@
       "name": "Palau",
       "trip": "AB",
       "category": "on_arrival",
-      "rule": "Visa on arrival for Indian passport holders: Palau's Division of Immigration says tourist visas are issued on arrival and only Bangladesh and Myanmar nationals must apply in advance. Initial stay 30 days, extendable twice by 30 days (USD 50 renewal fee, apply at least 7 days before expiry). Passport valid 6 months, return or onward ticket, proof of funds, and the online Palau Entry Form (QR code, submit within 72 hours before departure at palautravel.pw). Every visitor pays a USD 100 Pristine Paradise Environmental Fee, which is added to the air ticket. Sign the Palau Pledge on arrival. Official page names no on-arrival visa fee. Entry is by air at Roman Tmetuchl Airport, Babeldaob. No US/UK/Schengen/Canada/Australia/NZ/Japan/Korea visa is needed or stated to change this rule. Yellow fever certificate: none mentioned on the official page.",
+      "rule": "Visa on arrival for Indian passport holders: Palau's Division of Immigration says tourist visas are issued on arrival. Bangladesh and Myanmar nationals must apply in advance. A separate pre-clearance requirement under Executive Order 499 applies to 12 named nationalities, not India. Initial stay 30 days, extendable twice by 30 days (USD 50 renewal fee, apply at least 7 days before expiry). Passport valid 6 months, return or onward ticket, proof of funds, and the online Palau Entry Form (QR code, submit within 72 hours before departure at palautravel.pw). Every visitor pays a USD 100 Pristine Paradise Environmental Fee, which is added to the air ticket. Sign the Palau Pledge on arrival. Official page names no on-arrival visa fee. Entry is by air at Roman Tmetuchl Airport, Babeldaob. No US/UK/Schengen/Canada/Australia/NZ/Japan/Korea visa is needed or stated to change this rule. Yellow fever certificate: none mentioned on the official page.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
         "https://bcbp.pw/?page_id=165",
         "https://www.mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/palau"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Official Palau immigration page read. UNVERIFIED: on-arrival visa fee for Indians, yellow fever rule, MEA advisory (MEA site returned 403). Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-04",
+      "note": "Official Palau immigration page re-read. India is not among the 12 nationalities requiring pre-clearance under Executive Order 499. UNVERIFIED: initial tourist visa fee; the page gives USD 50 only for renewal. Yellow fever requirements conflict between CDC and the tourism board for arrivals from infected areas. Confirm before travel.",
+      "confidence": "partial"
     },
     {
       "country": "Solomon Islands",

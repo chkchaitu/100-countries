@@ -301,7 +301,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/oman"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-04",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
@@ -2438,7 +2438,7 @@
  {
   "country": "Panama",
   "yellowFever": {
-   "entryRule": "Required only if arriving from or transiting a risk country; aged 1 year and over",
+   "entryRule": "CDC says vaccination is required for travellers aged 1 year and over arriving from countries with yellow fever transmission risk. Direct India-specific and airport-transit details remain UNVERIFIED",
    "riskInCountry": "partial",
    "vaccineAdvised": "some areas"
   },
@@ -2452,17 +2452,18 @@
   ],
   "malaria": "some areas",
   "otherHealth": [
-   "CDC lists dengue, Zika, leishmaniasis"
+   "CDC lists dengue, Zika and leishmaniasis",
+   "CDC Level 2 malaria notice, 17 November 2026: increased cases in areas previously considered no-risk. Antimalarial medication plus mosquito-bite prevention is now recommended for Merca Panama and Camino de Cruces National Park. Mosquito-bite prevention for malaria is now recommended in Panama City and while transiting the Panama Canal"
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/panama"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/panama",
+   "https://wwwnc.cdc.gov/travel/notices/level2/malaria-panama"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-04",
   "confidence": "partial",
   "unverified": [
-   "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
-   "CDC lists no entry rule for travellers from India specifically; India is not a yellow fever risk country",
-   "Panama entry rules for yellow fever are given by CDC only as 'from risk countries'; exact list not read"
+   "WHO ITH and Panama health ministry requirements were not independently read",
+   "Direct arrival from India and yellow fever transit-duration exceptions were not explicitly confirmed on a destination government page"
   ]
  },
  {
@@ -3649,7 +3650,8 @@
    "Hepatitis B",
    "Japanese encephalitis (long stays or rural)",
    "Rabies (dogs commonly rabid)",
-   "Cholera (presumed present)"
+   "Cholera (presumed present)",
+   "Polio (up-to-date series; fully vaccinated adults may receive one lifetime IPV booster)"
   ],
   "malaria": "widespread",
   "otherHealth": [
@@ -3660,7 +3662,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/pakistan"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-04",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only",
@@ -5894,15 +5896,17 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "Dengue risk (CDC)"
+   "Dengue and Zika risks listed by CDC"
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/palau"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/palau",
+   "https://pristineparadisepalau.com/travelers-tips/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-04",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only"
+   "WHO ITH country list and Palau health ministry requirements were not independently read",
+   "CDC says yellow fever vaccine is not required, but the Palau Visitors Authority travelers tips page says cholera and yellow fever immunizations are required for arrivals from infected areas. Confirm risk-country itineraries with Palau authorities"
   ]
  },
  {

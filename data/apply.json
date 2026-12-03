@@ -3280,7 +3280,7 @@
  {
   "country": "Oman",
   "route": "online",
-  "summary": "Indian citizens normally apply online for an Oman e-visa on the Royal Oman Police e-visa portal, then carry the approval to the airport. Check the visa type and length of stay on the portal before paying. Apply from India well before travel; no embassy visit is usually needed.",
+  "summary": "Apply through the Royal Oman Police e-visa portal if a visa is required. Indians eligible for the conditional 14-day visa exemption do not need an entry visa: eligibility includes qualifying foreign residence or visas, or GCC residence in an eligible profession. Use the portal eligibility wizard to identify the appropriate visa if not exempt.",
   "applyLinks": [
    {
     "label": "Apply for the Oman e-visa (Royal Oman Police)",
@@ -3295,7 +3295,7 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Check validity rule on the portal (commonly at least 6 months); UNVERIFIED on an official page"
+    "note": "At least 6 months validity for the conditional 14-day visa exemption, per the Foreign Ministry. Check the selected e-visa category separately."
    },
    {
     "item": "Passport style photo",
@@ -3307,11 +3307,11 @@
    },
    {
     "item": "Hotel booking and return ticket",
-    "note": "Commonly asked, UNVERIFIED"
+    "note": "A confirmed hotel reservation and return ticket are required for the conditional 14-day visa exemption."
    },
    {
     "item": "Travel insurance",
-    "note": "Sometimes required, UNVERIFIED"
+    "note": "Health insurance and sufficient funds are required for the conditional 14-day visa exemption."
    }
   ],
   "photo": {
@@ -3328,23 +3328,25 @@
   "centres": "UNVERIFIED (no in-person centre needed for e-visa)",
   "warnings": [
    "Use only evisa.rop.gov.om; many lookalike agent sites charge extra.",
-   "Eligibility and stay length for Indian passports can change, so check the portal before booking flights.",
-   "The portal page loads mostly via scripts, so details here could not be read directly."
+   "The 14-day visa exemption requires a passport valid at least 6 months, a return ticket, confirmed hotel reservation, health insurance and sufficient funds. It cannot be extended or converted to a residence visa.",
+   "E-visa category details and photo rules could not be read from the script-driven portal without an interactive session."
   ],
   "unverified": [
-   "Fee",
+   "E-visa fee for the applicable Indian passport category",
    "Processing time",
    "Photo rules",
-   "Documents list",
-   "Passport validity rule",
-   "Eligibility for Indian passports on the current visa list"
+   "Full e-visa documents checklist",
+   "Passport validity rule for the selected e-visa category",
+   "Which sponsored or unsponsored e-visa category is available to an Indian applicant who does not meet the exemption conditions"
   ],
   "sources": [
    "https://evisa.rop.gov.om/",
-   "https://www.rop.gov.om/english/visaservices_mainpage.aspx"
+   "https://www.rop.gov.om/english/visaservices_mainpage.aspx",
+   "https://www.fm.gov.om/visitors/entry-visas/",
+   "https://evisa.rop.gov.om/en/visa-eligibility"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-04",
+  "confidence": "partial"
  },
  {
   "country": "Qatar",
@@ -11149,77 +11151,97 @@
  {
   "country": "Pakistan",
   "route": "embassy",
-  "summary": "Pakistan takes all visa applications through its Pakistan Online Visa System, and the official tourist visa page lists entry visas at 7 to 10 working days. Whether an Indian ordinary passport holder can get a tourist visa at all could not be confirmed: the Pakistan e-visa lists we could see are for other nationalities, and the Pakistan High Commission in New Delhi has been much reduced since April 2025. Check the portal and the High Commission before planning, and expect refusal for ordinary tourism.",
+  "summary": "For Indian ordinary passport holders, the Pakistan High Commission in New Delhi publishes paper visitor visa and Visa Information Forms, a sponsor-based checklist and submission hours of 9 to 11 am on working weekdays, with collection at 5 pm. This is not confirmation that applications are currently being accepted or visas issued. Ask the High Commission about current service availability and the correct category before planning travel; do not assume the NADRA tourist e-visa route is available to Indians.",
   "applyLinks": [
    {
-    "label": "Pakistan Online Visa System, tourist visa page",
-    "url": "https://visa.nadra.gov.pk/tourist-visa"
+    "label": "Pakistan High Commission New Delhi visa services",
+    "url": "https://pakhcnewdelhi.org.pk/visa-services/"
    },
    {
-    "label": "How to apply (official step by step)",
-    "url": "https://visa.nadra.gov.pk/how-to-apply"
+    "label": "Indian visitor visa requirements",
+    "url": "https://pakhcnewdelhi.org.pk/requirements-for-visit-visa/"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Visitor visa application form",
+    "url": "https://pakhcnewdelhi.org.pk/wp-content/uploads/2023/03/visit-visa-application-1.pdf"
+   },
+   {
+    "label": "Visa Information Form",
+    "url": "https://pakhcnewdelhi.org.pk/wp-content/uploads/2023/03/Visa_Information.pdf"
+   }
+  ],
   "documents": [
    {
+    "item": "Completed visitor visa application form",
+    "note": "Paste a passport-size photograph and complete all fields."
+   },
+   {
+    "item": "Visa Information Forms",
+    "note": "Four copies for a single entry, with a photograph on each; two additional forms for each extra entry."
+   },
+   {
     "item": "Passport",
-    "note": "Validity and blank pages not confirmed on an official page"
+    "note": "For short visits, at least 6 months validity on the application date. For long visits, valid for the duration of the visa applied for."
    },
    {
-    "item": "Digital photo",
-    "note": "Portal says photo up to 350 KB"
+    "item": "Indian identity and address proof",
+    "note": "Identity: PAN card, voter ID or driving licence, with English translation. Address: electricity, gas or landline telephone bill."
    },
    {
-    "item": "Supporting documents for the chosen visa category",
-    "note": "Each visa category has its own list on the portal"
+    "item": "Invitation and sponsor documents for each city",
+    "note": "Notarized or attested invitation on affidavit or stamp paper, sponsor CNIC copy and sponsor address proof for each city to be visited."
    },
    {
-    "item": "Debit or credit card",
-    "note": "For online fee payment"
+    "item": "Occupation and personal-status documents",
+    "note": "Government employees need permission or clearance; private employees need an employer letter; self-employed applicants need business registration. Additional documents apply to former Pakistani citizens and long-term spouse applicants."
    },
    {
-    "item": "Sponsor or tour operator details",
-    "note": "May be required for Indian nationals; not confirmed"
+    "item": "Visa fee payment proof",
+    "note": "The published Indian visitor fee is INR 120 per entry. Card payment at the mission adds 3% bank processing charges. Confirm current service availability before paying."
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
+   "size": "45 mm high x 35 mm wide",
    "background": "UNVERIFIED",
-   "format": "JPEG, up to 350 KB (per portal how-to-apply page snippet)",
-   "notes": "Portal has a Photograph Guidelines page that blocked automated access",
-   "status": "unverified"
+   "format": "Printed photograph pasted on the paper application and Visa Information Forms",
+   "notes": "The official visitor form requires a recent, true likeness showing the full face without a hat. Background colour is not specified in the text read.",
+   "status": "partial"
   },
-  "fee": "UNVERIFIED",
-  "processing": "Entry visa for individuals up to 3 months: 7 to 10 working days, per the portal tourist visa page (search result snippet, 2026-10-16)",
+  "fee": "Published visitor visa fee for Indian citizens: INR 120 per entry. Payment by credit or debit card at the High Commission adds 3% bank processing charges. Confirm current service availability and fee before paying.",
+  "processing": "UNVERIFIED for Indian ordinary passport holders. The general NADRA tourist processing time must not be assumed to apply.",
   "applyEarly": "UNVERIFIED",
   "biometrics": "UNVERIFIED (the portal mentions sponsor biometric verification for some categories)",
-  "centres": "UNVERIFIED. Pakistan High Commission, New Delhi is the only mission in India; its visa services status is unconfirmed",
+  "centres": "Pakistan High Commission, New Delhi. Published visa submission hours: 9 to 11 am, Monday to Friday except holidays; collection at 5 pm. Current acceptance and issuance are UNVERIFIED.",
   "warnings": [
-   "Only apply on visa.nadra.gov.pk; the portal warns that other websites are not official",
-   "India and Pakistan cancelled each other's visas in April 2025, so Indian tourist visas may be unavailable",
-   "Do not pay agents who promise a Pakistan tourist visa",
-   "Land crossing at Wagah may be closed or restricted; check before travel"
+   "Published forms and submission hours do not prove that Indian applications are currently being accepted or visas issued. Confirm with the High Commission before travel or payment.",
+   "Do not assume the NADRA online tourist visa route is available to Indian passport holders.",
+   "Do not pay agents who promise a Pakistan tourist visa.",
+   "Current designated entry points and Wagah/Attari border status remain UNVERIFIED."
   ],
   "unverified": [
-   "Eligibility of Indian ordinary passport holders",
-   "Fee",
-   "Photo size and background",
-   "Documents checklist",
-   "Whether the High Commission New Delhi accepts visa applications",
-   "Portal pages return 403 to scripts"
+   "General tourist visa and online e-visa eligibility for Indian ordinary passports",
+   "Current visa acceptance and issuance by the High Commission",
+   "Indian-specific processing time",
+   "Photo background colour",
+   "Current permitted entry points and border status",
+   "Biometrics"
   ],
   "sources": [
-   "https://visa.nadra.gov.pk/tourist-visa",
-   "https://visa.nadra.gov.pk/how-to-apply"
+   "https://pakhcnewdelhi.org.pk/visa-services/",
+   "https://pakhcnewdelhi.org.pk/requirements-for-visit-visa/",
+   "https://pakhcnewdelhi.org.pk/wp-content/uploads/2023/03/visit-visa-application-1.pdf",
+   "https://pakhcnewdelhi.org.pk/wp-content/uploads/2023/03/Visa_Information.pdf",
+   "https://pakhcnewdelhi.org.pk/fee-schedule/"
   ],
-  "confidence": "thin",
-  "lastChecked": "2026-10-16"
+  "confidence": "partial",
+  "lastChecked": "2026-12-04"
  },
  {
   "country": "Palau",
   "route": "online",
-  "summary": "Indians are not on the list of nationalities needing a visa in advance, so you normally get a 30 day tourist visa on arrival. Before you fly, submit the Palau Entry Form online at palautravel.pw (it must be done within 72 hours of arrival) and carry the QR code. At the border you sign the Palau Pledge and show a passport valid 6 months, return or onward ticket and proof of funds.",
+  "summary": "Indian passport holders are eligible for a 30 day tourist visa on arrival. India is not on the immigration bureau list of 12 nationalities requiring pre-clearance. Submit the Palau Entry Form within 72 hours before departure and carry its QR code for check-in and arrival. Show a passport valid at least 6 months, a return or onward ticket and sufficient funds, and sign the Palau Pledge on arrival.",
   "applyLinks": [
    {
     "label": "Palau Entry Form (required before arrival, QR code)",
@@ -11262,7 +11284,7 @@
   },
   "fee": "UNVERIFIED (arrival visa fee not found on an official page)",
   "processing": "Visa on arrival, issued at the airport",
-  "applyEarly": "Entry form: within 72 hours before departure/arrival (palautravel.pw). No advance visa application.",
+  "applyEarly": "Submit the Palau Entry Form within 72 hours before departure. No advance tourist visa or nationality-based pre-clearance requirement is listed for Indian passport holders.",
   "biometrics": "No visit in India needed; border check on arrival in Palau",
   "centres": "None in India; no Palau embassy in India",
   "warnings": [
@@ -11272,9 +11294,9 @@
    "Sign the Palau Pledge on arrival; it is mandatory"
   ],
   "unverified": [
-   "Visa on arrival fee",
-   "Exact proof of funds amount",
-   "Indian-specific rules on an official page (inferred from the list of nationalities needing a prior visa)"
+   "Initial tourist visa on arrival fee",
+   "Exact proof of funds amount; immigration determines sufficient support case by case",
+   "Photo requirements for the entry form were not independently checked"
   ],
   "sources": [
    "https://palautravel.pw/",
@@ -11282,12 +11304,12 @@
    "https://www.gov.uk/foreign-travel-advice/palau/entry-requirements"
   ],
   "confidence": "partial",
-  "lastChecked": "2026-10-16"
+  "lastChecked": "2026-12-04"
  },
  {
   "country": "Panama",
   "route": "embassy",
-  "summary": "Indian citizens need a stamped visa, applied for in person at the Consulate General of Panama in Mumbai, the only place that takes applications in India. Fill in the application form, translate and notarise the documents into Spanish, and attend the appointment with originals. If you hold a valid visa or residence from the US, Canada, UK, Schengen, Australia, Japan or South Korea, you may enter without a Panama visa under the 2024 decree, so check that first. The consulate notice says visa services were temporarily suspended in India, so confirm before applying.",
+  "summary": "Indian citizens require a stamped Panama visa unless they qualify for the foreign-visa or residence exemption. The Consulate General of Panama in Mumbai is the only visa application location in India, but its website currently says visa services in India are temporarily suspended and resumption will be announced there. If service resumes, applications are personal, with Spanish translations and notarisation as specified by the consulate. Accepted foreign visas must be multiple entry, previously used in their issuing country and valid for at least 6 more months. Confirm any residence-card or Singapore-based exemption before travel.",
   "applyLinks": [
    {
     "label": "Panama Consulate Mumbai: visa information and requirements",
@@ -11349,7 +11371,7 @@
    "notes": "Neutral face, forehead and ears visible, no glasses, no light or white clothing, no hoodies",
    "status": "verified"
   },
-  "fee": "USD 60 (USD 50 visa plus USD 10 consular charge), paid by bank wire on the day of the appointment, per the consulate page read 2026-10-16",
+  "fee": "USD 60 (USD 50 visa plus USD 10 consular charge), paid by bank wire on the day of the appointment, per the consulate page read 2026-12-04; visa services are currently listed as temporarily suspended",
   "processing": "Up to 3 months per the consulate page",
   "applyEarly": "Arrange the appointment well before travel, as processing can take up to 3 months",
   "biometrics": "Applicant must submit documents personally; no third parties or agents accepted",
@@ -11357,20 +11379,20 @@
   "warnings": [
    "The consulate does not issue e-visas through any website or agent; ignore sites that offer them",
    "All documents except the passport must be translated into Spanish and notarised; machine translations are rejected",
-   "The site notice says visa services in India were temporarily suspended; email the consulate before applying",
-   "Valid US, Canada, UK, Schengen, Australia, Japan or South Korea visa may let you enter without a Panama visa"
+   "The consulate currently states visa services in India are temporarily suspended and says resumption will be announced on its website; contact it before applying",
+   "Accepted foreign visas must be multiple entry, previously used in the issuing country and valid for at least 6 more months. The consulate includes Singapore, but the Indian Embassy displayed list omits it; confirm Singapore-based eligibility"
   ],
   "unverified": [
-   "Current status of the visa service suspension notice",
-   "Appointment booking method",
-   "Exact list of countries and conditions for the visa free entry (taken from the Indian Embassy in Panama advisory)"
+   "Resumption date and appointment availability while visa services are suspended",
+   "Singapore-based entry exemption: consulate includes Singapore but the Indian Embassy displayed list omits it",
+   "Exact residence-card conditions and permitted tourist stay"
   ],
   "sources": [
    "https://panamamissionindia.com/visa/visa-information",
    "https://indianembassypanama.gov.in/eoipa_pages/MzEz"
   ],
-  "confidence": "official",
-  "lastChecked": "2026-10-16"
+  "confidence": "partial",
+  "lastChecked": "2026-12-04"
  },
  {
   "country": "Papua New Guinea",
