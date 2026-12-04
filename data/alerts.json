@@ -523,6 +523,21 @@
         "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/es/original/pdf",
         "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
       ]
+    },
+    {
+      "id": "paraguay-india-return-yellow-fever-2026",
+      "country": "Paraguay",
+      "type": "advisory",
+      "severity": "medium",
+      "title": "Yellow fever certificate required when returning to India from Paraguay",
+      "summary": "The Indian Embassy says travellers older than 9 months arriving in India from Paraguay must hold a valid yellow fever vaccination certificate issued by an authorised centre. The certificate becomes valid 10 days after vaccination. Travellers without a valid certificate face quarantine for up to 6 days.",
+      "since": "2026-10-18",
+      "until": "",
+      "lastChecked": "2026-12-05",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.eoiasuncion.gov.in/yellow-fever-advisory.php"
+      ]
     }
   ]
 }
