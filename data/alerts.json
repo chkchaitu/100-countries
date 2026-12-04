@@ -506,6 +506,23 @@
       "sources": [
         "https://wwwnc.cdc.gov/travel/notices/level2/malaria-panama"
       ]
+    },
+    {
+      "id": "australia-onshore-application-charge-2026",
+      "country": "Australia",
+      "type": "other",
+      "severity": "medium",
+      "title": "Extra AUD 1,500 charge for certain visa applications made in Australia",
+      "summary": "From 28 November 2026, Australia charges an extra AUD 1,500 per liable applicant for specified visa applications made in Australia, including Student, Student Guardian, Temporary Graduate and certain partner and family visas. The charge is added to the existing visa application charge. It can also apply to a family member outside Australia whose application is combined with that of a primary applicant in Australia. Indian passport holders have no nationality-based exemption, but Student visa applicants enrolled in eligible ELICOS or non-award courses are exempt. Other exemptions depend on the visa and applicant. The Student visa page lists a standard base fee of AUD 2,500, so a non-exempt onshore applicant pays AUD 4,000 before any other applicable charges. This is not a general surcharge on visa applications made from India. Applications made before 28 November 2026 are not affected by this change.",
+      "since": "2026-11-28",
+      "until": "",
+      "lastChecked": "2026-12-04",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf",
+        "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/es/original/pdf",
+        "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+      ]
     }
   ]
 }
