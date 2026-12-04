@@ -701,10 +701,10 @@
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "no",
-   "rule": "Indian citizens may enter visa-free for 14 days (tourism or business) with passport valid 6 months beyond the stay, confirmed hotel booking, proof of funds and a return or onward ticket, and no derogatory record. Holders of valid US, Japan, Australia, Canada, Schengen, Singapore or UK visas or residence permits get 30 days with passport and onward ticket. A layover trip into the city fits under this entry.",
-   "maxHours": "336 (14 days) or 720 (30 days) under the visa-free entry",
-   "scheme": "14 day visa-free entry for Indians (from 8 June 2025); no separate hourly transit scheme found"
+   "visaNeeded": "yes",
+   "rule": "For transit to a third country, the Philippine Consulate General in New York explicitly says Indian nationals must obtain a Philippine transit visa before entry. The separate 14-day and qualifying 30-day visa-free visitor privileges do not explicitly waive this transit requirement. Do not treat a layover city visit as automatically exempt without consular confirmation.",
+   "maxHours": "72 hours under a 9(b) transit visa",
+   "scheme": "9(b) transit visa; no separate hourly visa-free transit scheme confirmed"
   },
   "easedBy": [
    "US",
@@ -715,18 +715,18 @@
    "JP"
   ],
   "landTransit": "Not applicable",
-  "howToGet": "Official eVisa portal: https://evisa.gov.ph/page/policy . A 9(b) transit visa is described by the Philippine consulate in New York as lasting up to 72 hours.",
+  "howToGet": "Ask the Philippine Embassy in India about a 9(b) transit visa before travel. Official consulate guidance limits transit to 72 hours or 3 days; India-specific fee and application procedure remain UNVERIFIED.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "The official eVisa page lists the visa-free conditions; immigration can ask for hotel booking, funds and onward ticket.",
-   "The easedBy entries apply to the visa-free entry, and it is not verified that they waive an airside transit visa.",
-   "Separate tickets or a bag re-check mean passing immigration."
+   "The consulate country table explicitly says Indians transiting to a third country must obtain a Philippine transit visa before entry.",
+   "Do not assume the 14-day or qualifying 30-day tourism or business privilege automatically waives the separate transit visa requirement.",
+   "Whether a strictly airside transfer is excluded from that requirement is not stated; obtain confirmation from the airline or Philippine consulate.",
+   "Separate tickets or a bag re-check may require immigration clearance."
   ],
   "sources": [
-   "https://evisa.gov.ph/page/policy",
-   "https://newyorkpcg.org/pcgny/consular-services/visa"
+   "https://newyorkpcg.org/pcgny/consular-services/visa/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-05",
   "confidence": "partial",
   "unverified": [
    "Whether airside transit at NAIA needs a transit visa",
@@ -3156,16 +3156,20 @@
  {
   "country": "Peru",
   "airside": {
-   "visaNeeded": "unverified",
-   "rule": "No published airside transit rule found; treat as needing the entry visa rule",
+   "visaNeeded": "yes",
+   "rule": "The Indian Embassy in Lima says Indian ordinary passport holders making a connection or stopover in Peru need a transit visa from 1 February 2025, unless they hold a qualifying visa or permanent residence. The notice does not provide a separate airside exemption.",
    "maxHours": "UNVERIFIED",
-   "conditions": []
+   "conditions": [
+    "Exempt with a US, Canada, UK, Australia or Schengen visa valid for a minimum of 6 months at entry",
+    "Exempt with permanent residence in the US, Canada, UK, Australia or a Schengen country",
+    "Passport must have more than 6 months validity on entry, according to the transit notice"
+   ]
   },
   "landside": {
    "visaNeeded": "depends",
-   "rule": "Indians may enter without a visa for up to 180 days in any 365 days if they hold a visa or residence permit from a Schengen state, Australia, Canada, UK or US, valid for at least about 6 months (secondary source); otherwise a visa is needed",
+   "rule": "Indian passport holders are exempt from the transit visa with a qualifying US, Canada, UK, Australia or Schengen visa valid for at least 6 months at entry, or permanent residence in one of those places. For ordinary tourism entry, the visa exemption allows up to 180 days in one year; otherwise the relevant Peruvian visa is required.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none"
+   "scheme": "Foreign visa or permanent residence exemption; no hourly transit scheme confirmed"
   },
   "easedBy": [
    "US",
@@ -3175,21 +3179,22 @@
    "AU"
   ],
   "landTransit": "Not applicable",
-  "howToGet": "Peru consulate or the Ministry of Foreign Affairs; official page not opened",
+  "howToGet": "Contact the Embassy of Peru in New Delhi for a transit visa. The Indian Embassy in Lima confirms the requirement and exemptions; a transit-specific application form, fee and processing time remain UNVERIFIED.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Rarely a connection from India",
-   "Check the validity period of your foreign visa"
+   "The transit visa rule applies to connections and stopovers from 1 February 2025, unless exempt.",
+   "Check foreign visa and passport validity before travel.",
+   "The 180-day annual visitor exemption is not a confirmed duration for a transit visa."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Peru"
+   "https://eoilima.gov.in/",
+   "https://www.gob.pe/institucion/embajada-del-peru-en-singapur/informes-publicaciones/4022248-visa-frequently-asked-questions"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-05",
+  "confidence": "partial",
   "unverified": [
-   "Official page blocked or not reachable; only Wikipedia visa-policy summary read, so rule is secondary evidence",
-   "Airside transit rule",
-   "Fee"
+   "Maximum stay and maximum airside hours on a transit visa",
+   "Transit-specific application form, fee and processing time"
   ]
  },
  {

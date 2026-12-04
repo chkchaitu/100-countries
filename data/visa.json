@@ -371,7 +371,7 @@
       "name": "Philippines",
       "trip": "E",
       "category": "visa_free",
-      "rule": "Visa-free 14 days for tourism; 30 days with a valid US, Schengen, UK, Canada, Australia, Japan or Singapore visa. Needs hotel booking, proof of funds and an onward ticket.",
+      "rule": "Visa-free for 14 days for tourism or business, not extendable or convertible, with passport valid 6 months beyond the stay, confirmed hotel booking, proof of funds and a return or onward ticket. Holders of a valid US, Japan, Australia, Canada, Schengen, Singapore or UK visa or permanent residence permit may enter for up to 30 days for tourism or business, with passport and onward ticket and no derogatory immigration record.",
       "easedBy": [
         "US",
         "SC",
@@ -382,10 +382,11 @@
       ],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://newyorkpcg.org/pcgny/consular-services/visa/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-05",
+      "note": "Official Philippine Consulate General in New York country table confirms the Indian 14-day and qualifying 30-day privileges. It separately says Indian nationals transiting to a third country must obtain a transit visa before entry.",
+      "confidence": "official"
     },
     {
       "country": "Switzerland",
@@ -1459,7 +1460,7 @@
       "name": "Peru",
       "trip": "Q",
       "category": "conditional",
-      "rule": "Visa-free up to 180 days with a valid Australia, Canada, UK, US or Schengen visa with 6+ months left.",
+      "rule": "Visa-free for up to 180 days in one year with a US, Canada, UK, Australia or Schengen visa valid for more than 6 months from entry, or permanent residence in one of those places. Otherwise a Peruvian visa is required. Passport must be valid for at least 6 months on entry.",
       "easedBy": [
         "US",
         "UK",
@@ -1469,10 +1470,12 @@
       ],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://eoilima.gov.in/",
+        "https://www.gob.pe/institucion/embajada-del-peru-en-singapur/informes-publicaciones/4022248-visa-frequently-asked-questions"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-05",
+      "note": "Official Indian Embassy in Lima guidance confirms the visa and permanent residence exemptions. The Peru Embassy in Singapore confirms the 180-day maximum in one year for Indian passport holders.",
+      "confidence": "official"
     },
     {
       "country": "Argentina",
@@ -2383,15 +2386,16 @@
       "name": "Paraguay",
       "trip": "AF",
       "category": "visa_required",
-      "rule": "Visa required in advance for Indian ordinary passport holders (India is exempt only for diplomatic, official or service passports). Apply through the Embassy of Paraguay in New Delhi (its older requirements sheet lists a fee of US$100, multiple entry, original documents, police clearance with apostille, bank statements, invitation or reference letter; sheet dates from Dec 2020). Paraguay lets some applicants file online, but they must finish at an embassy or consulate (Wikipedia). One aggregator (Peninsula Visa) claims an e-visa with up to 90 days, which could not be confirmed. Passport valid at least 6 months. Yellow fever vaccination is recommended for visitors and a certificate may be required if arriving from an endemic country; India is not one, UNVERIFIED. A US, UK or Schengen visa waiver for Indians could not be verified, so none is claimed.",
+      "rule": "Visa required in advance for Indian ordinary passport holders under the existing record; a current official nationality exemption table could not be read, so this classification remains UNVERIFIED. The Embassy of Paraguay in New Delhi links its 2026 requirements: complete the official online non-resident application and upload documents for consular review and an interview if applicable. Fee is USD 100 for multiple entries, payable in Indian rupees only after approval. Passport must have at least 2 blank pages and 6 months validity from intended entry. Submit a complete file at least 30 days before travel. No Indian eVisa, visa on arrival or US, UK or Schengen visa waiver is confirmed.",
       "easedBy": [],
       "status": "probable",
       "sources": [
-        "https://paraguayembassy.in/wp-content/uploads/2021/01/VISA-REQUIREMENTS-EMBAPAR-INDIA-DEC-2020-1.pdf",
-        "https://en.wikipedia.org/wiki/Visa_policy_of_Paraguay"
+        "https://paraguayembassy.in/consular-section/",
+        "https://paraguayembassy.in/vip-docs/VISA_REQUIREMENTS_2026.pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Official ministry site mre.gov.py blocked the request; embassy PDF is from 2020 and may be outdated. Current fee, e-visa and visa-holder easing UNVERIFIED. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-05",
+      "note": "2026 embassy requirements read in full. Fee, application route, passport validity and advance submission confirmed. Current Indian ordinary passport exemption status, maximum stay, processing time and visa-holder easing remain UNVERIFIED because the foreign ministry site returned 403.",
+      "confidence": "partial"
     },
     {
       "country": "Afghanistan",

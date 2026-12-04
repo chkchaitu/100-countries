@@ -625,7 +625,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/philippines"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-05",
   "confidence": "partial",
   "unverified": [
    "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
@@ -2608,18 +2608,20 @@
    "Chikungunya (consider if staying 6 months or more)",
    "Measles (MMR), if not fully vaccinated"
   ],
-  "malaria": "some areas",
+  "malaria": "Risk in areas below 2,500 m east of the Andes, including Iquitos and Puerto Maldonado; CDC recommends prescription prophylaxis there. Rare cases in Tumbes and Piura, where mosquito precautions rather than prophylaxis are recommended. No transmission in Lima Province, Cusco city, Machu Picchu, Lake Titicaca or the other highland tourist areas listed by CDC.",
   "otherHealth": [
-   "CDC lists dengue, leishmaniasis"
+   "CDC lists dengue, leishmaniasis",
+   "Elevated chikungunya risk; vaccination may be considered for stays of 6 months or more",
+   "CDC Level 1 Global Dengue notice updated 10 November 2026; Global Measles notice dated 28 May 2025"
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/peru"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-05",
   "confidence": "partial",
   "unverified": [
-   "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
-   "CDC lists no entry rule for travellers from India specifically; India is not a yellow fever risk country"
+   "WHO ITH country list and destination health ministry entry rules not independently checked. CDC says yellow fever vaccine is not required for entry, updated 12 February 2026.",
+   "Insurance requirements not checked."
   ]
  },
  {
@@ -4139,12 +4141,13 @@
   "malaria": "widespread",
   "otherHealth": [
    "CDC malaria: throughout the country below 2,000 m",
-   "CDC lists a global polio notice (Level 2, updated September 23, 2026): make sure polio vaccines are up to date before any international travel."
+   "CDC reports poliovirus identified in Papua New Guinea in the past year. Adults who completed a childhood polio series may receive a single lifetime IPV booster; unvaccinated or incompletely vaccinated travellers should complete their series before travel.",
+   "CDC global polio notice is Level 2, updated September 23, 2026; global measles notice advises full MMR vaccination."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/papua-new-guinea"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-05",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"
@@ -4248,7 +4251,7 @@
  {
   "country": "Paraguay",
   "yellowFever": {
-   "entryRule": "Required only if arriving from Bolivia, Brazil, Peru or Venezuela (age 1 year or older; CDC says this includes airport transits or layovers over 24 hours there). Not required for travellers arriving directly from India",
+   "entryRule": "Not required for direct arrival from India under the published risk-country rules. The 2026 Paraguay embassy requirements name arrivals from Brazil, Bolivia, Colombia and Peru. CDC instead names Bolivia, Brazil, Peru and Venezuela, age 1 year or older, including airport transits over 24 hours. The conflicting country lists and current age/transit details require confirmation with the destination health authority.",
    "riskInCountry": "partial",
    "vaccineAdvised": "some areas"
   },
@@ -4264,15 +4267,20 @@
   "malaria": "none",
   "otherHealth": [
    "CDC notes dengue, Zika and New World screwworm risk",
-   "CDC global measles notice: be fully vaccinated with MMR"
+   "CDC global measles notice: be fully vaccinated with MMR",
+   "Return to India: the Indian Embassy says travellers older than 9 months arriving from Paraguay must carry a valid yellow fever vaccination certificate from an authorised centre. It becomes valid 10 days after vaccination; without a valid certificate travellers face quarantine up to 6 days."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/paraguay"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/paraguay",
+   "https://paraguayembassy.in/vip-docs/VISA_REQUIREMENTS_2026.pdf",
+   "https://www.eoiasuncion.gov.in/yellow-fever-advisory.php",
+   "https://www.who.int/news/item/11-06-2018-who-certifies-paraguay-malaria-free"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-05",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC yellow fever table dated April 23, 2025)"
+   "Paraguay Ministry of Health page could not be read due to DNS failures. Embassy 2026 PDF and CDC disagree on yellow fever risk countries (Colombia versus Venezuela); precise current country list, age thresholds and transit conditions remain unverified.",
+   "CDC generic travel text mentions malaria risk, but its vaccine table has no malaria entry; WHO certification source confirms elimination in 2018. No new transmission confirmed."
   ]
  },
  {

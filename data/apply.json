@@ -4353,7 +4353,7 @@
  {
   "country": "Peru",
   "route": "embassy",
-  "summary": "Indians with a valid US, UK, Canada, Australia or Schengen visa (more than 6 months validity) may enter without a Peruvian visa. Otherwise, go in person to the Embassy of Peru in New Delhi (Monday to Friday, 10:00 to 12:00) with a complete file. You will get an email with a link to book an interview, and pay INR 3,000 cash.",
+  "summary": "Indians with a valid US, UK, Canada, Australia or Schengen visa (more than 6 months validity from entry), or permanent residence in one of those places, may enter without a Peruvian visa for up to 180 days in one year. Otherwise, go in person to the Embassy of Peru in New Delhi (Monday to Friday, 10:00 to 12:00) with a complete file. You will get an email with a link to book an interview, and pay INR 3,000 cash.",
   "applyLinks": [
    {
     "label": "Apply for a tourist visa: Peru Embassy in India (official steps)",
@@ -4366,8 +4366,8 @@
   ],
   "formLinks": [
    {
-    "label": "Form DGC 005 (download link on the official page, UNVERIFIED)",
-    "url": "https://www.gob.pe/seccion-consular-republica-de-la-india"
+    "label": "Form DGC 005 for visa applications in India (official form page)",
+    "url": "https://www.gob.pe/institucion/seccion-consular-republica-de-la-india/informes-publicaciones/7861377-formulario-dgc-005"
    }
   ],
   "documents": [
@@ -4427,15 +4427,16 @@
    "The Embassy charges no extra fees beyond INR 3,000."
   ],
   "unverified": [
-   "Form download link",
    "Earliest application date",
    "Fingerprints"
   ],
   "sources": [
    "https://www.gob.pe/en/113169-seccion-consular-de-la-embajada-del-peru-en-la-republica-de-la-india-solicitar-visa-de-turista-para-ingresar-al-peru",
-   "https://eoilima.gov.in/"
+   "https://eoilima.gov.in/",
+   "https://www.gob.pe/institucion/seccion-consular-republica-de-la-india/informes-publicaciones/7861377-formulario-dgc-005",
+   "https://www.gob.pe/institucion/embajada-del-peru-en-singapur/informes-publicaciones/4022248-visa-frequently-asked-questions"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-05",
   "confidence": "official"
  },
  {
@@ -11473,7 +11474,7 @@
  {
   "country": "Paraguay",
   "route": "embassy",
-  "summary": "Indian citizens need a visa. Complete the online non resident visa application form (linked from the Embassy of Paraguay in New Delhi consular page, which goes to the Paraguay foreign ministry) and upload the documents. The embassy in Vasant Vihar, New Delhi handles applications for India. The visa fee of USD 100 is paid only after approval, in Indian rupees by bank deposit.",
+  "summary": "Complete the official online non-resident visa form linked by the Embassy of Paraguay in New Delhi and upload the required documents. A consular office reviews the application and may arrange an interview or request additional documents. Submit the complete file at least 30 days before travel. The fee is USD 100 for multiple entries, paid in Indian rupees only after visa approval.",
   "applyLinks": [
    {
     "label": "Paraguay Embassy New Delhi consular section (visa info and links)",
@@ -11484,8 +11485,8 @@
     "url": "https://www.mre.gov.py/visasenlinea/"
    },
    {
-    "label": "Visa requirements 2025 PDF from the embassy",
-    "url": "https://paraguayembassy.in/wp-content/uploads/2025/07/VISA_REQUIREMENTS-_2025.pdf"
+    "label": "Visa requirements 2026 PDF from the embassy",
+    "url": "https://paraguayembassy.in/vip-docs/VISA_REQUIREMENTS_2026.pdf"
    }
   ],
   "formLinks": [
@@ -11496,44 +11497,68 @@
   ],
   "documents": [
    {
-    "item": "Online application form",
-    "note": "Complete and upload documents"
+    "item": "Online non-resident visa application",
+    "note": "Complete the form linked from the embassy consular page and upload the required documents."
    },
    {
     "item": "Passport",
-    "note": "At least 2 blank pages, valid 6 months from entry"
+    "note": "Colour images of front and last pages; at least 2 blank pages and 6 months validity from intended entry."
    },
    {
-    "item": "Round trip reservation or itinerary",
-    "note": "Dates for entry and exit"
+    "item": "Recent passport photo",
+    "note": "3x4, JPG format, white background, front facing without accessories; the PDF does not state the units."
    },
    {
-    "item": "Colour photo",
-    "note": "2x2 inches white background (2020 embassy PDF)"
+    "item": "Visas granted by other countries",
+    "note": "Colour images, including electronic visas."
    },
    {
-    "item": "Other valid visas",
-    "note": "Copies if held"
+    "item": "Invitation letter, if applicable",
+    "note": "Follow the embassy PDF instructions for company invitations or invitations from individuals, educational, religious or sports institutions."
    },
    {
-    "item": "Invitation or hotel booking, funds proof",
-    "note": "Details in the embassy PDF; not fully read"
+    "item": "Proof of economic solvency",
+    "note": "Personal bank statements for the last 3 months; provide the original with bank seal and signature."
    },
    {
-    "item": "Yellow fever vaccination",
-    "note": "For arrivals from Brazil, Bolivia, Colombia and Peru"
+    "item": "Police record certificate",
+    "note": "From the country of residence, properly legalized and/or apostilled."
+   },
+   {
+    "item": "Accommodation",
+    "note": "Hotel reservation and/or accommodation."
+   },
+   {
+    "item": "Travel itinerary",
+    "note": "Flight itinerary, land transport tickets and/or declaration of the means of entry."
+   },
+   {
+    "item": "Personal or company visa request letter",
+    "note": "Required by the 2026 embassy checklist."
+   },
+   {
+    "item": "Indian visa and entry stamp, if coming from outside India",
+    "note": "Bring photocopies."
+   },
+   {
+    "item": "Additional minor documents",
+    "note": "For applicants under 18, a parent or legal guardian applies; written travel authorization is required if not travelling with them."
+   },
+   {
+    "item": "Yellow fever vaccination certificate",
+    "note": "Embassy 2026 PDF names arrivals from Brazil, Bolivia, Colombia and Peru; consult the linked Ministry of Health page for updates."
    }
   ],
   "photo": {
-   "size": "2 x 2 inches (older 2020 embassy PDF; check the current form)",
+   "size": "3x4 (units not specified in the embassy PDF)",
    "background": "White",
-   "format": "Colour, recent, full face",
-   "notes": "Current online upload specification not verified",
-   "status": "unverified"
+   "format": "JPG, recent, front facing, without accessories",
+   "notes": "2026 embassy requirements specify 3x4 but do not state units, pixels or maximum file size.",
+   "status": "partial"
   },
-  "fee": "USD 100, valid for multiple entries, paid only after approval, deposit in Indian rupees (embassy requirements PDF, 2025)",
+  "fee": "USD 100 for multiple entries, paid only after approval by bank deposit or transfer in Indian rupees (embassy 2026 requirements)",
   "processing": "UNVERIFIED",
-  "applyEarly": "Submit at least 30 days before travel (embassy 2025 PDF)",
+  "applyEarly": "Submit the complete application file at least 30 days before the intended date of travel (embassy 2026 requirements)",
   "biometrics": "UNVERIFIED",
   "centres": "New Delhi (embassy) only",
   "warnings": [
@@ -11544,18 +11569,17 @@
   ],
   "unverified": [
    "Processing time",
-   "Current photo upload spec",
-   "Full document list for 2026",
-   "mre.gov.py page returns 403 to scripts",
-   "Visa free or conditional rules"
+   "Biometrics",
+   "Photo size units, pixel dimensions and maximum upload size",
+   "Foreign ministry form functionality: returns 403 to scripted requests",
+   "Current Indian nationality exemption and conditional visa waiver rules"
   ],
   "sources": [
    "https://paraguayembassy.in/consular-section/",
-   "https://paraguayembassy.in/wp-content/uploads/2025/07/VISA_REQUIREMENTS-_2025.pdf",
    "https://paraguayembassy.in/vip-docs/VISA_REQUIREMENTS_2026.pdf"
   ],
   "confidence": "partial",
-  "lastChecked": "2026-10-16"
+  "lastChecked": "2026-12-05"
  },
  {
   "country": "Romania",
@@ -14516,11 +14540,11 @@
  {
   "country": "Philippines",
   "route": "visafree",
-  "summary": "No visa is needed for Indian nationals for up to 14 days (not extendable, not convertible) for tourism or business. Before travel, complete the free eTravel online form and carry a passport valid 6 months beyond your stay, a confirmed hotel booking, proof of funds and a return or onward ticket. With a valid US, Japan, Australia, Canada, Schengen, Singapore or UK visa or residence permit, the stay is 30 days for tourism.",
+  "summary": "No visa is needed for Indian nationals for up to 14 days (not extendable, not convertible) for tourism or business. Complete the free eTravel arrival registration within 72 hours before arrival, save the QR code and show it before boarding. Carry a passport valid 6 months beyond the stay, confirmed hotel booking, proof of funds and a return or onward ticket. With a valid US, Japan, Australia, Canada, Schengen, Singapore or UK visa or permanent residence permit, the visitor privilege is up to 30 days for tourism or business. A separate transit visa requirement is published for Indians transiting to a third country.",
   "applyLinks": [
    {
-    "label": "Official visa exemption policy for Indian nationals (eVisaPH)",
-    "url": "https://evisa.gov.ph/page/policy"
+    "label": "Official Philippine visa policy by nationality, including India",
+    "url": "https://newyorkpcg.org/pcgny/consular-services/visa/"
    },
    {
     "label": "Complete the eTravel online arrival form",
@@ -14546,12 +14570,12 @@
     "note": "Required for the 14-day entry"
    },
    {
-    "item": "Valid US, Japan, Australia, Canada, Schengen, Singapore or UK visa or residence permit",
+    "item": "Valid US, Japan, Australia, Canada, Schengen, Singapore or UK visa or permanent residence permit",
     "note": "Only for the 30-day option"
    },
    {
     "item": "eTravel QR or receipt",
-    "note": "Show on arrival; airlines may ask for it at check-in"
+    "note": "Download, screenshot or print the QR code after registration and show it to the airline before boarding."
    }
   ],
   "photo": {
@@ -14562,26 +14586,28 @@
    "status": "unverified"
   },
   "fee": "No visa fee. eTravel is free; no airport tourist fee found on the pages read (UNVERIFIED).",
-  "processing": "eTravel is online; approval is normally immediate (UNVERIFIED on the page read)",
-  "applyEarly": "Submit shortly before departure; the commonly stated window is within 72 hours of arrival (UNVERIFIED on the page read)",
+  "processing": "Complete the online eTravel registration and save its QR code. A green QR code allows direct immigration inspection on arrival; a red QR code requires further Bureau of Quarantine inspection. No guaranteed processing time is published in the FAQ.",
+  "applyEarly": "Register within 72 hours (3 days) before arrival in the Philippines and present proof of registration before boarding.",
   "biometrics": "UNVERIFIED",
   "centres": "Not applicable",
   "warnings": [
    "Stay is 14 days and cannot be extended or converted; overstay can mean fines and deportation.",
    "Only use etravel.gov.ph; fake paid eTravel sites exist.",
-   "The 14-day rule for Indians was read on the official eVisaPH policy page on 2026-10-16; no end date was shown.",
-   "Officers can refuse entry if the hotel booking, funds or onward ticket are missing."
+   "Officers can refuse entry if the hotel booking, funds or onward ticket are missing.",
+   "The Philippine Consulate General country table confirms the Indian visa-free privileges; the eVisaPH policy page opened on 5 December 2026 did not display the Indian rules in its readable text.",
+   "Indian nationals transiting to a third country are separately told to obtain a transit visa before entry; do not assume the visitor privilege automatically waives this."
   ],
   "unverified": [
-   "eTravel timing window and processing time",
    "Biometrics at arrival",
-   "Departure fees"
+   "Departure fees",
+   "Guaranteed eTravel processing time"
   ],
   "sources": [
-   "https://evisa.gov.ph/page/policy",
-   "https://etravel.gov.ph/"
+   "https://newyorkpcg.org/pcgny/consular-services/visa/",
+   "https://etravel.gov.ph/",
+   "https://etravel.gov.ph/frequently-asked-questions"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-05",
   "confidence": "partial"
  },
  {
