@@ -972,14 +972,18 @@
    "Hepatitis A",
    "Hepatitis B",
    "Tick-borne encephalitis (only for extensive tick exposure, e.g. hiking or camping in endemic areas)",
-   "Measles-mumps-rubella (MMR) up to date, per CDC"
+   "Measles-mumps-rubella (MMR) up to date, per CDC",
+   "COVID-19 (up to date)",
+   "Routine vaccines (up to date)"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "CDC country page lists the global measles notice; international travellers should be fully vaccinated against measles."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/poland"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-06",
   "confidence": "partial",
   "unverified": [
    "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
@@ -1440,7 +1444,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/portugal"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-06",
   "confidence": "partial",
   "unverified": [
    "Only the CDC Travelers' Health country page was opened; destination health ministry and WHO ITH country list not checked."
@@ -2776,21 +2780,23 @@
   },
   "requiredVaccines": [],
   "recommendedVaccines": [
+   "Routine vaccines, including MMR",
+   "COVID-19 (up to date)",
    "Hepatitis A",
-   "Typhoid (not listed prominently by CDC; confirm with doctor)",
-   "Hepatitis B",
-   "Measles (MMR), if not fully vaccinated"
+   "Hepatitis B (recommended for unvaccinated travellers under 60; older travellers may consider it)",
+   "Rabies (consider pre-exposure based on animal exposure and access to treatment)",
+   "Tick-borne encephalitis (recommended for extensive tick exposure in endemic areas; consider for some outdoor itineraries)"
   ],
   "malaria": "none",
   "otherHealth": [],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/romania"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-06",
   "confidence": "partial",
   "unverified": [
-   "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
-   "CDC lists no entry rule for travellers from India specifically; India is not a yellow fever risk country"
+   "WHO ITH and destination health ministry not checked; yellow fever entry rule checked from CDC country page",
+   "Malaria absence not independently confirmed: linked CDC Yellow Book country table returned 403"
   ]
  },
  {
@@ -3308,11 +3314,12 @@
   },
   "requiredVaccines": [],
   "recommendedVaccines": [
+   "Routine vaccines, including MMR",
+   "COVID-19 (up to date)",
    "Hepatitis A",
-   "Hepatitis B",
+   "Hepatitis B (recommended for unvaccinated travellers under 60; older travellers may consider it)",
    "Typhoid",
-   "Rabies (consider pre-exposure) (consider)",
-   "Measles (MMR, up to date)"
+   "Rabies (consider pre-exposure based on animal exposure and access to treatment)"
   ],
   "malaria": "none (CDC lists no malaria risk)",
   "otherHealth": [
@@ -3321,10 +3328,12 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/qatar"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-06",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; facts are from the CDC Travelers' Health page for the country (updated April 2025 for yellow fever entry rules)"
+   "WHO ITH and destination health ministry not checked; yellow fever rule checked from CDC country page only",
+   "India-specific yellow fever exemption not separately rechecked against WHO country risk list",
+   "Malaria absence not independently confirmed: CDC country page has no malaria recommendation and the linked Yellow Book country table returned 403"
   ]
  },
  {

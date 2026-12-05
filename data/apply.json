@@ -1770,7 +1770,7 @@
    },
    {
     "item": "Proof of funds",
-    "note": "Recent bank statements. Sweden states a guide of SEK 700 per day of stay."
+    "note": "Original bank statements for the last 3 months, stamped and signed, plus financial documents for your employment category. Portugal requires EUR 75 for each entry plus EUR 40 for each day of stay, or an accepted statement of responsibility from a Portuguese citizen or legal resident."
    },
    {
     "item": "Proof of employment or business and ties to India",
@@ -1783,32 +1783,35 @@
   ],
   "photo": {
    "size": "35 to 40 mm wide, face 70 to 90 percent of the photo",
-   "background": "UNVERIFIED",
+   "background": "White",
    "format": "Printed, sharp, under 6 months old",
-   "notes": "VFS Portugal page: no more than 6 months old, 35-40 mm wide, head and top of shoulders, good quality, no creases.",
+   "notes": "New Delhi tourism checklist requires two printed photos with a white background, 35 to 40 mm wide and under 6 months old.",
    "status": "verified"
   },
   "fee": "INR 9736 (EUR 90) visa fee for adults, at the current rate; VFS service charge INR 3384 including GST. Optional courier INR 750 (VFS Portugal India page, read 2026-10-16).",
   "processing": "Decision within 15 calendar days of the application being admissible, up to 45 calendar days in individual cases.",
-  "applyEarly": "Up to 6 months before travel (one VFS passage says 3 months; the other says 6 months) and at least 15 working days before travel.",
+  "applyEarly": "Up to 6 months before travel and, as a rule, no later than 15 calendar days before travel. The New Delhi tourism checklist recommends applying at least one month ahead; VFS says at least 15 working days excluding its handling time.",
   "biometrics": "Yes: fingerprints and photo in person at a VFS centre. Third persons cannot submit for you.",
   "centres": "VFS centres per the embassy rules include Ahmedabad, Bengaluru, Chandigarh, Chennai, Jalandhar, Mumbai, Kolkata, with New Delhi and the Consulate in Goa (Portugal visa portal, which blocks scripts).",
   "warnings": [
    "Pay the VFS service fee online when booking; the appointment is confirmed only after payment.",
    "Neither the visa fee nor service fee is refunded if refused.",
-   "The VFS page gives both 3 and 6 months for early application, so check at booking time.",
+   "The Portuguese ministry confirms applications up to 6 months ahead. VFS still has an inconsistent 3-month passage; the New Delhi checklist recommends at least one month ahead.",
    "The embassy warns that using an agent may lead to refusal."
   ],
   "unverified": [
-   "Photo background colour",
-   "Which early-apply window is correct (3 vs 6 months)",
-   "Official Portuguese ministry pages block automated checks (vistos.mne.gov.pt and the embassy site returned 403)"
+   "VFS booking and interactive apply pages returned HTTP 403; live appointment availability could not be checked.",
+   "Full current VFS centre list not re-confirmed."
   ],
   "sources": [
    "https://www.vfsglobal.com/one-pager/portugal/india/english",
-   "https://visa.vfsglobal.com/ind/en/prt/apply-visa"
+   "https://visa.vfsglobal.com/ind/en/prt/apply-visa",
+   "https://vistos.mne.gov.pt/en/short-stay-visas-schengen/required-documentation/means-of-subsistence",
+   "https://vistos.mne.gov.pt/en/short-stay-visas-schengen/general-information/deadline-for-filing-application",
+   "https://novadeli.embaixadaportugal.mne.gov.pt/en/consular-section/visas",
+   "https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/tourism-checklist-newdelhi.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-06",
   "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
@@ -2254,7 +2257,7 @@
    },
    {
     "item": "Proof of accommodation and funds, employment proof",
-    "note": "Listed on the tourism checklist; text only partly readable, so details are UNVERIFIED."
+    "note": "Accommodation bookings for every Schengen country visited; original bank statements for the last 3 months, stamped and signed; ITR acknowledgments for the last 2 assessment years. Employees: last 3 months payslips, employment contract and approved leave. Business owners: company and GST registration, business bank statement and ITR proof. Retirees: last 3 months pension statements or other regular income."
    },
    {
     "item": "Fee waiver proof",
@@ -2268,10 +2271,10 @@
    "notes": "From the official Poland tourism checklist.",
    "status": "verified"
   },
-  "fee": "UNVERIFIED for the standard Schengen fee in INR. The embassy page says to see the consular fee table and the VFS website. The reconsideration fee for a Schengen visa is listed as INR 9504 (2026-10-16), which suggests the visa fee but is not stated as such. Children 6 to under 12 pay half.",
+  "fee": "Adult short-stay Schengen visa: INR 9504 (EUR 90); children aged 6 to under 12: INR 4752 (EUR 45). VFS service charge INR 1026 including GST, paid online when booking. Visa fee may be paid in cash or by card. Rates may change.",
   "processing": "Decision within 15 calendar days of submission, up to 45 days in individual cases (gov.pl, 2026-10-16).",
   "applyEarly": "No earlier than 6 months and as a rule no later than 15 calendar days before the trip.",
-  "biometrics": "Application must be submitted in person at a VFS centre. Fingerprints are part of the standard Schengen process but not stated on the page read.",
+  "biometrics": "Submit in person at VFS. Fingerprints are collected from applicants aged 12 and above, subject to applicable Schengen biometric reuse rules. Travel agents cannot submit the application.",
   "centres": "VFS centres in Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Kolkata, Chandigarh, Jaipur, Ahmedabad and Bhopal are listed by a non-official site, so UNVERIFIED. Delhi embassy covers northern, eastern and central states; Mumbai covers southern and western states (list on gov.pl).",
   "warnings": [
    "Your state of residence decides whether you apply under Delhi or Mumbai; check the jurisdiction list on the gov.pl page.",
@@ -2280,18 +2283,17 @@
    "Use only the approved insurers list for travel medical insurance."
   ],
   "unverified": [
-   "Standard Schengen fee in INR",
-   "Full tourism checklist detail beyond what was readable",
-   "VFS centre cities and service fee",
-   "VFS pages (JavaScript)"
+   "Current VFS centre cities",
+   "Interactive VFS booking page returned HTTP 403; appointment availability could not be checked."
   ],
   "sources": [
    "https://www.gov.pl/web/india/c-type-schengen-visa",
    "https://www.gov.pl/web/india/consular-fees",
    "https://www.gov.pl/attachment/3e1d61ed-e4e8-40cb-b6d0-27e36d6d0e62",
-   "https://visa.vfsglobal.com/ind/en/pol/book-an-appointment"
+   "https://visa.vfsglobal.com/ind/en/pol/book-an-appointment",
+   "https://www.vfsglobal.com/one-pager/poland/india/english/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-06",
   "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
@@ -11589,13 +11591,21 @@
    {
     "label": "Romania online visa application portal (E-VIZA)",
     "url": "https://eviza.mae.ro"
+   },
+   {
+    "label": "Official short-stay supporting documents",
+    "url": "https://eviza.mae.ro/SupportingDocuments"
+   },
+   {
+    "label": "Official application steps",
+    "url": "https://eviza.mae.ro/HowTo"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid, with blank pages; check validity rules on the Embassy page"
+    "note": "Issued within the last 10 years, at least two blank pages, valid at least 3 months after planned departure from Schengen"
    },
    {
     "item": "Visa application form (completed on E-VIZA)",
@@ -11603,11 +11613,11 @@
    },
    {
     "item": "Photographs",
-    "note": "Recent passport-style photos"
+    "note": "35 x 45 mm, taken within the last 6 months; head occupies 70% to 80% of the image"
    },
    {
     "item": "Travel medical insurance",
-    "note": "Schengen rules require cover for the whole stay"
+    "note": "Valid throughout Schengen for the expected stay, minimum cover EUR 30,000, including emergency treatment, hospitalisation and repatriation"
    },
    {
     "item": "Return or onward ticket and accommodation proof",
@@ -11619,20 +11629,20 @@
    },
    {
     "item": "Invitation letter",
-    "note": "Only if visiting friends, family or on business"
+    "note": "Romania lists India among nationalities requiring an invitation approved by the Inspectorate General for Immigration before a short-stay application. Whether an exemption applies to your case must be checked with the Embassy."
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
+   "size": "35 x 45 mm",
    "background": "UNVERIFIED",
-   "format": "UNVERIFIED",
-   "notes": "Not confirmed on an official page.",
-   "status": "unverified"
+   "format": "Printed photo; facial image may also be captured digitally at the visa interview",
+   "notes": "Photo no older than 6 months; head occupies 70% to 80% of the photo. Background and upload file rules not confirmed.",
+   "status": "partial"
   },
-  "fee": "UNVERIFIED",
-  "processing": "UNVERIFIED",
-  "applyEarly": "Schengen rules allow applying up to 6 months before travel; check the Embassy page for its own limit.",
-  "biometrics": "Fingerprints are normally collected for Schengen visas; exact in-person process at the Embassy not confirmed.",
+  "fee": "EUR 90 standard adult uniform short-stay visa; EUR 45 for children aged 6 to 12. Exact INR collection amount and local payment method UNVERIFIED.",
+  "processing": "Normally 15 days after lodging; may extend to 45 days if more checks or documents are required. Online file validation and appointment waiting time are separate and UNVERIFIED.",
+  "applyEarly": "Schengen rule: no earlier than 6 months before travel and at least 15 days before travel. Romania E-VIZA FAQ still advises a 3-month maximum; confirm current local scheduling window with the Embassy.",
+  "biometrics": "Ten fingerprints are normally taken. E-VIZA requires an in-person appointment after online file validation, originals and copies, signing the form before consular staff and payment of the visa fee.",
   "centres": "New Delhi (Embassy). Other Indian cities UNVERIFIED.",
   "warnings": [
    "Rules change, so always read the Embassy page for current requirements.",
@@ -11640,19 +11650,24 @@
    "Incomplete insurance or unclear travel purpose are common refusal reasons."
   ],
   "unverified": [
-   "Fee",
-   "Processing time",
-   "Photo size and format",
-   "Exact document checklist",
-   "Whether VFS or another centre is used in India",
-   "Embassy page could not be opened from our server (connection timeout); content known only from the official search result",
-   "The Romanian embassy visa page in New Delhi timed out and was dropped from the links."
+   "Exact local INR fee and payment method",
+   "Photo background and upload format",
+   "India-specific harmonised checklist PDF could not be read; the official Decisions page links it",
+   "Invitation exemptions for Indian applicants",
+   "Embassy New Delhi page returns HTTP 503; India jurisdiction, appointment availability and any outsourcing centre could not be reverified",
+   "Conflicting apply-early wording: European Commission says 6 months, Romanian FAQ says 3 months; local practice not confirmed"
   ],
   "sources": [
    "https://eviza.mae.ro",
-   "https://newdelhi.mae.ro/en/node/871 (search result snippet only)"
+   "https://eviza.mae.ro/ShortStayVisa",
+   "https://eviza.mae.ro/SupportingDocuments",
+   "https://eviza.mae.ro/VisaFees",
+   "https://eviza.mae.ro/HowTo",
+   "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "https://eviza.mae.ro/FAQ",
+   "https://eviza.mae.ro/Decisions"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-06",
   "confidence": "partial"
  },
  {

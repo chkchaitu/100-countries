@@ -538,6 +538,21 @@
       "sources": [
         "https://www.eoiasuncion.gov.in/yellow-fever-advisory.php"
       ]
+    },
+    {
+      "id": "qatar-national-museum-december-10-closure",
+      "country": "Qatar",
+      "type": "closure",
+      "severity": "medium",
+      "title": "National Museum of Qatar closed on 10 December",
+      "summary": "The National Museum of Qatar says it will be closed to the public on Thursday 10 December 2026 due to a private event. Its regular weekly closing day is Tuesday. Some galleries may also be closed for enhancement.",
+      "since": "2026-12-10",
+      "until": "2026-12-10",
+      "lastChecked": "2026-12-06",
+      "sourceLevel": "official",
+      "sources": [
+        "https://nmoq.org.qa/en/visit/"
+      ]
     }
   ]
 }

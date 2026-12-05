@@ -2543,7 +2543,7 @@
   "places": [
    {
     "name": "Auschwitz Birkenau",
-    "note": "Free entry, guided visit about ₹2,300",
+    "note": "Free admission to memorial grounds with a reserved personalized entry pass; guided visits cost extra. Some parts of Birkenau and exhibitions in Blocks 4, 5 and 14 are temporarily closed.",
     "fee": "free"
    },
    {
@@ -2593,10 +2593,12 @@
    "Slovakia"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Poland"
+   "https://en.wikipedia.org/wiki/Poland",
+   "https://www.auschwitz.org/en/visiting/",
+   "https://www.wieliczka-saltmine.com/individual-tourist/tourist-route"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-06",
+  "confidence": "partial",
   "iso": "pl",
   "currency": {
    "name": "Polish zloty",
@@ -3712,8 +3714,8 @@
    },
    {
     "name": "Pena Palace",
-    "note": "",
-    "fee": "about ₹1,400"
+    "note": "Timed palace entry. Park opens 09:00 to 19:00; palace opens 09:30 to 18:30. Last palace admission 18:00.",
+    "fee": "EUR 20 adult Essential Visit; EUR 45 adult Complete Visit"
    },
    {
     "name": "Praca do Comercio",
@@ -3757,10 +3759,11 @@
    "Spain"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Portugal"
+   "https://en.wikipedia.org/wiki/Portugal",
+   "https://www.parquesdesintra.pt/en/parks-monuments/park-and-national-palace-of-pena/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-06",
+  "confidence": "partial",
   "iso": "pt",
   "currency": {
    "name": "Euro",
@@ -6939,8 +6942,8 @@
   "places": [
    {
     "name": "Bran Castle",
-    "note": "Brasov",
-    "fee": "from RON 40 official"
+    "note": "Brasov. Winter schedule November to March: Monday from 12:00, Tuesday to Sunday from 09:00; last entry 18:00.",
+    "fee": "RON 100 adult standard tour for November to December 2026"
    },
    {
     "name": "Palace of Parliament",
@@ -6968,13 +6971,13 @@
   "experiences": [
    {
     "name": "Bran Castle and Brasov",
-    "note": "Guided Fast Pass from RON 110 to 150",
+    "note": "Guided Royal Tour Plus Fast Pass: RON 210 adult or RON 150 child for November to December 2026. Includes Torture Exhibit and Time Tunnel.",
     "priceInr": 3462
    }
   ],
   "cautions": [
    "Schengen visa needed",
-   "Bran Castle Halloween event 24 Oct to 1 Nov 2026 brings crowds"
+   "Bran Castle prices for 2027 may vary; current published prices apply to November and December 2026"
   ],
   "neighbours": [
    "Bulgaria"
@@ -6983,8 +6986,8 @@
    "https://en.wikipedia.org/wiki/Romania",
    "https://www.bran-castle.com"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-06",
+  "confidence": "partial",
   "iso": "ro",
   "currency": {
    "name": "Romanian leu",
@@ -8446,12 +8449,12 @@
    },
    {
     "name": "Museum of Islamic Art and MIA Park",
-    "note": "Iconic IM Pei building",
-    "fee": "Free for most galleries UNVERIFIED"
+    "note": "Iconic IM Pei building. Closed on Wednesdays.",
+    "fee": "Ticket required; current non-resident adult fee UNVERIFIED"
    },
    {
     "name": "National Museum of Qatar",
-    "note": "Desert rose building",
+    "note": "Desert rose building. Closed on Tuesdays and on 10 December 2026 for a private event. Some galleries may be closed for enhancement.",
     "fee": "About QAR 50 UNVERIFIED"
    },
    {
@@ -8510,8 +8513,8 @@
    "https://visitqatar.com/intl-en/plan-your-trip/visas",
    "https://hayya.qa/en/faq"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "research",
+  "lastChecked": "2026-12-06",
+  "confidence": "partial",
   "notes": "Only land border is Saudi Arabia (Abu Samra) and entry needs a Saudi visa (not checked). Practical country adding: flights to Bahrain, Muscat, Dubai. Free 'Doha Stopover' tour via Qatar Airways transit is common, UNVERIFIED. Best months low budget: [10, 11, 3, 4]; best weather: [11, 12, 1, 2, 3]. Warnings: Extreme heat 45 plus C Jun to Sep, humid; sandstorms Mar to Jun; Ramadan hours; no hurricanes; rare floods. Budget pieces: Budget hotel INR 3,500 to 6,000; food INR 1,200 to 2,200; metro and bus INR 300 to 700; sights INR 300 to 800 (estimate) MEA: UNVERIFIED: no MEA advisory for Qatar found; Indian Embassy Doha publishes notices. Gulf region security notices occasional.",
   "iso": "qa",
   "currency": {
