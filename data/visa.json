@@ -592,10 +592,13 @@
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.gov.pl/web/india/c-type-schengen-visa",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32018R1806"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-06",
+      "note": "Indian ordinary passport holders need a Schengen visa for short visits. Confirm current requirements with the destination mission before applying.",
+      "confidence": "official"
     },
     {
       "country": "Serbia",
@@ -853,10 +856,13 @@
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://vistos.mne.gov.pt/en/short-stay-visas-schengen/general-information/who-needs-a-visa",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32018R1806"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-06",
+      "note": "Indian ordinary passport holders need a Schengen visa for short visits. Confirm current requirements with the destination mission before applying.",
+      "confidence": "official"
     },
     {
       "country": "Morocco",
@@ -1569,19 +1575,20 @@
       "name": "Romania",
       "trip": "R",
       "category": "visa_required",
-      "rule": "Schengen visa required. Romania is a full Schengen member since 1 Jan 2025 (land borders), so a valid Schengen short stay visa covers entry. 90 days in 180 shared across the area. Standard Schengen fee 90 euro, about 15 days processing.",
+      "rule": "Schengen short-stay visa required for Indian ordinary passports, normally for up to 90 days in any 180-day period across the Schengen area. Standard adult visa fee EUR 90; normal processing 15 days, extendable to 45 days. Passport must be issued within the last 10 years and remain valid at least 3 months after departure. Romania also lists India among nationalities subject to an immigration-approved invitation for a short-stay application and an airport transit visa, unless an applicable exemption applies.",
       "easedBy": [
         "SC"
       ],
       "status": "confirmed",
       "sources": [
-        "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en",
-        "https://etias.com/articles/what-is-the-schengen-area",
-        "https://adambernards.co.uk/blog/countries-you-can-travel-with-a-schengen-visa-2026-full-list",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://eviza.mae.ro/ShortStayVisa",
+        "https://eviza.mae.ro/VisaFees",
+        "https://eviza.mae.ro/SupportingDocuments",
+        "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-06",
+      "note": "Official Romanian visa requirement, adult short-stay fee and passport rules checked. India-specific invitation exemptions and local INR payment amount remain UNVERIFIED.",
+      "confidence": "partial"
     },
     {
       "country": "Cyprus",

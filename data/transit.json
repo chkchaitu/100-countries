@@ -1190,9 +1190,9 @@
   ],
   "sources": [
    "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
-   "https://www.gov.pl/web/diplomacy/airport-transit-visa"
+   "https://www.gov.pl/web/india/a-type-airport-transit-visa"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-06",
   "confidence": "partial",
   "unverified": [
    "Maximum airside layover length",
@@ -1772,7 +1772,7 @@
   "country": "Portugal",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Not required on the common Schengen list: India is not among the 12 nationalities (Afghanistan, Bangladesh, DR Congo, Eritrea, Ethiopia, Ghana, Iran, Iraq, Nigeria, Pakistan, Somalia, Sri Lanka) that need an airport transit visa everywhere in Schengen. Staying airside without entering is allowed. No official page for Portugal itself could be opened to confirm there is no extra national requirement for Indians.",
+   "rule": "Indian ordinary passport holders do not need an airport transit visa while staying in the international transit area. India is not on the common Schengen airport transit list or Portugal's additional list, which names Guinea, Senegal and Uzbekistan.",
    "maxHours": "UNVERIFIED",
    "conditions": [
     "stay in the international transit area",
@@ -1788,21 +1788,20 @@
   "easedBy": [],
   "landTransit": "Not applicable",
   "howToGet": "Not applicable for airside transit. For a Schengen visa apply through the embassy or its VFS centre in India.",
-  "fee": "UNVERIFIED",
+  "fee": "Not applicable for airside transit by Indian ordinary passport holders; a Schengen visa is required for landside entry.",
   "warnings": [
    "A change of terminal that needs passport control, collecting bags, or separate tickets that force you to check in again means entering Schengen and needs a Schengen visa.",
    "Transiting a second Schengen airport on the same trip can also need checking with the airline; the airside exemption applies only while you stay in the international area."
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en",
-   "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa"
+   "https://vistos.mne.gov.pt/en/short-stay-visas-schengen/general-information/who-needs-a-visa",
+   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-06",
+  "confidence": "partial",
   "unverified": [
-   "Whether this country adds its own national airport transit visa requirement for Indian nationals (checked official lists of other states only)",
    "Maximum airside layover hours",
-   "Transit visa fee"
+   "Airport-specific through-baggage and terminal arrangements"
   ]
  },
  {
@@ -3384,38 +3383,46 @@
  {
   "country": "Romania",
   "airside": {
-   "visaNeeded": "no",
-   "rule": "Not required for Indian citizens: India is not among the 12 nationalities needing an airport transit visa (Afghanistan, Bangladesh, DR Congo, Eritrea, Ethiopia, Ghana, Iran, Iraq, Nigeria, Pakistan, Somalia, Sri Lanka), per secondary summary of EU rules. National add-on lists exist, so confirm Romania has none for India",
-   "maxHours": "less than 1 day airside (EU transit privilege, secondary source)",
+   "visaNeeded": "yes",
+   "rule": "Romania lists India among nationalities requiring an airport transit visa even when staying in the international transit area. Exemptions under Article 3(5) of the EU Visa Code include holders of qualifying valid Schengen visas or residence permits and certain other visas or residence permits; confirm the exact document and itinerary exemption before travel.",
+   "maxHours": "UNVERIFIED; the airport transit visa does not allow leaving the international area, including for an overnight wait",
    "conditions": [
-    "stay airside",
-    "transfer must not need leaving the international area"
+    "Remain in the international non-Schengen transit area",
+    "Hold an airport transit visa unless an Article 3(5) exemption applies",
+    "A transfer into Schengen or baggage re-check requiring immigration needs entry permission"
    ]
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Leaving the airport is entering Romania; Indian citizens need a short-stay visa (Schengen or national visa as applicable)",
+   "rule": "Leaving the international transit area is Schengen entry. Indian ordinary passport holders need a valid Schengen entry visa or qualifying residence permit or long-stay visa, unless otherwise exempt.",
    "maxHours": "Not applicable",
    "scheme": "none"
   },
-  "easedBy": [],
+  "easedBy": [
+   "SC"
+  ],
   "landTransit": "Not applicable",
-  "howToGet": "Apply for a short-stay visa at a VFS Global or embassy for Romania; official application page not confirmed here",
-  "fee": "UNVERIFIED",
+  "howToGet": "Start on Romania E-VIZA, obtain online file validation, then attend the diplomatic mission or consular post in person. Apply for type A for international airside transit or an appropriate Schengen entry visa if immigration must be passed.",
+  "fee": "EUR 90 standard adult airport transit visa (type A); EUR 45 for children aged 6 to 12. Exact local INR collection amount UNVERIFIED.",
   "warnings": [
    "Check whether your flights are Schengen-to-non-Schengen: arriving from a Schengen airport means passing immigration",
    "Separate tickets with baggage re-check usually force entry"
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en",
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Romania"
+   "https://eviza.mae.ro/ShortStayVisa",
+   "https://eviza.mae.ro/TypeOfVisa",
+   "https://eviza.mae.ro/VisaFees",
+   "https://eviza.mae.ro/HowTo",
+   "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02009R0810-20240628",
+   "https://eviza.mae.ro/ConditionsOfEntry"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-06",
   "confidence": "partial",
   "unverified": [
-   "Country-specific official pages (mfa) were unreachable or not opened",
-   "Fee",
-   "Current Bulgaria or Romania or Cyprus airside rule text from the national authority"
+   "Airport-specific overnight operations and airside transfer availability",
+   "Exact local INR payment amount and appointment wait",
+   "No VFS route in India was confirmed; New Delhi Embassy page returned HTTP 503"
   ]
  },
  {
