@@ -4363,7 +4363,7 @@
    {
     "name": "Volcanoes National Park",
     "note": "Gorilla trek",
-    "fee": "permit about US$1,500"
+    "fee": "US$1,500 per person per day"
    },
    {
     "name": "Kigali Genocide Memorial",
@@ -4380,15 +4380,14 @@
    6,
    7,
    8,
-   9,
-   10
+   9
   ],
   "dailyBudgetInr": null,
-  "transport": "Fly in from Tanzania; road Kigali to Musanze about 2h (about ₹3,000 taxi).",
+  "transport": "Kigali International Airport is served by RwandAir and other international airlines. Rwanda has surfaced roads between major towns and shared minibuses, but no rail services. Kigali buses use the Tap&Go smart card. Hire cars with drivers are available; smaller roads can be difficult in the rainy season. Exact Kigali to Musanze travel time and taxi fare are UNVERIFIED.",
   "experiences": [
    {
     "name": "Mountain gorilla trek",
-    "note": "Permit about US$1,500",
+    "note": "US$1,500 per person per day; minimum age 15; book in advance",
     "priceInr": 130000
    },
    {
@@ -4414,10 +4413,15 @@
    "Uganda"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Rwanda"
+   "https://visitrwanda.com/interests/gorilla-tracking/",
+   "https://visitrwanda.com/facts/weather/",
+   "https://visitrwanda.com/facts/money/",
+   "https://visitrwanda.com/facts/getting-around/",
+   "https://visitrwanda.com/practical-information/",
+   "https://www.hcikigali.gov.in/advisory.php"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-07",
+  "confidence": "partial",
   "iso": "rw",
   "currency": {
    "name": "Rwandan franc",
@@ -7077,6 +7081,7 @@
    }
   ],
   "bestMonths": [
+   12,
    1,
    2,
    3,
@@ -7104,10 +7109,12 @@
    "Dominica"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Saint_Lucia"
+   "https://en.wikipedia.org/wiki/Saint_Lucia",
+   "https://stlucia.org/en/plan-your-saint-lucia-trip/traveler-guide/",
+   "https://stlucia.org/en/places-to-visit/soufriere/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-07",
+  "confidence": "partial",
   "iso": "lc",
   "currency": {
    "name": "East Caribbean dollar",
@@ -8686,7 +8693,8 @@
    "Try the Trans-Siberian for a segment"
   ],
   "cautions": [
-   "MEA has warned Indians about recruitment offers into the Russian armed forces; avoid job offers from unverified agents.",
+   "MEA advisory of 30 September 2026 remains valid: do not pursue recruitment into Russian armed forces, and exercise due diligence before accepting jobs through agents not registered with MEA.",
+   "MEA advisory of 26 July 2026 remains valid: Black Sea commercial vessels face missile and drone risks. Indians considering maritime employment should assess routes, security, insurance and emergency arrangements.",
    "Check conflict related risks near the Ukraine border and drone disruptions to flights; follow MEA and embassy updates.",
    "Carry your passport and e-visa printout, register as required and keep cash because international cards and some apps do not work."
   ],
@@ -8708,10 +8716,14 @@
   ],
   "sources": [
    "https://electronic-visa.kdmid.ru/index_en.html",
-   "https://www.thehindu.com/news/national/avoid-dangerous-path-of-travelling-to-russia-to-join-army-mea/article71529610.ece"
+   "https://www.thehindu.com/news/national/avoid-dangerous-path-of-travelling-to-russia-to-join-army-mea/article71529610.ece",
+   "https://www.mea.gov.in/advisories-details?78",
+   "https://www.mea.gov.in/advisories-details?76",
+   "https://www.mea.gov.in/travel-advisories.htm?countryId=184",
+   "https://www.cbr.ru/eng/cash_circulation/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-07",
+  "confidence": "partial",
   "trip": "AG",
   "iso": "ru",
   "currency": {
@@ -14522,8 +14534,8 @@
   "places": [
    {
     "name": "Brimstone Hill Fortress",
-    "note": "UNESCO fortress with sea views",
-    "fee": "About USD 10 (INR 880), UNVERIFIED"
+    "note": "UNESCO fortress with sea views; open daily 9:30am to 5:30pm, last admission typically 45 minutes before closing",
+    "fee": "USD 15 per person; children aged 12 and under half price"
    },
    {
     "name": "Basseterre Circus",
@@ -14586,10 +14598,12 @@
   ],
   "sources": [
    "https://www.knatravelform.kn/en",
-   "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/entry-requirements"
+   "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/entry-requirements",
+   "https://www.mofa.gov.kn/faqs/",
+   "https://www.brimstonehillfortress.org/visit/hours-admission/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-07",
+  "confidence": "partial",
   "trip": "AE",
   "iso": "kn",
   "currency": {

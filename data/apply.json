@@ -751,7 +751,7 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Number and validity entered online; blank pages and exact validity rule UNVERIFIED"
+    "note": "Machine-readable passport issued by your country of nationality, valid at least 6 months from application, with enough space for border stamps. Upload a JPEG image of the passport data page."
    },
    {
     "item": "Digital photo",
@@ -767,7 +767,7 @@
    },
    {
     "item": "Insurance",
-    "note": "Not mandatory for the e-visa per official FAQ"
+    "note": "The application instructions require medical insurance valid in Russia for the whole stay unless exempt by reciprocity. The FAQ says missing insurance details do not cause refusal. Whether India is exempt is UNVERIFIED; do not treat the FAQ as a blanket insurance waiver."
    },
    {
     "item": "Separate application for each child",
@@ -775,15 +775,15 @@
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
-   "background": "UNVERIFIED",
-   "format": "Digital upload in the online form",
-   "notes": "Requirements are shown inside the application form; if rejected, contact the visa centre used for payment",
-   "status": "unverified"
+   "size": "Rectangular image with a 35:45 aspect ratio; face occupies 70 to 80 percent",
+   "background": "Plain light-coloured background, no shadows",
+   "format": "JPEG digital upload",
+   "notes": "Photo must be no more than 6 months old, show the head and top of shoulders, full face, neutral expression, closed mouth and clearly visible eyes. Exact pixel dimensions and file-size limit are UNVERIFIED.",
+   "status": "confirmed"
   },
   "fee": "UNVERIFIED. The FAQ says the invoice is in dirhams or yuan and is paid by international card; no refund in any outcome",
   "processing": "Up to 4 calendar days, not counting the day of submission; a returned application restarts the count (official site, 2026-10-16)",
-  "applyEarly": "UNVERIFIED. Visa is valid 120 days from issue, stay up to 30 days from entry (official FAQ, for visas issued from 23 Aug 2025)",
+  "applyEarly": "Submit 86 to 4 days before expected entry. The e-visa is valid 120 days from issue and allows up to 30 days from entry; arrival and departure count as separate days.",
   "biometrics": "None: fully online, no consulate visit (official site)",
   "centres": "Not applicable; online only. Payment support goes through the named visa centres (sinovisa, GKD)",
   "warnings": [
@@ -793,18 +793,19 @@
    "Register your stay within 7 working days unless a hotel does it for you."
   ],
   "unverified": [
-   "Fee amount",
-   "Photo size and format",
-   "Passport validity rule",
-   "Whether Indian citizens face extra restrictions or flight availability"
+   "Exact fee for Indian nationals",
+   "Photo pixel dimensions and file-size limit",
+   "Whether India has a reciprocal medical insurance exemption",
+   "Indian flight availability or additional restrictions"
   ],
   "sources": [
    "https://electronic-visa.kdmid.ru/",
    "https://electronic-visa.kdmid.ru/country.html",
    "https://electronic-visa.kdmid.ru/faq.html",
-   "https://electronic-visa.kdmid.ru/checkpoint.html"
+   "https://electronic-visa.kdmid.ru/checkpoint.html",
+   "https://evisa.kdmid.ru/Home/Instruction"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-07",
   "confidence": "partial"
  },
  {
@@ -11673,7 +11674,7 @@
  {
   "country": "Saint Kitts and Nevis",
   "route": "online",
-  "summary": "Indian citizens do not need a visa for short tourist visits (secondary sources say up to 90 days). Every visitor must have an approved Electronic Travel Authorisation (eTA) before the journey. Apply on the official Electronic Border Management System website or its mobile app, choosing the tourist option, before you fly.",
+  "summary": "India is not listed among visa-required countries on the Ministry of Foreign Affairs website. An approved eTA is required before departure, using the official Electronic Border Management System website or e-Border app. MEA separately lists a visitor visa on arrival, and the permitted stay for Indian ordinary passports remains UNVERIFIED.",
   "applyLinks": [
    {
     "label": "Apply for the eTA and online immigration form (official portal)",
@@ -11710,34 +11711,35 @@
    "notes": "Portal asks for a passport scan and may ask for a photo; specifications not confirmed.",
    "status": "unverified"
   },
-  "fee": "eTA service charge applies; amount UNVERIFIED (not read on an official page).",
+  "fee": "Standard eTA service charge US$17 from 1 September 2025. In-transit passengers and children under 2 are among the groups exempt from the service charge.",
   "processing": "Online; usually quick but UNVERIFIED.",
-  "applyEarly": "An official video says the earliest to apply is 3 months before travel (secondary summary); apply as soon as you can.",
+  "applyEarly": "Applications can be submitted up to 90 days before travel. Obtain approval before departure.",
   "biometrics": "None in India. Border check on arrival.",
   "centres": "Online only, no centres in India.",
   "warnings": [
-   "Do not travel without an approved eTA; airlines will check.",
-   "Use only the official portal; copycat sites charge extra.",
-   "Visa-free status for Indians comes from secondary sources and should be confirmed on the portal."
+   "An approved eTA must be presented before departure and on arrival.",
+   "Use the official portal or e-Border app.",
+   "The 90-day eTA validity is not a confirmed 90-day permitted stay. Confirm the admitted stay and Indian-specific entry classification before booking."
   ],
   "unverified": [
-   "eTA fee",
-   "Processing time",
+   "eTA approval processing time",
    "Photo rules",
-   "Visa-free stay length for Indians on an official page",
-   "Official portal text for Indian nationals"
+   "Permitted stay for Indian ordinary passports",
+   "Indian-specific passport validity and supporting document requirements"
   ],
   "sources": [
    "https://www.knatravelform.kn/en",
-   "https://www.sknis.gov.kn/2025/05/22/saint-kitts-and-nevis-introduces-effortless-digital-entry-enhanced-security-smoother-travel-for-visitors"
+   "https://www.sknis.gov.kn/2025/05/22/saint-kitts-and-nevis-introduces-effortless-digital-entry-enhanced-security-smoother-travel-for-visitors",
+   "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+   "https://www.mea.gov.in/vffin"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-07",
   "confidence": "partial"
  },
  {
   "country": "Saint Lucia",
   "route": "online",
-  "summary": "Saint Lucia appears on the Indian Ministry of External Affairs list of countries giving Indian ordinary passport holders visa-free entry, for up to 6 weeks. A return ticket is required. If your nationality or situation needs a visa, the Government portal says to submit the form to the Immigration Department at least 2 weeks before travel; check before booking.",
+  "summary": "MEA lists Indian ordinary passport holders under both visa-free entry and visa on arrival for 6 weeks, so the precise Indian entry route remains UNVERIFIED. Saint Lucia confirms a maximum initial visitor stay of 6 weeks and a return ticket. If a non-immigrant visa is required, submit the application to immigration at least 2 weeks before travel. Air arrivals are encouraged to complete the electronic immigration form within 3 days before travel; it can also be completed on arrival using airport wi-fi.",
   "applyLinks": [
    {
     "label": "Government of Saint Lucia: Non-Immigrant Visa service page",
@@ -11748,7 +11750,12 @@
     "url": "http://externalaffairs.gov.lc/visiting-saint-lucia"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Electronic immigration form for air arrivals (linked by Saint Lucia Tourism Authority)",
+    "url": "https://travelslu.govt.lc/en"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
@@ -11778,28 +11785,30 @@
    "notes": "Visa route asks for 2 certified passport-size photographs; no size given.",
    "status": "unverified"
   },
-  "fee": "Visa-free for Indians per MEA list. If a visa were needed, the Government page lists EC$125 single entry and EC$190 multiple entry (search result snippet, date UNVERIFIED).",
-  "processing": "If a visa is needed, 5 working days (Government page snippet).",
+  "fee": "If a non-immigrant visa is required: EC$125 single entry within a 3-month period or EC$190 multiple entries over one year, confirmed on the Ministry of External Affairs page. Whether Indian ordinary passport holders need to pay these fees remains UNVERIFIED.",
+  "processing": "UNVERIFIED: the government services page could not be read; the Ministry of External Affairs asks for submission at least 2 weeks before travel but does not state processing time.",
   "applyEarly": "At least 2 weeks before travel if a visa is needed.",
   "biometrics": "None for visa-free entry.",
   "centres": "Online or on arrival; no centre in India.",
   "warnings": [
-   "Visa-free status for Indians comes from the MEA list (page blocks scripts, seen via search result); some visa aggregators say visa on arrival, so confirm with the Saint Lucia Immigration Department before booking.",
-   "Entry needs a return ticket.",
-   "Stay is limited to 6 weeks."
+   "MEA lists Saint Lucia under both visa-free and visa-on-arrival facilities for Indian ordinary passports; confirm the route with Saint Lucia immigration before booking.",
+   "All visitors require a return ticket; maximum initial visitor stay is 6 weeks.",
+   "For air arrivals, submit one electronic entry form per family up to 3 days before travel and present the emailed QR code. Completion on arrival using airport wi-fi is also available."
   ],
   "unverified": [
-   "MEA page could not be opened (403)",
-   "Fee and processing for Indians",
-   "Photo rules",
-   "Whether any online pre-arrival form is required now"
+   "Visa-free versus visa-on-arrival category for Indian ordinary passports",
+   "Whether Indians must pay non-immigrant visa fees",
+   "Visa approval processing time and photo dimensions",
+   "Government services page unreadable: HTTP 307 without Location header",
+   "Electronic immigration portal returned HTTP 429 security checkpoint; its official tourism-board link and completion guidance were read."
   ],
   "sources": [
-   "https://www.govt.lc/services/apply-for-saint-lucia-non-immigrant-visa",
-   "http://externalaffairs.gov.lc/visiting-saint-lucia",
-   "https://www.mea.gov.in/vffin (search result snippet only)"
+   "https://www.mea.gov.in/vffin",
+   "http://externalaffairs.gov.lc/visiting-saint-lucia/",
+   "https://stlucia.org/en/plan-your-saint-lucia-trip/visa-electronic-entry-form/",
+   "https://www.govt.lc/services/apply-for-saint-lucia-non-immigrant-visa"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-07",
   "confidence": "partial"
  },
  {
@@ -14631,6 +14640,10 @@
   "summary": "Indians do not need to apply for a visa in advance. Citizens of Commonwealth countries (including India) get a visa on arrival at the border for 30 days with the fee waived. You can also apply ahead on the government Irembo portal.",
   "applyLinks": [
    {
+    "label": "Rwanda Development Board official arrival visa rules",
+    "url": "https://visitrwanda.com/facts/immigration-visas/"
+   },
+   {
     "label": "Official visa on arrival rules (Rwanda Directorate General of Immigration)",
     "url": "https://www.migration.gov.rw/visa-on-arrival"
    },
@@ -14673,7 +14686,7 @@
    "notes": "",
    "status": "unverified"
   },
-  "fee": "Visa fee waived for Commonwealth nationals (otherwise up to US$50 single entry) per the immigration page read 2026-10-16.",
+  "fee": "Visa on arrival fee is waived for Commonwealth citizens, including Indians, for a 30-day visit, according to Rwanda Development Board. Other visitors pay no more than US$50 for single entry or US$70 for multiple entry.",
   "processing": "On arrival, same day. Online pre-application: UNVERIFIED",
   "applyEarly": "Optional; no fixed date found",
   "biometrics": "UNVERIFIED",
@@ -14685,17 +14698,20 @@
    "Not a Visit Rwanda or tourism fee: gorilla permits and national park fees are separate."
   ],
   "unverified": [
-   "Exact blank page and yellow fever rules for Indians",
-   "Biometrics at the border",
-   "Any arrival form"
+   "Passport validity, exact blank-page requirement and supporting document requirements were not reverified because migration.gov.rw timed out.",
+   "Biometrics and any arrival form",
+   "Yellow fever certificate rules after transiting a risk country",
+   "Optional Irembo application documents, photo and processing time"
   ],
   "sources": [
    "https://www.migration.gov.rw/visa-on-arrival",
    "https://www.migration.gov.rw/visa/visitors-visa",
-   "https://visitrwanda.com/facts/immigration-visas"
+   "https://visitrwanda.com/facts/immigration-visas",
+   "https://visitrwanda.com/facts/immigration-visas/",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/rwanda"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "official"
+  "lastChecked": "2026-12-07",
+  "confidence": "partial"
  },
  {
   "country": "Saint Vincent and the Grenadines",

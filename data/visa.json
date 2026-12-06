@@ -998,10 +998,11 @@
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://visitrwanda.com/facts/immigration-visas/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-07",
+      "note": "Rwanda Development Board confirms free visas on arrival for 30 days for citizens of Commonwealth member countries, including India. Advance application is not required. Passport validity and other entry-document details remain UNVERIFIED in this pass because the immigration site timed out. Confirm requirements before travel.",
+      "confidence": "partial"
     },
     {
       "country": "Uganda",
@@ -1614,16 +1615,17 @@
       "name": "Saint Lucia",
       "trip": "S",
       "category": "on_arrival",
-      "rule": "Visa on arrival up to 6 weeks per MEA and Wikipedia, but the Saint Lucia government portal still lists a visa for some nationalities (EC$125 single, EC$190 multiple, 5 working days, return ticket, hotel proof). Confirm with airline before flying.",
+      "rule": "MEA lists Saint Lucia for Indian ordinary passports in both its visa-free table (6 weeks) and visa-on-arrival table (6 weeks, tourist and business). The Saint Lucia Ministry of External Affairs confirms a maximum initial visitor stay of 6 weeks and a return ticket, but does not identify the Indian nationality category on the page read. Visa-free versus visa-on-arrival classification remains UNVERIFIED. Where a non-immigrant visa is required, the ministry lists EC$125 single entry and EC$190 multiple entry and submission at least 2 weeks before travel. Confirm the Indian entry route with immigration before booking.",
       "easedBy": [],
       "status": "uncertain",
       "sources": [
         "https://www.mea.gov.in/vffin",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
-        "https://www.govt.lc/services/apply-for-saint-lucia-non-immigrant-visa"
+        "http://externalaffairs.gov.lc/visiting-saint-lucia/",
+        "https://stlucia.org/en/plan-your-saint-lucia-trip/visa-electronic-entry-form/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-07",
+      "note": "MEA page opened successfully on 7 December 2026, but internally lists Saint Lucia as both visa-free and visa on arrival. Destination ministry confirms 6 weeks and return ticket but not the Indian nationality category. The government services page returned HTTP 307 without a Location header.",
+      "confidence": "partial"
     },
     {
       "country": "Saint Vincent and the Grenadines",
@@ -1946,16 +1948,20 @@
       "name": "Russia",
       "trip": "AG",
       "category": "evisa",
-      "rule": "Visa required. The official Russian MFA e-visa portal (electronic-visa.kdmid.ru) grants a unified e-visa to nationals of 64 states; a secondary source says India is on the list. Reported terms: single entry, stay up to 16 days, valid 60 days from issue, processed in about 4 calendar days, fee about USD 52 (about INR 4,500), entry through listed border points including Moscow and St Petersburg airports. Passport validity, the exact fee and the list of entry points are UNVERIFIED. The Russian Embassy in India page says Indians need a visa but was blocked by a captcha. No US, UK, Schengen, Canada, Australia, NZ, Japan or Korea visa eases the Russian visa for Indians.",
+      "rule": "Indian ordinary passport holders can apply for the Russian unified e-visa for tourism, private or business visits and listed events. It is single entry, valid for 120 days from issue, with a stay of up to 30 days from entry. Arrival and departure each count as a day, and departure must be within visa validity. Apply 86 to 4 days before entry. Processing takes up to 4 calendar days; the FAQ excludes the submission day and restarts processing after corrections. A machine-readable passport must be valid for at least 6 months from application, with space for border stamps. Entry and exit must use approved checkpoints, including Moscow airports and St Petersburg Pulkovo. Exact fee for Indians is UNVERIFIED. Transit is not an e-visa purpose; apply through a Russian mission for a regular visa if travelling for transit.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
-        "https://electronic-visa.kdmid.ru/index_en.html",
-        "https://india.mid.ru/en/consular-affairs/visa",
-        "https://hiddenroutes.in/visa/russia"
+        "https://evisa.kdmid.ru/Home/Instruction",
+        "https://electronic-visa.kdmid.ru/country.html",
+        "https://electronic-visa.kdmid.ru/faq.html",
+        "https://electronic-visa.kdmid.ru/checkpoint.html",
+        "https://www.mea.gov.in/advisories-details?78",
+        "https://www.mea.gov.in/advisories-details?76"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Ministry of External Affairs warned in September 2026 about recruitment into the Russian armed forces (from news reports). UNVERIFIED: India's presence on the e-visa list and the fee (embassy page blocked by captcha, so the aggregator figure was used). MEA has warned Indians against travel linked to joining the Russian armed forces (news reports, September 2026), and Russia sits on the MEA advisory index. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-07",
+      "note": "India is explicitly listed on the Russian MFA eligibility page. Exact consular fee and any medical insurance exemption for Indian nationals remain UNVERIFIED. MEA advisories dated 30 September 2026 on armed forces recruitment and 26 July 2026 on commercial shipping in the Black Sea remain valid. Confirm the current rules before travel.",
+      "confidence": "partial"
     },
     {
       "country": "Israel",
@@ -3110,16 +3116,18 @@
       "name": "Saint Kitts and Nevis",
       "trip": "AE",
       "category": "conditional",
-      "rule": "No visa fee found for tourists but all visitors must complete the Electronic Travel Authorisation (eTA) and online immigration form on the official portal knatravelform.kn before arrival (GOV.UK confirms the eTA requirement for all visitors). Wikipedia lists Indians as eTA, 3 months stay; another aggregator says 30 days, so stay length is UNVERIFIED. Passport valid 6 months, onward ticket, proof of funds and accommodation. eTA fee UNVERIFIED. Yellow fever certificate only for travellers arriving from endemic countries (UNVERIFIED). No ease from other visas is needed.",
+      "rule": "India is not on the Ministry of Foreign Affairs list of 67 visa-required countries. Indian visitors must obtain an approved eTA before departure using knatravelform.kn or the official e-Border app. The standard eTA service charge is US$17 from 1 September 2025. Apply up to 90 days before travel; eTA validity is 90 days or until passport expiry, whichever is sooner. This validity is not a confirmed permitted stay. MEA separately lists a visitor visa on arrival for Indians, so the precise admission classification and stay length remain UNVERIFIED. Passport validity of 6 months after arrival is stated in UK government advice.",
       "easedBy": [],
       "status": "probable",
       "sources": [
-        "https://www.knatravelform.kn/en",
-        "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/entry-requirements",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+        "https://www.sknis.gov.kn/2025/05/22/saint-kitts-and-nevis-introduces-effortless-digital-entry-enhanced-security-smoother-travel-for-visitors/",
+        "https://www.mea.gov.in/vffin",
+        "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/entry-requirements"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: whether Indians get visa-free entry with eTA and the stay length (3 months vs 30 days). Official portal landing page only; mofa.gov.kn visa-required list page returned no list. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-07",
+      "note": "The official visa-required country list was read in the page HTML: India is absent. MEA lists St. Kitts and Nevis under visa on arrival without a duration. The eTA validity must not be presented as the admitted stay. Permitted stay and Indian-specific passport/document rules remain UNVERIFIED.",
+      "confidence": "partial"
     },
     {
       "country": "Kiribati",

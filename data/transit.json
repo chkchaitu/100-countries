@@ -4161,25 +4161,28 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "A Russian visa is needed; secondary sources say Indians can apply for a single-entry e-visa (120 days validity, up to 30 days stay) on the official Russian MFA portal. No visa on arrival.",
-   "maxHours": "720 (e-visa stay 30 days, secondary source)",
+   "rule": "The Russian MFA FAQ explicitly says transit is not a permitted unified e-visa purpose. For a journey whose purpose is transit, apply to a Russian diplomatic mission or consular post for a regular visa. A tourist visit during a connection is a different purpose and must meet all tourist e-visa conditions.",
+   "maxHours": "UNVERIFIED",
    "scheme": "none"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Apply for the Russian e-visa on the official MFA portal (not opened) or through a Russian mission or visa centre.",
-  "fee": "Secondary source (Air India): e-visa CNY 377 plus taxes; UNVERIFIED",
+  "howToGet": "For transit as the journey purpose, apply to a Russian mission or consular post for a regular visa. Do not rely on a unified e-visa as a transit visa.",
+  "fee": "UNVERIFIED. An Indian-specific regular transit visa fee was not read; the previous secondary-source e-visa fee is not a transit visa fee.",
   "warnings": [
-   "Russia is a limited connection option for Indian travellers; check airline routing and sanctions-related airline restrictions.",
-   "Official rules not opened; confirm before relying on airside transit."
+   "Transit is not among unified e-visa purposes, according to the Russian MFA FAQ.",
+   "Airside exemption, permitted hours and airport-change conditions remain UNVERIFIED because Russian mission pages returned a rejection page or human verification."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://electronic-visa.kdmid.ru/faq.html",
+   "https://evisa.kdmid.ru/Home/Instruction"
+  ],
+  "lastChecked": "2026-12-07",
+  "confidence": "partial",
   "unverified": [
-   "official source",
-   "airside transit rule",
-   "fee"
+   "Airside transit exemption and maximum duration for Indians",
+   "Regular transit visa fee, documents and permitted stay for Indians",
+   "Land transit rules"
   ]
  },
  {
@@ -6523,22 +6526,24 @@
   "easedBy": [],
   "landTransit": "Not applicable",
   "howToGet": "Complete the Saint Kitts and Nevis travel form / eTA at knatravelform.kn and choose the Transit purpose; exact approval and fee details were not read.",
-  "fee": "UNVERIFIED",
+  "fee": "In-transit passengers are exempt from the eTA service charge according to the government announcement. Visa requirements and the scope of the transit exemption remain UNVERIFIED.",
   "warnings": [
-   "Official portal asks Indian passport holders for an airline booking confirmation for transit",
-   "Connections from India are unusual",
-   "Fee and processing time not confirmed"
+   "In-transit passengers are exempt from the eTA service charge, but this does not establish visa-free airside transit.",
+   "Airside conditions, maximum duration and approval processing time are UNVERIFIED.",
+   "Non-nationals who visited or transited through DRC, Uganda, South Sudan, Rwanda, Kenya, Burundi, Nigeria or Central African Republic within 21 days before their flight are barred from entry under the airline notice of 4 November 2026, including intermediate stops without disembarking."
   ],
   "sources": [
    "https://www.knatravelform.kn/en",
-   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+   "https://www.sknis.gov.kn/2025/05/22/saint-kitts-and-nevis-introduces-effortless-digital-entry-enhanced-security-smoother-travel-for-visitors/",
+   "https://www.intercaribbean.com/weather-alerts/st-kitts-nevis-ebola-travel-advisory-2026.html"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-07",
   "confidence": "partial",
   "unverified": [
-   "airside rule",
-   "fee",
-   "eTA transit conditions"
+   "Airside visa rule and maximum duration",
+   "Scope of the in-transit eTA service-charge exemption",
+   "eTA transit approval conditions and processing time"
   ]
  },
  {

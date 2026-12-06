@@ -1736,21 +1736,26 @@
    "Yellow fever (CDC: generally not recommended)",
    "MMR (measles)",
    "COVID-19 (up to date)",
-   "Routine vaccines"
+   "Routine vaccines",
+   "Mpox (consider for anticipated higher-risk sexual or intimate contact)"
   ],
   "malaria": "widespread",
   "otherHealth": [
    "Cholera transmission localized to Western Province per CDC.",
-   "CDC advises all travellers take prescription malaria medicine."
+   "CDC advises all travellers take prescription malaria medicine.",
+   "CDC lists malaria transmission in all areas of Rwanda.",
+   "CDC lists a Level 1 Global Measles notice; international travellers should be fully vaccinated against measles.",
+   "Schistosomiasis occurs in Rwanda; CDC advises avoiding swimming in fresh, unchlorinated water."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/rwanda"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/rwanda",
+   "https://visitrwanda.com/facts/health/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-07",
   "confidence": "partial",
   "unverified": [
-   "Only CDC opened; WHO risk status for Rwanda not separately confirmed.",
-   "Malaria listed as 'widespread' from CDC wording that all travellers to Rwanda take prophylaxis."
+   "WHO ITH country list and Rwanda health ministry entry rules were not separately opened.",
+   "Exact yellow fever certificate requirement for a risk-country airport transit was not independently confirmed."
   ]
  },
  {
@@ -2840,15 +2845,19 @@
    "Measles (MMR), if not fully vaccinated"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "Dengue and Zika risk (CDC)",
+   "Schistosomiasis occurs in Saint Lucia; avoid swimming in fresh, unchlorinated lakes, ponds or rivers (CDC)."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/saint-lucia"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-07",
   "confidence": "partial",
   "unverified": [
-   "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
-   "CDC lists no entry rule for travellers from India specifically; India is not a yellow fever risk country"
+   "WHO ITH and destination health ministry yellow fever regulations were not independently confirmed.",
+   "CDC lists yellow fever vaccination for arrivals from risk countries aged 9 months and over, but the exact transit-duration trigger and India-specific wording were not confirmed.",
+   "Malaria absence was not explicitly confirmed on the pages read."
   ]
  },
  {
@@ -3380,19 +3389,25 @@
    "Hepatitis A",
    "Hepatitis B",
    "Japanese encephalitis (long stays or higher risk activities in eastern areas)",
-   "Rabies (consider pre-exposure) (consider)",
+   "Rabies (consider pre-exposure for animal exposure or limited access to prompt treatment)",
    "Measles (MMR, up to date)",
-   "Tick-borne encephalitis (for extensive tick exposure)"
+   "Tick-borne encephalitis (for extensive tick exposure)",
+   "Routine vaccines",
+   "COVID-19 (up to date)",
+   "Mpox (consider for anticipated higher-risk sexual or intimate contact)"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "CDC lists a Level 1 Global Measles notice; international travellers should be fully vaccinated against measles."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/russia"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-07",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; facts are from the CDC Travelers' Health page for the country (updated April 2025 for yellow fever entry rules)"
+   "WHO ITH country list and Russian health ministry entry requirements were not separately opened.",
+   "The CDC destination page has no malaria vaccine or medicine entry; the existing malaria none value was not independently established from a country transmission table."
   ]
  },
  {
@@ -5763,15 +5778,20 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "Dengue and Zika risk (CDC)"
+   "Dengue and Zika risk (CDC)",
+   "Ebola-related entry restrictions apply after recent visits or transit in specified African countries; see the travel alert."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/st-kitts-and-nevis"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/st-kitts-and-nevis",
+   "https://www.sknis.gov.kn/2026/10/16/government-of-st-kitts-and-nevis-issues-updated-ebola-travel-advisory/",
+   "https://www.intercaribbean.com/weather-alerts/st-kitts-nevis-ebola-travel-advisory-2026.html"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-07",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only"
+   "Yellow fever rules and recommended vaccines were reread on CDC; WHO ITH and destination yellow fever regulations were not independently confirmed.",
+   "Malaria absence was not explicitly confirmed on the pages read.",
+   "Exact yellow fever transit-duration trigger was not confirmed."
   ]
  },
  {
