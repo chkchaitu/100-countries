@@ -805,7 +805,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/san-marino"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-08",
   "confidence": "partial",
   "unverified": [
    "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
@@ -2246,10 +2246,11 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/samoa"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-08",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)"
+   "WHO ITH country list and destination health ministry notices were not opened. CDC traveler page was read directly, including its vaccine table, yellow fever entry requirement and Global Measles notice.",
+   "CDC malaria country table could not be opened (HTTP 403). Samoa Tourism says malaria is not considered a problem; existing malaria classification retained."
   ]
  },
  {
@@ -2863,7 +2864,7 @@
  {
   "country": "Saint Vincent and the Grenadines",
   "yellowFever": {
-   "entryRule": "Required only if arriving from or transiting a risk country; aged 1 year and over",
+   "entryRule": "Required for travellers aged 1 year or older arriving from countries with risk of yellow fever transmission. Not required solely for direct arrival from India. The airport-transit threshold is UNVERIFIED in this check.",
    "riskInCountry": "no",
    "vaccineAdvised": "no"
   },
@@ -2879,11 +2880,12 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/saint-vincent-and-the-grenadines"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-08",
   "confidence": "partial",
   "unverified": [
-   "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
-   "CDC lists no entry rule for travellers from India specifically; India is not a yellow fever risk country"
+   "WHO ITH country list and destination health ministry notices were not opened. CDC traveler page vaccine table and yellow fever entry rule were read directly.",
+   "CDC traveler page requires yellow fever vaccination for arrivals from risk countries aged 1 year or older, but does not state an airport-transit threshold; transit treatment remains UNVERIFIED.",
+   "CDC malaria country table could not be opened (HTTP 403); existing malaria classification was not independently reverified."
   ]
  },
  {
@@ -5256,12 +5258,13 @@
   ],
   "malaria": "widespread",
   "otherHealth": [
-   "CDC says yellow fever vaccine is generally not recommended for travel here; WHO risk status not checked"
+   "CDC says yellow fever vaccine is generally not recommended for travel here; WHO risk status not checked",
+   "CDC lists malaria transmission in all areas and recommends prescription malaria prevention medication. Discuss the choice and timing with a clinician."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sao-tome-and-principe"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-08",
   "confidence": "partial",
   "unverified": [
    "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",

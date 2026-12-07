@@ -2038,13 +2038,13 @@
   "places": [
    {
     "name": "Guaita Tower",
-    "note": "",
-    "fee": "about ₹600"
+    "note": "Winter opening 09:00 to 16:50. Last admission 30 minutes before closing. Closed on 25 December, 1 January and the afternoon of 2 November. Seasonal hours vary.",
+    "fee": "EUR 11 National Museums Pass; EUR 8 reduced; EUR 5 last-minute ticket; free under 18"
    },
    {
     "name": "Three Towers on Monte Titano",
-    "note": "",
-    "fee": ""
+    "note": "Guaita and Cesta are included in the National Museums Pass. Montale can be visited only from outside.",
+    "fee": "Guaita and Cesta: included in the EUR 11 National Museums Pass"
    },
    {
     "name": "Piazza della Libertà",
@@ -2059,30 +2059,38 @@
    10
   ],
   "dailyBudgetInr": null,
-  "transport": "A short stop in the Italy leg.",
+  "transport": "Travel through Italy. A daily bus connects Rimini with San Marino, including weekends and holidays. The Borgo Maggiore cable car connects to the Old Town.",
   "experiences": [
    {
     "name": "Cable car from Borgo Maggiore",
-    "note": "",
+    "note": "EUR 4 one way or EUR 7 return.",
     "priceInr": null
    },
    {
     "name": "Passport stamp",
-    "note": "",
-    "priceInr": 500
+    "note": "Tourist souvenir stamp costs EUR 5 at the Tourist Information Office, Piazza Garibaldi 5. This is not an entry authorization.",
+    "priceInr": null
    }
   ],
   "cautions": [
-   "Schengen visa needed; apply 3 to 6 months ahead; EES biometric check live since 10 Apr 2026"
+   "Indian ordinary passport holders need the appropriate Schengen authorization to reach San Marino through Italy.",
+   "For a stay exceeding 30 days, apply to the Gendarmerie Foreigners Office for a stay permit.",
+   "Guaita and Cesta close on 25 December, 1 January and the afternoon of 2 November; check seasonal hours before visiting."
   ],
   "neighbours": [
    "Italy"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/San_Marino"
+   "https://www.visitsanmarino.com/pub1/VisitSM/en/contenuto/Pianifica-il-viaggio/INFORMAZIONI-UTILI.html",
+   "https://www.visitsanmarino.com/pub1/VisitSM/en/contenuto/Pianifica-il-viaggio/COME-ARRIVARE.html",
+   "https://www.visitsanmarino.com/pub1/VisitSM/en/luogo/Arte-e-cultura/Prima-Torre.html",
+   "https://www.visitsanmarino.com/pub1/VisitSM/en/luogo/Arte-e-cultura/Seconda-Torre.html",
+   "https://www.visitsanmarino.com/pub1/VisitSM/en/luogo/Arte-e-cultura/Terza-Torre-Montale.html",
+   "https://www.visitsanmarino.com/pub1/VisitSM/en/contenuto/Vivi/Funivia.html",
+   "https://www.esteri.sm/pub1/EsteriSM/en/Servizi-per-utenza/Informazioni-per-chi-visita-SMR.html"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-08",
+  "confidence": "partial",
   "iso": "sm",
   "currency": {
    "name": "Euro",
@@ -5573,7 +5581,7 @@
    {
     "name": "To Sua Ocean Trench",
     "note": "Apia is about 75 km, 1h45, about ₹4,000 taxi",
-    "fee": ""
+    "fee": "Samoa Tourism lists SAT$15 per adult and SAT$5 per child; confirm the current rate with the attraction."
    },
    {
     "name": "Papaseea Sliding Rocks",
@@ -5614,19 +5622,24 @@
    }
   ],
   "cautions": [
-   "Avoid Jan to Mar (cyclone season)"
+   "Wet season is November to April, with most rain from December to March.",
+   "Most businesses close on Sundays. Village prayer curfews usually occur between 6pm and 7pm.",
+   "Carry cash for village-owned beaches and natural attractions."
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Samoa"
+   "https://www.samoa.travel/samoa-travel-advice/faqs/",
+   "https://www.samoa.travel/samoa-travel-advice/currency-banks/",
+   "https://www.samoa.travel/samoa-travel-advice/climate-weather/",
+   "https://www.samoa.travel/plan-book/activities/to-sua-ocean-trench"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-08",
+  "confidence": "partial",
   "iso": "ws",
   "currency": {
    "name": "Samoan tala",
    "code": "WST",
-   "symbol": "T"
+   "symbol": "ST$"
   }
  },
  {
@@ -7150,7 +7163,7 @@
    "low": 6800,
    "high": 12000
   },
-  "transport": "Flights only between Saint Lucia, Saint Vincent and Grenada; no verified passenger ferry. Ferry Kingstown to Bequia is about 1h (EC$25).",
+  "transport": "The tourism authority lists international flights from London, Toronto and US hubs. Domestic ferries connect Kingstown with Bequia and other Grenadine islands. Current Bequia fares and journey times are UNVERIFIED.",
   "experiences": [
    {
     "name": "Bequia day trip",
@@ -7163,10 +7176,12 @@
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines"
+   "https://discoversvg.com/travel/getting-to-svg/",
+   "https://discoversvg.com/travel/ferry-schedules/",
+   "https://discoversvg.com/island/bequia/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-08",
+  "confidence": "partial",
   "iso": "vc",
   "currency": {
    "name": "East Caribbean dollar",
@@ -13192,18 +13207,20 @@
   "cautions": [
    "Flights are infrequent and often disrupted; leave buffer days",
    "Limited ATMs and card acceptance; carry euros",
-   "Malaria present; check yellow fever and vaccine advice"
+   "Malaria present; check yellow fever and vaccine advice",
+   "Roads outside the capital can be poor and unlit; heavy rain can cause landslides that block roads."
   ],
   "neighbours": [
    "Gabon",
    "Equatorial Guinea"
   ],
   "sources": [
-   "https://www.principecollection.com/en/faq/visa-requirements",
-   "https://en.wikipedia.org/wiki/Visa_policy_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
+   "https://www.bcstp.st/",
+   "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/safety-and-security",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sao-tome-and-principe"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-08",
+  "confidence": "partial",
   "trip": "V",
   "iso": "st",
   "currency": {

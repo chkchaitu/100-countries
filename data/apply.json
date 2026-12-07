@@ -11814,38 +11814,43 @@
  {
   "country": "San Marino",
   "route": "embassy",
-  "summary": "San Marino has no border control and cannot be reached except through Italy, so an Indian traveller needs a Schengen short-stay visa, normally applied for through the Italian mission in India. Use the Italian Ministry of Foreign Affairs visa portal to fill the application, then follow the Italian Embassy instructions for appointment and submission. San Marino does not issue its own tourist visa.",
+  "summary": "San Marino does not issue its own entry visas. Indian ordinary passport holders must obtain the appropriate Schengen authorization to travel through Italy. Use Vistoperitalia for visa information and the Italian Embassy in India for the application form and submission instructions. Apply to the competent main-destination consulate, not automatically Italy if another Schengen country is your main destination.",
   "applyLinks": [
    {
     "label": "Italy visa application portal (Vistoperitalia)",
     "url": "https://vistoperitalia.esteri.it/"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Italian Embassy New Delhi: Schengen visa application form",
+    "url": "https://ambnewdelhi.esteri.it/wp-content/uploads/2026/12/Schengen-C-Visa-application-form_ENG_2025.pdf"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid beyond the planned stay, with blank pages"
+    "note": "Expiry at least 3 months after departure from the Schengen area"
    },
    {
     "item": "Schengen visa application form",
-    "note": "Completed on Vistoperitalia"
+    "note": "Use the official Schengen application form linked by the Italian Embassy in New Delhi"
    },
    {
     "item": "Photographs",
-    "note": "Schengen standard photos"
+    "note": "Photo complying with ICAO standards; exact dimensions and format remain UNVERIFIED"
    },
    {
     "item": "Travel medical insurance",
-    "note": "Schengen rules require cover"
+    "note": "Medical insurance covering emergency medical care, hospitalisation and repatriation"
    },
    {
     "item": "Itinerary and accommodation",
-    "note": "Show Italy as entry point"
+    "note": "Provide accommodation and itinerary; apply to the competent Schengen main-destination consulate"
    },
    {
     "item": "Proof of funds and employment",
-    "note": "Bank statements, employer letter"
+    "note": "Provide evidence of financial means and intention to return home"
    },
    {
     "item": "Flight reservation",
@@ -11859,61 +11864,71 @@
    "notes": "Not confirmed on an official page.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED",
-  "processing": "UNVERIFIED",
-  "applyEarly": "Schengen rules allow applying up to 6 months before travel.",
+  "fee": "Standard Schengen fee EUR 90 for adults and EUR 45 for children aged 6 to 12. Current local INR amount, exemptions and visa-centre service charges remain UNVERIFIED.",
+  "processing": "Normally 15 days, extendable to 45 days for a more detailed examination or additional documents.",
+  "applyEarly": "Submit at least 15 days before travel and no earlier than 6 months before travel. Allow time to obtain an appointment.",
   "biometrics": "Fingerprints normally taken at the visa centre.",
   "centres": "Italian visa centres in India: UNVERIFIED (official VFS page did not open).",
   "warnings": [
-   "San Marino is not in Schengen but uses Italian visa practice; apply to the country where you spend most nights, normally Italy.",
-   "Do not pay agents extra for a standard application.",
-   "Weak itinerary or insurance are common refusal reasons."
+   "San Marino is outside Schengen but must be reached through Italy with the appropriate entry authorization. Apply to the competent main-destination Schengen consulate.",
+   "Vistoperitalia is a visa-information portal; use the application form and current submission instructions supplied by the responsible Italian mission.",
+   "A stay in San Marino exceeding 30 days requires a local stay-permit application."
   ],
   "unverified": [
-   "Fee",
-   "Processing",
-   "Photo rules",
-   "Italian Embassy in India page (did not open)",
-   "Visa centre cities and booking link"
+   "Current local INR visa fee, fee exemptions and visa-centre service charges",
+   "Exact photo size, background and submission format",
+   "Current Italian visa-centre cities and appointment route in India"
   ],
   "sources": [
    "https://vistoperitalia.esteri.it/",
-   "https://www.visahq.com/san-marino (secondary lead only)"
+   "https://ambnewdelhi.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/modelli-e-modulistica/",
+   "https://ambnewdelhi.esteri.it/wp-content/uploads/2026/12/Schengen-C-Visa-application-form_ENG_2025.pdf",
+   "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "https://www.esteri.sm/pub1/EsteriSM/en/Servizi-per-utenza/Informazioni-per-chi-visita-SMR.html",
+   "https://www.esteri.sm/pub1/EsteriSM/en/Servizi-per-utenza/Permessi-di-Soggiorno-e-Residenze.html"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-08",
+  "confidence": "partial"
  },
  {
   "country": "Sao Tome and Principe",
   "route": "online",
-  "summary": "Indian citizens need a visa in advance. The country offers a 30-day tourist e-Visa applied for online; applications are checked in about 5 business days and the approval letter is shown at check-in and at the airport, where the visa is stamped and a stamping fee is paid. The portal listed in the FAQ is www.smf.st, which did not open from our server.",
+  "summary": "Request advance entry authorization through the SMF eVisaST portal where required. Complete all three steps, retain the generated process/reference number and use it to check the decision online. The official portal states a response within 7 working days and payment at the border. Indian exemption eligibility, tourist stay length and visa fee remain UNVERIFIED. The government-linked portal can be read over HTTP, but HTTPS has an expired certificate; resolve secure access with SMF before sending passport data.",
   "applyLinks": [
    {
-    "label": "Sao Tome e-visa information (private guide site, not a government page)",
-    "url": "https://saotomeislands.com/evisa/faq.html"
+    "label": "SMF eVisaST portal, linked by GOV.UK; HTTPS certificate currently expired",
+    "url": "http://www.smf.st/evisa/index.php"
    }
   ],
   "formLinks": [],
   "documents": [
    {
-    "item": "Passport",
-    "note": "Valid at least 1 year"
+    "item": "Passport scan",
+    "note": "PDF scan; passport valid at least 3 months beyond the permitted stay indicated in the visa"
    },
    {
-    "item": "Return or onward ticket",
-    "note": "Required"
+    "item": "Return ticket",
+    "note": "Attaching the outbound and return ticket is mandatory on the SMF portal"
    },
    {
-    "item": "Hotel booking or invitation",
-    "note": "Usual for tourist e-Visa"
+    "item": "Accommodation and travel details",
+    "note": "Provide itinerary, addresses and a local contact; hotel can be the contact"
    },
    {
-    "item": "Yellow fever vaccination certificate",
-    "note": "Commonly required; confirm"
+    "item": "Proof of sufficient funds",
+    "note": "SMF states EUR 100 per day at the border"
    },
    {
-    "item": "Visa approval letter",
-    "note": "Print and carry"
+    "item": "Entry authorization decision",
+    "note": "Retain the generated process number and retrieve the decision from the SMF online consultation service"
+   },
+   {
+    "item": "Documents for minors, if applicable",
+    "note": "Scanned birth certificate and declaration from legal guardians"
+   },
+   {
+    "item": "Yellow fever vaccination certificate, if applicable",
+    "note": "CDC reports a certificate requirement for travellers aged 1 year or older arriving from risk countries, including airport transits or layovers longer than 12 hours in a risk country"
    }
   ],
   "photo": {
@@ -11923,30 +11938,33 @@
    "notes": "Not confirmed on an official page.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED (a visa stamping fee is paid on arrival, amount not confirmed).",
-  "processing": "5 business days (visa guide site FAQ).",
-  "applyEarly": "3 to 4 weeks before travel suggested by the FAQ.",
-  "biometrics": "No fingerprints in India for the e-Visa; visa is stamped on arrival.",
-  "centres": "No centres in India for e-Visa.",
+  "fee": "SMF confirms payment at the border. Current Indian visa/stamping fee remains UNVERIFIED; the SMF FAQ quotes old pre-redenomination STD figures and was not used for a current amount.",
+  "processing": "Response within 7 working days, according to the official SMF eVisaST portal.",
+  "applyEarly": "Allow at least the stated 7-working-day response period; any additional recommended lead time remains UNVERIFIED.",
+  "biometrics": "UNVERIFIED: current biometric collection requirements were not stated on the official pages read.",
+  "centres": "UNVERIFIED: no India-specific submission-centre route confirmed. An online SMF application route is available.",
   "warnings": [
-   "Check which site is the official one: the portal listed in the FAQ is www.smf.st, which we could not open.",
-   "Visa guide sites may be run by private operators; compare with the Sao Tome embassy before paying.",
-   "Carry the printed approval letter; airlines check it."
+   "The official SMF portal is independently linked by GOV.UK, but HTTPS has an expired certificate. Do not send passport data over an unprotected HTTP connection; confirm secure access with SMF.",
+   "Keep the process/reference number generated at the end of the application; it is needed to retrieve the decision.",
+   "Indian visa exemptions, tourist stay length, number of entries and exact visa fee remain UNVERIFIED.",
+   "The legacy evisa.st address redirects to a private Visa Traveler article, not the government application service."
   ],
   "unverified": [
-   "Official government portal not opened",
-   "Fee and stamping fee",
-   "Photo rules",
-   "Document list for Indians",
-   "Sites above returned 406 to scripts but opened in a text fetch",
-   "This link is a private visa-guide site, not a government portal. It opens in a browser but blocks automatic checks. The official portal could not be found, so confirm with the Embassy or the Sao Tome immigration authority."
+   "Indian nationality exemption list and the reported US/Schengen visa waiver",
+   "Current Indian visa/stamping fee and payment details",
+   "Tourist visa stay duration and number of entries",
+   "Photo specifications and biometrics",
+   "India-specific embassy or centre route",
+   "Secure HTTPS access: certificate expired during verification"
   ],
   "sources": [
-   "https://saotomeislands.com/evisa/faq.html",
-   "https://saotomeislands.com/evisa/visa-policy.html"
+   "http://www.smf.st/evisa/index.php",
+   "http://www.smf.st/fq.php",
+   "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/entry-requirements",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sao-tome-and-principe"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-08",
+  "confidence": "partial"
  },
  {
   "country": "Serbia",
@@ -14716,15 +14734,15 @@
  {
   "country": "Saint Vincent and the Grenadines",
   "route": "visafree",
-  "summary": "Indian citizens do not need a visa for tourism or business for up to 30 days (about one month, no extension normally) as listed in the Indian Ministry of External Affairs visa facility list. You must show a return ticket, proof of accommodation and sufficient funds. No online arrival form was confirmed.",
+  "summary": "Indian MEA lists visa-free tourist or business entry for up to 30 days, normally without extension. SVG Tourism Authority lists three-month visitor permits for other international countries and an extension process. Confirm the permitted stay with immigration and check the arrival stamp. Carry a passport valid at least 6 months from entry, a return ticket, accommodation details and proof of funds. An online arrival form remains UNVERIFIED.",
   "applyLinks": [
    {
-    "label": "Official Indian MEA list of visa-free countries (SVG: 30 days)",
+    "label": "Indian MEA visa-free entry list for Indian ordinary passports",
     "url": "https://www.mea.gov.in/vffin"
    },
    {
-    "label": "SVG tourism authority information",
-    "url": "https://www.svgtourism.com"
+    "label": "Saint Vincent and the Grenadines Tourism Authority",
+    "url": "https://discoversvg.com/"
    }
   ],
   "formLinks": [],
@@ -14763,23 +14781,25 @@
   "biometrics": "UNVERIFIED",
   "centres": "Not applicable",
   "warnings": [
-   "Stay is up to 30 days, decided by the immigration officer; no extension in the normal case.",
-   "The SVG government visa page read concerns the entry visa for visa-required nationals, not Indians.",
-   "Flights from India usually connect via Barbados, Trinidad, or a US or UK hub; check transit visa needs on the route.",
-   "The rule comes from the Indian MEA list (read via search snippet, 2026-10-16), and the SVG immigration page was not read."
+   "Official sources conflict on stay length and extensions: MEA lists 30 days with no extension normally; SVG Tourism Authority lists three months for other international countries and describes extensions. Confirm before travel.",
+   "The MEA table carries a general accuracy disclaimer and says to cross-check before travel.",
+   "The destination immigration visa page could not be read because of a certificate-chain error.",
+   "Flights may connect through countries requiring a transit or entry visa; check the chosen itinerary."
   ],
   "unverified": [
-   "MEA page blocks automated checks",
-   "SVG immigration official statement",
+   "Permitted stay and extension eligibility because official sources conflict",
+   "Destination immigration confirmation",
    "Biometrics",
    "Fees",
    "Arrival form"
   ],
   "sources": [
-   "https://www.mea.gov.in/vffin"
+   "https://www.mea.gov.in/vffin",
+   "https://discoversvg.com/",
+   "https://discoversvg.com/travel/getting-to-svg/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-08",
+  "confidence": "partial"
  },
  {
   "country": "Samoa",
@@ -14787,7 +14807,15 @@
   "summary": "No visa is needed for Indians for a short tourist stay. India's Ministry of External Affairs lists 60 days without an entry permit, while Samoa's immigration page says a free Visitor Permit is issued on arrival (90 days) from your arrival card. Carry a passport valid 6 months beyond your stay, a confirmed onward ticket, proof of funds and a Samoa contact address, and fill in the arrival card on the flight.",
   "applyLinks": [
    {
-    "label": "Official Indian MEA list of visa facilities for Indian nationals (Samoa: 60 days)",
+    "label": "Samoa Immigration border entry requirements",
+    "url": "https://mpmc.gov.ws/divisions/immigration/attheborder/"
+   },
+   {
+    "label": "Samoa Immigration visitor permits and extensions",
+    "url": "https://mpmc.gov.ws/divisions/immigration/permits-2/"
+   },
+   {
+    "label": "Indian MEA visa facilities for Indian ordinary passports",
     "url": "https://www.mea.gov.in/vffin"
    }
   ],
@@ -14829,28 +14857,28 @@
    "notes": "",
    "status": "unverified"
   },
-  "fee": "Visitor Permit on arrival is free per Samoa immigration (mpmc.gov.ws). Departure tax for travellers aged 12 and over is reported by a travel operator, amount UNVERIFIED on an official page. Checked 2026-10-16.",
+  "fee": "Visitor Permit on arrival is free according to Samoa Immigration. Any separate departure tax amount remains UNVERIFIED.",
   "processing": "Not applicable (permit issued at the airport)",
   "applyEarly": "Not applicable",
   "biometrics": "UNVERIFIED",
   "centres": "Not applicable",
   "warnings": [
-   "The stay allowed differs by source: India's MEA table says 60 days, Samoa immigration says a 90-day Visitor Permit on arrival. Plan for 60 days and check the stamp you receive. Rule as read on 2026-10-16.",
-   "Extending beyond the permit needs an application on form MPMC100 with an onward ticket and proof of funds; overstaying risks fines and removal.",
-   "Visa-free entry is for tourism or visiting only; work or study needs an entry permit approved before travel.",
-   "The MEA page blocks automated checks and the Samoa immigration page returned an error to a script, so details were taken from search results."
+   "Official sources conflict: Indian MEA and Samoa Tourism say less than 60 days without an entry permit; Samoa Immigration says a free 90-day Visitor Permit on arrival. Confirm the duration with Immigration and check the arrival stamp.",
+   "An extension requires the temporary residence form MPMC100, an onward ticket, proof of funds and accommodation details.",
+   "Work is not permitted on a Visitor Permit. Work or study requires the appropriate permit."
   ],
   "unverified": [
-   "Exact stay for Indian passport holders (60 vs 90 days)",
+   "Exact permitted stay for Indian passport holders because official sources conflict on 60 versus 90 days",
    "Departure tax amount",
-   "Whether fingerprints or photos are taken at the border",
-   "Any end date of the exemption (none found)"
+   "Whether fingerprints or photos are taken at the border"
   ],
   "sources": [
-   "https://mpmc.gov.ws/divisions/immigration/permits-2",
-   "https://www.mea.gov.in/vffin"
+   "https://mpmc.gov.ws/divisions/immigration/attheborder/",
+   "https://mpmc.gov.ws/divisions/immigration/permits-2/",
+   "https://www.mea.gov.in/vffin",
+   "https://www.samoa.travel/samoa-travel-advice/faqs/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-08",
   "confidence": "partial"
  },
  {
