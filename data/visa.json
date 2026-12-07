@@ -481,14 +481,19 @@
       "name": "San Marino",
       "trip": "FGH",
       "category": "visa_required",
-      "rule": "Covered by the Schengen visa.",
+      "rule": "San Marino does not issue its own entry visas. Indian ordinary passport holders need the appropriate Schengen visa to reach it through Italy. A short Schengen stay is limited to 90 days in any 180-day period, and the passport must remain valid at least 3 months after leaving Schengen. A stay in San Marino exceeding 30 days requires an application for a stay permit at the Gendarmerie Foreigners Office.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.esteri.sm/pub1/EsteriSM/en/Servizi-per-utenza/Informazioni-per-chi-visita-SMR.html",
+        "https://www.esteri.sm/pub1/EsteriSM/en/Servizi-per-utenza/Permessi-di-Soggiorno-e-Residenze.html",
+        "https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/paesi_soggetti_visto/",
+        "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+        "https://www.visitsanmarino.com/pub1/VisitSM/en/contenuto/About-San-Marino/FORMALITA--DI-FRONTIERA.html"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-08",
+      "note": "San Marino foreign ministry confirms the Schengen access requirement and the stay-permit threshold of more than 30 days. Italy lists Indian ordinary passports as visa-required. Local INR visa fees and service charges remain UNVERIFIED.",
+      "confidence": "official"
     },
     {
       "country": "Slovenia",
@@ -1272,14 +1277,18 @@
       "name": "Samoa",
       "trip": "O",
       "category": "visa_free",
-      "rule": "Free entry permit on arrival, 60 to 90 days (sources differ, use 60).",
+      "rule": "Visa-free for a short tourist visit. Indian MEA and Samoa Tourism say stays under 60 days; Samoa Immigration says a free 90-day Visitor Permit is issued on arrival using the arrival card. Confirm the permitted stay before travel. Passport must be valid at least 6 months beyond the intended stay; carry an onward or return ticket, any visa needed for the next destination, accommodation details and proof of funds.",
       "easedBy": [],
       "status": "probable",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://mpmc.gov.ws/divisions/immigration/attheborder/",
+        "https://mpmc.gov.ws/divisions/immigration/permits-2/",
+        "https://www.mea.gov.in/vffin",
+        "https://www.samoa.travel/samoa-travel-advice/faqs/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-08",
+      "note": "Official sources still conflict on 60 versus 90 days. Samoa Immigration border and permit pages were read directly on 2026-12-08. Confirm the permitted duration with Immigration before booking a stay of 60 days or more.",
+      "confidence": "partial"
     },
     {
       "country": "Bahamas",
@@ -1632,16 +1641,16 @@
       "name": "Saint Vincent and the Grenadines",
       "trip": "S",
       "category": "visa_free",
-      "rule": "Visa not required. MEA says 30 days (tourist and business, no extension), Wikipedia says 3 months; officers decide on arrival. Need passport valid 6 months, return ticket, accommodation proof, funds.",
+      "rule": "Visa not required for Indian ordinary passport holders for tourism or business. Indian MEA lists up to 30 days, normally without extension, while the SVG Tourism Authority lists a three-month visitor permit for other international countries and an extension process. Confirm the permitted stay with immigration before travel. MEA requires a passport valid at least 6 months from entry, a return ticket, accommodation and sufficient funds; immigration decides the stay on arrival.",
       "easedBy": [],
       "status": "probable",
       "sources": [
         "https://www.mea.gov.in/vffin",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
-        "https://security.gov.vc/security/index.php?option=com_content&view=article&id=708%3Aentry-visa-application-form&catid=70&Itemid=426"
+        "https://discoversvg.com/travel/getting-to-svg/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-08",
+      "note": "Official sources conflict on duration and extensions: Indian MEA says 30 days with no extension normally; SVG Tourism Authority says three months for other international countries and describes extensions. MEA carries an accuracy disclaimer and dates its underlying information to 2 February 2026. Destination immigration could not be read because of a certificate-chain error.",
+      "confidence": "partial"
     },
     {
       "country": "Grenada",
@@ -2835,19 +2844,20 @@
       "name": "Sao Tome and Principe",
       "trip": "V",
       "category": "evisa",
-      "rule": "Indian passport holders need a visa (the visa-free 15 day list covers UK, US, Canada, EU, CPLP nationals; Indians are not on it per secondary sources). A visa must be obtained before arrival via the e-visa portal (evisa.st, processing about 7 days) or an embassy, plus a EUR 20 cash fee at São Tomé airport for those needing a visa (Principe Collection FAQ). Standard visa: 30 day stay, single entry, passport valid 12 months (saotomeislands.com, a private eVisa site). Per the Principe Collection FAQ a valid US or Schengen visa in the passport (and per VisaHQ a Schengen visa or permit held in the US) gives the 15 day visa waiver program; wording is inconsistent, so treat as probable only and confirm before flying. Yellow fever certificate: UNVERIFIED.",
+      "rule": "Advance entry authorization can be requested through the official SMF eVisaST portal. The portal states 7 working days for a response, passport validity at least 3 months beyond the permitted stay, a mandatory return ticket and proof of funds of EUR 100 per day at the border. Payment is made at the border. Indian ordinary-passport visa exemptions and the reported 15-day waiver for US or Schengen visa holders remain UNVERIFIED against a readable official nationality list. The Indian visa fee, permitted tourist stay and number of entries remain UNVERIFIED.",
       "easedBy": [
         "US",
         "SC"
       ],
       "status": "probable",
       "sources": [
-        "https://www.principecollection.com/en/faq/visa-requirements",
-        "https://saotomeislands.com/evisa/visa-policy.html",
-        "https://en.wikipedia.org/wiki/Visa_policy_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe"
+        "http://www.smf.st/evisa/index.php",
+        "http://www.smf.st/fq.php",
+        "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/entry-requirements"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: no government immigration page read; US and Schengen easing comes from a hotel FAQ; fee and yellow fever rule unconfirmed. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-08",
+      "note": "Official SMF portal opened over HTTP and is independently linked by GOV.UK. HTTPS has an expired certificate. The previous 12-month passport-validity and 5-business-day processing claims are not supported by the official portal: it states 3 months beyond the permitted stay and 7 working days. Indian exemption eligibility, visa fee and tourist stay remain UNVERIFIED.",
+      "confidence": "partial"
     },
     {
       "country": "Comoros",

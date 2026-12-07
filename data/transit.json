@@ -942,8 +942,8 @@
   "country": "San Marino",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No commercial airport in San Marino, so airside transit does not apply. No published transit rule found; entry is through Italy, so treat as needing a Schengen visa.",
-   "maxHours": "UNVERIFIED",
+   "rule": "San Marino is reached by road through Italy; official tourism guidance directs air passengers to Rimini, Bologna or Ancona airports in Italy. A San Marino airport-transit exemption is not applicable to this journey. Any airside connection rules must be checked for the actual Italian or other transit airport.",
+   "maxHours": "Not applicable to San Marino",
    "conditions": []
   },
   "landside": {
@@ -953,21 +953,21 @@
    "scheme": "none"
   },
   "easedBy": [],
-  "landTransit": "Not applicable",
-  "howToGet": "Not applicable for airside transit. For leaving the airport, apply for a Schengen visa at the country's embassy or visa centre in India.",
+  "landTransit": "Travel to San Marino passes through Italy and requires the appropriate Schengen entry authorization.",
+  "howToGet": "Obtain the appropriate Schengen entry visa from the competent main-destination consulate before travel. An airport transit visa alone does not permit entry into Italy for the road journey to San Marino.",
   "fee": "Not applicable",
   "warnings": [
    "Reached via Rimini or Bologna in Italy; leaving the airport needs a Schengen visa."
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en"
+   "https://www.visitsanmarino.com/pub1/VisitSM/en/contenuto/Pianifica-il-viaggio/COME-ARRIVARE.html",
+   "https://www.esteri.sm/pub1/EsteriSM/en/Servizi-per-utenza/Informazioni-per-chi-visita-SMR.html",
+   "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-08",
+  "confidence": "partial",
   "unverified": [
-   "Any San Marino-specific rule",
-   "Maximum airside layover length",
-   "Any exemptions for Indians with US or other visas"
+   "Airport-transit visa requirements and exemptions for the actual connecting airport and routing, including Italy airside-only connections"
   ]
  },
  {
@@ -2697,25 +2697,30 @@
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "No published transit rule found; treat as needing the entry visa rule for Indian passports.",
+   "visaNeeded": "no",
+   "rule": "For a landside stop, the normal visitor entry requirements apply. Samoa Immigration issues a free Visitor Permit on arrival, subject to passport validity, onward travel, next-country entry permission, accommodation and funds. Official sources conflict on 60 versus 90 days for the permitted visit.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "Normal visitor admission, not a separately verified transit scheme"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
   "howToGet": "Samoa Immigration or nearest mission.",
-  "fee": "UNVERIFIED",
+  "fee": "Normal Visitor Permit on arrival is free; any separate airside transit fee is UNVERIFIED.",
   "warnings": [
-   "Not a realistic connection from India.",
-   "Check entry visa requirement before planning a stop."
+   "A separate airside transit exemption, maximum connection time and terminal procedures were not verified.",
+   "Check transit visa requirements for the countries used to reach Samoa."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://mpmc.gov.ws/divisions/immigration/attheborder/",
+   "https://mpmc.gov.ws/divisions/immigration/permits-2/",
+   "https://www.mea.gov.in/vffin"
+  ],
+  "lastChecked": "2026-12-08",
+  "confidence": "partial",
   "unverified": [
-   "Transit rule",
-   "Entry rule for Indians"
+   "Separate airside transit rule and maximum permitted connection time",
+   "Whether baggage can be transferred without immigration clearance",
+   "Exact visitor stay because official sources conflict on 60 versus 90 days"
   ]
  },
  {
@@ -3504,10 +3509,10 @@
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Entry visa status for Indian passport not confirmed in this check",
+   "visaNeeded": "no",
+   "rule": "Normal visa-free visitor entry is available to Indians according to MEA. Its 30-day stay and no-extension wording conflicts with SVG Tourism Authority information on three-month visitor permits for other international countries and extensions. Confirm the permitted stay with immigration; carry a passport valid 6 months from entry, return ticket, accommodation and funds. A separate transit scheme remains UNVERIFIED.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "Normal visa-free entry, not a separately verified transit scheme"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
@@ -3518,14 +3523,16 @@
    "Verify entry rules before any stop"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Saint_Vincent_and_the_Grenadines"
+   "https://www.mea.gov.in/vffin",
+   "https://discoversvg.com/travel/getting-to-svg/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-08",
+  "confidence": "partial",
   "unverified": [
-   "Official page blocked or not reachable; only Wikipedia visa-policy summary read, so rule is secondary evidence",
-   "Airside rule",
-   "Entry rule for Indians"
+   "Separate airside transit rule and maximum connection time",
+   "Airport transfer and baggage-recheck arrangements",
+   "Destination government transit page could not be read because of a certificate-chain error",
+   "Visitor duration and extensions because official sources conflict"
   ]
  },
  {
