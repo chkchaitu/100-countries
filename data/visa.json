@@ -197,19 +197,20 @@
       "name": "Saudi Arabia",
       "trip": "C",
       "category": "conditional",
-      "rule": "India is not on the official tourist e-visa list. An e-visa or visa on arrival is for holders of a valid US, UK or Schengen visa; otherwise embassy visa or the package-visa pilot (about SAR 4,000 minimum). Sources disagree, so confirm before planning.",
+      "rule": "Indian ordinary passport holders with a valid US, UK or Schengen business or tourist visa that has been used at least once are eligible for a Saudi visa on arrival, according to India's Ministry of External Affairs. The visa stamp must be clearly visible; a digital stamp is not accepted. Direct tourist eVisa eligibility for other Indian passport holders, the alternative application route and fees remain UNVERIFIED.",
       "easedBy": [
         "US",
         "UK",
         "SC"
       ],
-      "status": "uncertain",
+      "status": "probable",
       "sources": [
-        "https://www.atlys.com/en-IT/visa/saudi-visa",
-        "https://www.bajajfinserv.in/insurance/saudi-arabia-visa-for-indians"
+        "https://www.mea.gov.in/vffin",
+        "https://visa.visitsaudi.com/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-13",
+      "note": "The conditional visa-on-arrival route is confirmed on the official MEA page. The Saudi eVisa portal returned 403, so direct eVisa eligibility, fees, processing and the previously claimed SAR 4,000 package route were not verified. Confirm with the Saudi authorities before booking.",
+      "confidence": "partial"
     },
     {
       "country": "Jordan",
@@ -605,7 +606,7 @@
       "name": "Serbia",
       "trip": "FGH",
       "category": "conditional",
-      "rule": "Visa-free (90 days in 6 months, within the validity) for holders of a valid Schengen, EU-state, UK or US visa or residence permit.",
+      "rule": "Visa required for Indian ordinary passports unless exempt. Holders of a valid Schengen, UK, EU member-state or US visa, or a residence permit issued by a Schengen country, EU member state or the US, may enter, transit and stay up to 90 days in six months, within the validity of that document.",
       "easedBy": [
         "US",
         "SC",
@@ -613,10 +614,13 @@
       ],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/indija",
+        "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-requirements",
+        "https://newdelhi.mfa.gov.rs/en/citizens/frequently-asked-questions"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-13",
+      "note": "The MFA exemption lists UK visas but not UK residence permits. The New Delhi embassy FAQ specifies multiple-entry US, UK or Schengen visas. Confirm that your exact document qualifies before travel.",
+      "confidence": "official"
     },
     {
       "country": "Bosnia and Herz.",
@@ -1172,14 +1176,17 @@
       "name": "Seychelles",
       "trip": "M",
       "category": "visa_free",
-      "rule": "Visa-free via the Electronic Border System; register online about 10 days before flying (about EUR 10.90) with proof of funds and a return ticket.",
+      "rule": "Visa-free, with a mandatory online Travel Authorisation before departure (standard EUR 10.90; apply up to 10 days before the flight). A free visitor permit is issued on arrival for up to three months, subject to return or onward ticket, confirmed accommodation and funds of at least USD 150 per day. Passport must remain valid through the stay and return to the country of origin or residence.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://mfa.gov.sc/travelling-to-seychelles",
+        "https://www.ics.gov.sc/visa-and-travel/visiting-seychelles",
+        "https://www.ics.gov.sc/permits/visitors-permit"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-13",
+      "note": "Visitor permit initially valid for up to three months. Extensions of up to three months at a time are possible, to twelve months total; extension fees apply.",
+      "confidence": "official"
     },
     {
       "country": "Egypt",
@@ -2205,16 +2212,18 @@
       "name": "Senegal",
       "trip": "U",
       "category": "visa_free",
-      "rule": "Visa free for Indian ordinary passport holders for stays up to 90 days (per aggregator sources; no official Senegal page naming India was readable). Need passport valid at least 6 months, return or onward ticket. Yellow fever certificate: not mandatory for entry per Discover Senegal tourism page, but vaccination strongly recommended; Indian rules separately require a certificate on return from yellow fever risk countries, so carry one. Policy watch: in July 2025 Senegal's Council of Ministers backed a mandatory e-visa on a reciprocity basis for nationals of countries that demand visas from Senegalese; India requires visas from Senegalese, so India may be affected. As of mid September 2026 no start date, fee or country list was published officially. Entry via Dakar Blaise Diagne airport (DSS). No US/UK/Schengen/Canada visa waiver or easing applies.",
+      "rule": "Visa free for Indian ordinary passport holders for stays of less than 3 months, according to Senegal's foreign ministry, which explicitly lists India (Inde). India's MEA lists a 90-day visa-free period. Passport must have at least 6 months validity. Carry evidence of return or onward travel and accommodation. Yellow fever vaccination is recommended; an entry certificate is required for arrivals from yellow fever risk countries, including qualifying transits, not for direct travel from India.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
-        "https://discover-senegal.com/visa-health-safety",
-        "https://www.riotimesonline.com/senegal-visa-residency",
-        "https://www.peninsulavisa.com/visa-requirements/india-to-senegal"
+        "https://www.diplomatie.gouv.sn/visiter-le-senegal",
+        "https://diplomatie.gouv.sn/index.php/demande-de-visa",
+        "https://www.mea.gov.in/vffin",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Senegal planned a reciprocal e-visa (announced July 2025, no start date found). UNVERIFIED: no official Senegal government or embassy page read; the 90 day free stay for India and the possible reciprocal e-visa both need checking with the Senegal embassy in New Delhi before booking. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-13",
+      "note": "Senegal's official foreign ministry visa pages explicitly list India as exempt for stays of less than 3 months and require at least 6 months passport validity. MEA independently lists 90 days. The previously mentioned reciprocal eVisa proposal was not established as an implemented rule in this check. Border fees and any future policy change remain UNVERIFIED.",
+      "confidence": "official"
     },
     {
       "country": "Côte d'Ivoire",
