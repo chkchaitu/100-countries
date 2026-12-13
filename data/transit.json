@@ -1203,7 +1203,7 @@
   "country": "Serbia",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No published airside transit rule for Indians found. Serbia's foreign ministry says holders of a valid Schengen, UK, EU member state or US visa may enter, transit and stay up to 90 days in six months without a visa. Without one, treat as needing a Serbian visa.",
+   "rule": "UNVERIFIED for remaining solely airside. The MFA permits visa-exempt entry, transit and stays up to 90 days in six months with a valid Schengen, UK, EU member-state or US visa, or a Schengen, EU or US residence permit, within its validity. This does not establish a separate airside visa requirement.",
    "maxHours": "UNVERIFIED",
    "conditions": [
     "Valid Schengen, UK, EU or US visa for the visa-free route"
@@ -1211,7 +1211,7 @@
   },
   "landside": {
    "visaNeeded": "depends",
-   "rule": "Visa-free for Indian citizens only if they hold a valid Schengen, UK, EU member state or US visa (within its validity); otherwise a Serbian visa is needed.",
+   "rule": "Visa required for Indian ordinary passports unless exempt. Holders of a valid Schengen, UK, EU member-state or US visa, or a residence permit issued by a Schengen country, EU member state or the US, may enter, transit and stay up to 90 days in six months, within the validity of that document.",
    "maxHours": "Up to 90 days in six months under the visa-free route",
    "scheme": "none"
   },
@@ -1221,20 +1221,21 @@
   ],
   "landTransit": "Not applicable",
   "howToGet": "Serbian visa: online at welcometoserbia.gov.rs or at a Serbian embassy, per the MFA page.",
-  "fee": "UNVERIFIED",
+  "fee": "Visa C: EUR 92 (INR 9,240) for the adult Indian application route, per the New Delhi embassy FAQ; any separate airport-transit fee is UNVERIFIED.",
   "warnings": [
    "Serbia is a visa-free entry route for Indians with Schengen or US visas, not a transit rule.",
    "Proof of funds may be asked at entry."
   ],
   "sources": [
-   "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-requirements"
+   "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-requirements",
+   "https://newdelhi.mfa.gov.rs/en/citizens/frequently-asked-questions"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-13",
   "confidence": "partial",
   "unverified": [
    "Airside transit visa rule for Indians",
-   "Visa fee",
-   "Whether the Schengen category covers all Schengen visa types"
+   "Any separate airport-transit visa fee",
+   "Exact eligible visa types: embassy FAQ specifies multiple entries"
   ]
  },
  {
@@ -2522,7 +2523,7 @@
   "landside": {
    "visaNeeded": "no",
    "rule": "No visa needed, but every visitor must hold a Travel Authorisation through the Seychelles Electronic Border System and receives a free Visitor's Permit on arrival.",
-   "maxHours": "UNVERIFIED",
+   "maxHours": "Up to three months under the normal visitor permit",
    "scheme": "none; normal visitor's permit"
   },
   "easedBy": [],
@@ -2531,18 +2532,18 @@
   "fee": "EUR 10.90 standard Travel Authorisation (Ministry of Foreign Affairs page); visitor's permit free",
   "warnings": [
    "Travel Authorisation must be done before the layover if you leave the airport.",
-   "Stay length for Indians varies by source (30 vs 90 days), check on the official portal.",
+   "Visitor permit initially allows up to three months, subject to entry conditions.",
    "Airside exemption not confirmed."
   ],
   "sources": [
    "https://mfa.gov.sc/travelling-to-seychelles",
-   "https://seychelles.govtas.com/en"
+   "https://seychelles.govtas.com/en",
+   "https://www.ics.gov.sc/permits/visitors-permit"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-13",
   "confidence": "partial",
   "unverified": [
-   "Airside transit rule",
-   "Visitor's permit duration for Indians"
+   "Airside transit rule"
   ]
  },
  {

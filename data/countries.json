@@ -852,8 +852,8 @@
    },
    {
     "name": "AlUla",
-    "note": "Heritage sites",
-    "fee": "tickets from about ₹2,000 to ₹3,000"
+    "note": "Hegra guided tours available year-round; advance booking recommended. Self-driving and entering tombs are not allowed. The visitor centre exhibition opened on 6 December 2026 and is included in Hegra tour tickets.",
+    "fee": "Hegra day tours from SAR 95 per person"
    },
    {
     "name": "Al Khobar Corniche",
@@ -888,16 +888,22 @@
    }
   ],
   "cautions": [
-   "Gulf conflict since 28 Feb 2026 has not ended; US advisory Level 3; read mea.gov.in before booking",
-   "Unclear whether an Indian can get a plain tourist eVisa; budget about ₹12,000 for visa with insurance",
-   "IndiGo cancelled Riyadh, Jeddah, Dammam and Madinah flights; Houthi missiles hit Riyadh airport in Oct 2026"
+   "Check the latest Indian Embassy and MEA advisories before travel; the Embassy advisory attachment was not independently reverified in this pass.",
+   "The MEA confirms conditional visa on arrival for holders of previously used US, UK or Schengen business or tourist visas; other tourist routes and total visa costs remain UNVERIFIED.",
+   "Air India flights to Jeddah, Dammam and Riyadh are suspended through 31 December 2026. Akasa suspensions run through 10 January 2027 for Jeddah and 31 January 2027 for Riyadh. IndiGo announced select Jeddah and Madinah flights resumed on 27 November; its Riyadh and Dammam status after 7 December is UNVERIFIED."
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Saudi_Arabia"
+   "https://en.wikipedia.org/wiki/Saudi_Arabia",
+   "https://www.experiencealula.com/en/places-to-go/hegra",
+   "https://www.mea.gov.in/vffin",
+   "https://x.com/airindia/status/2126979651050582334",
+   "https://x.com/AkasaAir/status/2126613596646027664",
+   "https://x.com/IndiGo6E/status/2126341642131247146",
+   "https://www.eoiriyadh.gov.in/section/news/1700-hrs-13-10-2026/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-13",
+  "confidence": "partial",
   "iso": "sa",
   "currency": {
    "name": "Saudi riyal",
@@ -5198,8 +5204,8 @@
   "places": [
    {
     "name": "Vallee de Mai",
-    "note": "",
-    "fee": "about ₹2,100"
+    "note": "Open 08:30 to 16:30, last entry 15:30; closed 25 December and 1 January.",
+    "fee": "SCR 450"
    },
    {
     "name": "Anse Source d'Argent",
@@ -5241,10 +5247,11 @@
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Seychelles"
+   "https://en.wikipedia.org/wiki/Seychelles",
+   "https://www.sif.sc/vdm"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-13",
+  "confidence": "partial",
   "iso": "sc",
   "currency": {
    "name": "Seychellois rupee",
@@ -9990,8 +9997,8 @@
   ],
   "cautions": [
    "Yellow fever vaccination advised and an Indian-side certificate may be needed on return, malaria prophylaxis advised",
-   "Check MEA and local advisories for the Casamance region and the Mali border area (UNVERIFIED current status)",
-   "Planned reciprocal e-visa could change entry rules; re-check before booking"
+   "UK FCDO warns that JNIM has increasingly carried out attacks in southern and western Mali near Senegal's border. Check current security advice for remote and border travel.",
+   "Senegal foreign ministry still lists India as visa-exempt for stays of less than 3 months. An implemented reciprocal eVisa requirement was not verified."
   ],
   "neighbours": [
    "Mauritania",
@@ -10002,10 +10009,13 @@
   ],
   "sources": [
    "https://discover-senegal.com/visa-health-safety",
-   "https://www.riotimesonline.com/senegal-visa-residency"
+   "https://www.riotimesonline.com/senegal-visa-residency",
+   "https://www.bceao.int/en/content/history-cfa-franc",
+   "https://www.gov.uk/foreign-travel-advice/senegal/safety-and-security",
+   "https://www.diplomatie.gouv.sn/visiter-le-senegal"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-13",
+  "confidence": "partial",
   "trip": "U",
   "iso": "sn",
   "currency": {

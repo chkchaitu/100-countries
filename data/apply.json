@@ -3204,7 +3204,7 @@
  {
   "country": "Saudi Arabia",
   "route": "mixed",
-  "summary": "Saudi has an official tourist eVisa portal at visa.visitsaudi.com, but whether Indian passport holders qualify directly could not be confirmed. Secondary sources say Indians who hold a valid US, UK or Schengen visa that has been used once can get an eVisa or visa on arrival. Otherwise Indians apply through the Saudi visa application centre in India (VFS). Check eligibility on the official portal first.",
+  "summary": "The official MEA confirms Saudi visa on arrival for Indian ordinary passport holders with a valid US, UK or Schengen business or tourist visa used at least once. A clearly visible visa stamp is required and a digital stamp is not accepted. Direct eVisa eligibility and the application-centre route for other Indian passport holders remain UNVERIFIED. Check with Saudi authorities before applying or paying.",
   "applyLinks": [
    {
     "label": "Saudi eVisa portal (official)",
@@ -3217,10 +3217,6 @@
    {
     "label": "Saudi Ministry of Foreign Affairs visa portal",
     "url": "https://visa.mofa.gov.sa/"
-   },
-   {
-    "label": "VFS Global Saudi Arabia visa centre for India",
-    "url": "https://www.vfsglobal.com/saudi/india"
    }
   ],
   "formLinks": [],
@@ -3235,7 +3231,7 @@
    },
    {
     "item": "Valid US, UK or Schengen visa",
-    "note": "Only for the eligibility route for Indians. Secondary sources say it must have been used at least once."
+    "note": "For the conditional visa-on-arrival route: valid business or tourist visa used at least once, with a clearly visible visa stamp. MEA says a digital stamp is not accepted."
    },
    {
     "item": "Health insurance",
@@ -3257,28 +3253,29 @@
   "processing": "UNVERIFIED. eVisa is usually quick, VFS route can take several days.",
   "applyEarly": "UNVERIFIED. Official portal says the eVisa is one year, multiple entry, up to 90 days per stay.",
   "biometrics": "None for eVisa. Embassy or VFS route may need fingerprints, UNVERIFIED.",
-  "centres": "VFS Global Saudi centres in India, city list UNVERIFIED.",
+  "centres": "UNVERIFIED. The previously listed VFS Saudi India URL displays Page Not Found.",
   "warnings": [
-   "Indian passports are not on the plain eligibility list in secondary sources, so do not pay an agent before confirming on the official portal.",
-   "Final fee at checkout is higher than the headline visa fee because of insurance and VAT.",
-   "The US, UK or Schengen visa must be valid and used.",
+   "The Saudi eVisa portal returned 403, so direct online eligibility for Indians was not verified.",
+   "The conditional visa-on-arrival route requires a previously used qualifying business or tourist visa and a visible visa stamp; MEA says digital stamps are not accepted.",
+   "Fees, insurance charges and the correct application-centre route remain UNVERIFIED.",
    "Hajj is not covered by the tourist visa."
   ],
   "unverified": [
-   "Whether Indians can use the portal directly (visa.visitsaudi.com returned 403 to scripts)",
-   "Fees",
+   "Direct eVisa eligibility for Indian ordinary passport holders",
+   "Fees and insurance charges",
    "Processing time",
-   "VFS page contents and city list",
-   "Photo rules"
+   "Correct application-centre provider and India city list",
+   "Photo rules",
+   "Passport validity rule not independently reverified"
   ],
   "sources": [
    "https://www.visitsaudi.com/en/plan-your-trip/visa-regulations",
    "https://visa.visitsaudi.com/",
-   "https://www.vfsglobal.com/saudi/india",
-   "https://visa.mofa.gov.sa/"
+   "https://visa.mofa.gov.sa/",
+   "https://www.mea.gov.in/vffin"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-13",
+  "confidence": "partial"
  },
  {
   "country": "Oman",
@@ -12004,13 +12001,13 @@
    "notes": "Size from Ministry of Foreign Affairs page; background and file specs not confirmed",
    "status": "unverified"
   },
-  "fee": "Visa C (up to 90 days): 92 EUR (9,240 INR) per the Embassy of Serbia in New Delhi FAQ (page seen 2026-10-16); child under 12: 47 EUR; appeal 100 EUR",
+  "fee": "Visa C (up to 90 days): EUR 92 (INR 9,240); child under 12: EUR 47 (INR 4,722); appeal: EUR 100 (INR 10,045), per the Embassy of Serbia in New Delhi FAQ.",
   "processing": "UNVERIFIED",
   "applyEarly": "Third-party law firm says up to 3 months before travel; not confirmed on an official page. UNVERIFIED",
   "biometrics": "No fingerprints mentioned. For sticker visas, the passport is submitted at the Embassy in New Delhi with hard copies of the documents.",
   "centres": "New Delhi (Embassy of Serbia, Chanakyapuri). No visa centre in other Indian cities found.",
   "warnings": [
-   "Visa free entry for up to 90 days applies only with a valid Schengen, UK, EU or US visa or residence permit (multiple entry for the FAQ wording)",
+   "Visa-free entry for up to 90 days in six months applies to valid Schengen, UK, EU member-state or US visas, or Schengen, EU or US residence permits. The New Delhi FAQ specifies multiple-entry US, UK or Schengen visas; UK residence permits are not listed by the MFA.",
    "Online applications need an eID account first; apply only through gov.rs domains",
    "Incomplete applications are not accepted and the mission may ask for extra documents",
    "Confirm whether the portal currently offers the e-visa to Indian nationals; the list of eligible countries is limited"
@@ -12028,7 +12025,7 @@
    "https://newdelhi.mfa.gov.rs/en/citizens/frequently-asked-questions",
    "https://welcometoserbia.gov.rs/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-13",
   "confidence": "partial"
  },
  {
@@ -14856,22 +14853,26 @@
  {
   "country": "Senegal",
   "route": "visafree",
-  "summary": "Indian passport holders do not need a visa for a tourist stay of up to 90 days according to India's Ministry of External Affairs. Before travel check your passport has 6 months validity, carry a return ticket and accommodation details, and bring a yellow fever certificate if your route requires it. No official online arrival form was found, so do not pay any third-party 'Senegal visa' site.",
+  "summary": "Indian ordinary passport holders do not need a visa for a stay of less than 3 months: India (Inde) is explicitly listed by Senegal's foreign ministry. The Indian MEA lists the visa-free period as 90 days. Passport must have at least 6 months validity. Carry return or onward travel and accommodation evidence. Yellow fever requirements depend on the countries visited or transited.",
   "applyLinks": [
    {
-    "label": "Official Indian MEA list of visa facilities for Indian nationals (Senegal: 90 days)",
-    "url": "https://www.mea.gov.in/vffin"
+    "label": "Senegal foreign ministry: visa-exempt countries, including India",
+    "url": "https://www.diplomatie.gouv.sn/visiter-le-senegal"
    },
    {
-    "label": "Senegal foreign ministry (check entry rules and your nearest Senegal embassy)",
-    "url": "https://www.diplomatie.gouv.sn"
+    "label": "Senegal foreign ministry: visa application and exemptions",
+    "url": "https://diplomatie.gouv.sn/index.php/demande-de-visa"
+   },
+   {
+    "label": "Indian MEA: visa facilities for Indian ordinary passports",
+    "url": "https://www.mea.gov.in/vffin"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid at least 6 months beyond arrival (rule stated for foreign visitors by the UK government's summary of Senegal rules)"
+    "note": "At least 6 months validity, confirmed by Senegal foreign ministry."
    },
    {
     "item": "Return or onward ticket",
@@ -14907,13 +14908,11 @@
   "biometrics": "UNVERIFIED (Senegal airports are reported to take fingerprints and a photo, not confirmed on an official page)",
   "centres": "Not applicable",
   "warnings": [
-   "Stay limit 90 days per the MEA table (as on 2 February 2026 per its disclaimer). No end date for the exemption was found.",
-   "visasenegal.sn is now a parked domain for sale, not an official site. Beware of lookalike 'Senegal e-visa' or arrival-card sites.",
-   "The MEA page blocks automated checks, so the figure came from an official search snippet; confirm with the Senegal embassy before booking.",
-   "Overstay can lead to fines or refusal of future entry."
+   "Senegal foreign ministry states less than 3 months; MEA lists 90 days. Confirm the permitted exit date at entry.",
+   "No official online arrival form or implemented reciprocal eVisa requirement for Indian visitors was verified in this check. Avoid paying unverified third-party sites.",
+   "Return or onward travel and arranged accommodation evidence may be checked at the border."
   ],
   "unverified": [
-   "Official Senegal source naming India as visa-exempt",
    "Fees at the border",
    "Whether any online pre-registration exists",
    "Biometrics",
@@ -14922,10 +14921,12 @@
   "sources": [
    "https://www.diplomatie.gouv.sn",
    "https://www.gov.uk/foreign-travel-advice/senegal/entry-requirements",
-   "https://www.mea.gov.in/vffin"
+   "https://www.mea.gov.in/vffin",
+   "https://www.diplomatie.gouv.sn/visiter-le-senegal",
+   "https://diplomatie.gouv.sn/index.php/demande-de-visa"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-13",
+  "confidence": "partial"
  },
  {
   "country": "Seychelles",
@@ -14943,13 +14944,21 @@
    {
     "label": "Official Indian MEA list of visa facilities (Seychelles: 90 days, TA fee EUR 10 to 70)",
     "url": "https://www.mea.gov.in/vffin"
+   },
+   {
+    "label": "Seychelles Immigration: visiting and passport requirements",
+    "url": "https://www.ics.gov.sc/visa-and-travel/visiting-seychelles"
+   },
+   {
+    "label": "Seychelles Immigration: visitor permit duration and extensions",
+    "url": "https://www.ics.gov.sc/permits/visitors-permit"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Valid passport",
-    "note": "Used for the TA; passport validity rule not stated on the page opened, UNVERIFIED"
+    "note": "Must be valid for the intended stay until arrival back in the country of origin or residence."
    },
    {
     "item": "Selfie",
@@ -14973,7 +14982,7 @@
    },
    {
     "item": "Proof of funds",
-    "note": "Only sometimes asked for at the border"
+    "note": "At least USD 150 or equivalent per day for the stay, per Seychelles Immigration."
    },
    {
     "item": "Yellow fever certificate",
@@ -14995,21 +15004,21 @@
   "warnings": [
    "The TA is mandatory for everyone, including children, even though no visa is needed. Without it you may be refused boarding.",
    "Only use seychelles.govtas.com or the official Seychelles E-Border app; copycat sites charge far more.",
-   "Stay allowed: the MEA table says 90 days, a travel site says a 30-day permit on arrival, so UNVERIFIED. Extensions go through the immigration permits portal.",
-   "No end date for the exemption found. Rule as read on 2026-10-16."
+   "Initial visitor permit: up to three months, issued free of charge. Extensions can be granted for up to three months at a time, to twelve months total; each additional three-month period or part costs SCR 5,000.",
+   "No end date for visa-free entry is stated on the immigration pages read on 2026-12-13."
   ],
   "unverified": [
-   "Stay length for Indians (30 vs 90 days)",
-   "Passport validity requirement",
    "Selfie specification",
    "Border biometrics",
    "TA processing time on an official page"
   ],
   "sources": [
    "https://mfa.gov.sc/travelling-to-seychelles",
-   "https://seychelles.govtas.com/"
+   "https://seychelles.govtas.com/",
+   "https://www.ics.gov.sc/visa-and-travel/visiting-seychelles",
+   "https://www.ics.gov.sc/permits/visitors-permit"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-13",
   "confidence": "partial"
  },
  {
