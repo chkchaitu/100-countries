@@ -586,6 +586,23 @@
         "https://www.intercaribbean.com/weather-alerts/st-kitts-nevis-ebola-travel-advisory-2026.html",
         "https://www.sknis.gov.kn/2026/10/16/government-of-st-kitts-and-nevis-issues-updated-ebola-travel-advisory/"
       ]
+    },
+    {
+      "id": "sierra-leone-mandatory-health-declaration",
+      "country": "Sierra Leone",
+      "type": "entry",
+      "severity": "medium",
+      "title": "Health declaration mandatory within 72 hours before arrival and departure",
+      "summary": "Effective 18 June 2026, all travellers, including foreign visitors, must register and submit the Health Declaration and Travel Information Form through the Sierra Leone Health Travel Portal within 72 hours before travel. Travellers must keep the confirmation QR code or reference number and present it when requested. Inaccurate or misleading information may result in delays, denial of entry or departure clearance, or additional screening.",
+      "since": "2026-06-18",
+      "until": "",
+      "lastChecked": "2026-12-14",
+      "sourceLevel": "official",
+      "sources": [
+        "https://webadmin.npha.gov.sl/Files/Travel%20Advisory.pdf",
+        "https://npha.gov.sl/",
+        "https://poep.npha.gov.sl/"
+      ]
     }
   ]
 }

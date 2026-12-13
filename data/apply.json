@@ -890,7 +890,7 @@
  {
   "country": "Singapore",
   "route": "agency",
-  "summary": "Indian citizens need a visa. You cannot apply directly: submit Form 14A, passport and 2 photos to an Authorised Visa Agent in India, who files online with the Singapore High Commission. Pay the processing fee and agent service fee when you apply, then wait for the result.",
+  "summary": "Indian citizens need a visa. The High Commission in New Delhi accepts applications through its Authorised Visa Agents, who file online. ICA also allows online submission by an eligible local contact with Singpass. For the India agent route, submit signed Form 14A, a passport valid at least 6 months on entry and 2 recent colour photographs.",
   "applyLinks": [
    {
     "label": "High Commission of Singapore, New Delhi: visa information and agent list",
@@ -901,8 +901,8 @@
     "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements"
    },
    {
-    "label": "Authorised Visa Agents list (PDF, updated 2 July 2026)",
-    "url": "https://isomer-user-content.by.gov.sg/226/f6c58207-d1c8-4fcc-b7d8-47ad7d707776/Updated%20AVAs%20List%20Year%2002%20July%202026.pdf"
+    "label": "High Commission: current Authorised Visa Agents list and covered states",
+    "url": "https://new-delhi.mfa.gov.sg/consular-services/visa-information/authorised-visa-agents/"
    }
   ],
   "formLinks": [
@@ -948,27 +948,28 @@
    "notes": "Full face, upper shoulders visible, eyes open, hair not covering eyebrows or eyes, no glare on spectacles, avoid white headgear or plain white clothing (religious headgear allowed if face is visible)",
    "status": "verified"
   },
-  "fee": "INR 2100 non-refundable visa processing fee per application, plus agent service fee of up to INR 1300 (High Commission page, last updated 11 August 2026 per search result)",
-  "processing": "Generally 3 to 5 working days, some take longer (High Commission page)",
+  "fee": "INR 2100 non-refundable visa processing fee per application, plus an agent service fee of up to INR 1300. All fees are paid on application.",
+  "processing": "Generally 3 to 5 working days, excluding submission day, weekends and public holidays. Some applications take longer.",
   "applyEarly": "UNVERIFIED on the official page; it says you need not buy a flight before applying",
   "biometrics": "None stated; submission is through the agent",
-  "centres": "Authorised Visa Agents across India (see the official agent list PDF, not opened); High Commission is in New Delhi",
+  "centres": "The New Delhi High Commission agent page lists Delhi NCR, West Bengal, Rajasthan, Uttar Pradesh, Punjab and Nepal. Consult the current official list for individual agents; other Singapore missions may cover other areas.",
   "warnings": [
-   "Applications go only through Authorised Visa Agents, so check the agent is on the official list.",
+   "For the India agent route, use an Authorised Visa Agent on the official list. ICA also allows an eligible local contact with Singpass to submit online.",
    "Do not buy a flight ticket before the visa is approved; the fee is non-refundable even if refused.",
    "A visa does not guarantee entry; officers at the checkpoint decide entry and length of stay.",
    "Incomplete forms or documents can cause rejection or delay."
   ],
   "unverified": [
    "Exact apply-early window",
-   "Agent city list (PDF not opened)",
+   "Individual agent entries in the linked PDF could not be read",
    "Extra supporting documents such as bank statements"
   ],
   "sources": [
    "https://new-delhi.mfa.gov.sg/consular-services/visa-information",
-   "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements"
+   "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+   "https://new-delhi.mfa.gov.sg/consular-services/visa-information/authorised-visa-agents/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-14",
   "confidence": "official"
  },
  {
@@ -12031,7 +12032,7 @@
  {
   "country": "Sierra Leone",
   "route": "online",
-  "summary": "Apply on the Government of Sierra Leone eVisa system (evisa.sl): create an application, upload passport and photo, pay online and print the approval. Each traveller needs a separate visa, including children. No Sierra Leone mission in India was found, so there is no embassy route confirmed from India.",
+  "summary": "Sierra Leone Immigration directs eVisa applicants to evisa.sl. Use the official portal and authorised payment channels. The portal renders only a JavaScript shell here, so the detailed submission process, Indian eligibility and fee remain UNVERIFIED. Separately, all arrivals and departures must complete the official health declaration within 72 hours before travel.",
   "applyLinks": [
    {
     "label": "Apply for the Sierra Leone e-visa (official eVisa system)",
@@ -12046,7 +12047,7 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Typically valid at least 6 months (from a non official tour operator page, so UNVERIFIED)"
+    "note": "Sierra Leone Immigration advises at least 6 months validity before travel"
    },
    {
     "item": "Passport style photo",
@@ -12062,7 +12063,7 @@
    },
    {
     "item": "Yellow fever vaccination certificate",
-    "note": "Commonly checked on arrival; confirm with the Ministry of Health"
+    "note": "CDC lists a yellow fever certificate as required for all travellers, including direct arrivals from India"
    }
   ],
   "photo": {
@@ -12075,27 +12076,31 @@
   "fee": "UNVERIFIED (the official portal renders only in a browser). Do not rely on agent pages.",
   "processing": "UNVERIFIED",
   "applyEarly": "UNVERIFIED",
-  "biometrics": "UNVERIFIED. Biometrics are likely taken at the airport on arrival (not confirmed).",
+  "biometrics": "UNVERIFIED. No current official biometric procedure was readable.",
   "centres": "No Sierra Leone mission in India found. UNVERIFIED",
   "warnings": [
-   "Use only evisa.sl; many agent sites charge extra service fees",
-   "Each traveller, including infants, needs a separate visa",
-   "Print the approval and carry it with your passport",
-   "Check yellow fever certificate rules before travel"
+   "Use the evisa.sl portal linked by Sierra Leone Immigration and avoid unverified third parties",
+   "Confirm the visa document checklist, Indian eligibility and payment amount in the official portal before applying",
+   "Carry the required yellow fever vaccination certificate",
+   "Submit the mandatory health declaration at poep.npha.gov.sl within 72 hours before arrival or departure; retain the confirmation QR code or reference number"
   ],
   "unverified": [
-   "Fee",
-   "Processing time",
-   "Photo specs",
-   "Document list",
-   "Whether India has a covering mission",
+   "Indian visa eligibility and fee",
+   "Processing time and apply-early window",
+   "Photo specifications and complete visa document list",
+   "Biometric procedure",
+   "Covering Sierra Leone mission for applicants in India",
    "Portal content is JavaScript only"
   ],
   "sources": [
-   "https://www.evisa.sl/"
+   "https://www.evisa.sl/",
+   "https://slid.gov.sl/faq",
+   "https://slid.gov.sl/notices",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sierra-leone",
+   "https://webadmin.npha.gov.sl/Files/Travel%20Advisory.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-14",
+  "confidence": "partial"
  },
  {
   "country": "Slovakia",
@@ -12157,9 +12162,9 @@
    "notes": "Full face, non smiling, no sunglasses or hat; a photo booth is available at the centre if rejected",
    "status": "verified"
   },
-  "fee": "Visa fee 90 EUR adult, 45 EUR child 6 to 12, plus a service charge of 30 EUR (incl. GST) per the Slovakia visa page on VFS (seen 2026-10-16); the page says the same fee applies to all tourist categories",
-  "processing": "15 working days from receipt at the Embassy (transit time between centre and Embassy not counted)",
-  "applyEarly": "UNVERIFIED (Schengen rule: up to 6 months before travel, but not confirmed for this mission)",
+  "fee": "Schengen short-stay visa: EUR 90 adult, EUR 45 child aged 6 to 12, subject to exemptions. Current India visa-centre service charge and INR conversion: UNVERIFIED against a readable government source.",
+  "processing": "Normally 15 days; may extend to 45 days if a more detailed examination or additional documents are required under the EU Schengen rules.",
+  "applyEarly": "Submit at least 15 days before the intended journey and no earlier than 6 months beforehand, under the EU Schengen rules.",
   "biometrics": "Yes. Fingerprints at the visa application centre; children under 12 are exempt.",
   "centres": "Delhi, Mumbai, Bangalore (BLS Slovakia centres)",
   "warnings": [
@@ -12169,17 +12174,17 @@
    "Slovakia and VFS pages both exist; the BLS site is the one carrying the current booking system"
   ],
   "unverified": [
-   "How early to apply",
-   "Exact photo dimensions",
-   "Embassy page blocks automated checks (403)",
-   "Whether VFS or BLS currently runs the centres: both pages are live, BLS is the one the Embassy names"
+   "Current India visa-centre service charge and INR conversion were not confirmed against a readable government source.",
+   "The Slovak Embassy New Delhi page returned HTTP 403. Current appointment provider, centre cities, mission-specific checklist and printed photo dimensions remain UNVERIFIED."
   ],
   "sources": [
    "https://blsslovakiavisa.com/india",
    "https://visa.vfsglobal.com/one-pager/slovakia/india/english/",
-   "https://www.mzv.sk/en/web/dilli-en/visa-and-services/schengen-visa"
+   "https://www.mzv.sk/en/web/dilli-en/visa-and-services/schengen-visa",
+   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+   "https://www.gov.si/assets/predstavnistva/new-delhi/Schengen_Common-Information-Sheet-April-2024_0.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-14",
   "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
@@ -12226,7 +12231,7 @@
    },
    {
     "item": "Travel medical insurance",
-    "note": "Mandatory for Schengen; must cover emergency care and repatriation"
+    "note": "At least EUR 30000 cover for emergency medical assistance, hospitalisation and repatriation, valid throughout the Schengen area for the entire stay."
    },
    {
     "item": "Flight reservation and accommodation proof",
@@ -12256,9 +12261,9 @@
    "notes": "The EU rule is an ICAO compliant photo; the VFS page is JavaScript only",
    "status": "unverified"
   },
-  "fee": "Schengen C visa 90 EUR per the Embassy of Slovenia consular fee list (seen 2026-10-16); appeal 153 EUR. VFS service charge UNVERIFIED",
-  "processing": "UNVERIFIED (Schengen rule: usually up to 15 calendar days)",
-  "applyEarly": "UNVERIFIED (Schengen rule: up to 6 months before travel)",
+  "fee": "Schengen C visa: EUR 90 adult and EUR 45 child aged 6 to 12, subject to exemptions. Embassy fees are payable in INR at the monthly exchange rate; UPI or bank transfer, not cash. VFS service charge UNVERIFIED.",
+  "processing": "Normally 15 calendar days after lodging a complete application; may extend to 45 calendar days if additional examination or documents are required.",
+  "applyEarly": "As a rule, lodge at least 15 calendar days before the intended visit and up to 6 months before travel.",
   "biometrics": "Yes. Fingerprints are part of the application where applicable (per the Embassy checklist); taken at the application centre.",
   "centres": "UNVERIFIED (VFS page is JavaScript only; check the list on the VFS Slovenia page)",
   "warnings": [
@@ -12268,18 +12273,18 @@
    "Pay embassy fees by UPI or bank transfer only; the embassy does not take cash"
   ],
   "unverified": [
-   "VFS service charge",
-   "Processing time",
-   "Photo specs",
-   "Application centre cities",
-   "VFS pages are JavaScript only"
+   "VFS service charge and current INR conversion",
+   "Exact printed short-stay photo dimensions; the embassy confirms ICAO compliance only",
+   "Current application-centre cities and live booking availability: VFS application and appointment pages returned HTTP 403"
   ],
   "sources": [
    "https://www.gov.si/en/representations/embassy-new-delhi/visa-information/",
    "https://www.vfsglobal.com/slovenia/india/pdf/checklist-for-short-stay-visa.pdf",
-   "https://visa.vfsglobal.com/ind/en/svn/apply-visa"
+   "https://visa.vfsglobal.com/ind/en/svn/apply-visa",
+   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+   "https://www.gov.si/assets/predstavnistva/new-delhi/Schengen_Common-Information-Sheet-April-2024_0.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-14",
   "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
