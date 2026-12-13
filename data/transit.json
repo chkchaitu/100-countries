@@ -993,9 +993,12 @@
    "Changing airports or terminals outside the transit area counts as entry."
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en"
+   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
+   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+   "https://www.gov.si/assets/predstavnistva/new-delhi/Schengen_Common-Information-Sheet-April-2024_0.pdf",
+   "https://www.gov.si/en/representations/embassy-new-delhi/visa-information/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-14",
   "confidence": "partial",
   "unverified": [
    "Maximum airside layover length",
@@ -1090,9 +1093,11 @@
    "Changing airports or terminals outside the transit area counts as entry."
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en"
+   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
+   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+   "https://www.gov.si/assets/predstavnistva/new-delhi/Schengen_Common-Information-Sheet-April-2024_0.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-14",
   "confidence": "partial",
   "unverified": [
    "Maximum airside layover length",
@@ -3640,10 +3645,14 @@
  {
   "country": "Singapore",
   "airside": {
-   "visaNeeded": "unverified",
-   "rule": "UNVERIFIED. ICA's transit visa page could not be opened (404), so the airside rule for Indian passport holders was not confirmed.",
+   "visaNeeded": "no",
+   "rule": "No specific requirements apply to transit without clearing Singapore arrival immigration. This covers connecting travellers remaining airside. If you must clear immigration to collect baggage or obtain an onward boarding pass, normal entry requirements apply. Confirm transfer arrangements with the airline.",
    "maxHours": "UNVERIFIED",
-   "conditions": []
+   "conditions": [
+    "Remain in the transit area without clearing arrival immigration",
+    "Meet the onward destination entry requirements",
+    "Check with the airline whether baggage and onward boarding passes require clearing immigration"
+   ]
   },
   "landside": {
    "visaNeeded": "depends",
@@ -3660,22 +3669,25 @@
    "JP"
   ],
   "landTransit": "Departure must be by air or sea; arrival may be by any mode of transport.",
-  "howToGet": "If you do not qualify for VFTF, apply for a Singapore visa through ICA's SAVE system via an authorised visa agent (secondary source: SGD 30 fee, not confirmed on the official page).",
-  "fee": "UNVERIFIED",
+  "howToGet": "If entering Singapore without VFTF eligibility, obtain an entry visa. In India, apply through a Singapore Authorised Visa Agent; ICA also permits an eligible local contact to submit online.",
+  "fee": "For an ordinary entry visa applied for through an agent in India: INR 2100 processing fee plus agent service fee up to INR 1300. A separate VFTF fee was not specified on the ICA page.",
   "warnings": [
-   "Qualifying visa must be valid at least one month from the date you enter Singapore, not just on the day of travel.",
-   "A VFTF stay cannot be extended, and the facility covers one transit per itinerary (the IndiGo terms say either the forward or the return leg, not both).",
-   "Germany and Switzerland visas also qualify; check the full list on the ICA page."
+   "Qualifying visa or long-term pass must normally be valid for at least one month from entry into Singapore.",
+   "VFTF entry is assessed at the checkpoint and cannot be extended.",
+   "A used Single Journey Visa may qualify on the return journey only when travelling directly from its issuing country through Singapore to the home country, without having returned home since using it.",
+   "Germany and Switzerland, including visas valid for entry to those countries, are also included in the qualifying list."
   ],
   "sources": [
    "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa-free-transit-facility",
-   "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements"
+   "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+   "https://www.ica.gov.sg/enter-transit-depart/transiting-singapore",
+   "https://new-delhi.mfa.gov.sg/consular-services/visa-information"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "partial",
+  "lastChecked": "2026-12-14",
+  "confidence": "official",
   "unverified": [
-   "airside transit rule for Indians (ICA transit page returned 404)",
-   "official visa fee"
+   "Maximum permitted airside transit hours",
+   "Any separate VFTF fee was not specified"
   ]
  },
  {

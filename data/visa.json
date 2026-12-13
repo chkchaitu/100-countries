@@ -500,10 +500,12 @@
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+        "https://www.gov.si/en/representations/embassy-new-delhi/visa-information/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-14",
+      "note": "Indian ordinary-passport visa requirement confirmed on the Slovenian Embassy New Delhi government page. Check the destination mission before applying.",
+      "confidence": "official"
     },
     {
       "country": "Croatia",
@@ -1709,16 +1711,18 @@
       "name": "Singapore",
       "trip": "H",
       "category": "evisa",
-      "rule": "ICA lists India among nationalities that need a valid entry visa; apply online through the ICA Entry Visa e-service via a Singapore based authorised agent; SG Arrival Card (SGAC) free, submit within 3 days before arrival. Stay is set by e-Pass at the checkpoint (commonly 30 days, UNVERIFIED). Visa fee about SGD 30 to 40 plus agent charge, UNVERIFIED. No easing found for a US, UK, Schengen or Canada visa, UNVERIFIED. Transit without visa rules not checked.",
+      "rule": "Indian ordinary passport holders need a Singapore entry visa. In India, apply through an Authorised Visa Agent; the processing fee is INR 2100 plus an agent service fee of up to INR 1300. Processing generally takes 3 to 5 working days, excluding submission day, weekends and public holidays; some applications take longer. Passport must have at least 6 months validity on entry. Submit the free SG Arrival Card within 3 days including arrival day unless remaining airside in transit. ICA sets the permitted stay in the e-Pass at the checkpoint. Eligible Indian travellers transiting to or from a third country may use the conditional 96-hour Visa Free Transit Facility; this is not a general tourist visa waiver.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
         "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+        "https://new-delhi.mfa.gov.sg/consular-services/visa-information",
         "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card",
-        "https://visament.com/blog/singapore-arrival-card"
+        "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa-free-transit-facility"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-14",
+      "note": "Visa validity is not the permitted stay. Entry is assessed at the checkpoint. See the transit section for VFTF conditions.",
+      "confidence": "official"
     },
     {
       "country": "Nepal",
@@ -2687,15 +2691,20 @@
       "name": "Sierra Leone",
       "trip": "U",
       "category": "evisa",
-      "rule": "E-visa required for Indian passport holders (Indians are not on the visa-exempt or free-arrival lists), applied via the official evisa.sl portal; visa on arrival also reported at Freetown airport and two land borders for about USD 80 (about INR 7,000) but pre-applying online is the safe route. Exact stay length and Indian-specific fee not shown on the pages I could read (portal is JavaScript only). Passport validity of 6 months is typical, UNVERIFIED. Yellow fever certificate is required on entry per standard Sierra Leone rules, UNVERIFIED on an official page. No waiver or easing from US/UK/Schengen/Canada/Australia/NZ/Japan/Korea visas found.",
+      "rule": "Sierra Leone Immigration directs eVisa applicants to the official evisa.sl portal and advises at least 6 months passport validity before travel. Indian ordinary-passport eligibility, visa fee, permitted stay and visa-on-arrival eligibility remain UNVERIFIED because the portal rules were not readable. CDC lists a yellow fever certificate as required for all travellers. All arrivals and departures must submit the official health declaration within 72 hours before travel.",
       "easedBy": [],
       "status": "probable",
       "sources": [
+        "https://slid.gov.sl/",
+        "https://slid.gov.sl/faq",
+        "https://slid.gov.sl/notices",
         "https://www.evisa.sl/",
-        "https://en.wikipedia.org/wiki/Visa_policy_of_Sierra_Leone"
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sierra-leone",
+        "https://webadmin.npha.gov.sl/Files/Travel%20Advisory.pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: evisa.sl is a JavaScript page with no readable rules; fee and stay from Wikipedia lead only; yellow fever and MEA advisory not checked on official pages. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-14",
+      "note": "Official eVisa route, passport-validity advisory, yellow fever certificate and health declaration checked. Indian visa fee, stay and arrival-visa eligibility remain UNVERIFIED.",
+      "confidence": "partial"
     },
     {
       "country": "Liberia",

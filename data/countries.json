@@ -2119,8 +2119,8 @@
    },
    {
     "name": "Vintgar Gorge",
-    "note": "",
-    "fee": "about ₹800"
+    "note": "Official site describes an April to October season, with hours varying by season and weather. Pass includes gorge entry, the return-trail experience and green-access services. Confirm the dated opening notice before travelling.",
+    "fee": "EUR 15 adult all-in-one pass; EUR 5 children up to 15"
    }
   ],
   "bestMonths": [
@@ -2161,16 +2161,24 @@
    "Austria"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Slovenia"
+   "https://en.wikipedia.org/wiki/Slovenia",
+   "https://www.vintgar.si/en/my-visit/pricelist/",
+   "https://www.vintgar.si/en/my-visit/opening-hours/",
+   "https://www.slovenia.info/en/plan-your-trip/facts-about-slovenia"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-14",
+  "confidence": "partial",
   "iso": "si",
   "currency": {
    "name": "Euro",
    "code": "EUR",
    "symbol": "€"
-  }
+  },
+  "unverified": [
+   "Lake Bled boat, Postojna Cave, Ljubljana Castle, rafting, zipline and Skocjan Cave prices and current opening status were not verified.",
+   "Best budget months, daily INR budget, transport availability and the existing EES full-rollout date claim were not independently verified.",
+   "Vintgar opening-hours page says We are OPEN but also gives an April to October season without a dated December notice. Actual opening on 14 December was not confirmed."
+  ]
  },
  {
   "country": "Croatia",
@@ -2329,8 +2337,8 @@
   "places": [
    {
     "name": "Bratislava Castle",
-    "note": "",
-    "fee": "about ₹1,000"
+    "note": "Open daily except Tuesday, 10:00 to 18:00; final entry 17:00. Castle grounds open 08:00 to 22:00. Special exhibitions may cost extra.",
+    "fee": "EUR 14 adult ticket for the Museum of History, including the castle interior, Treasury and Northern Walls"
    },
    {
     "name": "Michael's Gate",
@@ -2376,16 +2384,24 @@
    "Poland"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Slovakia"
+   "https://en.wikipedia.org/wiki/Slovakia",
+   "https://www.snm.sk/en/museums/museum-of-history/museum-of-history/visit/admission-fees",
+   "https://www.snm.sk/en/museums/museum-of-history/museum-of-history/visit/opening-hours",
+   "https://www.ecb.europa.eu/euro/intro/html/index.en.html",
+   "https://eoibratislava.gov.in/citizencorner"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-14",
+  "confidence": "partial",
   "iso": "sk",
   "currency": {
    "name": "Euro",
    "code": "EUR",
    "symbol": "€"
-  }
+  },
+  "unverified": [
+   "Michael's Gate, treetop walk, UFO observation deck and cycling experience fees or current opening status were not verified.",
+   "Best budget months, daily INR budget, transport availability and the existing EES full-rollout date claim were not independently verified."
+  ]
  },
  {
   "country": "Austria",
@@ -7407,8 +7423,8 @@
   "places": [
    {
     "name": "Gardens by the Bay",
-    "note": "Supertree grove, free outdoor area at night light show",
-    "fee": "Outdoor free; domes about SGD 59 (INR 4,400) UNVERIFIED"
+    "note": "Supertree grove and light shows. From 27 November 2026 to 3 January 2027, Supertree Grove and Meadow close to the general public from 5:30 pm to 11 pm for ticketed Christmas Wonderland; non-ticket holders can view the light show from World of Plants. Cloud Forest is scheduled to close for maintenance on 19 January 2027.",
+    "fee": "Outdoor areas generally free; Flower Dome and Cloud Forest non-resident adult ticket SGD 46, child age 3 to 12 SGD 32"
    },
    {
     "name": "Little India and Chinatown",
@@ -7471,10 +7487,11 @@
   ],
   "sources": [
    "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
-   "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card"
+   "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card",
+   "https://www.gardensbythebay.com.sg/en/things-to-do/attractions/cloud-forest.html"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "research",
+  "lastChecked": "2026-12-14",
+  "confidence": "partial",
   "notes": "Cheap land route: bus 170 or Causeway Link from Woodlands to Johor Bahru, KTM Shuttle Tebrau. Ferry from HarbourFront/Tanah Merah to Batam and Bintan (Indonesia): Indonesia visa on arrival status for Indians not checked. Visa requirement is a major cost item; budget time to apply. Best months low budget: [2, 3, 6]; best weather: [2, 3, 4, 7, 8]. Warnings: Humid all year; heavy rain Nov to Jan northeast monsoon; haze from Indonesian fires Aug to Oct possible; no typhoons. Budget pieces: Hostel dorm or budget room INR 3,000 to 5,500; hawker meals INR 800 to 1,500; MRT/bus INR 400 to 700; sights INR 300 to 1,500 (estimate) MEA: UNVERIFIED: no MEA advisory found in search; check Indian High Commission Singapore.",
   "iso": "sg",
   "currency": {
@@ -12402,17 +12419,20 @@
   "cautions": [
    "Malaria is endemic; take prophylaxis",
    "Roads are poor in the rainy season (May to October)",
-   "Check MEA and local advisories before travel; UNVERIFIED here"
+   "Check MEA and local advisories before travel; no new India-specific advisory confirmed in this review",
+   "All arrivals and departures must complete the Sierra Leone Health Travel Portal declaration within 72 hours before travel and retain the QR code or reference number"
   ],
   "neighbours": [
    "Guinea",
    "Liberia"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Sierra_Leone"
+   "https://ntb.gov.sl/",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sierra-leone",
+   "https://webadmin.npha.gov.sl/Files/Travel%20Advisory.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-14",
+  "confidence": "partial",
   "trip": "U",
   "iso": "sl",
   "currency": {

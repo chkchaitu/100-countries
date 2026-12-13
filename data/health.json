@@ -826,14 +826,17 @@
    "Measles-mumps-rubella (MMR) up to date, per CDC"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "CDC lists a Level 1 Global Measles notice dated 28 May 2025. International travelers should be fully vaccinated against measles."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/slovenia"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-14",
   "confidence": "partial",
   "unverified": [
-   "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
+   "Destination health ministry and WHO country requirements were not independently checked. Yellow fever requirement is from the CDC destination page, whose yellow fever section is dated 23 April 2025.",
+   "Malaria status was not independently reconfirmed in this pass; the destination page does not provide an explicit malaria assessment."
   ]
  },
  {
@@ -901,14 +904,17 @@
    "Measles-mumps-rubella (MMR) up to date, per CDC"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "CDC lists a Level 1 Global Measles notice dated 28 May 2025. International travelers should be fully vaccinated against measles."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/slovakia"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-14",
   "confidence": "partial",
   "unverified": [
-   "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
+   "Destination health ministry and WHO country requirements were not independently checked. Yellow fever requirement is from the CDC destination page, whose yellow fever section is dated 23 April 2025.",
+   "Malaria status was not independently reconfirmed in this pass; the destination page does not provide an explicit malaria assessment."
   ]
  },
  {
@@ -2978,7 +2984,7 @@
  {
   "country": "Singapore",
   "yellowFever": {
-   "entryRule": "Required only if arriving from a country with yellow fever transmission risk (travellers aged 1 year or older; includes layovers over 12 hours). Not required from India when travelling directly, as India is not a WHO yellow fever risk country",
+   "entryRule": "Required if, within the 6 days before arrival, a traveller visited a yellow fever risk country or spent more than 12 hours in airport transit there. ICA says this applies to all travellers, including infants; a traveller without a valid certificate may face quarantine. Direct travel from India does not trigger this rule if there was no qualifying risk-country exposure. The certificate becomes valid 10 days after vaccination and remains valid for life.",
    "riskInCountry": "no",
    "vaccineAdvised": "no"
   },
@@ -2992,15 +2998,20 @@
   ],
   "malaria": "none (CDC lists no malaria risk)",
   "otherHealth": [
-   "CDC notes dengue risk in Asia"
+   "CDC lists dengue and Zika risks; prevent mosquito bites",
+   "CDC global measles notice: international travellers should be fully vaccinated with MMR",
+   "ICA may require 6 days of quarantine after departure from a yellow fever risk country if the certificate is missing or not yet valid; non-residents refusing quarantine are denied entry"
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/singapore"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/singapore",
+   "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/yellow-fever-vaccination-certificate"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-14",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; facts are from the CDC Travelers' Health page for the country (updated April 2025 for yellow fever entry rules)"
+   "CDC still describes a yellow fever certificate threshold of age 1 year; current ICA guidance explicitly includes infants in quarantine requirements and is used here for border rules",
+   "The existing no-malaria-risk statement was not independently re-established from a dedicated malaria table",
+   "WHO ITH country list was not opened"
   ]
  },
  {
@@ -4909,15 +4920,21 @@
   "malaria": "widespread (all areas; prophylaxis advised)",
   "otherHealth": [
    "CDC global measles notice: be fully vaccinated with MMR",
-   "CDC notes dengue and Ebola precautions"
+   "CDC notes dengue and Ebola precautions",
+   "All travellers arriving in or departing from Sierra Leone must complete the official health declaration within 72 hours before travel and retain the confirmation QR code or reference number. Mandatory from 18 June 2026."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sierra-leone"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sierra-leone",
+   "https://npha.gov.sl/",
+   "https://webadmin.npha.gov.sl/Files/Travel%20Advisory.pdf",
+   "https://poep.npha.gov.sl/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-14",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC yellow fever table dated April 23, 2025)"
+   "WHO ITH country list was not opened",
+   "Yellow fever entry age wording follows CDC, which says required for all travellers; its vaccination recommendation is for age 9 months and older",
+   "NPHA historical mpox and polio notices were visible, but their current outbreak status was not established"
   ]
  },
  {
