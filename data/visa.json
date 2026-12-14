@@ -1076,15 +1076,19 @@
       "name": "South Africa",
       "trip": "M",
       "category": "evisa",
-      "rule": "Electronic Travel Authorisation required, about R500, 90 days, valid at OR Tambo, Cape Town and Lanseria airports only.",
+      "rule": "Indian ordinary passport holders can apply online for an Electronic Travel Authorisation (ETA) for tourist or visitor stays of up to 90 days. The ETA electronic processing fee is ZAR 500. The government launch notice names OR Tambo, Cape Town, King Shaka and Lanseria international airports. Approved applications are normally issued within 24 hours. Current Indian visa-fee waiver, passport validity requirements and use at land or sea borders remain UNVERIFIED.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
         "https://www.fragomen.com/insights/south-africa-electronic-travel-authorization-requirement-forthcoming.html",
-        "https://www.ibn.co.za/south-africa/eta"
+        "https://www.ibn.co.za/south-africa/eta",
+        "https://www.gov.za/news/speeches/minister-leon-schreiber-launch-south-africa%E2%80%99s-electronic-travel-authorisation-12-aug",
+        "https://www.dha.gov.za/images/gazettes/2026/55209-17-8-26.pdf",
+        "https://eta.dha.gov.za/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-15",
+      "note": "Official government sources confirm the ETA platform, Indian participation, four-airport rollout and ZAR 500 processing fee. The complete live application requirements and whether ETA is compulsory for every Indian visitor were not verified.",
+      "confidence": "partial"
     },
     {
       "country": "Lesotho",
@@ -1763,17 +1767,23 @@
       "name": "South Korea",
       "trip": "H",
       "category": "visa_required",
-      "rule": "Indian ordinary passport: Korean short stay visa (C-3-9) needed. K-ETA exemption (to 31 Dec 2026) covers only 22 listed jurisdictions (US, Canada, Singapore, UK, Germany etc.), not India; K-ETA is for visa free nationals only. Visa fee INR 3,600 single entry to 90 days, INR 8,100 multiple (effective 1 Aug 2026, via visa application centre, plus service charge about INR 1,100). Processing about 10 working days. Group tourist visa route also exists. e-Arrival Card online before arrival. Easing by US, UK, Schengen or Canada visa for Indians: UNVERIFIED, not found. Visa free Jeju not available to Indians (UNVERIFIED).",
+      "rule": "Indian ordinary passport holders normally need a Korean short-stay tourist visa (C-3-9). K-ETA is for visa-free nationals, not a substitute for an Indian tourist visa. The temporary K-ETA exemption for 22 eligible jurisdictions has been extended through 31 December 2027; India is not among those jurisdictions. Current Indian visa fees and centre processing times were not reconfirmed from a government source. Indians can qualify for visa-free transit tourism for up to 30 days when holding a qualifying visa or permanent residence for the US, Canada, Australia, New Zealand or one of 32 listed European countries and travelling on an eligible itinerary via Korea, subject to all conditions. Passport-validity and e-Arrival Card requirements, and Jeju-specific eligibility, were not fully reverified.",
       "easedBy": [],
       "status": "probable",
       "sources": [
         "https://www.visaforkorea-ce.com/visa-type.html",
         "https://btwvisas.com/visa-guide/south-korea-visa",
         "https://globaltaxnews.ey.com/news/2026-0101-korea-extends-temporary-electronic-travel-authorization-exemption-until-31-december-2026",
-        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=251923"
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=251923",
+        "https://www.indembassyseoul.gov.in/pages/NzY,",
+        "https://www.mofa.go.kr/us-losangeles-en/brd/m_26379/view.do?seq=5&page=1",
+        "https://www.korea.net/NewsFocus/policies/view?articleId=303446",
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140769",
+        "https://kor.blsinternational.com/tourist_visa.php"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-15",
+      "note": "Official Korean and Indian mission pages confirm the Indian prior-visa requirement and conditional transit exception. Check all transit conditions with the Korean mission or Immigration Contact Center before travel. The existing application guide retains its older lastChecked date; provider-only processing changes were not merged.",
+      "confidence": "partial"
     },
     {
       "country": "Canada",
@@ -2917,15 +2927,20 @@
       "name": "Somalia",
       "trip": "Z",
       "category": "evisa",
-      "rule": "Somalia's Immigration and Citizenship Agency says it launched an electronic visa and travel authorisation (eTAS) system and, from 1 September 2025, all foreign visitors must apply for it online (read from a search snippet of immigration.gov.so). A Somali embassy page states visa applications are processed only through the official eTAS portal (etas.gov.so). Aggregator fee about USD 65 (about INR 5,700) single entry, UNVERIFIED on the official site. Passport validity, stay length, yellow fever certificate rule and entry points (Mogadishu and other airports) are UNVERIFIED. No known easing from US/UK/Schengen/other visas. MEA advisory: UNVERIFIED, but Indians are generally advised to avoid travel to Somalia.",
+      "rule": "Somalia Immigration and Citizenship Agency states that all foreign nationals must apply online for entry authorisation before travel from 1 September 2025, using the official eTAS portal at etas.gov.so. The official services page requires a passport valid for at least 6 months, a completed application and supporting documents depending on visa type. Fee, permitted stay, processing time, entry-point conditions and Indian-specific exceptions remain UNVERIFIED. The UK government reports an ongoing Somalia eVisa data breach exposing applicants' personal information and says an eVisa is still required before travel. Somaliland has separate entry arrangements; Indian eligibility there remains UNVERIFIED.",
       "easedBy": [],
       "status": "probable",
       "sources": [
         "https://immigration.gov.so/",
-        "https://somaliembassy.se/ova_sev/visa-requirements"
+        "https://somaliembassy.se/ova_sev/visa-requirements",
+        "https://immigration.gov.so/news/somalia-launches-e-visa-etas-system",
+        "https://immigration.gov.so/services",
+        "https://usa.mfa.gov.so/how-to-apply-somali-evisa-online/",
+        "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Check the Ministry of External Affairs advisory before any travel; it could not be read. etas.gov.so blocked (403 Cloudflare); immigration.gov.so fetched page only covered passports. Fee, stay, validity and yellow fever UNVERIFIED. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-15",
+      "note": "The agency launch article and services page were read directly on 2026-12-15, not just as snippets. etas.gov.so returned a Cloudflare 403. The Somali embassy in the US links to evisa.gov.so, which returned an upstream 502; the agency still names etas.gov.so. Confirm the correct working official portal with the agency before submitting documents. Exact fee, stay, processing and Indian-specific eligibility remain UNVERIFIED. CDC says yellow fever vaccination is not required for entry. Indian MEA advisory for Somalia was not verified.",
+      "confidence": "partial"
     },
     {
       "country": "South Sudan",
@@ -3240,16 +3255,19 @@
       "name": "Solomon Islands",
       "trip": "AC",
       "category": "evisa",
-      "rule": "Tourist visa applied for online through the Solomon Islands Immigration Division eVisa portal (immigration.gov.sb). Official page: visa fee USD 50 plus USD 50 online lodgement fee, 3 months permitted stay per entry, valid 1 year, multiple entry, extension USD 100. UK government advice says USD 100 total and that a visa on arrival may still be possible during the rollout but is not guaranteed. Passport valid at least 6 months (2 blank pages per UK advice), return ticket, proof of funds, itinerary and hotel booking. Entry mainly via Honiara (Henderson) airport. Yellow fever certificate needed only if arriving from a yellow fever risk country (UK advice); India is not on that list, so normally not required from direct India flights, but check transit points. No US/UK/Schengen/Canada/Australia/NZ/Japan/Korea visa is stated to ease an Indian's entry. New e-visa system declared fully operational on 7 Sep 2026 (news report).",
+      "rule": "Apply online for a Tourist Visa through the Solomon Islands Immigration Division eVisa portal. The official tourist page lists USD 50 visa fee plus USD 50 online lodgement fee, USD 100 total, a stay up to 3 months, validity of 3 months and single entry. Extension costs USD 100 and must be requested before expiry while in Solomon Islands. Passport validity of at least 6 months, passport bio page, purpose-of-visit cover letter, return or onward ticket, hotel confirmation if using a hotel, and sufficient funds are required. The Mutual Visa category is limited to Chinese and EU passport holders, so Indians must select an appropriate visa such as Tourist. Yellow fever vaccination is required for arrivals from a risk country, not normally for arrival from India alone. Indian-specific on-arrival eligibility and any easing from third-country visas remain UNVERIFIED.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
         "https://immigration.gov.sb/visitor-visa-tourist",
         "https://immigration.gov.sb/know-your-visa-requirements/",
-        "https://www.gov.uk/foreign-travel-advice/solomon-islands/entry-requirements"
+        "https://www.gov.uk/foreign-travel-advice/solomon-islands/entry-requirements",
+        "https://immigration.gov.sb/visitor-visa-tourist/",
+        "https://immigration.gov.sb/visas/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Official page read for tourist visa. Page did not state whether Indians have any special rule. UNVERIFIED: fee discrepancy (USD 100 official vs UK note), MEA advisory, whether on-arrival still works. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-15",
+      "note": "Official tourist and visa-category pages read on 2026-12-15. The tourist page states 3-month validity and single entry. Both Immigration and UK advice list USD 100 total. Indian eligibility for visa on arrival, processing time and photo specifications remain UNVERIFIED. The application login timed out during this check.",
+      "confidence": "official"
     },
     {
       "country": "Tonga",

@@ -3609,12 +3609,20 @@
  },
  {
   "country": "South Africa",
-  "route": "embassy",
-  "summary": "Indian citizens need a visitor's visa for tourism, applied for on paper through the VFS Global centres in India that work for the South African High Commission in New Delhi and the Consulate General in Mumbai. Complete form DHA-84, collect the checklist documents for your region (North and East, or South and West), and submit them at the nearest VFS centre. The visa fee is gratis for Indian nationals but VFS charges a logistics fee.",
+  "route": "mixed",
+  "summary": "An online ETA option is available to Indian tourists at eta.dha.gov.za. The government describes account registration with mobile and email verification, scanning the passport, uploading a selfie and paying online. The rollout names OR Tambo, Cape Town, King Shaka and Lanseria airports. The South African High Commission in New Delhi also continues to direct visa applications to VFS, not directly to the mission. The paper DHA-84 checklist and printed-photo guidance below belong to that VFS route and could not be rechecked because VFS returned 403; they are not confirmed ETA requirements.",
   "applyLinks": [
    {
-    "label": "VFS Global India: South Africa visitor's visa (fees, checklist, forms, photo rules)",
-    "url": "https://visa.vfsglobal.com/one-pager/southafrica/india/english"
+    "label": "South African Government ETA application portal",
+    "url": "https://eta.dha.gov.za/"
+   },
+   {
+    "label": "South African High Commission New Delhi: visa application guidance",
+    "url": "https://dirco.gov.za/newdelhi/elementor-1431/"
+   },
+   {
+    "label": "VFS Global India: South Africa visa applications, linked by the High Commission",
+    "url": "https://visa.vfsglobal.com/ind/en/zaf/"
    }
   ],
   "formLinks": [
@@ -3684,27 +3692,36 @@
    "notes": "Face 70 to 80 percent of the photo, sharp focus, no hat or cap, teeth not visible, not older than 1 month. A photo booth is available at the visa application centre.",
    "status": "verified"
   },
-  "fee": "Visa fee gratis for Indian nationals. VFS logistics fee per applicant: INR 2,040 (New Delhi, Mumbai) or INR 2,301 (Gurugram, Jaipur, Kolkata, Ahmedabad, Pune, Goa, Bengaluru), plus INR 160 convenience fee on payments. Per the VFS India page, read 2026-10-16.",
-  "processing": "Indicative minimum of 5 working days at New Delhi and 7 working days at other centres (holiday visa). May be longer at the discretion of the mission.",
+  "fee": "ETA electronic processing fee ZAR 500, enacted by Government Gazette 55209 of 17 August 2026. Current Indian visa-fee waiver, final ETA total and VFS logistics or convenience charges could not be independently reconfirmed. The old VFS charges must be treated as UNVERIFIED.",
+  "processing": "Government ETA launch guidance says approved applications are issued within 24 hours. This is not a guarantee of approval. Current paper/VFS processing time is UNVERIFIED because the India checklist page returned 403.",
   "applyEarly": "UNVERIFIED. The VFS page gives no earliest submission date. Apply well ahead of travel because times are minimums.",
   "biometrics": "UNVERIFIED on the page. It states that in some cases a personal appearance at the High Commission in Delhi or Consulate in Mumbai may be required, which VFS helps arrange.",
   "centres": "New Delhi, Gurugram, Jaipur, Kolkata, Mumbai, Ahmedabad, Pune, Goa, Bengaluru (VFS Global).",
   "warnings": [
-   "Incomplete applications are not accepted at the counter, so check the right regional checklist (North and East vs South and West).",
-   "Bank statements must be original with bank stamp; e-statements and passbooks are rejected.",
-   "The visa fee is free but the VFS logistics fee cannot be waived, and the decision, entries and duration are at the mission's discretion.",
-   "Processing times are minimums; do not book non-refundable flights before approval."
+   "Use the official ETA portal linked from the South African Government launch notice.",
+   "The government rollout names four airports; ETA use for land or sea entry and re-entry is UNVERIFIED.",
+   "The paper DHA-84 documents and photo specifications below were not reverified and must not be treated as the ETA checklist.",
+   "The mission continues to direct paper visa applications and case queries to VFS.",
+   "Current VFS charges, processing time, earliest submission window and biometric or interview requirements could not be reconfirmed."
   ],
   "unverified": [
+   "Whether ETA is compulsory for every Indian tourist or the VFS route remains available in each case",
+   "Current Indian visa-fee waiver and final ETA total",
+   "Full ETA supporting-document, passport-validity and photo requirements",
+   "ETA land and sea entry or re-entry eligibility",
+   "Current VFS checklist, printed-photo rules, charges, processing time and appointment requirements",
    "Earliest and latest submission window",
-   "Whether an appointment is compulsory (the page did not give a booking link that opened)",
    "Biometric or interview requirement for each applicant"
   ],
   "sources": [
-   "https://visa.vfsglobal.com/one-pager/southafrica/india/english"
+   "https://visa.vfsglobal.com/one-pager/southafrica/india/english",
+   "https://www.gov.za/news/speeches/minister-leon-schreiber-launch-south-africa%E2%80%99s-electronic-travel-authorisation-12-aug",
+   "https://www.dha.gov.za/images/gazettes/2026/55209-17-8-26.pdf",
+   "https://eta.dha.gov.za/",
+   "https://dirco.gov.za/newdelhi/elementor-1431/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "official"
+  "lastChecked": "2026-12-15",
+  "confidence": "partial"
  },
  {
   "country": "Morocco",
@@ -12340,36 +12357,38 @@
    "notes": "Photo not listed on the tourist visa page",
    "status": "unverified"
   },
-  "fee": "Tourist visa 50 USD plus online lodgement fee 50 USD, per the Immigration Division page (seen 2026-10-16); extension 100 USD while in country",
+  "fee": "Tourist visa USD 50 plus online lodgement fee USD 50, total USD 100; extension USD 100 while in Solomon Islands, per the Immigration Division page read 2026-12-15.",
   "processing": "UNVERIFIED (page says it varies by visa category)",
   "applyEarly": "UNVERIFIED",
   "biometrics": "None mentioned for online applications.",
   "centres": "No visa centre in India; the Immigration Division is in Honiara. No Solomon Islands mission in India found. UNVERIFIED",
   "warnings": [
-   "Pay only on immigration.gov.sb",
-   "Indian citizens may qualify for a Mutual Reciprocal Visa category listed on the site; check the category page for fees and eligibility",
-   "Use an active email since all notices go there",
-   "Visa is valid 1 year, multiple entry, 3 months per stay; work is not permitted"
+   "Pay through the official portal linked by immigration.gov.sb; the Apply Online button leads to immigration.sig.gov.sb.",
+   "The Mutual Visa category is restricted to Chinese and EU passports. Indians should use the appropriate visitor or other category.",
+   "Use an active email since all notices go there.",
+   "Tourist visa validity is 3 months, single entry, with a stay up to 3 months; work is not permitted."
   ],
   "unverified": [
    "Processing time",
-   "Photo specs",
+   "Photo specifications",
    "How early to apply",
-   "Mutual Reciprocal visa terms for Indians",
-   "Whether the portal login page itself loads (not opened)"
+   "Application login availability: the official login URL timed out on 2026-12-15",
+   "Indian-specific visa-on-arrival eligibility"
   ],
   "sources": [
    "https://immigration.gov.sb/visitor-visa-tourist",
    "https://immigration.gov.sb/visas",
-   "https://immigration.gov.sb/how-to-apply-online/"
+   "https://immigration.gov.sb/how-to-apply-online/",
+   "https://immigration.gov.sb/visitor-visa-tourist/",
+   "https://immigration.gov.sb/visas/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-15",
   "confidence": "official"
  },
  {
   "country": "Somalia",
   "route": "online",
-  "summary": "Apply online before travel on the official Somalia eTAS e-visa portal (etas.gov.so), run by the Immigration and Citizenship Agency. Fill in the form, upload your passport and other documents, pay the portal fee, and carry the emailed approval to show on arrival. The Somali embassy in Sweden states it no longer takes in-person visa applications; no Somali mission in India was found.",
+  "summary": "Apply online before travel through the official Somalia eTAS system. The Immigration and Citizenship Agency directs applicants to etas.gov.so. Complete the form, upload required documents, pay the applicable fee and carry the emailed approval on arrival. The agency requires at least 6 months passport validity. The portal could not be inspected and the UK government reports an ongoing eVisa data breach.",
   "applyLinks": [
    {
     "label": "Apply for the Somalia e-visa (eTAS portal)",
@@ -12384,7 +12403,7 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid passport; exact validity and blank pages UNVERIFIED"
+    "note": "At least 6 months validity, per Immigration and Citizenship Agency services page"
    },
    {
     "item": "Passport photo",
@@ -12396,7 +12415,7 @@
    },
    {
     "item": "Yellow fever certificate",
-    "note": "Possibly required, UNVERIFIED"
+    "note": "CDC says yellow fever vaccination is not required for entry; confirm current requirements with the destination authorities"
    }
   ],
   "photo": {
@@ -12412,22 +12431,29 @@
   "biometrics": "No in-person step in India expected for the e-visa; UNVERIFIED",
   "centres": "None needed for e-visa; no Somali mission in India found",
   "warnings": [
-   "Use only etas.gov.so; the Somali embassy in Sweden warns against third-party sites that add fees.",
-   "Foreign Ministry travel advisories for Somalia are severe; check your own government advice before booking.",
-   "Approval is by email; print it and carry it."
+   "The UK government reports an ongoing Somalia eVisa data breach that may expose information submitted in applications; an eVisa remains required before travel.",
+   "The agency names etas.gov.so, while the Somali embassy in the US links to evisa.gov.so. Confirm the working official route directly with the agency; do not use an unverified third party.",
+   "The published official fee and processing time could not be read.",
+   "Somaliland has separate entry arrangements; this Somalia eVisa must not be assumed to provide entry there.",
+   "Carry the emailed approval on arrival."
   ],
   "unverified": [
    "Fee",
    "Processing time",
-   "Photo rules",
-   "Document checklist",
-   "Eligibility specifics for Indian passport holders"
+   "Photo specifications",
+   "Full document checklist beyond six-month passport validity and visa form",
+   "Eligibility specifics for Indian passport holders",
+   "Working application portal: etas.gov.so returned 403 and embassy-linked evisa.gov.so returned upstream 502"
   ],
   "sources": [
    "https://immigration.gov.so/",
-   "https://usa.mfa.gov.so/how-to-apply-somali-evisa-online"
+   "https://usa.mfa.gov.so/how-to-apply-somali-evisa-online",
+   "https://immigration.gov.so/news/somalia-launches-e-visa-etas-system",
+   "https://immigration.gov.so/services",
+   "https://usa.mfa.gov.so/how-to-apply-somali-evisa-online/",
+   "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-15",
   "confidence": "partial"
  },
  {

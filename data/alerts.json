@@ -620,6 +620,21 @@
         "https://www.indembassyuae.gov.in/section/press-releases/update-on-the-indian-consular-passport-visa-and-attestation-services-in-the-uae/",
         "https://www.indembassyuae.gov.in/page/where-to-apply-icacs-appointments-and-hours/"
       ]
+    },
+    {
+      "id": "somalia-evisa-data-breach",
+      "country": "Somalia",
+      "type": "other",
+      "severity": "high",
+      "title": "Somalia eVisa data breach reported as ongoing",
+      "summary": "UK government travel advice reports an ongoing breach affecting Somalia's eVisa system. It says leaked data includes applicants' names, photos, dates and places of birth, email addresses, marital status and home addresses, and that further information submitted could be exposed. An eVisa is still required before travel. The breach start date is UNVERIFIED; the date below records when this alert was first checked here.",
+      "since": "2026-12-15",
+      "until": "",
+      "lastChecked": "2026-12-15",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements"
+      ]
     }
   ]
 }

@@ -2304,19 +2304,21 @@
   },
   "easedBy": [],
   "landTransit": "Travellers using land ports of entry to transit South Africa must apply for a port of entry visa.",
-  "howToGet": "Apply for a visitor visa through VFS Global or the DHA eVisa portal (ehome.dha.gov.za/epermit/home); transit visa for land routes via the High Commission.",
+  "howToGet": "For entry during transit, obtain the appropriate South African entry permission before travel. The government confirms an ETA option for Indian visitors arriving at the four rollout airports, while the High Commission in New Delhi directs paper visa applications to VFS. For land transit, the official transit notice requires a port of entry visa; ETA acceptance at land borders remains UNVERIFIED.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Exemption applies only at the four named airports and only if you do not enter the country.",
-   "Separate tickets or re-checking baggage means you must clear immigration and need a visa.",
-   "Rule published on a DIRCO mission page dated Dec 2025."
+   "Airside exemption is published for OR Tambo, Cape Town, King Shaka and Lanseria, with biometric capture; deportees are excluded. The notice also requires transit visas for Pakistani and Bangladeshi passport holders.",
+   "If the itinerary requires immigration clearance, such as collecting baggage, airside exemption is insufficient.",
+   "Maximum airside layover duration and ETA land-border acceptance remain UNVERIFIED."
   ],
   "sources": [
    "https://dirco.gov.za/canberra/transit-visa/",
-   "https://www.gov.za/services/temporary-residence/visa"
+   "https://www.gov.za/services/temporary-residence/visa",
+   "https://www.gov.za/news/speeches/minister-leon-schreiber-launch-south-africa%E2%80%99s-electronic-travel-authorisation-12-aug",
+   "https://dirco.gov.za/newdelhi/elementor-1431/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "official",
+  "lastChecked": "2026-12-15",
+  "confidence": "partial",
   "unverified": [
    "Maximum layover hours",
    "Indian-specific wording"
@@ -3761,17 +3763,19 @@
   "country": "South Korea",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "Wikipedia (secondary) says visitors generally do not need a visa to transit for under 24 hours at Incheon (or same calendar day at other airports) if they stay in the transit area. Whether India is excluded was not confirmed officially.",
-   "maxHours": "24 (Incheon, secondary source)",
+   "rule": "The Korean consulate in Fukuoka says most foreign travellers may transit without a visa for less than 24 hours if they remain within the airport transit area. Incheon passengers must hold an onward ticket or boarding pass. The notice does not separately name India, so Indian-specific exceptions remain UNVERIFIED.",
+   "maxHours": "Less than 24 hours (general official guidance; India-specific wording UNVERIFIED)",
    "conditions": [
-    "stay in transit area"
+    "Remain in the airport transit area",
+    "Hold onward ticket or boarding pass for Incheon",
+    "Confirm baggage transfer and any immigration-clearance requirement with the airline"
    ]
   },
   "landside": {
    "visaNeeded": "depends",
-   "rule": "Indians normally need a visa to enter South Korea. Secondary sources describe a Transit Tourism / B-2 program giving up to 30 days visa-free for travellers who hold a valid visa or permanent residence from the US, Canada, Australia, New Zealand or one of 32 European countries and who travel between that country and their home or a third country via Korea. Not confirmed on an official Korean page.",
-   "maxHours": "720 (30 days, secondary source)",
-   "scheme": "Visa-free transit tourism (B-2), 30 days, for holders of listed visas or PR. Qualification for Indians UNVERIFIED on official page"
+   "rule": "Indians normally need a visa, but the official Korean consulate notice explicitly includes Indians in the B-2 transit-tourism scheme for up to 30 days. A valid visa or permanent residence for the US, Canada, Australia, New Zealand or one of 32 listed European countries is required, together with a qualifying journey between that country and the home or a third country via Korea, onward departure within 30 days, and all immigration-history and routing conditions. This does not cover an ordinary return trip to Korea alone.",
+   "maxHours": "720 (up to 30 days)",
+   "scheme": "B-2 visa-free transit tourism, up to 30 days, subject to qualifying visa or permanent residence, itinerary and other official conditions"
   },
   "easedBy": [
    "US",
@@ -3780,22 +3784,30 @@
    "NZ"
   ],
   "landTransit": "Not applicable",
-  "howToGet": "Apply for a Korea visa through the Korean mission in India (not verified).",
+  "howToGet": "For the conditional B-2 transit scheme, verify eligibility with the Korean mission or Immigration Contact Center before travel. Otherwise obtain a Korean visa before departure. The Indian Embassy in Seoul recommends obtaining a visa when policy ambiguities could cause inconvenience.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Qualifying visa must be for the country you are travelling from or to, not just any listed country.",
-   "The separate Jeju visa-free option does not let you travel to the mainland."
+   "Holding a qualifying visa alone is not enough; the journey must link the qualifying country with the home or a third country via Korea, not merely be a return visit to Korea.",
+   "The official notice includes onward departure within 30 days, no denied Korean entry within three years, and immigration-history restrictions.",
+   "The notice limits a third-country transfer before Korea to three days and gives examples; confirm the entire itinerary before booking.",
+   "The notice requires the qualifying visa to be attached as a passport sticker, with an Australian electronic-visa exception where verified by Australian immigration systems. Treatment of other electronic visas remains UNVERIFIED.",
+   "The Indian Embassy warns of ambiguities and recommends getting a Korean visa before travel if in doubt.",
+   "Jeju-specific visa-free eligibility for Indian ordinary passports remains UNVERIFIED."
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Visa_policy_of_South_Korea",
-   "https://www.haniseoul.com/blogs/south-korea-b1-b2-visa-free-entry-guide"
+   "https://www.haniseoul.com/blogs/south-korea-b1-b2-visa-free-entry-guide",
+   "https://www.mofa.go.kr/us-losangeles-en/brd/m_26379/view.do?seq=5&page=1",
+   "https://www.indembassyseoul.gov.in/pages/NzY,",
+   "https://overseas.mofa.go.kr/jp-fukuoka-ja/brd/m_20723/view.do?seq=61&page=1"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-15",
+  "confidence": "partial",
   "unverified": [
-   "official Korean immigration page (hikorea.go.kr)",
-   "India-specific eligibility",
-   "fee"
+   "India-specific wording or exclusions in the general airside transit guidance",
+   "Current acceptance of qualifying electronic visas other than the stated Australian exception",
+   "Jeju-specific eligibility",
+   "Any charge associated with processing transit entry"
   ]
  },
  {
@@ -6081,26 +6093,30 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Assume the normal entry visa is needed for Indian ordinary passport holders to leave the airport. UNVERIFIED against an official page.",
+   "rule": "The agency states all foreign nationals must obtain online entry authorisation before travelling to Somalia. No separate landside transit exemption or transit stay limit was confirmed.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "No separate landside transit exemption confirmed"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Check the official immigration portal or the nearest embassy or consulate before booking; no official application route could be verified.",
+  "howToGet": "For entry into Somalia, apply online before travel through the eTAS route named by the Immigration and Citizenship Agency. The agency names etas.gov.so, but portal access was blocked and the UK government reports an ongoing eVisa data breach. Airside-only transit rules remain UNVERIFIED.",
   "fee": "UNVERIFIED",
   "warnings": [
    "Security or flight disruption risk in this country; check government travel advisories.",
    "Not a realistic connection point; confirm with the airline (Timatic)."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://immigration.gov.so/news/somalia-launches-e-visa-etas-system",
+   "https://immigration.gov.so/services",
+   "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements"
+  ],
+  "lastChecked": "2026-12-15",
+  "confidence": "partial",
   "unverified": [
-   "airside transit rule",
-   "landside rule and time limit",
-   "fee",
-   "official application route"
+   "Airside-only transit visa rule",
+   "Separate landside transit time limit or exemption",
+   "Fee",
+   "Working application portal"
   ]
  },
  {
@@ -6745,35 +6761,34 @@
   "country": "Solomon Islands",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "UNVERIFIED: no published airside transit rule confirmed. Treat as needing the entry rule unless the airline confirms otherwise",
+   "rule": "The official visa list describes commercial-flight connections of less than 24 hours, but says passengers disembark and pass through Immigration. A separate airside-only exemption was not published.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "yes",
-   "rule": "Visa required for Indians (secondary source)",
-   "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "visaNeeded": "no",
+   "rule": "For a commercial-flight connection of less than 24 hours, Immigration says no visa is required and describes a free single-entry transit permission on arrival. Passengers disembark and go through Immigration before boarding the next flight. This is not a general tourist-entry exemption.",
+   "maxHours": "Less than 24 hours",
+   "scheme": "Commercial-flight transit"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "UNVERIFIED: apply through Solomon Islands immigration or an overseas mission.",
-  "fee": "UNVERIFIED",
+  "howToGet": "For a commercial-flight connection of less than 24 hours, the official visa list says passengers go through Immigration and receive single-entry transit permission on arrival. Confirm the itinerary with the airline; longer stays use the appropriate entry visa.",
+  "fee": "Free for the published commercial-flight transit permission of less than 24 hours.",
   "warnings": [
-   "Honiara is reached via Brisbane, Nadi or Port Moresby; not a connection from India",
-   "Official page not found",
-   "Airline will check entry documents at check-in"
+   "The commercial-flight transit rule is limited to connections of less than 24 hours.",
+   "The official page does not list Indian-specific exclusions or documents; confirm with Immigration and the airline.",
+   "A separate airside-only transit rule and longer-transit terms remain UNVERIFIED."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+   "https://immigration.gov.sb/visas/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-15",
+  "confidence": "partial",
   "unverified": [
-   "official rule",
-   "how to apply",
-   "fee",
-   "airside rule"
+   "Separate airside-only transit rule",
+   "Indian-specific transit conditions and supporting documents",
+   "Connections of 24 hours or more"
   ]
  },
  {
