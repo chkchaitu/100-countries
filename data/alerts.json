@@ -125,7 +125,7 @@
       "summary": "The Immigration Department of Malaysia announced on 17 November 2026 that Indian nationals entering Malaysia from 1 January 2027 must obtain a valid visa before arrival. Applications through the MyVISA portal open on 1 December 2026. Visa processing fees are non-refundable, including after a refusal, policy change or change of travel plans. The current exemption for visits of up to 30 days runs until 31 December 2026. The department says entry requirements may change under Malaysian government directives.",
       "since": "2026-11-17",
       "until": "",
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-14",
       "sourceLevel": "official",
       "sources": [
         "https://malaysiavisa.imi.gov.my/",
@@ -602,6 +602,23 @@
         "https://webadmin.npha.gov.sl/Files/Travel%20Advisory.pdf",
         "https://npha.gov.sl/",
         "https://poep.npha.gov.sl/"
+      ]
+    },
+    {
+      "id": "uae-four-indian-consular-centres-closed-2026",
+      "country": "United Arab Emirates",
+      "type": "closure",
+      "severity": "medium",
+      "title": "Four Indian consular application centres closed in the UAE",
+      "summary": "The Embassy of India in Abu Dhabi announced that the Indian Consular Application Centres at Musaffah and Al Reem in Abu Dhabi, Dubai Investment Park-I in Dubai and Al Majaz in Sharjah were discontinued from 22 October 2026 for administrative reasons. Its current service page confirms that services continue at 12 centres across the UAE, including Al Danah in Abu Dhabi and Bur Dubai at UW Mall. The specific arrangements reported for collecting passports previously held at the closed centres have not been independently confirmed from the service provider.",
+      "since": "2026-10-22",
+      "until": "",
+      "lastChecked": "2026-12-14",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.indembassyuae.gov.in/content/Press-release-for-21.10.2026.pdf",
+        "https://www.indembassyuae.gov.in/section/press-releases/update-on-the-indian-consular-passport-visa-and-attestation-services-in-the-uae/",
+        "https://www.indembassyuae.gov.in/page/where-to-apply-icacs-appointments-and-hours/"
       ]
     }
   ]
