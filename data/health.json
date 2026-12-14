@@ -1912,17 +1912,18 @@
    "Rabies (consider, dogs with rabies are common)",
    "Measles (MMR, up to date)"
   ],
-  "malaria": "some areas (Kruger National Park and northeast border areas: Limpopo Mopani and Vhembe, Mpumalanga Ehlanzeni, KwaZulu-Natal uMkhanyakude; prophylaxis advised there, atovaquone-proguanil, doxycycline, mefloquine or tafenoquine)",
+  "malaria": "Malaria transmission occurs along the Mozambique and Zimbabwe borders and in Kruger National Park. CDC recommends prescription prophylaxis for Kruger, uMkhanyakude in KwaZulu-Natal, Mopani and Vhembe in Limpopo, and Ehlanzeni in Mpumalanga. Few cases also occur in King Cetshwayo and Zululand in KwaZulu-Natal and Capricorn, Greater Sekhukhune and Waterberg in Limpopo; CDC recommends mosquito precautions only in those other transmission areas.",
   "otherHealth": [
-   "CDC says no active cholera transmission"
+   "CDC says no active cholera transmission.",
+   "CDC reports a rabies outbreak in Cape fur seals in South Africa and Namibia. Do not approach or touch seals. Travellers planning surfing or other watersports should discuss pre-exposure rabies vaccination with a healthcare provider. Seek immediate medical care after any seal bite."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-africa"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-15",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)"
+   "WHO ITH country list and South African health ministry requirements were not independently opened; this review used the CDC destination page."
   ]
  },
  {
@@ -3086,24 +3087,22 @@
   "requiredVaccines": [],
   "recommendedVaccines": [
    "Hepatitis A",
-   "Hepatitis B",
-   "Typhoid (consider)",
+   "Hepatitis B (unvaccinated travellers under 60; older travellers may also be vaccinated)",
+   "Typhoid (consider for rural areas, long stays or visiting friends and relatives)",
    "Japanese encephalitis (for long stays or higher risk activities)",
-   "Measles (MMR, up to date)",
-   "Tick-borne encephalitis (CDC page lists it; for tick exposure)"
+   "Measles (MMR, up to date)"
   ],
-  "malaria": "some areas (March to December in rural northern parts of Incheon, Gangwon and Gyeonggi provinces; prophylaxis advised there)",
+  "malaria": "CDC identifies malaria transmission from March to December in rural northern parts of Incheon, Gangwon and Gyeonggi, including the DMZ, and recommends prescription prophylaxis for those risk areas.",
   "otherHealth": [
-   "CDC lists Japanese encephalitis and tick-borne encephalitis for the destination"
+   "CDC lists Japanese encephalitis for the destination and advises avoiding tick bites for tick-borne encephalitis; the destination page does not itself recommend a tick-borne encephalitis vaccine."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-korea"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-15",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH and Korean health ministry pages not opened; CDC page used",
-   "The exact list of northern malaria provinces was truncated in my read; check the CDC page"
+   "WHO ITH and Korean health ministry requirements were not independently opened; this review used the CDC destination page."
   ]
  },
  {
@@ -5394,22 +5393,27 @@
    "Typhoid",
    "Measles (MMR)",
    "Cholera (widespread, may be considered)",
-   "Polio booster or full series"
+   "Polio booster or full series",
+   "Routine diphtheria vaccination, including an adult Td or Tdap booster within the past 10 years"
   ],
   "malaria": "widespread",
   "otherHealth": [
    "CDC: poliovirus identified in Somalia in the past year; adults with a childhood series may get one IPV booster, others should complete a series before travel. Entry polio certificate requirement not verified",
    "Active cholera widespread",
-   "Yellow fever vaccine generally not recommended for the listed southern regions"
+   "Yellow fever vaccine generally not recommended for the listed southern regions",
+   "CDC lists Somalia in its Diphtheria in Africa outbreak notice, updated 8 December 2026; ensure diphtheria vaccination is current.",
+   "Somalia remains listed in the CDC Global Polio Level 2 notice updated 9 December 2026."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/somalia"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/somalia",
+   "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa",
+   "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-15",
   "confidence": "partial",
   "unverified": [
-   "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",
-   "Destination health ministry not checked; confirm with the embassy before travel"
+   "WHO ITH country list and destination health ministry not checked; current CDC destination and notice pages were read",
+   "Indian departure or return polio documentation rules were not checked"
   ]
  },
  {
@@ -5972,7 +5976,7 @@
  {
   "country": "Solomon Islands",
   "yellowFever": {
-   "entryRule": "Required only if arriving from or transiting a risk country (vaccine required for travellers aged 9 months and over). Not required for a traveller arriving directly from India (CDC, updated April 23, 2025)",
+   "entryRule": "Required for travellers aged 9 months and over coming from a country with yellow fever transmission risk. Not normally required for arrival from India alone. Confirm any risk-country transit requirements before travel.",
    "riskInCountry": "no",
    "vaccineAdvised": "no"
   },
@@ -5989,12 +5993,14 @@
    "Dengue and Zika risk (CDC)"
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/solomon-islands"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/solomon-islands",
+   "https://www.gov.uk/foreign-travel-advice/solomon-islands/entry-requirements"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-15",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only"
+   "WHO ITH country list and destination health ministry not checked; current CDC destination page and UK entry guidance were read",
+   "Exact treatment of risk-country airport transit was not confirmed"
   ]
  },
  {

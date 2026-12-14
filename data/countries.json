@@ -4791,18 +4791,20 @@
    }
   ],
   "cautions": [
-   "ETA about R500, airport only",
-   "Re entry to South Africa by land after Lesotho or Eswatini is unverified"
+   "ETA electronic processing fee ZAR 500. The official launch names OR Tambo, Cape Town, King Shaka and Lanseria international airports.",
+   "Re-entry to South Africa by land after Lesotho or Eswatini remains UNVERIFIED; the airport ETA announcement does not establish land-border eligibility."
   ],
   "neighbours": [
    "Lesotho",
    "eSwatini"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/South_Africa"
+   "https://en.wikipedia.org/wiki/South_Africa",
+   "https://www.gov.za/news/speeches/minister-leon-schreiber-launch-south-africa%E2%80%99s-electronic-travel-authorisation-12-aug",
+   "https://www.dha.gov.za/images/gazettes/2026/55209-17-8-26.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-15",
+  "confidence": "partial",
   "iso": "za",
   "currency": {
    "name": "South African rand",
@@ -7708,7 +7710,7 @@
    {
     "name": "Gyeongju",
     "note": "Silla royal tombs, Bulguksa temple",
-    "fee": "Bulguksa about KRW 6,000 UNVERIFIED"
+    "fee": "Bulguksa Temple admission free"
    },
    {
     "name": "Seoraksan National Park",
@@ -7751,11 +7753,14 @@
   ],
   "sources": [
    "https://www.visaforkorea-ce.com/visa-type.html",
-   "https://btwvisas.com/visa-guide/south-korea-visa"
+   "https://btwvisas.com/visa-guide/south-korea-visa",
+   "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94395",
+   "https://www.mofa.go.kr/us-losangeles-en/brd/m_26379/view.do?seq=5&page=1",
+   "https://www.indembassyseoul.gov.in/pages/NzY,"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "research",
-  "notes": "Ferries Busan to Fukuoka/Shimonoseki Japan (Indian visa needed for Japan) and Incheon to Chinese ports (check status). Visa is the main hurdle for Indian passports; US or Schengen visa may help approval odds only informally (UNVERIFIED). Best months low budget: [3, 4, 5, 10, 11]; best weather: [4, 5, 10]. Warnings: Rainy season (jangma) late Jun to Jul; typhoons Aug to Sep; very cold Dec to Feb; fine dust spring; heat waves Jul to Aug; autumn is peak and pricey. Budget pieces: Hostel or guesthouse INR 2,800 to 5,000; food INR 1,500 to 2,500; T-money subway and bus INR 400 to 700; sights INR 300 to 1,000 (estimate) MEA: UNVERIFIED: no MEA advisory found; Indian Embassy Seoul publishes notices.",
+  "lastChecked": "2026-12-15",
+  "confidence": "partial",
+  "notes": "Ferries Busan to Fukuoka/Shimonoseki Japan (Indian visa needed for Japan) and Incheon to Chinese ports (check status). Visa is the main hurdle for Indian passports; a qualifying US, Canadian, Australian, New Zealand or listed European visa or permanent residence can permit up to 30 days of transit tourism on an eligible itinerary, subject to official conditions; this is not a general tourist visa waiver. Best months low budget: [3, 4, 5, 10, 11]; best weather: [4, 5, 10]. Warnings: Rainy season (jangma) late Jun to Jul; typhoons Aug to Sep; very cold Dec to Feb; fine dust spring; heat waves Jul to Aug; autumn is peak and pricey. Budget pieces: Hostel or guesthouse INR 2,800 to 5,000; food INR 1,500 to 2,500; T-money subway and bus INR 400 to 700; sights INR 300 to 1,000 (estimate) MEA: UNVERIFIED: no MEA advisory found; Indian Embassy Seoul publishes notices.",
   "iso": "kr",
   "currency": {
    "name": "South Korean won",
@@ -13538,7 +13543,9 @@
   "cautions": [
    "Serious terrorism and kidnapping risk, many governments advise against all travel",
    "Movement outside secure zones needs security escort",
-   "Medical care is very limited, take full evacuation insurance"
+   "Medical care is very limited, take full evacuation insurance",
+   "The UK government advises against all travel to most of Somalia, including most of Somaliland; it advises against all but essential travel to Awdal, Maroodijeh and Sahil.",
+   "The UK government reports an ongoing Somalia eVisa data breach involving visa applicants' personal information."
   ],
   "neighbours": [
    "Ethiopia",
@@ -13547,10 +13554,12 @@
   ],
   "sources": [
    "https://immigration.gov.so/",
-   "https://somaliembassy.se/ova_sev/visa-requirements"
+   "https://somaliembassy.se/ova_sev/visa-requirements",
+   "https://www.gov.uk/foreign-travel-advice/somalia",
+   "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-15",
+  "confidence": "partial",
   "trip": "Z",
   "iso": "so",
   "currency": {
@@ -15150,7 +15159,9 @@
   "cautions": [
    "Malaria is present, take advice on prophylaxis",
    "Infrastructure and internet are basic, boat schedules are unreliable",
-   "Earthquake, cyclone and tsunami risk, check travel advice"
+   "Earthquake, cyclone and tsunami risk, check travel advice",
+   "The UK government says the only hyperbaric recompression chamber, in Honiara, is out of service due to earthquake damage.",
+   "Some beaches and hiking trails require landowner permission and a kastom fee; exact amounts are UNVERIFIED."
   ],
   "neighbours": [
    "Papua New Guinea",
@@ -15158,10 +15169,15 @@
   ],
   "sources": [
    "https://immigration.gov.sb/visitor-visa-tourist",
-   "https://www.gov.uk/foreign-travel-advice/solomon-islands/entry-requirements"
+   "https://www.gov.uk/foreign-travel-advice/solomon-islands/entry-requirements",
+   "https://www.gov.uk/foreign-travel-advice/solomon-islands/safety-and-security",
+   "https://www.visitsolomons.com.sb/about-the-solomon/weather/",
+   "https://www.visitsolomons.com.sb/plan-your-adventure/travel-tips/",
+   "https://www.visitsolomons.com.sb/plan-your-adventure/how-to-get-around/",
+   "https://www.cbsi.com.sb/financial-stability/currency-management/solomon-islands-dollar"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-15",
+  "confidence": "partial",
   "trip": "AC",
   "iso": "sb",
   "currency": {
