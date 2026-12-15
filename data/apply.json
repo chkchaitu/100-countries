@@ -1273,19 +1273,19 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Typically valid at least 3 months beyond the planned departure from Schengen, issued within the last 10 years, with at least 2 blank pages. Check the mission checklist."
+    "note": "Valid for at least 3 months after planned departure from Schengen, issued within the last 10 years, with at least 2 blank pages, per the Mumbai consulate."
    },
    {
     "item": "Completed and signed visa application form",
-    "note": "Online form or PDF as directed by the mission"
+    "note": "Fill the form online, print and sign it. BLS says handwritten forms are not accepted; sign in blue pen."
    },
    {
     "item": "Recent passport photos",
-    "note": "See photo rules; follow the mission checklist"
+    "note": "One recent colour photo, no more than 6 months old, on white or off-white background; follow the current jurisdiction checklist."
    },
    {
     "item": "Travel medical insurance",
-    "note": "Schengen-wide cover, typically at least EUR 30,000, for the whole stay"
+    "note": "At least EUR 30,000 for emergency healthcare, hospital treatment and repatriation throughout Schengen and the whole stay. Mumbai asks for the policy front page, not the entire policy."
    },
    {
     "item": "Return flight booking and day-by-day itinerary",
@@ -1297,7 +1297,7 @@
    },
    {
     "item": "Bank statements and proof of funds",
-    "note": "Typically last 3 to 6 months"
+    "note": "Mumbai requires original stamped and signed bank statements for the last 3 months, applicant and sponsor if any; ITR-V or Form 16 for the last 2 years, last 3 months of salary slips when available, and a self-attested PAN copy."
    },
    {
     "item": "Employment or business proof, and income tax returns",
@@ -1313,16 +1313,16 @@
    }
   ],
   "photo": {
-   "size": "35 x 45 mm (standard Schengen size, not confirmed on an official page opened for this entry)",
-   "background": "Plain light background, typically",
-   "format": "Printed, recent, face clearly visible",
-   "notes": "Confirm on the mission or visa centre checklist",
-   "status": "unverified"
+   "size": "Exact dimensions UNVERIFIED in the text read on BLS and consular pages",
+   "background": "White or off-white",
+   "format": "One recent colour photograph, printed on photographic paper, full face and non-smiling, no more than 6 months old",
+   "notes": "No sunglasses or head covering except for religious or ethnic reasons. Stick the photo on the visa application form. Follow the relevant jurisdiction checklist.",
+   "status": "partial"
   },
-  "fee": "UNVERIFIED (not read on an official page during this check)",
-  "processing": "UNVERIFIED",
-  "applyEarly": "UNVERIFIED (Schengen rules usually allow applying up to 6 months before travel, but not confirmed on an official page here)",
-  "biometrics": "Fingerprints normally taken in person at the BLS centre, not confirmed here",
+  "fee": "BLS India lists INR 9,599 for adults and INR 4,799 for children aged 6 to 12, plus INR 1,802 BLS service charge including GST for Delhi and Mumbai. Children under 6 are exempt from both visa and BLS service fees. Rupee visa fees can change with the exchange rate.",
+  "processing": "Legal decision period: 15 calendar days from the day after submission, extendable to 45 days if an interview or extra documents are needed. BLS says applications outside Delhi and Mumbai can take 2 to 4 days to reach the mission.",
+  "applyEarly": "Submit between 6 months and 15 days before travel. Mumbai-jurisdiction BLS centres require travel dates more than 15 calendar days after submission unless the consulate has approved an exception by email.",
+  "biometrics": "Consular rules provide for facial image and fingerprints; under-12s and applicants whose fingerprints were taken within 59 months are normally exempt from fingerprint collection, subject to quality checks. Follow the current appointment instructions.",
   "centres": "UNVERIFIED",
   "warnings": [
    "Apply to the mission responsible for your main destination (the country where you spend the most nights), not just any Schengen country.",
@@ -1331,18 +1331,17 @@
    "Use only the official portal or visa centre; avoid look-alike agent sites."
   ],
   "unverified": [
-   "Spanish embassy page (blocks automated checks, 403)",
-   "BLS fee and checklist pages",
-   "Current fee",
-   "Processing time",
-   "Exact document checklist",
-   "Photo rules"
+   "New Delhi Schengen detail page returned 504, so document and legal processing requirements were checked on the Mumbai consulate page.",
+   "Exact photo dimensions were not stated in the readable BLS or consular text.",
+   "Current full centre list and individual downloadable checklist PDFs were not re-verified."
   ],
   "sources": [
-   "https://india.blsspainvisa.com/"
+   "https://india.blsspainvisa.com/",
+   "https://india.blsspainvisa.com/short_term_visa.php",
+   "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-16",
+  "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
  {
@@ -2759,8 +2758,8 @@
    "notes": "The application page read did not state a photo requirement.",
    "status": "unverified"
   },
-  "fee": "Free of charge for Indian nationals for a tourist ETA of 30 days (eta.gov.lk fees page, effective 25.05.2026, read 2026-10-16). Other nationals pay USD 50. Stays beyond 30 days attract extension fees after arrival.",
-  "processing": "UNVERIFIED on the official pages read. Third-party sites say 1 to 3 days.",
+  "fee": "Free of charge for Indian nationals for a tourist ETA of 30 days under the scheme effective 25 May 2026. Stays beyond 30 days attract extension fees after arrival. Other nationalities pay according to the official fee schedule.",
+  "processing": "Online processing time UNVERIFIED on the official pages read. The application page separately states 3 business days for applications through Sri Lankan overseas missions.",
   "applyEarly": "UNVERIFIED. Apply well before departure; the 30 day stay counts from arrival.",
   "biometrics": "None for the ETA. Immigration at the airport may take fingerprints on arrival.",
   "centres": "Not applicable, fully online. Sri Lanka missions can also take ETA applications.",
@@ -2778,9 +2777,10 @@
   "sources": [
    "https://www.eta.gov.lk/slvisa/visainfo/fees.jsp?locale=en_US",
    "https://eta.gov.lk/",
-   "https://www.eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US"
+   "https://www.eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US",
+   "https://www.hcicolombo.gov.in/page/visa-advisory-to-indian-nationals/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-16",
   "confidence": "official"
  },
  {
@@ -12456,67 +12456,80 @@
  },
  {
   "country": "South Sudan",
-  "route": "online",
-  "summary": "Create an account and apply on the official South Sudan e-visa site (evisa.gov.ss, which links to the immigration eservices apply page). Pay online by card and download the e-visa PDF; the site says this takes up to 72 hours. Present the visa at the port of entry, where the officer stamps your passport.",
+  "route": "mixed",
+  "summary": "The Washington embassy currently says e-visa or online visa applications are temporarily suspended and describes paper applications. The government evisa.gov.ss homepage remains live and still advertises account creation, card payment and a PDF within 72 hours. Online availability for Indian applicants is therefore UNVERIFIED; confirm the working route and responsible South Sudan mission before paying or sending a passport.",
   "applyLinks": [
    {
-    "label": "South Sudan e-visa home and sign-up",
+    "label": "South Sudan e-visa portal (availability conflicts with embassy suspension notice)",
     "url": "https://www.evisa.gov.ss/"
+   },
+   {
+    "label": "South Sudan embassy Washington visa requirements and suspension notice",
+    "url": "https://www.ssembassydc.org/visa-services"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Passport data page scan; validity rule UNVERIFIED"
+    "note": "Washington embassy requires the physical passport, valid for at least 180 days from arrival."
    },
    {
-    "item": "Passport photo",
-    "note": "A trip report mentions 2x2 inch, UNVERIFIED on official page"
+    "item": "Completed and signed visa application form",
+    "note": "Washington embassy does not accept forms printed on both sides."
    },
    {
-    "item": "Letter of invitation",
-    "note": "Sometimes requested by the portal"
+    "item": "Two passport photographs",
+    "note": "Washington embassy specifies 2 x 2 inches; the online upload specification is UNVERIFIED."
+   },
+   {
+    "item": "Organisation or company letter, or invitation letter",
+    "note": "Washington embassy requires a letter addressed to the embassy explaining the purpose of travel."
    },
    {
     "item": "Yellow fever certificate",
-    "note": "Typically required, UNVERIFIED"
+    "note": "Required for all arrivals aged 9 months or older, including from India, per NaTHNaC."
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
+   "size": "2 x 2 inches for Washington embassy applications; online specification UNVERIFIED",
    "background": "UNVERIFIED",
-   "format": "UNVERIFIED",
-   "notes": "Secondary report only: 2x2 inch.",
-   "status": "unverified"
+   "format": "Two passport-sized photos for Washington embassy applications",
+   "notes": "Washington embassy specification only, not a verified online upload requirement.",
+   "status": "partial"
   },
-  "fee": "UNVERIFIED (South Sudan embassy in Washington lists USD 100 for Asian nationals, which is not the e-visa page)",
-  "processing": "Up to 72 hours per evisa.gov.ss",
+  "fee": "Washington embassy lists USD 100 for Asian passport holders. Indian consular jurisdiction, any India-based fee and the current online fee remain UNVERIFIED.",
+  "processing": "Washington embassy states ten business days for complete applications as a temporary measure. The portal advertises a PDF within 72 hours, but the embassy says online applications are temporarily suspended.",
   "applyEarly": "UNVERIFIED",
-  "biometrics": "None stated for e-visa",
-  "centres": "No application centre needed; no mission in India confirmed",
+  "biometrics": "UNVERIFIED for the currently available application route",
+  "centres": "Responsible mission and application route for residents of India are UNVERIFIED. Washington requirements do not establish that it accepts India-resident applicants.",
   "warnings": [
-   "Portal may ask for an invitation letter after you apply.",
-   "Check current security advisories; many governments advise against travel.",
-   "Use only evisa.gov.ss or the eservices.gov.ss link."
+   "The Washington embassy says e-visa or online applications are temporarily suspended; the portal remains live and advertises the opposite. Confirm availability directly before paying.",
+   "Washington currently issues only single-entry visas for regular passports; multiple entry is limited to diplomatic and official passports.",
+   "UK FCDO advises against all travel to South Sudan.",
+   "Do not send a passport or payment to a mission until it confirms that it can accept your application."
   ],
   "unverified": [
-   "Fee for Indian citizens",
-   "Photo rules",
-   "Full document list",
-   "Apply-page deep link (returned 401 without login)"
+   "Whether the advertised online application route currently works for Indian passport holders",
+   "Start date and geographic scope of the undated embassy suspension notice",
+   "Responsible South Sudan mission for applicants resident in India",
+   "India-based fee and current online fee",
+   "Online photo specification and full upload checklist",
+   "Apply-page access behind login"
   ],
   "sources": [
    "https://www.evisa.gov.ss/",
-   "https://www.ssembassydc.org/visa-services"
+   "https://www.ssembassydc.org/visa-services",
+   "https://travelhealthpro.org.uk/country/202/south-sudan",
+   "https://www.gov.uk/foreign-travel-advice/south-sudan"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-16",
   "confidence": "partial"
  },
  {
   "country": "Sudan",
   "route": "embassy",
-  "summary": "Apply through the Embassy of Sudan in New Delhi. Download and fill in the visa form (two copies, each with a recent photo), and your Sudan sponsor must get approval from Sudan's Ministry of Interior, which is passed to the embassy. Submit with passport valid 6 months and a confirmed return ticket; only single-entry visas are issued.",
+  "summary": "Apply through the Sudan Embassy in New Delhi. The visa formalities page asks for two forms with recent passport-size photos, a passport valid 6 months from application, sponsor approval through Sudanese authorities and a confirmed return ticket. The download page also links a digital form. The linked fee schedule dated 1 January 2021 lists a covering letter and approved invitation, INR 6,525 for single entry and 4 working days. Current operations and requirements during the conflict must be confirmed with the embassy.",
   "applyLinks": [
    {
     "label": "Sudan Embassy New Delhi: visa formalities",
@@ -12535,6 +12548,10 @@
    {
     "label": "Visa application form page 2 (PDF)",
     "url": "https://www.sudanembassyindia.org/visa_form/sudan_visa_application_page_02.pdf"
+   },
+   {
+    "label": "Embassy digital entry visa form",
+    "url": "https://www.sudanembassyindia.org/form/"
    }
   ],
   "documents": [
@@ -12549,6 +12566,10 @@
    {
     "item": "Sponsor approval",
     "note": "Sponsor in Sudan gets Ministry of Interior approval, sent to the embassy via Sudan's foreign ministry"
+   },
+   {
+    "item": "Covering letter and approved invitation",
+    "note": "Listed in the embassy fee schedule dated 1 January 2021, with invitation approved by Sudanese foreign affairs authorities; confirm current requirements."
    },
    {
     "item": "Confirmed return ticket",
@@ -12566,29 +12587,33 @@
    "notes": "Recent passport-size photograph on each form; exact size and background not stated.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED (page says embassy fee revised from 1 Jan 2021 but figure not captured)",
-  "processing": "UNVERIFIED (depends on approval from Sudan)",
+  "fee": "Published embassy schedule effective 1 January 2021: INR 6,525 for a single-entry visa; INR 500 extra for postal charges. Paid in cash or by Indian Post Office money order. Current amount and applicability to a particular applicant must be confirmed with the embassy; no newer schedule verified.",
+  "processing": "Published 2021 fee schedule states 4 working days. The visa formalities page instead says passport collection on the third working day after submission. Current processing and sponsor-approval lead time are UNVERIFIED; confirm with the embassy.",
   "applyEarly": "UNVERIFIED",
   "biometrics": "UNVERIFIED; submission at the embassy in New Delhi",
   "centres": "New Delhi only (embassy, Chanakyapuri)",
   "warnings": [
-   "A sponsor or invitation in Sudan is effectively required.",
-   "Sudan has severe conflict; most governments advise against all travel.",
-   "Embassy website content looks dated; call or email before submitting.",
-   "Only single entry visas are issued."
+   "A sponsor or invitation in Sudan is required by the published embassy instructions.",
+   "Sudan has severe conflict; Canada advises avoiding all travel.",
+   "The fee schedule is dated 2021 and the visa formalities page includes old Covid-era wording; confirm current operations, fees and requirements before submitting.",
+   "The visa formalities page says single entry only, but the linked fee schedule also lists 6 and 12 month multiple-entry fees. Eligibility and present availability of multiple-entry visas are UNVERIFIED."
   ],
   "unverified": [
-   "Fee",
-   "Processing time",
-   "Photo size",
+   "Current fee and nationality-specific applicability beyond the published New Delhi schedule",
+   "Current processing time and sponsor approval lead time",
+   "Photo size and background",
    "Current health rules",
-   "Whether e-visa is open to Indians"
+   "Whether e-visa is open to Indians",
+   "Availability of embassy visa issuance during the conflict",
+   "Multiple-entry visa availability: official pages conflict"
   ],
   "sources": [
    "https://www.sudanembassyindia.org/visa_procedure.html",
-   "https://www.sudanembassyindia.org/download_form.html"
+   "https://www.sudanembassyindia.org/download_form.html",
+   "https://www.sudanembassyindia.org/revised-of-embassy-fee.pdf",
+   "https://www.sudanembassyindia.org/form/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-16",
   "confidence": "partial"
  },
  {

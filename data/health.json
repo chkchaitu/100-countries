@@ -167,7 +167,7 @@
    "Hepatitis A",
    "Hepatitis B",
    "Typhoid",
-   "Japanese encephalitis",
+   "Japanese encephalitis (long stays or higher-risk rural activities; not routine for short urban trips)",
    "Rabies (consider)",
    "Measles (MMR, up to date)"
   ],
@@ -178,7 +178,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sri-lanka"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-16",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
@@ -1417,15 +1417,18 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "No country-specific notices found on CDC page beyond the global measles notice."
+   "CDC country page lists the global measles notice and no additional Spain-specific travel notice.",
+   "NaTHNaC reports locally acquired West Nile virus, dengue and Crimean-Congo haemorrhagic fever risks; avoid mosquito and tick bites. Its 20 October 2026 update reports 141 locally acquired West Nile virus cases as of 16 October 2026.",
+   "NaTHNaC also records mpox clade Ib cases in Spain; discuss risk-based vaccination with a healthcare professional."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/spain"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/spain",
+   "https://travelhealthpro.org.uk/country/203/spain"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-16",
   "confidence": "partial",
   "unverified": [
-   "Only the CDC Travelers' Health country page was opened; destination health ministry and WHO ITH country list not checked."
+   "Destination health ministry and WHO ITH country list were not independently checked."
   ]
  },
  {
@@ -5423,7 +5426,7 @@
  {
   "country": "South Sudan",
   "yellowFever": {
-   "entryRule": "Required for all arriving travelers 9 months or older (CDC), including from India",
+   "entryRule": "Required for all arriving travellers aged 9 months or older, including from India, per NaTHNaC.",
    "riskInCountry": "yes",
    "vaccineAdvised": "yes"
   },
@@ -5431,7 +5434,7 @@
    {
     "vaccine": "Yellow fever",
     "when": "All arriving travellers aged 9 months or older, including from India",
-    "note": "Carry the international certificate (yellow card); valid 10 years or lifetime from 10 days after vaccination"
+    "note": "Carry the International Certificate of Vaccination or Prophylaxis. The certificate is valid for life, not limited to 10 years."
    }
   ],
   "recommendedVaccines": [
@@ -5446,17 +5449,24 @@
   ],
   "malaria": "widespread",
   "otherHealth": [
-   "CDC: poliovirus identified in South Sudan in the past year; adults with a childhood series may get one IPV booster, others should complete a series before travel. Entry polio certificate requirement not verified",
-   "Active cholera widespread"
+   "NaTHNaC lists circulating vaccine-derived poliovirus types 1 and 2. Travellers staying four weeks or more may need proof on an ICVP of a polio dose given 4 weeks to 12 months before departure from South Sudan; without it, vaccination may be required on exit.",
+   "Cholera remains an outbreak concern; FCDO links a South Sudan Ministry of Health outbreak statement.",
+   "NaTHNaC reports an ongoing mpox clade I outbreak.",
+   "NaTHNaC reported on 26 November 2026 that nine confirmed yellow fever cases, including six deaths, had been reported in Yei and Morobo counties as of 22 November 2026.",
+   "FCDO warns of possible Ebola health screening at land borders from DRC or Uganda and health declarations for some departures from Juba. This does not confirm Ebola transmission within South Sudan.",
+   "Medical facilities are extremely limited and evacuation may be needed."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-sudan"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-sudan",
+   "https://travelhealthpro.org.uk/country/202/south-sudan",
+   "https://www.gov.uk/foreign-travel-advice/south-sudan/entry-requirements",
+   "https://www.gov.uk/foreign-travel-advice/south-sudan/health"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-16",
   "confidence": "partial",
   "unverified": [
-   "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",
-   "Destination health ministry not checked; confirm with the embassy before travel"
+   "Destination health ministry and WHO ITH country list were not independently read.",
+   "Current India-specific polio documentation requirements before departure from India were not checked."
   ]
  },
  {
@@ -5477,15 +5487,16 @@
    "Cholera (widespread, may be considered)",
    "Polio booster or full series"
   ],
-  "malaria": "widespread",
+  "malaria": "CDC lists malaria transmission in all areas and recommends prescription malaria prevention medicine for travelers to Sudan.",
   "otherHealth": [
-   "CDC: poliovirus identified in Sudan in the past year; adults with a childhood series may get one IPV booster, others should complete a series before travel. Entry polio certificate requirement not verified",
-   "Active cholera widespread"
+   "CDC: poliovirus identified in Sudan in the past year; adults with a childhood series may get one lifetime IPV booster, others should complete a series before travel. The linked Global Polio Level 2 notice is dated 9 December 2026. Entry polio certificate requirement not verified.",
+   "Active cholera transmission is widespread according to CDC; vaccination may be considered for travelers to affected areas."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sudan"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sudan",
+   "https://travel.gc.ca/destinations/sudan"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-16",
   "confidence": "partial",
   "unverified": [
    "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",

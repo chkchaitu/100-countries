@@ -202,7 +202,7 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Leaving the airport needs permission to enter: a free 2 day transit visa (cannot be extended) per the Department of Immigration, or an ETA tourist entry. Indians can use the ETA per general sources, not checked here.",
+   "rule": "Leaving the airport needs permission to enter: the Department of Immigration describes a free 2 day transit visa that cannot be extended. Indian nationals are also eligible for a free 30 day tourist ETA under the official fees page.",
    "maxHours": "48",
    "scheme": "Transit visa, 2 days, free"
   },
@@ -215,14 +215,15 @@
    "No employment or business is allowed on it"
   ],
   "sources": [
-   "https://www.immigration.gov.lk/pages_e.php?id=63"
+   "https://www.immigration.gov.lk/pages_e.php?id=63",
+   "https://www.eta.gov.lk/slvisa/visainfo/fees.jsp?locale=en_US",
+   "https://www.eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-16",
   "confidence": "partial",
   "unverified": [
    "Whether Indians are eligible for the transit visa",
-   "Airside rule",
-   "ETA fee"
+   "Airside transit visa exemption and maximum time without entering Sri Lanka"
   ]
  },
  {
@@ -1739,7 +1740,7 @@
   "country": "Spain",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Not required on the common Schengen list: India is not among the 12 nationalities (Afghanistan, Bangladesh, DR Congo, Eritrea, Ethiopia, Ghana, Iran, Iraq, Nigeria, Pakistan, Somalia, Sri Lanka) that need an airport transit visa everywhere in Schengen. Staying airside without entering is allowed. No official page for Spain itself could be opened to confirm there is no extra national requirement for Indians.",
+   "rule": "Indian ordinary passport holders do not need an airport transit visa when remaining in the international transit area and connecting through Spain to a non-Schengen country. The New Delhi embassy current common and national airport-transit lists do not include India, and BLS India explicitly states this exemption applies from 4 March 2026.",
    "maxHours": "UNVERIFIED",
    "conditions": [
     "stay in the international transit area",
@@ -1754,23 +1755,24 @@
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Not applicable for airside transit. For a Schengen visa apply through the embassy or its VFS centre in India.",
-  "fee": "UNVERIFIED",
+  "howToGet": "No airport transit visa is required for the qualifying airside connection described above. If passport control is required, apply for a Schengen visa through Spain's authorised BLS centre in India, not VFS.",
+  "fee": "No airport transit visa fee applies to the exempt Indian airside connection. For Schengen entry, BLS currently lists INR 9,599 adult visa fee plus INR 1,802 service charge.",
   "warnings": [
-   "An aggregator blog claimed Spain still requires an airport transit visa for Indians; that is unconfirmed and could not be checked on the Spanish foreign ministry site (blocked). Confirm with the airline or the Spanish mission before booking.",
    "A change of terminal that needs passport control, collecting bags, or separate tickets that force you to check in again means entering Schengen and needs a Schengen visa.",
    "Transiting a second Schengen airport on the same trip can also need checking with the airline; the airside exemption applies only while you stay in the international area."
   ],
   "sources": [
    "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en",
-   "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa"
+   "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa",
+   "https://www.exteriores.gob.es/Embajadas/nuevadelhi/en/ServiciosConsulares/Paginas/Consular/Visado-de-transito-aeroportuario.aspx",
+   "https://india.blsspainvisa.com/short_term_visa.php",
+   "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-16",
+  "confidence": "partial",
   "unverified": [
-   "Whether this country adds its own national airport transit visa requirement for Indian nationals (checked official lists of other states only)",
-   "Maximum airside layover hours",
-   "Transit visa fee"
+   "Maximum permitted airside layover hours and individual airport overnight transit facilities.",
+   "The older Mumbai airport-transit page could not be independently re-read in this run (HTTP 504)."
   ]
  },
  {

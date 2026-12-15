@@ -91,14 +91,18 @@
       "name": "Sri Lanka",
       "trip": "B",
       "category": "evisa",
-      "rule": "Free ETA or visa on arrival, 30 days.",
+      "rule": "Indian ordinary passport holders are eligible for a free tourist ETA for 30 days under the scheme effective 25 May 2026. Tourist ETA permits double entry. Apply online before travel; the official application page also describes a limited ETA-on-arrival facility at Bandaranaike International Airport. Carry a passport valid at least 6 months from arrival, a confirmed return ticket and sufficient funds. Online processing time is UNVERIFIED.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.eta.gov.lk/slvisa/visainfo/fees.jsp?locale=en_US",
+        "https://www.eta.gov.lk/slvisa/visainfo/apply.jsp?locale=en_US",
+        "https://www.hcicolombo.gov.in/page/visa-advisory-to-indian-nationals/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-16",
+      "note": "The official ETA fees page names India among the 40 eligible countries. The High Commission of India identifies eta.gov.lk as the official ETA website. Confirm the current scheme before departure.",
+      "confidence": "official"
     },
     {
       "country": "Maldives",
@@ -844,14 +848,17 @@
       "name": "Spain",
       "trip": "J",
       "category": "visa_required",
-      "rule": "Schengen visa required.",
+      "rule": "Schengen short-stay visa required for Indian ordinary passport holders, for visits of up to 90 days in any 180-day period. Apply through BLS for Spain as the main destination. Mumbai consular requirements specify a passport valid at least 3 months after planned departure from Schengen, issued within the last 10 years, with at least 2 blank pages. The legal decision period is 15 calendar days and may extend to 45 days. BLS currently lists INR 9,599 for adults, plus INR 1,802 service charge; rupee fees can change with the exchange rate.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.exteriores.gob.es/Consulados/mumbai/en/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx",
+        "https://india.blsspainvisa.com/short_term_visa.php"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-16",
+      "note": "Confirmed against Spanish consular and authorised BLS India pages. Recheck the relevant jurisdiction checklist and rupee fee before applying.",
+      "confidence": "official"
     },
     {
       "country": "Portugal",
@@ -2947,31 +2954,39 @@
       "name": "South Sudan",
       "trip": "Z",
       "category": "evisa",
-      "rule": "Visa required in advance. Official portal evisa.gov.ss (Ministry of Interior, Directorate of Civil Registry, Nationality, Passports and Immigration) takes online applications and card payment, with a PDF e-visa downloaded within 72 hours, shown at the port of entry (Juba airport) where the passport is stamped. Fee: the embassy in Washington lists USD 100 for Asian nationals (about INR 8,800), and an aggregator lists single entry 3 months USD 100 plus processing fees (travellers reported about USD 126 total). The portal itself did not show Indian specific fees. Yellow fever certificate: widely reported as required for all arrivals, UNVERIFIED on an official page. Passport validity UNVERIFIED. No known easing from US/UK/Schengen/other visas. MEA advisory: UNVERIFIED, but Indians are generally advised to avoid travel to South Sudan.",
+      "rule": "Visa required in advance. The South Sudan embassy in Washington states that e-visa or online visa applications are temporarily suspended and describes a paper application. UK FCDO also lists online applications. The government evisa.gov.ss homepage remains live and still advertises online card payment and an e-visa PDF within 72 hours, so current online availability for Indian applicants is UNVERIFIED. Confirm the working route with a South Sudan mission before paying. The Washington embassy lists USD 100 for Asian passport holders, a passport valid at least 180 days from arrival, and ten business days for a complete application; these are Washington embassy terms, not a confirmed India-based service or online fee. A yellow fever certificate is required for all arrivals aged 9 months or older, including from India.",
       "easedBy": [],
       "status": "probable",
       "sources": [
         "https://www.evisa.gov.ss/",
-        "https://www.ssembassydc.org/visa-services"
+        "https://www.ssembassydc.org/visa-services",
+        "https://travelhealthpro.org.uk/country/202/south-sudan",
+        "https://www.gov.uk/foreign-travel-advice/south-sudan",
+        "https://www.gov.uk/foreign-travel-advice/south-sudan/entry-requirements"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Check the Ministry of External Affairs advisory before any travel; it could not be read. Official portal read but no fee table or country rules visible; fee from Washington embassy snippet. Yellow fever and validity UNVERIFIED. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-16",
+      "note": "Official sources conflict on online availability: the undated Washington embassy notice says temporarily suspended, while the Ministry of Interior portal still advertises online applications. The suspension start date, Indian consular jurisdiction and current online fee are UNVERIFIED. UK FCDO advises against all travel; a current Indian advisory could not be read. Confirm with the appropriate mission before travel.",
+      "confidence": "partial"
     },
     {
       "country": "Sudan",
       "name": "Sudan",
       "trip": "Z",
       "category": "visa_required",
-      "rule": "Visa required before travel for Indian ordinary passport holders (Wikipedia/Timatic-based listing says visa required; Australia's Smartraveller confirms a visa is needed). Apply at a Sudanese mission; stay length and fee UNVERIFIED. Passport validity of 6 months is the usual rule (UNVERIFIED for Indians). Yellow fever certificate: UNVERIFIED, normally required if arriving from an endemic country. No known waiver from US, UK, Schengen, Canada, Australia, NZ, Japan or Korea visas. Entry in practice is blocked by the war: Sudan is under a US Level 4 Do Not Travel advisory (renewed 15 May 2026) and Australia also says do not travel. India's MEA has long advised against travel to Sudan (MEA page blocked, UNVERIFIED for 2026 wording).",
+      "rule": "Visa required before travel. The Sudan Embassy in New Delhi publishes an embassy application route requiring two forms with recent passport-size photos, a passport valid at least 6 months from application, sponsor approval through Sudanese authorities and a confirmed return ticket. Its fee schedule effective 1 January 2021 lists INR 6,525 for a single-entry visa and 4 working days for processing, but current availability, charges and timing must be confirmed with the embassy. Stay length and Indian-specific transit exemptions remain UNVERIFIED. Canada advises avoiding all travel because of armed conflict and the volatile security situation; this advisory is not an entry ban.",
       "easedBy": [],
       "status": "probable",
       "sources": [
         "https://www.smartraveller.gov.au/destinations/africa/sudan",
         "https://travel.state.gov/en/international-travel/travel-advisories/sudan.html",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.sudanembassyindia.org/visa_procedure.html",
+        "https://www.sudanembassyindia.org/revised-of-embassy-fee.pdf",
+        "https://travel.gc.ca/destinations/sudan"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Check the Ministry of External Affairs advisory before any travel; it could not be read. UNVERIFIED: no Sudanese official page reachable (sudanembassy.in did not resolve); MEA page blocked (403). Do not travel advisories apply. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-16",
+      "note": "Sudanese Embassy visa formalities and the linked fee schedule were readable. Website guidance is dated and conflicting on multiple entry and processing. Operational availability during the conflict is UNVERIFIED. A current MEA travel-advisory text was not verified.",
+      "confidence": "partial"
     },
     {
       "country": "Burundi",
