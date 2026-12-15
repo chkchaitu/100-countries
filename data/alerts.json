@@ -650,6 +650,21 @@
       "sources": [
         "https://www.sydneyoperahouse.com/tours/sydney-opera-house-tour"
       ]
+    },
+    {
+      "id": "sri-lanka-december-2026-floods",
+      "country": "Sri Lanka",
+      "type": "other",
+      "severity": "medium",
+      "title": "Flood relief operations in eastern, central and northwestern Sri Lanka",
+      "summary": "The High Commission of India reported on 12 December 2026 that floods and heavy rainfall caused by Cyclone Kaani had affected several provinces. Relief operations on 10 and 11 December covered families in shelters in Batticaloa and Kandy districts and communities in Puttalam district. The statement does not specify airport closures, attraction closures or a nationwide entry restriction.",
+      "since": "2026-12-10",
+      "until": "",
+      "lastChecked": "2026-12-16",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.hcicolombo.gov.in/section/press-releases/press-release-india-extends-emergency-humanitarian-assistance-to-flood-affected-communities-in-sri-lanka/"
+      ]
     }
   ]
 }

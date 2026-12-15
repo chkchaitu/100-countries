@@ -390,8 +390,8 @@
    },
    {
     "name": "Temple of the Tooth",
-    "note": "Kandy",
-    "fee": "about ₹550"
+    "note": "Kandy. Temple open daily 5:30 am to 8 pm; ticket includes the temple and listed museums.",
+    "fee": "LKR 2,500 for SAARC visitors"
    },
    {
     "name": "Gangaramaya Temple",
@@ -447,10 +447,12 @@
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Sri_Lanka"
+   "https://en.wikipedia.org/wiki/Sri_Lanka",
+   "https://sridaladamaligawa.lk/faq/",
+   "https://www.hcicolombo.gov.in/section/press-releases/press-release-india-extends-emergency-humanitarian-assistance-to-flood-affected-communities-in-sri-lanka/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-16",
+  "confidence": "partial",
   "iso": "lk",
   "currency": {
    "name": "Sri Lankan rupee",
@@ -3652,12 +3654,12 @@
    {
     "name": "Sagrada Familia",
     "note": "Barcelona",
-    "fee": "about ₹2,600 to ₹4,000"
+    "fee": "EUR 26 standard admission with audioguide; EUR 36 with towers; EUR 40 guided tour with towers"
    },
    {
     "name": "Alhambra",
-    "note": "",
-    "fee": "about ₹2,300"
+    "note": "Closed 25 December and 1 January. Nasrid Palaces entry only at the time printed on the ticket.",
+    "fee": "EUR 22.27 general daytime ticket"
    },
    {
     "name": "Royal Palace of Madrid",
@@ -3715,10 +3717,13 @@
    "France"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Spain"
+   "https://en.wikipedia.org/wiki/Spain",
+   "https://sagradafamilia.org/en/sagrada-familia-ticket",
+   "https://www.alhambra-patronato.es/en/visit/opening-hours-and-prices",
+   "https://www.spain.info/en/travel-tips/coins-banknotes/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-16",
+  "confidence": "partial",
   "iso": "es",
   "currency": {
    "name": "Euro",
@@ -13623,9 +13628,9 @@
    "Local cultural visits with a vetted operator"
   ],
   "cautions": [
-   "Armed conflict, crime and landmines in many regions; many governments advise against all travel",
-   "Registration with local authorities and photo permits are required (UNVERIFIED)",
-   "Rainy season April to October makes roads impassable"
+   "UK FCDO advises against all travel because of armed violence and criminality; conflict, serious crime and landmines remain risks.",
+   "UK FCDO says visitors staying 5 days or more must register at a local police station. Photography near government buildings, military sites, bridges, airports and public utilities is prohibited.",
+   "Rainy season April to November makes most roads outside Juba impassable; flooding can cut off travel."
   ],
   "neighbours": [
    "Sudan",
@@ -13637,10 +13642,13 @@
   ],
   "sources": [
    "https://www.evisa.gov.ss/",
-   "https://www.ssembassydc.org/visa-services"
+   "https://www.ssembassydc.org/visa-services",
+   "https://www.gov.uk/foreign-travel-advice/south-sudan",
+   "https://www.gov.uk/foreign-travel-advice/south-sudan/entry-requirements",
+   "https://www.gov.uk/foreign-travel-advice/south-sudan/safety-and-security"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-16",
+  "confidence": "partial",
   "trip": "Z",
   "iso": "ss",
   "currency": {
@@ -13700,7 +13708,7 @@
    "low": 4000,
    "high": 9000
   },
-  "transport": "No normal commercial travel now: Khartoum airport has been closed or disrupted by the 2023 war. Historically reached via Dubai, Doha, Addis Ababa or Cairo hubs from India (no direct flights). Overland and domestic movement is dangerous.",
+  "transport": "Port Sudan New International Airport is the primary civilian airport operating international flights. Khartoum international airport has reopened, but international flights remain limited. Canada warns that both airports are exposed to drone attacks and can close without notice, and that all travel in Sudan is extremely dangerous due to ongoing fighting. Current routes from India and domestic transport availability are UNVERIFIED.",
   "experiences": [
    "Red Sea diving at Sanganeb",
    "Sunrise at the Meroe pyramids",
@@ -13724,8 +13732,8 @@
    "https://www.smartraveller.gov.au/destinations/africa/sudan",
    "https://travel.gc.ca/destinations/sudan"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-16",
+  "confidence": "partial",
   "trip": "Z",
   "iso": "sd",
   "currency": {
