@@ -1357,7 +1357,8 @@
   "neighbours": [],
   "sources": [
    "https://en.wikipedia.org/wiki/Armenia",
-   "https://armenia.travel/"
+   "https://armenia.travel/",
+   "https://www.tatever.am/en"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "plan",
@@ -1368,10 +1369,10 @@
    "symbol": "֏"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
    "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
    "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained.",
-   "The attempted Wings of Tatev pricing URL returned 404; the existing INR ride estimate was not confirmed."
+   "The old Wings of Tatev pricing URL returns 404. The operator homepage opens, but its booking widget does not establish a current dated fare; the INR ride and taxi estimates remain UNVERIFIED."
   ]
  },
  {
@@ -2412,7 +2413,7 @@
    {
     "name": "Schonbrunn Palace",
     "note": "",
-    "fee": "about ₹3,200 Imperial Tour to ₹4,500 Grand Tour"
+    "fee": "Adult State Apartments ticket EUR 30; Palace Ticket EUR 42, including an audio guide. Prices are subject to seasonal changes."
    },
    {
     "name": "Belvedere",
@@ -2451,7 +2452,7 @@
    },
    {
     "name": "Grossglockner High Alpine Road",
-    "note": "If you hire a car",
+    "note": "If you hire a car. The operator reports winter closure until early May 2027; confirm reopening before travelling.",
     "priceInr": null
    }
   ],
@@ -2470,7 +2471,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Austria",
-   "https://www.austria.info/en-us/"
+   "https://www.austria.info/en-us/",
+   "https://www.schoenbrunn.at/en/tickets-and-prices/all-tickets-tours",
+   "https://www.grossglockner.at/en"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "plan",
@@ -2481,10 +2484,9 @@
    "symbol": "€"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
    "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
-   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained.",
-   "The tourism board confirms spring-to-autumn city travel and rail access, but current Schonbrunn tour prices and Grossglockner seasonal opening were not confirmed."
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
   ]
  },
  {
@@ -2891,7 +2893,7 @@
   "experiences": [
    {
     "name": "Dajti Express cable car",
-    "note": "Tirana",
+    "note": "Tirana. The operator lists the cable car as closed on Tuesdays. Check its current timetable before visiting.",
     "priceInr": null
    },
    {
@@ -2917,7 +2919,8 @@
    "https://en.wikipedia.org/wiki/Albania",
    "https://butrint.al/",
    "https://albania.al/",
-   "https://www.bankofalbania.org/Banknotes_and_Coins/"
+   "https://www.bankofalbania.org/Banknotes_and_Coins/",
+   "https://dajtiekspres.com/"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "plan",
@@ -2928,7 +2931,7 @@
    "symbol": "L"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
    "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
    "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
   ]
@@ -3937,7 +3940,7 @@
    "symbol": "€"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
    "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
    "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
   ]
@@ -5437,8 +5440,8 @@
   "places": [
    {
     "name": "Sydney Opera House",
-    "note": "Tour",
-    "fee": "about ₹2,900"
+    "note": "Tours are unavailable on 25 and 31 December 2026. Other dates are subject to availability.",
+    "fee": "Adult Opera House Tour: AUD 50 prebooked or AUD 55 on the day. From 1 April 2027: AUD 52 prebooked or AUD 57 on the day."
    },
    {
     "name": "Great Barrier Reef trip",
@@ -5498,7 +5501,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Australia",
-   "https://parksaustralia.gov.au/uluru/plan/passes"
+   "https://parksaustralia.gov.au/uluru/plan/passes",
+   "https://www.sydneyoperahouse.com/tours/sydney-opera-house-tour"
   ],
   "lastChecked": "2026-10-16",
   "confidence": "plan",
@@ -5509,7 +5513,7 @@
    "symbol": "A$"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
    "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
    "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
   ]
@@ -6630,7 +6634,7 @@
    {
     "name": "Iguazu Falls",
     "note": "Argentine side",
-    "fee": "about ₹3,700 (AR$60,000 for foreign adults from 1 June 2026)"
+    "fee": "ARS 60,000 general admission, effective 1 June 2026 (Argentina National Parks)."
    },
    {
     "name": "Recoleta Cemetery",
@@ -6697,10 +6701,9 @@
    "symbol": "AR$"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
    "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
-   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained.",
-   "Iguazu general admission remains ARS 60,000, effective 1 June 2026, on the official parks page. The old INR conversion was not rechecked."
+   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
   ]
  },
  {
@@ -10494,7 +10497,7 @@
    "symbol": "Kz"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
    "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
    "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
   ]
@@ -10587,7 +10590,7 @@
    "symbol": "د.ج"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
    "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
    "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
   ]
@@ -11100,7 +11103,7 @@
    "symbol": "؋"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
    "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
    "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained.",
    "Official tourism text contains historical descriptions and does not establish current safe access or opening status. Current Indian travel advice and airline schedules could not be verified."
@@ -14561,7 +14564,7 @@
    "symbol": "EC$"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 1 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
+   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
    "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
    "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
   ]
