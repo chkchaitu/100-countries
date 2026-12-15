@@ -618,7 +618,7 @@
    "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
    "https://www.mfa.am/en/fees/"
   ],
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-15",
   "confidence": "partial",
   "unverified": [
    "Airside visa requirement for Indian passport holders",
@@ -1108,7 +1108,7 @@
   "country": "Austria",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Not required. The Austrian Embassy says no visa is needed for a stopover in Austria if you do not enter the Schengen area, and lists the nationalities that do need one (Afghanistan, Bangladesh, DR Congo, Eritrea, Ethiopia, Ghana, Iran, Iraq, Nigeria, Pakistan, Somalia, Sri Lanka, Syria). India is not on that list.",
+   "rule": "The European Commission airport-transit nationality table does not list India under Austria. An Indian ordinary passport holder making a connection entirely within the international transit area therefore does not need an Austrian airport transit visa. Entry into Schengen requires separate entry permission.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
@@ -1128,11 +1128,10 @@
   ],
   "sources": [
    "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
-   "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/entry-and-residence/how-to-apply",
-   "https://www.bmeia.gv.at/en/travel-stay/entrance-and-residence-in-austria/visa"
+   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en"
   ],
-  "lastChecked": "2026-12-01",
-  "confidence": "official",
+  "lastChecked": "2026-12-15",
+  "confidence": "partial",
   "unverified": [
    "Maximum airside layover length",
    "Any exemptions for Indians with US or other visas"
@@ -1910,7 +1909,7 @@
   "sources": [
    "https://visitandorra.com/en/visitor-information/passports-visas-and-customs/"
   ],
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-15",
   "confidence": "official",
   "unverified": []
  },
@@ -2651,10 +2650,11 @@
    "https://burma.embassy.gov.au/rang/Transit_visa_Subclass_771.html"
   ],
   "lastChecked": "2026-11-01",
-  "confidence": "official",
+  "confidence": "partial",
   "unverified": [
    "Whether a US, UK or Canadian visa eases it",
-   "Subclass 771 detail page returned a JavaScript shell; current 72-hour stay, fee and submission instructions were not fully reverified."
+   "Subclass 771 detail page returned a JavaScript shell; current 72-hour stay, fee and submission instructions were not fully reverified.",
+   "Home Affairs TWOV eligibility was rechecked on 15 December 2026: only Indian official passports are listed, not ordinary passports. The separate subclass 771 fee and current submission procedure were not fully reverified."
   ]
  },
  {
@@ -3237,7 +3237,7 @@
    "https://cgmum.cancilleria.gob.ar/en/how-obtain-visa-visit-argentina",
    "https://eindi.cancilleria.gob.ar/en/01-tourist-visa"
   ],
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-15",
   "confidence": "partial",
   "unverified": [
    "Airside transit of 6 hours or longer",
@@ -4886,7 +4886,7 @@
    "https://evisa.ao/ao/",
    "https://www.mea.gov.in/vffin"
   ],
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-15",
   "confidence": "partial",
   "unverified": [
    "Airside transit exemption for Indians",
@@ -4908,13 +4908,13 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "A visa is required; no transit-without-visa scheme found.",
-   "maxHours": "UNVERIFIED",
+   "rule": "A transit visa is required for entry unless another exemption applies. Algeria's Ministry of Foreign Affairs lists a transit visa stay of up to 7 days; an Indian airside-only exemption remains UNVERIFIED.",
+   "maxHours": "Up to 7 days",
    "scheme": "none found"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Apply to an Algerian consulate or embassy; requirements seen on the Algerian embassy in The Hague transit page (applicants there must be residents of the Netherlands, so the Indian route is not confirmed).",
+  "howToGet": "Apply through the Algerian mission serving your usual residence. The MFA requires the final-destination visa where applicable and proof of resources. Transit-specific submission requirements and fees for an Indian resident remain UNVERIFIED.",
   "fee": "UNVERIFIED",
   "warnings": [
    "Embassy requirements seen were for The Hague; check the Algerian Embassy in New Delhi.",
@@ -4922,9 +4922,10 @@
   ],
   "sources": [
    "https://embthehague.mfa.gov.dz/fr/services-for-foreigners-1/transit-visa",
-   "https://www.aeroport-alger.com/fr/formalites_visa_algerie.php"
+   "https://www.aeroport-alger.com/fr/formalites_visa_algerie.php",
+   "https://www.mfa.gov.dz/services-for-foreigners/entry-visa-to-algeria"
   ],
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-15",
   "confidence": "partial",
   "unverified": [
    "Airside visa requirement or exemption for Indian passport holders",
@@ -5122,13 +5123,13 @@
   "fee": "Standard transit visa: free for Indian citizens. Expedited service: USD 50 for Indian citizens, per the Mumbai consulate Indian fee row.",
   "warnings": [
    "Airside exemption and current border operations are UNVERIFIED.",
-   "The E-Consulate form endpoint failed a TLS connection; confirm access with the Consulate.",
    "Check Indian government travel advisories before planning travel."
   ],
   "sources": [
-   "https://mumbai.mfa.gov.af/visa-services/"
+   "https://mumbai.mfa.gov.af/visa-services/",
+   "https://econsulate.mfa.gov.af/InfoVisa.aspx"
   ],
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-15",
   "confidence": "partial",
   "unverified": [
    "Airside transit visa exemption for Indian passport holders",
@@ -6531,7 +6532,7 @@
    "https://immigration.gov.ag/visa-services/visa-on-arrival",
    "https://antigua-barbuda.com/ova_sev/visas"
   ],
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-15",
   "confidence": "partial",
   "unverified": [
    "Dedicated transit-visa and eVisa fees",
