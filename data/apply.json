@@ -1464,15 +1464,24 @@
     "url": "https://visa.vfsglobal.com/ind/en/che/book-an-appointment"
    },
    {
-    "label": "Swiss Embassy in India (FDFA)",
-    "url": "https://www.eda.admin.ch/newdelhi"
+    "label": "Swiss Embassy in India: visa application procedure",
+    "url": "https://www.schweiz-indien.eda.admin.ch/en/application-schengen-visa-procedure"
+   },
+   {
+    "label": "Swiss Embassy in India: visa fees",
+    "url": "https://www.schweiz-indien.eda.admin.ch/en/schengen-visa-fees"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Official Schengen visa application form (English and German)",
+    "url": "https://www.sem.admin.ch/dam/en/sd-web/SZ1-4Hlhe4-m/visumantrag-schen-en-de.pdf"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
-    "note": "Typically valid at least 3 months beyond the planned departure from Schengen, issued within the last 10 years, with at least 2 blank pages. Check the mission checklist."
+    "note": "Issued within the previous 10 years and valid at least 3 months after planned departure from Schengen, confirmed by SEM. The India-specific blank-page requirement remains UNVERIFIED."
    },
    {
     "item": "Completed and signed visa application form",
@@ -1519,9 +1528,9 @@
    "status": "unverified"
   },
   "fee": "UNVERIFIED (not read on an official page during this check)",
-  "processing": "UNVERIFIED",
-  "applyEarly": "UNVERIFIED (Schengen rules usually allow applying up to 6 months before travel, but not confirmed on an official page here)",
-  "biometrics": "Fingerprints normally taken in person, not confirmed here",
+  "processing": "SEM says a decision is generally taken within 15 days after the representation accepts a complete category C visa application. Exceptional cases can take longer. Appointment waiting time and the current India-specific processing estimate are UNVERIFIED.",
+  "applyEarly": "Applications may be submitted up to 6 months before travel. SEM recommends applying at least 2 months ahead.",
+  "biometrics": "SEM describes fingerprints being taken before a complete category C application is processed. India-specific biometric exemptions and reuse rules remain UNVERIFIED.",
   "centres": "UNVERIFIED",
   "warnings": [
    "Apply to the mission responsible for your main destination (the country where you spend the most nights), not just any Schengen country.",
@@ -1530,18 +1539,23 @@
    "Use only the official portal or visa centre; avoid look-alike agent sites."
   ],
   "unverified": [
-   "Swiss FDFA pages (return 403 to scripts, not opened)",
-   "VFS page content (JavaScript)",
-   "Current fee",
-   "Processing time",
-   "Exact document checklist",
-   "Photo rules"
+   "Current visa fee payable in INR in India and VFS service fee: the embassy fee page opened, but its linked fee PDF was not independently readable.",
+   "India-specific document checklist, photo rules, blank-page requirement and visa-centre list.",
+   "VFS booking page returned 403, a probable bot block rather than a dead link.",
+   "Embassy procedure page opened, but its expandable content was absent from extracted text.",
+   "Current India-specific processing estimate, appointment waiting time and biometric exemptions."
   ],
   "sources": [
-   "https://visa.vfsglobal.com/ind/en/che/book-an-appointment"
+   "https://visa.vfsglobal.com/ind/en/che/book-an-appointment",
+   "https://www.sem.admin.ch/en/faq-entry",
+   "https://www.sem.admin.ch/en/entry-with-visa",
+   "https://www.schweiz-indien.eda.admin.ch/en/application-schengen-visa-procedure",
+   "https://www.schweiz-indien.eda.admin.ch/en/schengen-visa-fees",
+   "https://www.sem.admin.ch/en/visa-application-form",
+   "https://www.sem.admin.ch/dam/en/sd-web/SZ1-4Hlhe4-m/visumantrag-schen-en-de.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-17",
+  "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
  {
@@ -1904,52 +1918,56 @@
    {
     "label": "Embassy of Sweden India: apply for a visa",
     "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/apply-for-a-visa"
+   },
+   {
+    "label": "Embassy of Sweden India: official checklists and forms",
+    "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/required-forms/"
    }
   ],
   "formLinks": [
    {
     "label": "Download the Schengen visa application form 119031 (PDF)",
     "url": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a2f9dc/1738227829389/119031_blvisa_en.pdf"
+   },
+   {
+    "label": "Embassy-hosted Schengen visa application form 119031 (PDF)",
+    "url": "https://www.swedenabroad.se/globalassets/ambassader/indien-new-delhi/documents/application-schengen-visa-20240702.pdf"
    }
   ],
   "documents": [
    {
-    "item": "Passport",
-    "note": "Valid at least 3 months after the planned departure from the Schengen area, issued within the last 10 years, at least 2 blank pages. Bring copies of the photo page and old visas."
+    "item": "Passport and previous passports",
+    "note": "Current passport valid at least 3 months after intended departure, issued within the previous 10 years, with at least 2 blank pages. Submit all previous passports, or a note if lost. Provide copies of the current biodata page, last page of the Indian passport and previous Schengen entry and exit stamps if available."
    },
    {
-    "item": "Completed and signed Schengen visa application form",
-    "note": "One per traveller."
+    "item": "Completed and signed Schengen visa application form 119031",
+    "note": "Application and supporting documents in English or Swedish; translations otherwise. Submit A4 copies without staples or pins."
    },
    {
-    "item": "Passport",
-    "note": "Valid at least 3 months after the visa expires, issued within 10 years, at least 2 blank pages."
+    "item": "Passport photo",
+    "note": "White background, not older than 6 months, 3.5 cm by 4.5 cm."
    },
    {
-    "item": "Purpose of visit",
-    "note": "Be able to describe it; itinerary and bookings."
+    "item": "Purpose, itinerary and accommodation",
+    "note": "Cover letter giving purpose, duration, companions, transport and accommodation; travel plans, intended transport and accommodation for each Schengen country visited."
    },
    {
     "item": "Medical travel insurance",
-    "note": "At least EUR 30,000, valid in all Schengen countries."
+    "note": "At least EUR 30,000 or equivalent, valid for the entire Schengen stay."
    },
    {
-    "item": "Funds",
-    "note": "SEK 700 per day of the visit; bank statements or a sponsor's undertaking."
-   },
-   {
-    "item": "Proof you will leave",
-    "note": "Return ticket and ties to India."
+    "item": "Funds and employment or sponsorship",
+    "note": "Original bank statements for the last 3 months and income tax return acknowledgements for the last 2 assessment years. Include the relevant employment, business, student, pension or sponsorship evidence listed in the checklist."
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
-   "background": "UNVERIFIED",
-   "format": "UNVERIFIED",
-   "notes": "Migration Agency says a passport photo is only needed when a representative applies for you (front-facing, under 6 months old). Photo is otherwise taken at the VFS centre; not confirmed.",
-   "status": "unverified"
+   "size": "35 mm x 45 mm",
+   "background": "White",
+   "format": "Passport photo submitted with the application",
+   "notes": "The India tourist visa checklist requires a passport photo not older than 6 months. It is not limited to applications submitted by a representative.",
+   "status": "confirmed"
   },
-  "fee": "VFS service fee EUR 19 per application on top of the visa fee (Embassy of Sweden page). The visa fee itself was UNVERIFIED on pages read.",
+  "fee": "Standard Schengen visa fee: EUR 90 for adults, EUR 45 for children aged 6 to under 12, free for children under 6. The Embassy of Sweden in India lists an additional VFS service fee of EUR 19 per application, inclusive of service tax. Check the INR amount and current service charge with VFS when booking.",
   "processing": "Normally within 15 calendar days (Embassy of Sweden page).",
   "applyEarly": "No more than 6 months before the start of the stay (Embassy of Sweden page).",
   "biometrics": "Yes: fingerprints are taken at VFS, unless given for a Schengen visa in the past 5 years, in which case a representative may apply with a power of attorney.",
@@ -1958,19 +1976,22 @@
    "The Embassy says it has no accredited travel agent.",
    "Applications are normally submitted via VFS, not at the embassy.",
    "Border police decide on entry and cannot give advance decisions.",
-   "Show funds of SEK 700 per day, or a sponsor's cover."
+   "Submit the bank statements, income tax returns and proof of funds or sponsorship required by the India tourist checklist."
   ],
   "unverified": [
-   "Visa fee amount",
-   "Photo size and background",
-   "Whether the Swedish page lists photos for VFS applicants"
+   "Exact INR fee at time of payment",
+   "The current SEK 700 per day amount was not reverified because the Migration Agency page returned HTTP 502; the India checklist confirms proof of sufficient funds without publishing a daily amount."
   ],
   "sources": [
    "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/apply-for-a-visa",
-   "https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html"
+   "https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html",
+   "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+   "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/required-forms/",
+   "https://www.swedenabroad.se/globalassets/ambassader/indien-new-delhi/documents/tourist-visa-checklist.pdf",
+   "https://www.swedenabroad.se/globalassets/ambassader/indien-new-delhi/documents/application-schengen-visa-20240702.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "official",
+  "lastChecked": "2026-12-17",
+  "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
  {
@@ -12619,7 +12640,7 @@
  {
   "country": "Suriname",
   "route": "online",
-  "summary": "Apply for the Suriname e-visa or e-Tourist Card on the official portal run by VFS Global for the Suriname Foreign Ministry. Fill in the form, upload documents, pay online and receive the approval by email, then show it on arrival. Indian citizens need a visa or tourist card; confirm which applies on the portal.",
+  "summary": "Indian ordinary passport holders require a visa, not the visa-free Entry Fee voucher or the e-Tourist Card reserved for specified other nationalities. Apply online using https://suriname.vfsevisa.com, designated as the sole current official VFS portal by the Foreign Ministry notice dated 10 August 2026. Fees, processing time and the full Indian application checklist could not be read because the portal was bot-blocked.",
   "applyLinks": [
    {
     "label": "Apply for the Suriname e-visa or e-Tourist Card (VFS)",
@@ -12642,7 +12663,7 @@
    },
    {
     "item": "Yellow fever certificate",
-    "note": "Suriname is yellow fever endemic; often required, UNVERIFIED"
+    "note": "CDC reports that Suriname requires a certificate for travellers aged 1 year and over arriving from a yellow fever risk country, including an airport transit or layover longer than 12 hours there. It is not required solely because the journey starts in India. Vaccination is recommended for all travellers aged 9 months and older."
    }
   ],
   "photo": {
@@ -12658,31 +12679,36 @@
   "biometrics": "None for e-visa expected; UNVERIFIED",
   "centres": "Online; no mission centre needed",
   "warnings": [
-   "The Indian Embassy in Paramaribo page that appeared in search is about India's visas, not Suriname's.",
-   "Use only suriname.vfsevisa.com, not lookalike agents.",
-   "Check yellow fever certificate rules before departure."
+   "The ministry notice dated 10 August 2026 says to use https://suriname.vfsevisa.com only; the former VFS webpage is no longer active.",
+   "India is on the ministry list of visa-required nationalities. Do not pay the visa-free Entry Fee in place of applying for the required visa.",
+   "The government-posted Entry Fee customer-journey guide is not an Indian e-visa document checklist.",
+   "Check yellow fever certificate requirements for every country on the itinerary, including the return to India."
   ],
   "unverified": [
-   "Fee",
-   "Processing time",
-   "Photo rules",
-   "Document list",
-   "Tourist card vs visa for Indians"
+   "Indian visa fee; the published general Entry Fee is not a verified Indian visa fee",
+   "Indian e-visa processing time and earliest application date",
+   "Photo size, background and format for an Indian e-visa",
+   "Full e-visa document list, passport validity and biometrics",
+   "Maximum stay and available visa entries"
   ],
   "sources": [
-   "https://suriname.vfsevisa.com/"
+   "https://suriname.vfsevisa.com/",
+   "https://gov.sr/ministeries/ministerie-van-buitenlandse-zaken-internationale-handel-samenwerking/reizen-naar-suriname/",
+   "https://gov.sr/toelichting-op-de-visum-en-toeristenkaartprocedure/",
+   "https://gov.sr/wp-content/uploads/2026/08/Bekendmaking-Wijziging-VFS-Global-weblink-voor-visumaanvragen-en-betaling-Entry-Fee.pdf",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/suriname"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-17",
+  "confidence": "partial"
  },
  {
   "country": "Syria",
   "route": "embassy",
-  "summary": "The official e-visa site (evisa.sy) did not respond from our check and a September 2026 report says it shows only 'EVisa Coming Soon', so there is currently no confirmed online route. Contact the Syrian mission covering India before booking; the Syrian foreign ministry has an appointment portal for its missions. Do not rely on visa on arrival without written confirmation.",
+  "summary": "No online application route for Indian tourists was verified. The Syrian foreign ministry appointment app serves Syrian citizens abroad and is not a confirmed foreign-tourist visa application route. The ministry mission directory lists India; contact the responsible Syrian mission for written entry instructions. MEA advises Indians to avoid all travel to Syria until further notification.",
   "applyLinks": [
    {
-    "label": "Syria foreign ministry: book appointments at Syrian embassies",
-    "url": "https://mofaex.gov.sy/en/eservices-app"
+    "label": "Syrian foreign ministry: official diplomatic mission directory",
+    "url": "https://mofaex.gov.sy/en/diplomatic-missions"
    }
   ],
   "formLinks": [],
@@ -12713,22 +12739,23 @@
   "biometrics": "UNVERIFIED",
   "centres": "UNVERIFIED; Syrian embassy in New Delhi status not confirmed",
   "warnings": [
-   "Many governments advise against all travel to Syria.",
-   "E-visa portal reportedly not operating; beware unofficial sites selling Syria e-visas.",
-   "Entry without a valid visa from an official mission risks detention or refusal."
+   "MEA advises Indian nationals to avoid all travel to Syria until further notification.",
+   "No e-visa or visa-on-arrival route for Indian ordinary passport holders was officially confirmed.",
+   "The foreign ministry consular appointment app is described as serving Syrian citizens, not as a foreign-tourist visa portal."
   ],
   "unverified": [
-   "Whether a Syrian mission in India accepts tourist visas",
-   "Fee",
-   "Processing",
-   "Documents",
-   "Photo rules",
-   "Current e-visa status (evisa.sy did not resolve)"
+   "Indian ordinary-passport entry category, prior-approval requirement and visa validity.",
+   "Whether the Syrian mission in India currently accepts tourist visa applications.",
+   "Fee, processing time, passport validity, documents, photo rules and biometrics.",
+   "Current e-visa status: evisa.sy returned 502 from this machine, which does not establish that the service is closed."
   ],
   "sources": [
-   "https://mofaex.gov.sy/en/eservices-app"
+   "https://mofaex.gov.sy/en/eservices-app",
+   "https://mofaex.gov.sy/en/diplomatic-missions",
+   "https://mofaex.gov.sy/en/services",
+   "https://www.mea.gov.in/advisories-details?47"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-17",
   "confidence": "thin"
  },
  {
