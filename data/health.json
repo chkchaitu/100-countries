@@ -641,19 +641,22 @@
   "requiredVaccines": [],
   "recommendedVaccines": [
    "Hepatitis A (consider, for most travelers, especially rural areas or street food)",
-   "Hepatitis B",
+   "Hepatitis B (recommended for unvaccinated travellers younger than 60; those aged 60 or older may also be vaccinated)",
    "Tick-borne encephalitis (only for extensive tick exposure, e.g. hiking or camping in endemic areas)",
    "Measles-mumps-rubella (MMR) up to date, per CDC"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "CDC global measles notice: international travellers should be fully vaccinated with MMR."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/switzerland"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-17",
   "confidence": "partial",
   "unverified": [
-   "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
+   "Destination health ministry and WHO ITH country list were not opened. Yellow fever entry rule is from the CDC country page, whose yellow fever table is dated April 23, 2025.",
+   "Malaria absence was not independently reconfirmed from a country-specific malaria table during this check."
   ]
  },
  {
@@ -1332,7 +1335,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sweden"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-17",
   "confidence": "partial",
   "unverified": [
    "Only the CDC Travelers' Health country page was opened; destination health ministry and WHO ITH country list not checked."
@@ -4480,15 +4483,17 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "CDC global measles notice: be fully vaccinated with MMR"
+   "CDC global measles notice: be fully vaccinated with MMR.",
+   "CDC reports schistosomiasis in Syria; avoid swimming in fresh, unchlorinated water."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/syria"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-17",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC yellow fever table dated April 23, 2025)"
+   "WHO ITH country list and the destination health ministry page were not opened. Yellow fever entry rule is from the CDC country page, whose yellow fever table is dated April 23, 2025.",
+   "Malaria absence was not independently reconfirmed from a country-specific malaria table during this check."
   ]
  },
  {
@@ -5640,18 +5645,19 @@
    "Yellow fever (recommended for all travellers 9 months and older)",
    "Routine vaccines incl. MMR, polio"
   ],
-  "malaria": "some areas: CDC lists no indigenous cases since 2021 (previously Sipaliwini and nearby districts); no chemoprophylaxis advised, only mosquito bite precautions",
+  "malaria": "WHO certified Suriname malaria-free on 30 June 2025. CDC reports no indigenous cases since 2021 and recommends no malaria chemoprophylaxis, only insect bite precautions and mosquito avoidance.",
   "otherHealth": [
    "Dengue risk (Americas and Caribbean)",
    "Leishmaniasis and New World screwworm listed by CDC"
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/suriname"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/suriname",
+   "https://www.paho.org/en/news/30-6-2025-suriname-certified-malaria-free-who"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-17",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only"
+   "WHO ITH country list and destination health ministry entry rules not checked; yellow fever entry guidance is from CDC. WHO malaria-free certification was read on PAHO/WHO."
   ]
  },
  {

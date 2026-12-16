@@ -739,9 +739,15 @@
   "country": "Switzerland",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Not required. India is not on the EU common list of nationalities needing an airport transit visa (list checked in the EC document), and this country is not among the states with an extra national requirement for Indians. Switzerland uses the Schengen list (column CH of the same table).",
+   "rule": "Indian ordinary passport holders do not need an airport transit visa for a non-Schengen to non-Schengen connection that remains in the international transit area. India is not among the nationalities listed in SEM Annex CH-1, list 2, section 2.1.2.",
    "maxHours": "UNVERIFIED",
-   "conditions": []
+   "conditions": [
+    "Remain in the international transit area.",
+    "Hold a recognised travel document issued within the previous 10 years and valid at transit.",
+    "Hold the travel documents and visa required for the destination.",
+    "Have a confirmed onward ticket booked before arrival in Switzerland.",
+    "Meet SEM security and admission conditions."
+   ]
   },
   "landside": {
    "visaNeeded": "yes",
@@ -758,13 +764,16 @@
    "Changing airports or terminals outside the transit area counts as entry."
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en"
+   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
+   "https://www.sem.admin.ch/dam/en/sd-web/7NZ28Ysdu5a2/sem-anh01-liste2-e.pdf",
+   "https://www.sem.admin.ch/en/entry-with-visa",
+   "https://www.sem.admin.ch/en/faq-entry"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-17",
   "confidence": "partial",
   "unverified": [
-   "Maximum airside layover length",
-   "Any exemptions for Indians with US or other visas"
+   "Maximum airside layover length and overnight availability at the particular airport.",
+   "Airline acceptance of the itinerary, baggage transfer and whether separate tickets require entering Schengen."
   ]
  },
  {
@@ -1626,7 +1635,7 @@
   "country": "Sweden",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Not required on the common Schengen list: India is not among the 12 nationalities (Afghanistan, Bangladesh, DR Congo, Eritrea, Ethiopia, Ghana, Iran, Iraq, Nigeria, Pakistan, Somalia, Sri Lanka) that need an airport transit visa everywhere in Schengen. Staying airside without entering is allowed. No official page for Sweden itself could be opened to confirm there is no extra national requirement for Indians.",
+   "rule": "Indian nationals are not subject to a Swedish national airport transit visa requirement in the European Commission table linked from its Schengen visa guidance. India is not on the common Schengen airport transit visa list. This covers transit without leaving the international transit area, not entry into Sweden.",
    "maxHours": "UNVERIFIED",
    "conditions": [
     "stay in the international transit area",
@@ -1648,15 +1657,16 @@
    "Transiting a second Schengen airport on the same trip can also need checking with the airline; the airside exemption applies only while you stay in the international area."
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en",
-   "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa"
+   "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
+   "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/apply-for-a-visa"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-17",
+  "confidence": "partial",
   "unverified": [
-   "Whether this country adds its own national airport transit visa requirement for Indian nationals (checked official lists of other states only)",
-   "Maximum airside layover hours",
-   "Transit visa fee"
+   "Maximum permitted airside layover hours and availability of overnight airside facilities",
+   "The common Schengen airport transit list in the Visa Code could not be reopened: EUR-Lex returned HTTP 202 without usable content. The separate current national-requirements table was opened and its India row has no mark for Sweden.",
+   "Airport transit visa fee is not applicable to an Indian traveller exempt from this airside requirement; the record fee remains UNVERIFIED."
   ]
  },
  {
@@ -6324,35 +6334,35 @@
   "country": "Suriname",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "UNVERIFIED: no published airside transit rule confirmed. Treat as needing the entry rule unless the airline confirms otherwise",
+   "rule": "UNVERIFIED for Indian visa requirements: the ministry exempts passengers who remain in transit at Zanderij or Zorg en Hoop airports from the Entry Fee, but this is not an explicit Indian airside visa exemption.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Entry visa (e-Visa) listed as required for Indian citizens (secondary source only); the official e-visa portal lists a separate Transit category for people passing through Suriname",
+   "rule": "Indian citizens require a visa to enter Suriname: India is explicitly excluded from the tourism and family-visit visa waiver on the Foreign Ministry page. The correct visa category for a landside transit itinerary remains UNVERIFIED.",
    "maxHours": "UNVERIFIED",
    "scheme": "none found"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Apply on the Suriname e-visa portal run by VFS (suriname.vfsevisa.com), choosing the Transit category.",
+  "howToGet": "Use https://suriname.vfsevisa.com for visa applications, as designated by the ministry notice dated 10 August 2026. Confirm the correct transit category with the Suriname authorities before applying.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Very few India connections pass through Paramaribo; check with the airline",
-   "Portal has a Transit category, so assume a visa is needed even to transit until confirmed",
-   "Separate tickets mean you will be treated as entering"
+   "An exemption from the Entry Fee for airport transit is not proof of an exemption from a visa for an Indian passport holder.",
+   "The ministry directs applicants to the VFS homepage rather than old deep links.",
+   "If the connection requires passing immigration, the Indian entry visa requirement applies."
   ],
   "sources": [
-   "https://suriname.vfsevisa.com/suriname/online/home/index",
-   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+   "https://gov.sr/ministeries/ministerie-van-buitenlandse-zaken-internationale-handel-samenwerking/reizen-naar-suriname/",
+   "https://gov.sr/wp-content/uploads/2026/08/Bekendmaking-Wijziging-VFS-Global-weblink-voor-visumaanvragen-en-betaling-Entry-Fee.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-17",
+  "confidence": "partial",
   "unverified": [
-   "airside rule",
-   "transit visa fee",
-   "transit stay length"
+   "Indian airside visa exemption, if any",
+   "Transit visa category, fee and permitted stay length",
+   "Maximum airside layover hours and overnight transit facilities"
   ]
  },
  {

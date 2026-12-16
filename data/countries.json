@@ -1620,8 +1620,8 @@
    },
    {
     "name": "Mount Pilatus",
-    "note": "Steepest cogwheel railway",
-    "fee": "about ₹9,500 return"
+    "note": "Steepest cogwheel railway; next published operating season is 10 May to 21 November 2027",
+    "fee": "CHF 84 adult return in summer; CHF 60 via Kriens in winter, before discounts"
    },
    {
     "name": "Jungfraujoch",
@@ -1658,8 +1658,9 @@
    }
   ],
   "cautions": [
-   "Pilatus cable cars closed for maintenance 19 Oct to 27 Nov 2026",
-   "Schengen visa needed; apply 3 to 6 months ahead; EES biometric check live since 10 Apr 2026",
+   "Pilatus cableways run on a winter timetable from 28 November 2026 to 11 April 2027. Maintenance is scheduled for 12 and 13 April 2027 and 18 October to 5 November 2027. The cogwheel railway is seasonal; next published season is 10 May to 21 November 2027.",
+   "Schengen visa needed; apply up to 6 months ahead, ideally at least 2 months before travel. EES rollout began on 12 October 2025.",
+   "Indian Embassy tourist advisory warns of theft of cash, valuables and passports on public transport and during sightseeing.",
    "Costly: hotels ₹8,000 to ₹15,000"
   ],
   "neighbours": [
@@ -1669,10 +1670,15 @@
    "Austria"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Switzerland"
+   "https://en.wikipedia.org/wiki/Switzerland",
+   "https://pilatus.ch/en/railway-cableways/timetable",
+   "https://pilatus.ch/en/railway-cableways/prices",
+   "https://www.myswitzerland.com/en-us/planning/about-switzerland/general-facts/money-and-shopping/currency/",
+   "https://www.sem.admin.ch/en/faq-entry",
+   "https://www.indembassybern.gov.in/section/home-page-ticker/advisory-for-tourists1/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-17",
+  "confidence": "partial",
   "iso": "ch",
   "currency": {
    "name": "Swiss franc",
@@ -3429,8 +3435,8 @@
   "places": [
    {
     "name": "Vasa Museum",
-    "note": "",
-    "fee": "about ₹1,700"
+    "note": "Open daily, with seasonal hours. Closed 24 and 25 December; 31 December open 10:00 to 15:00. Card payments only.",
+    "fee": "SEK 240 in May to September; SEK 195 in January to April and October to December; free for visitors aged 18 and under"
    },
    {
     "name": "Gamla Stan",
@@ -3467,7 +3473,7 @@
    },
    {
     "name": "Icehotel",
-    "note": "Winter only, very costly",
+    "note": "ICEHOTEL 365 is open year-round; the separate seasonal ICEHOTEL Winter is rebuilt each winter and melts in spring. Very costly.",
     "priceInr": null
    }
   ],
@@ -3480,10 +3486,13 @@
    "Finland"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Sweden"
+   "https://en.wikipedia.org/wiki/Sweden",
+   "https://www.vasamuseet.se/en/visit/hours-and-admission",
+   "https://www.icehotel.com/icehotel-365",
+   "https://www.riksbank.se/en-gb/payments--cash/notes--coins/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-17",
+  "confidence": "partial",
   "iso": "se",
   "currency": {
    "name": "Swedish krona",
@@ -11425,6 +11434,7 @@
    "Hire a guide for Crac des Chevaliers and Bosra"
   ],
   "cautions": [
+   "MEA advises Indian nationals to avoid all travel to Syria until further notification. Its 6 December 2024 advisory remains marked valid on the current MEA listing. Indians in Syria who can leave are advised to use the earliest available commercial flights; others should take utmost precautions and minimise movements.",
    "Security situation is unstable in parts of the country, with unexploded ordnance in former front areas",
    "Cash USD is needed, cards and foreign ATMs work poorly",
    "Indian entry rules are unclear and may change at short notice"
@@ -11438,9 +11448,11 @@
   ],
   "sources": [
    "https://syrianguides.com/visa-requirements-for-syria-essential-information-for-travelers",
-   "https://cultureroadtravel.com/syria-update-visa-2025"
+   "https://cultureroadtravel.com/syria-update-visa-2025",
+   "https://www.mea.gov.in/advisories-details?47",
+   "https://www.mea.gov.in/FrontEnd/GetUserTravelAdvisoryListing?PLngId=1&countryId=203"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-17",
   "confidence": "thin",
   "trip": "AI",
   "iso": "sy",
@@ -14133,7 +14145,7 @@
   ],
   "cautions": [
    "Entry needs pre approved e-visa; airlines may refuse boarding without it",
-   "Interior has limited medical care; malaria and yellow fever precautions advised",
+   "Interior medical care can be limited. Yellow fever vaccination and mosquito bite precautions are advised. WHO certified Suriname malaria-free on 30 June 2025.",
    "Petty theft in Paramaribo at night"
   ],
   "neighbours": [
@@ -14143,10 +14155,12 @@
   ],
   "sources": [
    "https://suriname.vfsevisa.com/",
-   "https://en.wikipedia.org/wiki/Suriname"
+   "https://en.wikipedia.org/wiki/Suriname",
+   "https://www.paho.org/en/news/30-6-2025-suriname-certified-malaria-free-who",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/suriname"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-17",
+  "confidence": "partial",
   "trip": "AF",
   "iso": "sr",
   "currency": {

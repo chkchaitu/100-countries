@@ -398,14 +398,18 @@
       "name": "Switzerland",
       "trip": "FGH",
       "category": "visa_required",
-      "rule": "Schengen visa required (one visa covers about 29 countries; multiple entry advised). Apply 3 to 6 months ahead. Entry/Exit System biometric registration is live since 10 Apr 2026.",
+      "rule": "Schengen short-stay visa required for Indian ordinary passport holders, normally for up to 90 days in any 180-day period. Passport must have been issued within the previous 10 years and remain valid for at least 3 months after planned departure from Schengen. Applications may be submitted up to 6 months before travel; SEM recommends at least 2 months ahead. SEM states that EES rollout began on 12 October 2025. Current visa fee payable in INR in India is UNVERIFIED.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.sem.admin.ch/dam/en/sd-web/VmF9OQbEilgA/sem-anh01-liste1-e.pdf",
+        "https://www.sem.admin.ch/en/entry-with-visa",
+        "https://www.sem.admin.ch/en/faq-entry"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-17",
+      "note": "Visa requirement and passport validity confirmed from SEM. Current Indian rupee visa fee, VFS service charge and India-specific checklist remain UNVERIFIED.",
+      "confidence": "partial"
     },
     {
       "country": "Liechtenstein",
@@ -801,14 +805,18 @@
       "name": "Sweden",
       "trip": "I",
       "category": "visa_required",
-      "rule": "Schengen visa required.",
+      "rule": "Indian ordinary passport holders need a Schengen visa for visits to Sweden. A short-stay visa permits up to 90 days in any 180-day period. The India tourist checklist requires a passport valid at least 3 months after intended departure, issued within the previous 10 years, with at least 2 blank pages. Standard fee EUR 90 for adults, EUR 45 for children aged 6 to under 12, and no visa fee for children under 6, plus the VFS service charge. Applications normally take 15 calendar days.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/apply-for-a-visa",
+        "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/basic-and-important-facts/",
+        "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/india/going-to-sweden/visiting-sweden/fees/",
+        "https://www.swedenabroad.se/globalassets/ambassader/indien-new-delhi/documents/tourist-visa-checklist.pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-17",
+      "note": "Confirmed against the Embassy of Sweden in India application guidance and tourist checklist. Visa approval does not guarantee entry. Exact INR fees and the current VFS charge should be checked when booking.",
+      "confidence": "official"
     },
     {
       "country": "Norway",
@@ -3057,15 +3065,18 @@
       "name": "Suriname",
       "trip": "AF",
       "category": "evisa",
-      "rule": "Indian passport holders need an e-visa applied for online through the official Suriname e-visa portal run by VFS Global for the Ministry of Foreign Affairs. The portal says all nationalities can apply except those with a visa waiver agreement with Suriname, and India is not known to have one. The cheaper eTourist Card is only for Cuba, Dominican Republic and Venezuela, so it does not apply to Indians. Processing up to 72 hours. Maximum stay 90 days on any category. Passport valid 6 months beyond departure with 2 blank pages. Needs round trip air ticket, verifiable accommodation, proof of funds, travel or health insurance and a passport photo; online Immigration and Customs form (icf.sr) before arrival. Fee not read (see visa fees page). Yellow fever certificate: UNVERIFIED for Indians. Visas from US/UK/Schengen/Canada etc. do not appear to waive it.",
+      "rule": "Indian ordinary passport holders require a visa for Suriname. The Foreign Ministry explicitly lists India among the nationalities excluded from the tourism and family-visit visa waiver. Apply online through https://suriname.vfsevisa.com, the VFS portal designated by the ministry. The e-Tourist Card reinstated for Cuba, Venezuela and the Dominican Republic does not cover Indian citizens. Indian-specific visa fees, processing time, passport-validity requirement and maximum visa stay are UNVERIFIED in this check. Yellow fever vaccination is recommended; the entry certificate requirement depends on arrival or transit through a yellow fever risk country.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
-        "https://suriname.vfsevisa.com/faqs.html",
-        "https://suriname.vfsevisa.com/etourist-card.html"
+        "https://gov.sr/ministeries/ministerie-van-buitenlandse-zaken-internationale-handel-samenwerking/reizen-naar-suriname/",
+        "https://gov.sr/toelichting-op-de-visum-en-toeristenkaartprocedure/",
+        "https://gov.sr/wp-content/uploads/2026/08/Bekendmaking-Wijziging-VFS-Global-weblink-voor-visumaanvragen-en-betaling-Entry-Fee.pdf",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/suriname"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: fee, Indian specific list and yellow fever rule not read; portal is run by official partner VFS, not a .gov.sr page. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-17",
+      "note": "Visa requirement for Indians and the authorized online route confirmed from Suriname government pages. VFS pages were bot-blocked (403), so the previous 72-hour processing claim, 6-month passport validity, document list and maximum 90-day visa stay could not be reverified. Do not substitute the visa-free Entry Fee amount for an Indian visa fee.",
+      "confidence": "partial"
     },
     {
       "country": "Haiti",

@@ -665,6 +665,23 @@
       "sources": [
         "https://www.hcicolombo.gov.in/section/press-releases/press-release-india-extends-emergency-humanitarian-assistance-to-flood-affected-communities-in-sri-lanka/"
       ]
+    },
+    {
+      "id": "syria-mea-avoid-all-travel",
+      "country": "Syria",
+      "type": "advisory",
+      "severity": "high",
+      "title": "MEA advises Indians to avoid all travel to Syria",
+      "summary": "MEA advises Indian nationals to avoid all travel to Syria until further notification. Indians already in Syria are asked to remain in contact with the Indian Embassy in Damascus. Those who can are advised to leave on the earliest available commercial flights; others should take utmost precautions and restrict movements to the minimum. The advisory was issued on 6 December 2024 and the current MEA advisory listing explicitly marks it valid.",
+      "since": "2024-12-06",
+      "until": "",
+      "lastChecked": "2026-12-17",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.mea.gov.in/advisories-details?47",
+        "https://www.mea.gov.in/travel-advisories?countryId=203",
+        "https://www.mea.gov.in/FrontEnd/GetUserTravelAdvisoryListing?PLngId=1&countryId=203"
+      ]
     }
   ]
 }
