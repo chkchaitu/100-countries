@@ -975,7 +975,7 @@
  {
   "country": "Thailand",
   "route": "visafree",
-  "summary": "Indian ordinary passport holders can enter Thailand without a visa for tourism or short-term business for up to 30 days, effective from 15 September 2026 until further announcement (Royal Thai Embassy, New Delhi). Before flying, fill in the free Thailand Digital Arrival Card (TDAC), preferably 3 days ahead, and carry a return ticket, accommodation details and funds. For longer stays or other purposes apply for an e-visa at thaievisa.go.th.",
+  "summary": "Indian ordinary passport holders may enter Thailand without a visa for tourism only for up to 30 days, effective 15 September 2026 until further announcement. Complete the free TDAC within 72 hours before arrival. Carry a passport valid at least 6 months from arrival, confirmed return tickets, hotel bookings, a clear itinerary and at least THB 20,000 per person in cash, as advised by the Indian Embassy Bangkok. For longer stays or other purposes apply for the appropriate eVisa at thaievisa.go.th.",
   "applyLinks": [
    {
     "label": "Official entry rules for Indians (Royal Thai Embassy, New Delhi)",
@@ -1002,7 +1002,7 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid at least 6 months is the usual Thai rule; not confirmed on a page I could open"
+    "note": "Valid at least 6 months from arrival, per the Indian Embassy Bangkok advisory."
    },
    {
     "item": "TDAC arrival card receipt",
@@ -1010,15 +1010,15 @@
    },
    {
     "item": "Return or onward ticket",
-    "note": "Officers may ask; exit within 30 days"
+    "note": "The Indian Embassy advisory asks visitors to carry confirmed return tickets; leave within the permitted stay."
    },
    {
     "item": "Proof of accommodation",
-    "note": "Hotel booking or address"
+    "note": "Confirmed hotel bookings; carry a clear travel plan and itinerary."
    },
    {
     "item": "Proof of funds",
-    "note": "Only sometimes required; a consultancy report mentions revised entry funds rules, details UNVERIFIED"
+    "note": "The Indian Embassy advises visa-exempt tourists to carry at least THB 20,000 per passenger in cash."
    },
    {
     "item": "Travel insurance",
@@ -1038,30 +1038,31 @@
   },
   "fee": "No fee for visa-free entry. TDAC is free (official TDAC site title: 'No Fees Required'). A single 30-day extension at Thai Immigration was reported at THB 1,900 by a secondary site, UNVERIFIED. Checked 2026-10-16.",
   "processing": "TDAC is submitted online; processing time UNVERIFIED, normally immediate",
-  "applyEarly": "Preferably 3 days before arrival (per India's MEA table note); submit before you travel",
+  "applyEarly": "Complete TDAC within 72 hours before arrival, before entering Thailand.",
   "biometrics": "UNVERIFIED (photos or fingerprints may be taken at Thai immigration)",
   "centres": "Not applicable",
   "warnings": [
-   "WHAT CHANGED: until 14 September 2026 Indians had a 60-day visa exemption. From 15 September 2026 India is on a 30-day exemption for tourism and short-term business, stated on the Royal Thai Embassy New Delhi visa page (page updated 16 September 2026, 'until further announcement'). Secondary reports add that Visa on Arrival no longer applies to India, which the embassy page does not say.",
-   "Entry for tourism only; work or other purposes need the matching visa. People already in Thailand before 15 September keep the stay on their stamp.",
-   "Visa-exempt arrivals by land border are reportedly limited to twice a calendar year (secondary source, UNVERIFIED). Apply for a Tourist e-visa if you need 60 days.",
-   "Use only the official TDAC site and the official e-visa portal; fake arrival-card sites charge fees. No end date for the exemption announced."
+   "From 15 September 2026 the Indian ordinary-passport visa exemption is 30 days for tourism ONLY, not employment or short-term business. Other purposes require the appropriate visa.",
+   "The Indian Embassy advises at least THB 20,000 per visa-exempt tourist in cash, along with confirmed return tickets, hotel bookings and a clear itinerary.",
+   "Extension conditions, land-border entry limits and Indian Visa on Arrival eligibility were not confirmed.",
+   "Use only the official TDAC and Thai eVisa websites. TDAC is free and is not a visa."
   ],
   "unverified": [
-   "Passport validity requirement",
-   "Entry funds amounts",
-   "Extension fee",
-   "Land-border limit",
+   "Extension conditions and fee",
+   "Land-border entry limits",
    "Biometrics",
-   "Whether Visa on Arrival for India has ended (reported by secondary sites only)"
+   "Whether Visa on Arrival for Indians has ended",
+   "Processing time of an individual TDAC submission"
   ],
   "sources": [
    "https://newdelhi.thaiembassy.org/en/page/visa",
    "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/538547",
    "https://tdac.immigration.go.th/arrival-card/",
-   "https://www.mfa.go.th/en/page/visa-exemption"
+   "https://www.mfa.go.th/en/page/visa-exemption",
+   "https://embassyofindiabangkok.gov.in/public_files/assets/images/marquee_advisory_INVT_090826.jpeg",
+   "https://tdac.immigration.go.th/manual/en/"
   ],
-  "lastChecked": "2026-10-17",
+  "lastChecked": "2026-12-18",
   "confidence": "official"
  },
  {
@@ -3604,7 +3605,7 @@
    "notes": "Full face, front view, eyes open, natural expression, no shadows; glasses allowed if worn regularly",
    "status": "verified"
   },
-  "fee": "USD 50 for the Ordinary single entry tourist visa (valid up to 90 days); USD 100 for multiple entry (1 year). Official guidelines page, read 2026-10-16.",
+  "fee": "UNVERIFIED for Indian tourists: the Tanzania High Commission New Delhi fee table lists Indian citizens at USD 100 for a multiple-entry tourist visa valid one year, up to 90 days per stay. Its general visa information lists an ordinary visa at USD 50 without an Indian exception. The eVisa portal was inaccessible, so the fee for an Indian ordinary eVisa could not be reconciled.",
   "processing": "Within ten days (official guidelines), except referral category",
   "applyEarly": "UNVERIFIED on the page read; secondary source says at least 10 days before travel",
   "biometrics": "None stated for the eVisa",
@@ -3613,19 +3614,25 @@
    "Apply only through the official Tanzania Immigration site, not other links.",
    "Passport must have 6 months validity and a blank page.",
    "Show a return ticket at entry.",
-   "The portal certificate may fail some automated checks; use a normal browser."
+   "The High Commission fee table lists USD 100 for Indian tourists, while its general guidance lists USD 50 ordinary visas. Confirm the applicable fee before payment.",
+   "The government eVisa portal returned HTTP 502 during this check; retry in a normal browser."
   ],
   "unverified": [
-   "Apply-early window on the official page",
-   "Vaccination (yellow fever) rules",
-   "The official portal fails an automatic certificate check, so the link could not be tested by a script. It is the government portal named in official sources."
+   "Indian ordinary tourist eVisa fee: Indian-specific High Commission fee table and general guidance conflict",
+   "Apply-early window beyond the official advice to allow the 10-day processing time",
+   "Current online photo dimensions and upload limits could not be rechecked",
+   "Visa on arrival eligibility for Indians",
+   "The Immigration eVisa portal and start page returned HTTP 502 from this environment; this is not proof the links are dead."
   ],
   "sources": [
    "https://visa.immigration.go.tz/guidelines",
-   "https://visa.immigration.go.tz/start"
+   "https://visa.immigration.go.tz/start",
+   "https://www.in.tzembassy.go.tz/services/visa-entry-requirements",
+   "https://www.in.tzembassy.go.tz/services/visa-fee",
+   "https://www.in.tzembassy.go.tz/services/category/visa-information"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "official"
+  "lastChecked": "2026-12-18",
+  "confidence": "partial"
  },
  {
   "country": "South Africa",
@@ -5014,11 +5021,11 @@
  {
   "country": "Taiwan",
   "route": "mixed",
-  "summary": "Indian citizens who hold (or recently held) a visa or residence permit from the US, UK, Canada, Japan, Australia, NZ, South Korea or Schengen states, or a past Taiwan visa, can apply free online for the ROC Travel Authorization Certificate and print it. Everyone else applies for a visitor visa at the Taipei Economic and Cultural Center in India (New Delhi, and Chennai) with the general visa application form.",
+  "summary": "Indian ordinary passport holders who meet the National Immigration Agency conditions can apply for a Travel Authorization Certificate (TAC) at niaspeedy.immigration.gov.tw, then print it and carry the qualifying document. twac.immigration.gov.tw is the Taiwan Arrival Card, not the TAC application. A TAC is valid for 90 days with multiple entries, permits 14 days per stay from the day after arrival, and can be used for no more than 6 entries per calendar year. Applicants not eligible for TAC need a visa; the BOCA tourism-visa page gives the general application requirements, with India-specific requirements to be confirmed with TECC.",
   "applyLinks": [
    {
-    "label": "Apply online for the Taiwan Travel Authorization Certificate (free)",
-    "url": "https://twac.immigration.gov.tw/"
+    "label": "Apply online for the Taiwan Travel Authorization Certificate",
+    "url": "https://niaspeedy.immigration.gov.tw/nia_southeast/"
    },
    {
     "label": "Taiwan consular page explaining the Travel Authorization Certificate",
@@ -5031,58 +5038,76 @@
    {
     "label": "Taiwan eVisa portal (business route only for Indians)",
     "url": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do"
+   },
+   {
+    "label": "Taiwan Arrival Card (separate from the TAC)",
+    "url": "https://twac.immigration.gov.tw/"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Online visitor visa application form",
+    "url": "https://visawebapp.boca.gov.tw/"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
-    "note": "Check validity rule on the TECC page; commonly 6 months"
+    "note": "At least 6 months validity from arrival for TAC; visitor visa requires original and photocopy, 6 months validity and blank pages."
    },
    {
-    "item": "Previous eligible visa or residence permit (US, UK, Canada, Japan, Australia, NZ, South Korea, Schengen) valid or expired within 10 years",
-    "note": "Needed for the online certificate only"
+    "item": "Qualifying visa or residence document for TAC",
+    "note": "US, Canada, UK, EU or Schengen, NZ, Australia, Japan or South Korea document, valid or expired less than 10 years before arrival, or a qualifying Taiwan visa or residence document from the past 10 years. AU/NZ eVisas must be valid; a Japanese or Korean visa requires proof of entering that country. Excluded categories and cancelled visas do not qualify."
    },
    {
-    "item": "Printed Travel Authorization Certificate",
-    "note": "Show at arrival and departure"
+    "item": "Printed TAC and qualifying supporting document",
+    "note": "Present both on arrival. An onward or return air or ferry ticket is required."
    },
    {
-    "item": "Visitor visa form, photo, itinerary, funds proof, tickets",
-    "note": "For the TECC visa route; exact list UNVERIFIED"
+    "item": "Visitor visa application form and photos",
+    "note": "Complete the BOCA form online, print and sign; provide two 35 mm wide by 45 mm high colour photos taken within 6 months with a white background."
+   },
+   {
+    "item": "Visitor visa funds, itinerary and return ticket",
+    "note": "BOCA lists a bank statement, travel itinerary and return ticket. Additional documents or an interview may be requested; India-specific additions remain UNVERIFIED."
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
-   "background": "UNVERIFIED",
-   "format": "UNVERIFIED",
-   "notes": "TECC site blocked automated access (VPN or proxy page)",
-   "status": "unverified"
+   "size": "35 mm wide x 45 mm high",
+   "background": "White",
+   "format": "Two colour passport-size photos",
+   "notes": "Taken within the past 6 months, per BOCA tourism visitor-visa requirements. Any India-specific additions remain UNVERIFIED.",
+   "status": "verified"
   },
   "fee": "Travel Authorization Certificate: free (MOFA Taiwan news item, search result). Visitor visa at a mission: US$50 single entry per another Taiwan office page; India fee UNVERIFIED, and TECC India announced a consular fee adjustment effective 1 September 2026.",
   "processing": "Certificate: approval in minutes (secondary source, UNVERIFIED). Visitor visa at a mission: about 20 working days over the counter per another Taiwan office, India time UNVERIFIED.",
-  "applyEarly": "Certificate: within 3 days before arrival per secondary source, UNVERIFIED. Visa: UNVERIFIED.",
+  "applyEarly": "An approved TAC is valid for 90 days. Visitor visa lead time in India: UNVERIFIED.",
   "biometrics": "None known for the certificate. Visa applications are submitted in person or via the TECC, New Delhi counter hours Monday to Friday 09:00 to 11:00.",
   "centres": "Taipei Economic and Cultural Center, New Delhi (Vasant Vihar); a Chennai office also exists (not verified).",
   "warnings": [
-   "The free certificate stays for 14 days (TECC) while another page says 30; confirm the stay on the portal.",
-   "The certificate is only for those with a qualifying previous visa or permit; others must get a visa.",
-   "Taiwan eVisa is for business travellers recommended by TAITRA, not tourists.",
-   "The TECC site blocked scripts, so check it in a normal browser."
+   "TAC permits 14 days per stay, starting the day after arrival.",
+   "The TAC application is at niaspeedy.immigration.gov.tw/nia_southeast/. twac.immigration.gov.tw is a separate arrival card, not travel authorization.",
+   "TAC permits at most 6 entries per calendar year. Australia or New Zealand eVisas must remain valid, and Japanese or Korean visa users need proof of entry to that country.",
+   "TAC requires an ordinary passport, at least 6 months validity, and an onward or return ticket. Previous Taiwan migrant workers and those with Taiwan immigration or legal violations are ineligible.",
+   "India visitor-visa fees, processing times and local document additions remain UNVERIFIED. The eVisa portal is not evidence that every Indian tourist is eligible."
   ],
   "unverified": [
-   "visa fee in India",
-   "visa document list and photo specs",
-   "processing time for the visa route",
-   "maximum stay (14 vs 30 days)",
-   "Chennai office details"
+   "TAC fee and processing time not independently confirmed",
+   "Visitor visa fee in India, including the reported September 2026 consular adjustment",
+   "India-specific visitor visa processing time and additional documents",
+   "Chennai office submission details",
+   "Indian tourist and business eVisa eligibility beyond the TAC route"
   ],
   "sources": [
    "https://www.boca.gov.tw/np-152-2.html",
    "https://twac.immigration.gov.tw/",
-   "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do"
+   "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+   "https://niaspeedy.immigration.gov.tw/nia_southeast/",
+   "https://www.boca.gov.tw/cp-158-250-a5a40-2.html",
+   "https://www.boca.gov.tw/np-157-2.html",
+   "https://www.roc-taiwan.org/in_en/cat/11.html"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-18",
   "confidence": "partial"
  },
  {

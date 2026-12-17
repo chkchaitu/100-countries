@@ -668,29 +668,49 @@
  {
   "country": "Taiwan",
   "airside": {
-   "visaNeeded": "unverified",
-   "rule": "Official Bureau of Consular Affairs page loaded without usable transit text.",
+   "visaNeeded": "no",
+   "rule": "BOCA states that an eVisa is not required if the traveller does not leave the international transit area of the airport in Taiwan.",
    "maxHours": "UNVERIFIED",
-   "conditions": []
+   "conditions": [
+    "Remain within the international transit area.",
+    "If the itinerary requires immigration clearance, use the landside entry requirements."
+   ]
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Not confirmed.",
+   "visaNeeded": "conditional",
+   "rule": "Clearing immigration requires the normal entry permission: a visa or an approved TAC if all Indian ordinary-passport eligibility conditions are met. TAC stays are up to 14 days.",
    "maxHours": "UNVERIFIED",
-   "scheme": "UNVERIFIED"
+   "scheme": "No separate landside transit concession verified; the normal visa or TAC route applies."
   },
-  "easedBy": [],
+  "easedBy": [
+   "US",
+   "SC",
+   "UK",
+   "CA",
+   "AU",
+   "NZ",
+   "JP",
+   "KR"
+  ],
   "landTransit": "Not applicable",
-  "howToGet": "Not applicable",
+  "howToGet": "If entering Taiwan, apply for a visitor visa or, if eligible, a TAC at https://niaspeedy.immigration.gov.tw/nia_southeast/.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "No verified transit rule for Indian passports; check the Bureau of Consular Affairs and your airline"
+   "The BOCA airside FAQ explicitly refers to eVisa exemption for remaining in the international transit area; it does not publish a maximum connection time.",
+   "Confirm that the airline can transfer baggage and issue onward boarding documents without immigration clearance.",
+   "TAC eligibility includes additional document and prior-entry conditions; a foreign visa alone is not always enough."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://www.boca.gov.tw/cp-181-542-9dd6d-2.html",
+   "https://niaspeedy.immigration.gov.tw/nia_southeast/",
+   "https://www.boca.gov.tw/np-157-2.html"
+  ],
+  "lastChecked": "2026-12-18",
+  "confidence": "partial",
   "unverified": [
-   "Everything: official page unreadable"
+   "Maximum airside transit time",
+   "Airport-specific overnight and baggage-transfer arrangements",
+   "Visitor visa fee and India processing time"
   ]
  },
  {
@@ -2062,8 +2082,8 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "A Transit Visa (up to 7 days, USD 30) or an ordinary visa is needed to enter. The transit visa may require proof of a visa for the destination and an onward ticket. An airline page says India is eligible for e-Visa and visa on arrival (lead only).",
-   "maxHours": "168 hours (7 days, transit visa validity)",
+   "rule": "Tanzania High Commission describes a transit visa for passage to another country, requiring an onward ticket, sufficient transit funds and a destination visa or evidence of prior arrangements. Duration UNVERIFIED: its general page says \"fourteen (7) days\" and its fee page says up to two weeks.",
+   "maxHours": "UNVERIFIED: official High Commission pages conflict between 7 and 14 days",
    "scheme": "none"
   },
   "easedBy": [],
@@ -2071,19 +2091,23 @@
   "howToGet": "Apply online through the Tanzania Immigration e-Visa portal: https://visa.immigration.go.tz/guidelines (the page lists the transit visa).",
   "fee": "Transit visa USD 30 (Tanzania eVisa guidelines).",
   "warnings": [
-   "Transit visa is only for people transiting, not tourism.",
-   "Carry the destination visa and an onward ticket.",
-   "The e-Visa portal did not respond to a header check, so check it directly before travel."
+   "Transit visa is for passage to another country, not tourism.",
+   "Carry an onward ticket, sufficient funds and destination-entry documents.",
+   "The eVisa portal returned HTTP 502 during this check.",
+   "The High Commission pages conflict on maximum transit duration; confirm before travel."
   ],
   "sources": [
-   "https://visa.immigration.go.tz/guidelines"
+   "https://visa.immigration.go.tz/guidelines",
+   "https://www.in.tzembassy.go.tz/services/category/visa-information",
+   "https://www.in.tzembassy.go.tz/services/visa-fee"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-18",
+  "confidence": "partial",
   "unverified": [
-   "Airside transit rule",
-   "Maximum airside hours",
-   "Whether India gets visa on arrival"
+   "Airside transit rule and maximum airside hours",
+   "Maximum transit visa duration: High Commission text conflicts between 7 and 14 days",
+   "Whether Indians can obtain an ordinary visa on arrival",
+   "Current online transit application procedure could not be checked because the eVisa portal returned HTTP 502"
   ]
  },
  {
@@ -3741,34 +3765,43 @@
  {
   "country": "Thailand",
   "airside": {
-   "visaNeeded": "unverified",
-   "rule": "UNVERIFIED. No official page confirming airside transit rules for Indians was opened. Thailand does not require Indians to hold a visa for entry (see landside), which is why most connections simply clear immigration.",
-   "maxHours": "UNVERIFIED",
-   "conditions": []
+   "visaNeeded": "no",
+   "rule": "Official Thai embassy guidance says a transit visa is not needed for transit of less than 12 hours while remaining within the restricted airport transit area. Longer airside transit requires a transit visa. Confirm the airline can transfer baggage and issue boarding passes without immigration.",
+   "maxHours": "Less than 12 hours; the exact 12-hour boundary is UNVERIFIED.",
+   "conditions": [
+    "Remain within the international restricted transit area.",
+    "Hold onward travel and all documents or visas needed for the final destination.",
+    "If re-check-in requires passing immigration, normal entry or transit-visa requirements apply."
+   ]
   },
   "landside": {
    "visaNeeded": "unverified",
-   "rule": "Secondary sources (ThaiEmbassy.com) say Indian passport holders currently enter visa-free for up to 60 days. News reports say the visa-free stay is being cut to 30 days from 15 September 2026 for many nationalities, and that a Thai cabinet decision may move India to Visa on Arrival. Current status for India could not be confirmed on an official Thai page.",
-   "maxHours": "UNVERIFIED",
-   "scheme": "none"
+   "rule": "The current Indian ordinary-passport exemption is up to 30 days for tourism ONLY. Do not assume it automatically covers a transit-only entry. The New Delhi embassy lists a Transit TS visa with a stay of up to 30 days. Confirm the correct entry category if changing airports or collecting baggage through immigration.",
+   "maxHours": "Up to 30 days with a Transit TS visa",
+   "scheme": "Transit TS visa; tourism-only exemption is not verified for transit-only entry"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "UNVERIFIED",
-  "fee": "UNVERIFIED",
+  "howToGet": "If a transit visa is required, apply through https://www.thaievisa.go.th/ and use the Royal Thai Embassy New Delhi requirements.",
+  "fee": "New Delhi embassy current fee table: Transit TS single entry INR 2,500; double entry INR 5,000. Visa-free tourism entry and TDAC have no fee.",
   "warnings": [
-   "Thailand's visa-free rules changed or are changing in 2026; check the Thai MFA e-visa site close to travel.",
-   "Expect to show an onward ticket and accommodation at immigration."
+   "Indian visa exemption is for tourism only; do not assume it covers every landside transit scenario.",
+   "Re-check-in or an airport change may require immigration clearance and appropriate entry permission."
   ],
   "sources": [
    "https://www.thaiembassy.com/thailand-visa/visa-on-arrival",
-   "https://visasnews.com/en/thailand-to-officially-cut-visa-free-stay-to-30-days-on-september-15-2026"
+   "https://visasnews.com/en/thailand-to-officially-cut-visa-free-stay-to-30-days-on-september-15-2026",
+   "https://nairobi.thaiembassy.org/th/publicservice/transit-visa",
+   "https://kathmandu.thaiembassy.org/en/page/transit-ts?menu=611cd001cdd955724c6ae5d5",
+   "https://newdelhi.thaiembassy.org/en/page/visa",
+   "https://embassyofindiabangkok.gov.in/public_files/assets/images/marquee_advisory_INVT_090826.jpeg"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-18",
+  "confidence": "partial",
   "unverified": [
-   "official Thai MFA position for Indians",
-   "airside transit rule"
+   "Whether tourism-only Indian visa exemption can be used for a transit-only landside entry",
+   "Airline-specific sterile-transfer and baggage arrangements",
+   "Exact rule for a layover of precisely 12 hours"
   ]
  },
  {
