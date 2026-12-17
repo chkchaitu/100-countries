@@ -352,7 +352,7 @@
       "name": "Taiwan",
       "trip": "E",
       "category": "conditional",
-      "rule": "Visa required, but a free online Travel Authorization Certificate (14 days) is available with a visa or residence card from the US, UK, Canada, Australia, New Zealand, Japan, South Korea or a Schengen state that is valid or expired under 10 years ago.",
+      "rule": "Visa required unless eligible for the online Travel Authorization Certificate (TAC). Qualifying documents include a visa or resident card from the US, Canada, UK, an EU or Schengen country, New Zealand, Australia, Japan or South Korea, valid or expired less than 10 years before arrival, or a qualifying Taiwan visa or resident certificate issued in the past 10 years. Australia or New Zealand eVisas must still be valid. Applicants using a Japanese or South Korean visa must show proof of entering that country. Passport validity must be at least 6 months on arrival; an onward or return ticket is required. The TAC is valid for 90 days, allows stays of 14 days from the day after arrival, and is limited to 6 entries per calendar year. Prior migrant workers and applicants with Taiwan immigration or legal violations are ineligible; excluded Taiwan visa categories and void or cancelled visas do not qualify.",
       "easedBy": [
         "US",
         "SC",
@@ -366,10 +366,13 @@
       "status": "confirmed",
       "sources": [
         "https://en.mofa.gov.tw/News_Content.aspx?n=539A9A50A5F8AF9E&s=45D41D4448C4284E",
-        "https://www.boca.gov.tw/cp-149-4486-7785a-2.html"
+        "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+        "https://niaspeedy.immigration.gov.tw/nia_southeast/",
+        "https://www.boca.gov.tw/np-152-2.html"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-18",
+      "note": "TAC conditions are published in the National Immigration Agency application instructions. Taiwan-issued visas marked FL, X, or P with Special permission from MOFA and migrant-worker resident certificates do not qualify. TAC fee and India visitor-visa fee and processing time remain UNVERIFIED.",
+      "confidence": "partial"
     },
     {
       "country": "Philippines",
@@ -1001,14 +1004,18 @@
       "name": "Tanzania",
       "trip": "L",
       "category": "evisa",
-      "rule": "e-visa or visa on arrival, 90 days, about US$50.",
+      "rule": "An eVisa is available through Tanzania Immigration. A visa is required for Indian ordinary passport holders. Indian tourist fee UNVERIFIED: the High Commission fee table lists USD 100 multiple entry for one year, up to 90 days per stay, while its general visa information lists an ordinary visa at USD 50. Passport must have at least 6 months validity and one unused visa page; eVisa processing is within 10 days. Visa on arrival eligibility for Indians was not confirmed.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.in.tzembassy.go.tz/services/visa-entry-requirements",
+        "https://www.in.tzembassy.go.tz/services/visa-fee",
+        "https://www.in.tzembassy.go.tz/services/category/visa-information"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-18",
+      "note": "Official High Commission pages were read on 18 December 2026. Their Indian-specific fee table and general visa guidance conflict, so do not assume the USD 50 ordinary fee applies to an Indian application. The Immigration eVisa portal returned HTTP 502 and could not resolve the conflict.",
+      "confidence": "partial"
     },
     {
       "country": "Rwanda",
@@ -1765,17 +1772,21 @@
       "name": "Thailand",
       "trip": "H",
       "category": "visa_free",
-      "rule": "From 15 Sep 2026 Indian ordinary passport holders get 30 days visa free for tourism or short-term business (previously 60 days), until further announcement. Extension once by up to 30 days at immigration, fee reported 1,900 THB. Visa exempt land border entries capped at 2 per calendar year. Entered before 15 Sep keeps the 60 days stamped. Thailand Digital Arrival Card (TDAC) free, submit within 3 days before arrival (beware copycat sites). Visa on arrival no longer applies to India. Onward ticket and funds can be asked.",
+      "rule": "From 15 September 2026 Indian ordinary passport holders get up to 30 days visa-free entry for tourism only, until further announcement. Other purposes require the appropriate visa. Carry a passport valid at least 6 months from arrival, confirmed return tickets, hotel bookings and a clear itinerary. The Indian Embassy advises visa-exempt tourists to carry at least THB 20,000 per person in cash. Complete the free Thailand Digital Arrival Card (TDAC) within 72 hours before arrival. Extension conditions, land-border entry limits and Indian Visa on Arrival eligibility remain UNVERIFIED.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
         "https://newdelhi.thaiembassy.org/en/page/visa",
         "https://www.visa-requirements.io/visa-requirements/thailand/from/indian-passport-holders/visa-exemption-2026",
         "https://visasnews.com/en/thailand-introduces-new-visa-free-and-visa-on-arrival-rules-on-september-15-2026",
-        "https://www.envoyglobal.com/news-alert/thailand-reduces-visa-exempt-stay-periods-starting-september-2026"
+        "https://www.envoyglobal.com/news-alert/thailand-reduces-visa-exempt-stay-periods-starting-september-2026",
+        "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/538547",
+        "https://embassyofindiabangkok.gov.in/public_files/assets/images/marquee_advisory_INVT_090826.jpeg",
+        "https://tdac.immigration.go.th/manual/en/"
       ],
-      "lastChecked": "2026-10-17",
-      "note": "Confirmed on the Royal Thai Embassy New Delhi visa page (updated 16 Sep 2026). Extension fee, land-border cap and the end of Visa on Arrival come from secondary sources. Confirm 2 to 3 months before travel."
+      "lastChecked": "2026-12-18",
+      "note": "Royal Thai Embassy New Delhi visa page, updated 4 December 2026, explicitly says tourism purposes ONLY. Indian Embassy Bangkok advisory confirms the 30-day exemption, passport validity, documents, cash and TDAC requirements. Previously claimed short-term business eligibility is not supported by these current official pages.",
+      "confidence": "official"
     },
     {
       "country": "South Korea",

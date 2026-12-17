@@ -586,16 +586,18 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "CDC notes dengue risk"
+   "CDC notes dengue risk",
+   "CDC lists a Level 1 Global Measles notice; international travellers should be fully vaccinated against measles."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/taiwan"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/taiwan",
+   "https://www.cdc.gov.tw/En/Category/ListContent/bg0g_VU_Ysrgkes_KRUDgQ?uaid=1Ml58nmXvMHh1X-UEzXk_w"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-18",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
-   "Whether the destination applies any extra health declaration or insurance rule is not verified"
+   "The WHO ITH country list was not separately opened; yellow fever entry requirements are from CDC, which states vaccination is not required.",
+   "Any extra arrival health declaration or insurance requirement was not independently verified."
   ]
  },
  {
@@ -1702,27 +1704,27 @@
    "Hepatitis B",
    "Typhoid",
    "Rabies (consider)",
-   "Cholera (consider, transmission widespread)",
+   "Cholera (consider for travel to areas of active transmission)",
    "Polio booster for adults with completed childhood series (CDC, poliovirus identified in past year)",
    "Yellow fever (CDC: generally not recommended)",
    "MMR (measles)",
    "COVID-19 (up to date)",
    "Routine vaccines"
   ],
-  "malaria": "some areas",
+  "malaria": "CDC lists transmission in all areas below 1,800 m (5,900 ft); prescription malaria prevention is recommended for those areas.",
   "otherHealth": [
-   "CDC polio notice (Level 2, 23 Sep 2026): poliovirus identified in Tanzania in the past year; travellers at increased risk.",
-   "Active cholera transmission is widespread per CDC.",
-   "Zanzibar is covered under the same CDC page; the yellow fever entry rule applies to Zanzibar too as far as the page shows."
+   "CDC Global Polio notice, Level 2, updated 9 December 2026: poliovirus has been identified in Tanzania in the past year. Adults who completed their childhood series may receive a single lifetime IPV booster.",
+   "Active cholera transmission is localized, not widespread, according to CDC. Vaccination may be considered for travel to affected areas.",
+   "The CDC Tanzania page explicitly includes Zanzibar."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tanzania"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-18",
   "confidence": "partial",
   "unverified": [
-   "Only CDC opened; WHO yellow fever risk status for Tanzania not separately confirmed (CDC says 'generally not recommended', which suggests low risk).",
-   "India may treat Tanzania as polio affected on return; see global rules."
+   "WHO country yellow fever list and Tanzania health ministry guidance were not separately verified.",
+   "Indian polio-related return requirements were not independently checked."
   ]
  },
  {
@@ -3068,18 +3070,20 @@
    "Hepatitis B",
    "Typhoid",
    "Japanese encephalitis",
-   "Rabies (consider pre-exposure) (consider)",
+   "Rabies (consider pre-exposure based on activities and access to treatment)",
    "Measles (MMR, up to date)",
    "Chikungunya (consider only for stays of 6 months or more)"
   ],
   "malaria": "some areas (mainly provinces bordering Myanmar, Cambodia and Malaysia, rural forest areas; prophylaxis advised there)",
   "otherHealth": [
-   "CDC notes elevated chikungunya risk and dengue risk"
+   "CDC reports elevated chikungunya risk and dengue risk.",
+   "CDC reports increased leptospirosis cases in Thailand, with higher risk after floods or heavy rain; avoid potentially contaminated water and protect cuts and scratches.",
+   "CDC says there is no longer active cholera transmission and cholera vaccination is not recommended."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/thailand"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-18",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; facts are from the CDC Travelers' Health page for the country (updated April 2025 for yellow fever entry rules)"
@@ -3764,20 +3768,24 @@
    "Hepatitis A",
    "Typhoid (consider)",
    "Hepatitis B",
-   "Rabies (dogs commonly rabid)"
+   "Rabies (dogs commonly rabid)",
+   "Measles (MMR, up to date)"
   ],
-  "malaria": "UNVERIFIED",
+  "malaria": "none",
   "otherHealth": [
-   "CDC page showed no malaria section; malaria status not confirmed from WHO"
+   "WHO certified Tajikistan malaria-free on 29 March 2023.",
+   "CDC lists tick-borne Crimean-Congo haemorrhagic fever and sand-fly-borne leishmaniasis risks.",
+   "CDC lists a Level 1 Global Measles notice; international travellers should be fully vaccinated against measles."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tajikistan"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tajikistan",
+   "https://www.who.int/news/item/29-03-2023-who-certifies-azerbaijan-and-tajikistan-as-malaria-free"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-18",
+  "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only",
-   "Malaria status not confirmed"
+   "WHO ITH country list and Tajik health ministry entry-health pages were not separately opened; yellow fever requirements are from the CDC destination page.",
+   "Any additional arrival health declaration or insurance requirement was not verified."
   ]
  },
  {

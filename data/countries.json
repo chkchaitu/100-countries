@@ -1470,8 +1470,8 @@
   "places": [
    {
     "name": "Taipei 101 observatory",
-    "note": "",
-    "fee": "about ₹1,600"
+    "note": "Observatory open daily 10:00 to 21:00; general ticket covers floors 89 and 88. The 101st floor costs NT$380 extra.",
+    "fee": "NT$600 for an adult general ticket"
    },
    {
     "name": "Jiufen Old Street",
@@ -1519,10 +1519,12 @@
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Taiwan"
+   "https://en.wikipedia.org/wiki/Taiwan",
+   "https://www.taipei-101.com.tw/en/observatory/ticket",
+   "https://www.taiwantourismus.de/wissenswertes/reisevorbereitung/zahlungsmittel"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-18",
+  "confidence": "partial",
   "iso": "tw",
   "currency": {
    "name": "New Taiwan dollar",
@@ -7686,11 +7688,14 @@
   ],
   "sources": [
    "https://www.visa-requirements.io/visa-requirements/thailand/from/indian-passport-holders/visa-exemption-2026",
-   "https://visasnews.com/en/thailand-introduces-new-visa-free-and-visa-on-arrival-rules-on-september-15-2026"
+   "https://visasnews.com/en/thailand-introduces-new-visa-free-and-visa-on-arrival-rules-on-september-15-2026",
+   "https://www.royalgrandpalace.th/en/visit/practical-information",
+   "https://embassyofindiabangkok.gov.in/public/assets/pdf/advisory_sep20_bangkok.pdf",
+   "https://embassyofindiabangkok.gov.in/public_files/assets/images/marquee_advisory_INVT_090826.jpeg"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "research",
-  "notes": "Land crossings: Nong Khai to Vientiane (Laos, Friendship Bridge, train), Aranyaprathet to Poipet (Cambodia, scam prone), Hat Yai to Malaysia (Padang Besar). Myanmar land travel restricted. Count land border entries (max 2 per year visa free). Best months low budget: [5, 6, 9, 10]; best weather: [11, 12, 1, 2]. Warnings: Monsoon May to Oct; southern Andaman coast rough seas and ferry cuts May to Oct; Gulf islands better in those months; heat and burning haze in north Mar to Apr; floods Sep to Nov; typhoon spillover rare. Budget pieces: Hostel or guesthouse INR 1,000 to 2,500; street food INR 700 to 1,300; BTS/MRT, songthaew, tuktuk INR 400 to 800; sights INR 400 to 900 (estimate) MEA: UNVERIFIED: MEA advisories exist on cyber scam jobs in Thailand and Myanmar border (job scam trafficking). Search confirmation needed; check https://www.mea.gov.in/travel-advisories.",
+  "lastChecked": "2026-12-18",
+  "confidence": "partial",
+  "notes": "Land crossings: Nong Khai to Vientiane (Laos, Friendship Bridge, train), Aranyaprathet to Poipet (Cambodia, scam prone), Hat Yai to Malaysia (Padang Besar). Myanmar land travel restricted. Land-border visa-exempt entry limits remain UNVERIFIED. Best months low budget: [5, 6, 9, 10]; best weather: [11, 12, 1, 2]. Warnings: Monsoon May to Oct; southern Andaman coast rough seas and ferry cuts May to Oct; Gulf islands better in those months; heat and burning haze in north Mar to Apr; floods Sep to Nov; typhoon spillover rare. Budget pieces: Hostel or guesthouse INR 1,000 to 2,500; street food INR 700 to 1,300; BTS/MRT, songthaew, tuktuk INR 400 to 800; sights INR 400 to 900 (estimate) Indian Embassy advisory: Indian nationals have been lured by fraudulent job offers in Thailand and trafficked across land borders to scam centres in neighbouring countries. The embassy says visa-free entry is for tourism only and does not permit employment. Verify recruiters and employers and obtain the appropriate visa.",
   "iso": "th",
   "currency": {
    "name": "Thai baht",
@@ -9603,8 +9608,10 @@
   ],
   "cautions": [
    "Altitude sickness in the Pamirs",
-   "Road conditions and closures",
-   "Border with Afghanistan is sensitive"
+   "Road conditions and closures; some roads in Khorog, Rushan and other parts of GBAO are temporarily closed, according to FCDO.",
+   "The Afghanistan border has risks from armed clashes and cross-border attacks; marked and unmarked minefields exist.",
+   "Borders may close without notice and some crossings may not be open to foreign travellers.",
+   "GBAO travel requires a permit and there is a risk of civil unrest; border patrols may check passports and permits."
   ],
   "neighbours": [
    "Afghanistan",
@@ -9613,10 +9620,12 @@
    "Uzbekistan"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Tajikistan"
+   "https://en.wikipedia.org/wiki/Visa_policy_of_Tajikistan",
+   "https://www.gov.uk/foreign-travel-advice/tajikistan/regional-risks",
+   "https://nbt.tj/en/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-18",
+  "confidence": "partial",
   "trip": "AJ",
   "iso": "tj",
   "currency": {
