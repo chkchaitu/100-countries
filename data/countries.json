@@ -6159,21 +6159,25 @@
    }
   ],
   "cautions": [
-   "Hurricane season Jun to Nov, highest risk Aug to Oct: buy flexible tickets and insurance",
-   "Carnival (Feb or Mar) and Christmas are expensive"
+   "Caribbean hurricane season runs from June to November. Trinidad and Tobago is rarely affected by hurricanes but can experience severe storms.",
+   "Carnival (Feb or Mar) and Christmas are expensive.",
+   "The UK government reports high violent-crime levels, including gang-related shootings and armed robberies, with particular caution around parts of Port of Spain and the interior of Queen's Park Savannah.",
+   "It is an offence to wear or bring camouflage clothing, including for children."
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Trinidad_and_Tobago"
+   "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+   "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/safety-and-security"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-19",
+  "confidence": "partial",
   "iso": "tt",
   "currency": {
    "name": "Trinidad and Tobago dollar",
    "code": "TTD",
    "symbol": "TT$"
-  }
+  },
+  "notes": "Attraction fees, individual opening status, transport schedules, budgets and precise best-month claims remain UNVERIFIED."
  },
  {
   "country": "Panama",
@@ -9698,7 +9702,7 @@
   "cautions": [
    "Costs are high for the region and the economy is largely USD cash; ATMs are few outside Dili",
    "Rough roads and landslides in the wet season, long travel times",
-   "Medical facilities are limited; carry travel insurance with evacuation and malaria and dengue precautions"
+   "Medical facilities are limited; carry travel insurance with evacuation cover. WHO certified Timor-Leste malaria-free in July 2025, but dengue precautions remain important."
   ],
   "neighbours": [
    "Indonesia",
@@ -9706,10 +9710,11 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Visa_policy_of_Timor-Leste",
-   "https://koryogroup.com/blog/visa-timor-leste-guide"
+   "https://koryogroup.com/blog/visa-timor-leste-guide",
+   "https://www.who.int/news/item/24-07-2025-timor-leste-certified-malaria-free-by-who"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-19",
+  "confidence": "partial",
   "trip": "AC",
   "iso": "tl",
   "currency": {
@@ -12108,9 +12113,10 @@
    "Lake Togo pirogue trip"
   ],
   "cautions": [
-   "Far north (Savanes region near Burkina Faso border) has security risk; check MEA and other advisories before going",
+   "Northern Togo near the Burkina Faso border has terrorism and kidnapping risks. UK FCDO advises against all travel within 5 km of that border; check current Indian and other government advisories.",
    "Yellow fever certificate needed and malaria prophylaxis advised",
-   "Moto-taxi accidents and petty theft in Lome are common"
+   "Moto-taxi accidents and petty theft in Lome are common",
+   "Same-sex sexual relationships are illegal and can lead to fines or imprisonment. Strong ocean currents cause drownings; follow local advice before swimming."
   ],
   "neighbours": [
    "Ghana",
@@ -12118,17 +12124,20 @@
    "Burkina Faso"
   ],
   "sources": [
-   "https://www.visahq.com/togo/togo-visa-requirements-for-indian-citizens"
+   "https://www.visahq.com/togo/togo-visa-requirements-for-indian-citizens",
+   "https://www.bceao.int/en/content/history-cfa-franc",
+   "https://www.gov.uk/foreign-travel-advice/togo/safety-and-security"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-19",
+  "confidence": "partial",
   "trip": "T",
   "iso": "tg",
   "currency": {
    "name": "West African CFA franc",
    "code": "XOF",
    "symbol": "CFA"
-  }
+  },
+  "notes": "BCEAO confirms Togo uses the West African CFA franc. UK government safety guidance confirms northern border security risks, crime in Lome, strong coastal currents and laws on same-sex relationships. Attraction fees, opening status, budget estimates and current flight schedules remain UNVERIFIED."
  },
  {
   "country": "Gambia",
@@ -15286,9 +15295,11 @@
    "Sunday church singing"
   ],
   "cautions": [
-   "Most shops and services close on Sunday, travel on Sundays is limited by law and custom",
-   "Cyclone season November to April",
-   "Dress modestly, public swimwear is frowned on away from resorts"
+   "Most shops and services close on Sunday. Local people may consider recreational activities disrespectful outside island resorts.",
+   "Cyclone season normally runs from November to May, but cyclones can occur at any time.",
+   "Dress modestly. Swimwear away from beaches, streams and waterfalls is likely to attract negative attention.",
+   "Whale swimming or kayaking requires a licensed boat and a certified guide.",
+   "The UK government warns that El Nino may disrupt rainfall, drinking water, food supplies and essential services across the Pacific through April 2027."
   ],
   "neighbours": [
    "Fiji",
@@ -15297,17 +15308,20 @@
   ],
   "sources": [
    "https://www.gov.uk/foreign-travel-advice/tonga/entry-requirements",
-   "https://www.peninsulavisa.com/visa-requirements/india-to-tonga"
+   "https://www.peninsulavisa.com/visa-requirements/india-to-tonga",
+   "https://www.gov.uk/foreign-travel-advice/tonga/safety-and-security",
+   "https://www.reservebank.to/index.php/banknotes/history-of-the-tongan-paanga"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-19",
+  "confidence": "partial",
   "trip": "AC",
   "iso": "to",
   "currency": {
    "name": "Tongan paanga",
    "code": "TOP",
    "symbol": "T$"
-  }
+  },
+  "notes": "Attraction fees, individual opening status, transport schedules, budgets and precise best-month claims remain UNVERIFIED."
  },
  {
   "country": "Tuvalu",
