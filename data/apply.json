@@ -12855,7 +12855,7 @@
  {
   "country": "Timor-Leste",
   "route": "mixed",
-  "summary": "Per the Indian Ministry of External Affairs list (seen in search results, page blocks scripts), Indian ordinary passport holders get a one month tourist visa on arrival in Timor-Leste, single entry, 30 days, extendable once, fee USD 30. Carry a passport valid 6 months, a return ticket, proof of funds and accommodation, and cash USD. No official Timor-Leste portal or Indian mission page was confirmed, so verify with the airline before flying.",
+  "summary": "The Indian MEA lists a single-entry 30-day tourist visa on arrival for Indian ordinary passport holders, costing USD 30 and extendable once for another 30 days. Detailed document requirements and entry-point eligibility remain UNVERIFIED. Cross-check with the destination authorities before travel.",
   "applyLinks": [
    {
     "label": "Indian MEA list of visa facilities for Indians (Timor-Leste entry)",
@@ -12891,7 +12891,7 @@
    "notes": "No official photo rules found.",
    "status": "unverified"
   },
-  "fee": "USD 30 for one month tourist visa on arrival, as stated on MEA page (seen in search result, 2026-10-16)",
+  "fee": "USD 30 for a single-entry 30-day tourist visa on arrival, confirmed on the Indian MEA list. Extension fee UNVERIFIED.",
   "processing": "On arrival at the airport (UNVERIFIED on Timor-Leste official page)",
   "applyEarly": "Not applicable for visa on arrival",
   "biometrics": "Handled at arrival; UNVERIFIED",
@@ -12912,7 +12912,7 @@
   ],
   "confidence": "partial",
   "formLinks": [],
-  "lastChecked": "2026-10-16"
+  "lastChecked": "2026-12-19"
  },
  {
   "country": "Togo",
@@ -12924,12 +12924,16 @@
     "url": "https://voyage.gouv.tg/"
    },
    {
-    "label": "About the e-visa: types, prices, documents",
-    "url": "https://voyage.gouv.tg/about"
+    "label": "About the e-visa and documents",
+    "url": "https://beta.voyage.gouv.tg/a-propos"
+   },
+   {
+    "label": "Travel procedures and photo requirements",
+    "url": "https://beta.voyage.gouv.tg/procedure-voyages"
    },
    {
     "label": "Togo Voyage FAQ",
-    "url": "https://voyage.gouv.tg/faq"
+    "url": "https://beta.voyage.gouv.tg/faq"
    }
   ],
   "documents": [
@@ -12967,37 +12971,40 @@
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
-   "background": "UNVERIFIED",
-   "format": "UNVERIFIED",
-   "notes": "Recent ID photo required; no size or background rule on the pages read.",
-   "status": "unverified"
+   "size": "35 x 45 mm",
+   "background": "White",
+   "format": "JPG or PNG, maximum 3 MB",
+   "notes": "Procedures guidance specifies face occupying 70% to 80% of the photo. The application upload hint recommends 35 x 45 mm on a white background.",
+   "status": "verified"
   },
-  "fee": "Tourist visa: 25,000 FCFA (1 to 15 days single entry), 35,000 FCFA (1 to 15 days multiple), 45,000 FCFA (16 to 30 days), 65,000 FCFA (31 to 90 days), from voyage.gouv.tg/about on 2026-10-16. A surcharge applies if applying less than 6 days before arrival.",
-  "processing": "Up to 5 working days",
-  "applyEarly": "At least 6 to 7 working days before arrival (platform notice says at least 5 days)",
+  "fee": "Current fee for Indian ordinary passports UNVERIFIED. The previous public table, checked on 2026-10-16, listed 25,000 to 65,000 FCFA depending on stay and entries; it could not be reconfirmed in the current guidance. Check the official Visa Assistant. Older guidance mentions a late surcharge, but the current notice suspends express visas.",
+  "processing": "Portal About guidance says a maximum of 5 business days; the application form says at least 5 working days. Allow extra time and do not assume guaranteed approval within 5 days.",
+  "applyEarly": "At least 6 business days before arrival is recommended; the current portal notice requires submission at least 5 days before arrival.",
   "biometrics": "None for the e-visa; UNVERIFIED for Indian applicants",
   "centres": "Online only",
   "warnings": [
-   "No visa on arrival: no approval email means no boarding.",
-   "Late applications (under 6 days) cost extra.",
-   "Whether India is on the e-visa eligible list was not shown on pages read; use the platform's visa assistant.",
-   "The platform is moving to a new version (beta.voyage.gouv.tg); use links from voyage.gouv.tg."
+   "Airport visa on arrival and express visa services are suspended until further notice. Obtain approval before travel and print the visa certificate.",
+   "Apply well ahead: the portal recommends at least 6 business days; its current notice requires at least 5 days before arrival.",
+   "The portal has moved to beta.voyage.gouv.tg; existing voyage.gouv.tg links redirect there.",
+   "Processing wording conflicts: About says up to 5 business days, while the application form says at least 5 working days.",
+   "Current fee must be checked in the Visa Assistant for an Indian ordinary passport; the old public fee table was not verified."
   ],
   "unverified": [
-   "Indian eligibility list",
-   "Photo size",
-   "Exact fee for Indians if different"
+   "Current fee for Indian ordinary passports and available stay/entry options",
+   "Whether biometrics are required in individual cases",
+   "Conflicting minimum versus maximum processing wording"
   ],
   "sources": [
    "https://voyage.gouv.tg/",
    "https://voyage.gouv.tg/about",
    "https://voyage.gouv.tg/faq",
-   "https://voyage.gouv.tg/about/procedures"
+   "https://voyage.gouv.tg/about/procedures",
+   "https://www.mea.gov.in/vffin",
+   "https://beta.voyage.gouv.tg/assets/i18n/en.json"
   ],
-  "confidence": "official",
+  "confidence": "partial",
   "formLinks": [],
-  "lastChecked": "2026-10-16"
+  "lastChecked": "2026-12-19"
  },
  {
   "country": "Tonga",
@@ -13062,9 +13069,9 @@
   "sources": [
    "https://www.investtonga.gov.to/articles/visas"
   ],
-  "confidence": "thin",
+  "confidence": "partial",
   "formLinks": [],
-  "lastChecked": "2026-10-16"
+  "lastChecked": "2026-12-19"
  },
  {
   "country": "Turkmenistan",
@@ -15130,7 +15137,7 @@
  {
   "country": "Trinidad and Tobago",
   "route": "visafree",
-  "summary": "Indian passport holders do not need a visa for tourism, up to 90 days, per India's Ministry of External Affairs. Carry a passport valid 6 months, a return ticket, proof of funds and accommodation details. No official online arrival form was found, and the official airport authority page I opened did not list India by name.",
+  "summary": "India's MEA lists Indian ordinary passport holders as visa-free for tourism for up to 90 days, but destination official exemption sources are inconsistent and should be confirmed before booking. Carry a passport valid at least 6 months after arrival, a return or onward ticket and proof of funds. Complete the mandatory online Arrival/Departure Card within 72 hours before arrival and departure.",
   "applyLinks": [
    {
     "label": "Official Indian MEA list of visa facilities (Trinidad and Tobago: 90 days, tourism)",
@@ -15143,9 +15150,22 @@
    {
     "label": "TTconnect government services portal",
     "url": "https://ttconnect.gov.tt"
+   },
+   {
+    "label": "Official online Arrival/Departure Card, linked by UK government entry guidance",
+    "url": "https://travel.gov.tt/en"
+   },
+   {
+    "label": "Trinidad and Tobago Immigration Division visa requirements",
+    "url": "https://nationalsecurity.gov.tt/divisions/immigrationdivision/evisa-online/"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Mandatory online Arrival/Departure Card",
+    "url": "https://travel.gov.tt/en"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
@@ -15169,7 +15189,11 @@
    },
    {
     "item": "Yellow fever certificate",
-    "note": "Only sometimes required: if arriving from a yellow fever country"
+    "note": "CDC states yellow fever vaccination is not required for entry; it is recommended for some forested areas of Trinidad, not Tobago-only travel."
+   },
+   {
+    "item": "Online Arrival/Departure Card",
+    "note": "Mandatory for entry and exit. The portal opens 72 hours before arrival or departure."
    }
   ],
   "photo": {
@@ -15185,25 +15209,28 @@
   "biometrics": "UNVERIFIED",
   "centres": "Not applicable",
   "warnings": [
-   "The MEA table applies to tourism only: employment and education need a visa or permit arranged beforehand.",
-   "The tntairports.com page lists exempt groups (EU, most Commonwealth) but not India explicitly, so confirm with the Trinidad and Tobago High Commission before booking. Immigration Division site did not load.",
-   "Overstaying the permitted period can bring fines or removal.",
-   "No end date for the exemption found. MEA data is dated 2 February 2026 per its disclaimer."
+   "The MEA table lists 90-day visa-free entry for Indian ordinary passports. Employment and education require an appropriate visa or permit.",
+   "Official sources conflict: the Airports Authority exempts Commonwealth citizens except specified nationalities that do not include India, but India is absent from the Immigration Division exemption-country PDF. Confirm eligibility with the High Commission or Immigration Division before booking.",
+   "Complete the mandatory online Arrival/Departure Card within the 72 hours before each arrival or departure at https://travel.gov.tt/en.",
+   "Overstaying the permitted period can bring fines or removal."
   ],
   "unverified": [
-   "Trinidad and Tobago government page naming India as exempt",
+   "Conflict between official Indian exemption sources",
    "Fees",
-   "Any online arrival form",
    "Biometrics",
-   "Insurance"
+   "Insurance",
+   "Arrival/departure portal form fields could not be inspected because of HTTP 429"
   ],
   "sources": [
    "https://tntairports.com/travel/before-you-fly/visa-requirements",
    "https://www.mea.gov.in/vffin",
-   "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/entry-requirements"
+   "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/entry-requirements",
+   "https://nationalsecurity.gov.tt/divisions/immigrationdivision/evisa-online/",
+   "https://homelandsecurity.gov.tt/wp-content/uploads/2024/09/List-of-Countries-Whose-Citizens-Do-Not-Require-Entry-Visas-for-TT.pdf",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/trinidad-and-tobago"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-19",
+  "confidence": "partial"
  },
  {
   "country": "Vanuatu",

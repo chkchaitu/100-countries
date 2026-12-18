@@ -1397,10 +1397,14 @@
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.mea.gov.in/vffin",
+        "https://tntairports.com/travel/before-you-fly/visa-requirements",
+        "https://nationalsecurity.gov.tt/divisions/immigrationdivision/evisa-online/",
+        "https://homelandsecurity.gov.tt/wp-content/uploads/2024/09/List-of-Countries-Whose-Citizens-Do-Not-Require-Entry-Visas-for-TT.pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-19",
+      "note": "India's MEA lists 90 days visa-free for Indian ordinary passport holders. However, India is absent from the exemption-country PDF linked by Trinidad and Tobago's Immigration Division, while the Airports Authority exempts Commonwealth countries with exceptions not naming India. These official sources are inconsistent. Confirm the current Indian exemption with the High Commission or Immigration Division before booking. Employment and education require the appropriate visa or permit.",
+      "confidence": "partial"
     },
     {
       "country": "Panama",
@@ -2184,15 +2188,15 @@
       "name": "Timor-Leste",
       "trip": "AC",
       "category": "on_arrival",
-      "rule": "Visa on arrival at Dili Presidente Nicolau Lobato airport or Dili seaport: single entry, up to 30 days, USD 30 (about Rs 2,500) in cash. Passport valid 6 months from entry with a blank page. Expect to show return or onward ticket, accommodation and proof of funds (one reference lists USD 150 per day). Extension to 90 days total possible in country for USD 35 or USD 75. Indians holding ordinary passports are not visa exempt (the October 2024 exemption is for India diplomatic and official passports only). Land border at Batugade reportedly restricted for most nationalities, so pre-arranged authorisation may be needed. No US/UK/Schengen/Canada/Australia/NZ/Japan/Korea visa eases or waives this. Yellow fever certificate: UNVERIFIED, normally only asked from travellers arriving from endemic countries.",
+      "rule": "Indian ordinary passport holders can obtain a single-entry tourist visa on arrival for a 30-day stay, with a fee of USD 30. MEA says it may be extended once for another 30 days. Specific airport, seaport and land-border eligibility, document requirements, extension fees and third-country visa concessions remain UNVERIFIED.",
       "easedBy": [],
       "status": "probable",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_policy_of_Timor-Leste",
-        "https://koryogroup.com/blog/visa-timor-leste-guide"
+        "https://www.mea.gov.in/vffin"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED against official source: Timor-Leste immigration site not reached; only Wikipedia and a tour operator guide read. Indian ordinary passport VOA confirmed only via an Indian visa agency snippet (riavisas.in). Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-19",
+      "note": "The Indian MEA confirms the 30-day arrival visa, USD 30 fee and one extension for the same period. Detailed immigration requirements could not be re-read. MEA advises travellers to cross-check its externally sourced list with the destination embassy.",
+      "confidence": "partial"
     },
     {
       "country": "Turkmenistan",
@@ -2668,15 +2672,18 @@
       "name": "Togo",
       "trip": "T",
       "category": "evisa",
-      "rule": "E-visa required for Indians per secondary sources (tourist e-visa about 15 days, government fee reported as USD 50, roughly INR 4,400, processing 3 to 7 business days). One aggregator also mentions a short visa on arrival of up to 7 days, which conflicts with others, so treat arrival as unreliable and get the e-visa before flying. Passport valid 6 months, return ticket, accommodation proof. Yellow fever certificate required. Entry mainly Lome airport (LFW) and land borders. No evidence that US, UK, Schengen, Canada, Australia, NZ, Japan or Korea visas ease it.",
+      "rule": "Indian ordinary passport holders need an e-visa before travel. MEA lists Togo among e-visa countries for Indians and requires registration on voyage.gouv.tg, preferably five days before arrival. The official portal says airport visas on arrival and express visas are suspended until further notice; apply online in advance and print the approval certificate. The portal recommends at least 6 business days and quotes up to 5 business days for processing, although another form says at least 5 working days. Tourist applications require the first three passport pages, passport validity at least 3 months beyond visa expiry, a recent photo and a flight reservation if arriving by air. Current Indian fees and stay options are UNVERIFIED. Yellow fever vaccination certificate is required for all arrivals aged 9 months or older. Third-country visa concessions are UNVERIFIED.",
       "easedBy": [],
       "status": "probable",
       "sources": [
-        "https://www.visahq.com/togo/togo-visa-requirements-for-indian-citizens",
-        "https://www.peninsulavisa.com/visa-requirements/india-to-togo"
+        "https://www.mea.gov.in/vffin",
+        "https://voyage.gouv.tg/",
+        "https://beta.voyage.gouv.tg/assets/i18n/en.json",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/togo"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: official portal evisa.republicoftogo.com returned no readable content; fee, stay and any arrival option come from aggregators only. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-19",
+      "note": "E-visa eligibility for Indian ordinary passports confirmed from the Indian MEA. Official government portal content was read from its public English translation asset because the pages are JavaScript-rendered. Live Indian fee output was not obtained; do not rely on the previous secondary-source USD 50 estimate.",
+      "confidence": "partial"
     },
     {
       "country": "Gambia",

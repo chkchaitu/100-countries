@@ -2443,19 +2443,20 @@
   "requiredVaccines": [],
   "recommendedVaccines": [
    "Hepatitis A",
-   "Typhoid (consider, for rural areas or stays of a month or more)",
-   "Hepatitis B",
+   "Typhoid (consider, for poor sanitation, rural areas, stays of a month or more, or visiting friends and relatives)",
+   "Hepatitis B (recommended for unvaccinated travellers under 60; those 60 and older may also be vaccinated)",
    "Yellow fever (densely forested areas of Trinidad, age 9 months and over; not for Tobago only)",
    "Measles (MMR), if not fully vaccinated"
   ],
   "malaria": "none",
   "otherHealth": [
-   "CDC lists Zika and dengue as mosquito risks; leishmaniasis noted"
+   "CDC lists Zika and dengue as mosquito risks; leishmaniasis noted.",
+   "CDC lists a Level 1 Global Measles notice. International travellers should be fully vaccinated with MMR."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/trinidad-and-tobago"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-19",
   "confidence": "partial",
   "unverified": [
    "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
@@ -3801,21 +3802,22 @@
    "Typhoid",
    "Hepatitis B",
    "Japanese encephalitis (long stays or rural)",
-   "Rabies (dogs commonly rabid)"
+   "Rabies (dogs commonly rabid)",
+   "Measles (MMR)"
   ],
-  "malaria": "UNVERIFIED",
+  "malaria": "WHO certified Timor-Leste malaria-free on 24 July 2025 after interruption of indigenous transmission. Continue mosquito-bite precautions for dengue and other infections.",
   "otherHealth": [
-   "CDC page showed no malaria section in the text I parsed; malaria status not confirmed from WHO",
-   "Chikungunya notice: take steps to prevent mosquito bites"
+   "WHO certified Timor-Leste malaria-free on 24 July 2025.",
+   "CDC global measles notice: international travellers should be fully vaccinated with MMR."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/east-timor"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/east-timor",
+   "https://www.who.int/news/item/24-07-2025-timor-leste-certified-malaria-free-by-who"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-19",
+  "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only",
-   "Malaria status not confirmed"
+   "WHO ITH country list and destination health ministry not checked. Yellow fever entry requirements were checked against CDC only."
   ]
  },
  {
@@ -4788,18 +4790,20 @@
    "Meningococcal (travel in the meningitis belt, dry season roughly December to June)",
    "Rabies (consider)",
    "Measles (MMR)",
-   "Mpox (for specific activities)"
+   "Mpox (for specific activities)",
+   "Polio (complete routine series; fully vaccinated adults may receive one lifetime IPV booster)"
   ],
   "malaria": "widespread (all areas; prophylaxis advised)",
   "otherHealth": [
-   "CDC Level 2 notice (Sept 23, 2026): circulating poliovirus, be up to date on polio vaccine",
-   "CDC global measles notice: be fully vaccinated with MMR",
-   "CDC notes dengue risk"
+   "CDC Level 2 Global Polio notice updated 9 December 2026: poliovirus identified in Togo in the past year; be up to date on polio vaccination. Fully vaccinated adults may receive a single lifetime IPV booster.",
+   "CDC global measles notice: be fully vaccinated with MMR.",
+   "CDC notes dengue risk and schistosomiasis in freshwater.",
+   "CDC states there is no longer active cholera transmission and cholera vaccination is not recommended."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/togo"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-19",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC yellow fever table dated April 23, 2025)"
@@ -6049,12 +6053,13 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "Dengue risk (CDC)"
+   "Dengue and Zika risks (CDC).",
+   "CDC lists a Level 1 Global Measles notice. International travellers should be fully vaccinated with MMR."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tonga"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-19",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only"
