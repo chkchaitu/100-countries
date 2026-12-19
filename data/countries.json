@@ -3078,14 +3078,19 @@
    }
   ],
   "cautions": [
-   "Turkey has required a valid US, UK, Schengen or Irish visa for its e visa"
+   "Turkey has required a valid US, UK, Schengen or Irish visa for its e visa",
+   "The Indian embassy advises avoiding places bordering Syria, Iraq and Iran, and protecting belongings and travel documents in crowded areas.",
+   "The Indian embassy recommends sufficient travel and health insurance because emergency care and medical evacuation can be expensive."
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Turkey"
+   "https://en.wikipedia.org/wiki/Turkey",
+   "https://www.indembassyankara.gov.in/eoiank_pages/MjE3",
+   "https://www.indembassyankara.gov.in/eoiank_pages/Mzg0",
+   "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Banknotes/Banknotes+in+Circulation+and+Their+Security+Features/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-20",
+  "confidence": "partial",
   "iso": "tr",
   "currency": {
    "name": "Turkish lira",
@@ -5400,8 +5405,8 @@
    },
    {
     "name": "Bardo Museum",
-    "note": "",
-    "fee": ""
+    "note": "AMVPPC lists Monday closure, winter and Ramadan hours 09:30 to 16:30, and summer hours 09:00 to 17:00. Reconfirm before visiting.",
+    "fee": "13 TND for non-residents, as listed by AMVPPC"
    }
   ],
   "bestMonths": [
@@ -5433,14 +5438,18 @@
   "cautions": [
    "Visa from the embassy",
    "The Lezard Rouge train is believed not running",
-   "Ramadan about 8 Feb to 8 Mar 2027"
+   "Ramadan about 8 Feb to 8 Mar 2027",
+   "The Indian embassy advises caution and heightened vigilance in crowded public areas."
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Tunisia"
+   "https://en.wikipedia.org/wiki/Tunisia",
+   "https://www.discovertunisia.com/en/infos-pratiques/general-information",
+   "https://www.patrimoinedetunisie.com.tn/en/museums/the-national-bardo-museum/overview/",
+   "https://www.embassyofindiatunis.gov.in/advisory-to-indian-nationals-in-tunisia.php"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-20",
+  "confidence": "partial",
   "iso": "tn",
   "currency": {
    "name": "Tunisian dinar",
@@ -9790,7 +9799,10 @@
   "cautions": [
    "One of the most restricted tourist destinations, independent travel is very limited and rules change",
    "Photography of government buildings and border areas can lead to trouble",
-   "Summer heat above 45 C in the desert; alcohol, drones and some items are controlled"
+   "Summer heat above 45 C in the desert; alcohol, drones and some items are controlled",
+   "Land border crossings may close without notice; Afghanistan and Iran border areas are tightly restricted.",
+   "Foreign visitors must register within 3 working days, excluding arrival day; confirm that the host or hotel handles registration.",
+   "Many websites and messaging services are blocked; UK official advice says VPNs are illegal."
   ],
   "neighbours": [
    "Uzbekistan",
@@ -9800,10 +9812,14 @@
   ],
   "sources": [
    "https://india.tmembassy.gov.tm/en/consular-services/viza-application-of-turkmenistan",
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Turkmenistan"
+   "https://en.wikipedia.org/wiki/Visa_policy_of_Turkmenistan",
+   "https://www.gov.uk/foreign-travel-advice/turkmenistan/safety-and-security",
+   "https://migration.gov.tm/api/v1/pages/detail/dyr-serhetden-gecmegin-tertibi/",
+   "https://migration.gov.tm/pages/dyr-serhetden-gecmegin-tertibi",
+   "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-20",
+  "confidence": "partial",
   "trip": "AJ",
   "iso": "tm",
   "currency": {
@@ -15364,8 +15380,8 @@
     "fee": "UNVERIFIED"
    },
    {
-    "name": "Fongafale lagoon snorkelling",
-    "note": "Clear lagoon swimming",
+    "name": "Fongafale lagoon shoreline",
+    "note": "Lagoon views; UK official safety advice does not recommend swimming in Funafuti lagoon because it is highly polluted.",
     "fee": "UNVERIFIED"
    }
   ],
@@ -15383,7 +15399,7 @@
   },
   "transport": "No direct flights from India. Fly via Fiji: Nadi or Suva to Funafuti (FUN) on Fiji Airways, only a few flights per week. Outer islands by infrequent ship. On Funafuti: walking, scooters and taxis.",
   "experiences": [
-   "Lagoon snorkelling",
+   "Lagoon scenery",
    "Island culture and fatele dancing",
    "Birdwatching",
    "Stamp and craft shopping"
@@ -15391,7 +15407,10 @@
   "cautions": [
    "Few flights per week, delays can strand travellers",
    "Very limited accommodation, book ahead and confirm arrival",
-   "Low-lying atolls, king tides and cyclones, limited medical care"
+   "Low-lying atolls, king tides and cyclones, limited medical care",
+   "UK official advice does not recommend swimming in Funafuti lagoon because it is highly polluted.",
+   "Bring Australian-dollar cash for the whole stay; UK official advice says there are no ATMs and credit or debit cards are not accepted.",
+   "UK advice warns that El Nino may bring heavy rainfall, flooding, service disruption and increased cyclone activity through April 2027; cyclone season is normally November to May."
   ],
   "neighbours": [
    "Fiji",
@@ -15400,10 +15419,11 @@
   ],
   "sources": [
    "https://www.gov.uk/foreign-travel-advice/tuvalu/entry-requirements",
-   "http://www.un.int/tuvalu/tuvalu/consular-services"
+   "http://www.un.int/tuvalu/tuvalu/consular-services",
+   "https://www.gov.uk/foreign-travel-advice/tuvalu/safety-and-security"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-20",
+  "confidence": "partial",
   "trip": "AC",
   "iso": "tv",
   "currency": {

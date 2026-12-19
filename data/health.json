@@ -1148,23 +1148,24 @@
   "requiredVaccines": [],
   "recommendedVaccines": [
    "Hepatitis A",
-   "Hepatitis B",
+   "Hepatitis B (unvaccinated travellers under 60; older travellers may also be vaccinated)",
    "Typhoid",
    "MMR (measles)",
    "COVID-19 (up to date)",
    "Routine vaccines"
   ],
-  "malaria": "none",
+  "malaria": "Very low risk. NaTHNaC recommends awareness and bite avoidance; no antimalarial drugs are recommended for Turkey.",
   "otherHealth": [
    "Rabies: dogs infected with rabies are commonly found; CDC advises considering pre-exposure vaccination depending on activities. Rabies vaccine may only be available in larger urban facilities."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/turkey"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/turkey",
+   "https://travelhealthpro.org.uk/country/227/turkey"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-20",
   "confidence": "partial",
   "unverified": [
-   "Only CDC page opened (listed there as Turkiye). Malaria status for Turkey read as no risk because CDC page shows no malaria section; not separately confirmed on WHO ITH."
+   "Destination health ministry and WHO ITH country requirements were not independently read. CDC has a generic malaria warning without a country-specific prevention table; the explicit NaTHNaC recommendation is used for malaria."
   ]
  },
  {
@@ -2178,14 +2179,17 @@
    "Measles (MMR, up to date)"
   ],
   "malaria": "none",
-  "otherHealth": [],
-  "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tunisia"
+  "otherHealth": [
+   "Rabies: CDC says dogs with rabies are commonly found. Consider pre-exposure vaccination based on exposure risk and access to prompt treatment; rabies vaccines are typically available throughout most of the country."
   ],
-  "lastChecked": "2026-10-16",
+  "sources": [
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tunisia",
+   "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
+  ],
+  "lastChecked": "2026-12-20",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)"
+   "WHO ITH country entry-requirements list and Tunisia health ministry vaccination rules were not read. Yellow fever and vaccine recommendations are from CDC; WHO separately lists Tunisia among places where malaria never existed or disappeared without specific measures."
   ]
  },
  {
@@ -3830,21 +3834,27 @@
   "requiredVaccines": [],
   "recommendedVaccines": [
    "Hepatitis A",
-   "Typhoid (consider)",
-   "Hepatitis B",
-   "Rabies (dogs commonly rabid)"
+   "Typhoid (consider for poor sanitation, rural travel, longer stays or visiting friends and relatives)",
+   "Hepatitis B (all unvaccinated ages)",
+   "Rabies (consider based on animal exposure and access to treatment; dogs commonly rabid)",
+   "Measles (MMR)",
+   "Routine vaccines incl. polio",
+   "COVID-19 (eligible travellers)"
   ],
   "malaria": "none",
   "otherHealth": [
-   "No malaria prophylaxis listed by CDC for Turkmenistan"
+   "WHO lists Turkmenistan as certified malaria-free in 2010.",
+   "CDC lists a Level 1 global measles notice; international travellers should be fully vaccinated against measles.",
+   "CDC lists tick-borne Crimean-Congo haemorrhagic fever and sand-fly-borne leishmaniasis risks."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/turkmenistan"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/turkmenistan",
+   "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-20",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"
+   "WHO ITH country entry list and destination health ministry were not opened; yellow fever entry requirements are from CDC only."
   ]
  },
  {
@@ -6082,15 +6092,18 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "Dengue risk (CDC)"
+   "Dengue risk (CDC).",
+   "CDC lists a Level 1 global measles notice; international travellers should be fully vaccinated against measles.",
+   "WHO lists Tuvalu among countries where malaria never existed or disappeared without specific measures, with a 2012 listing."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tuvalu"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tuvalu",
+   "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-20",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only"
+   "WHO ITH yellow fever entry list and destination health ministry were not checked; yellow fever entry requirements are from CDC only."
   ]
  }
 ]

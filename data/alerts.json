@@ -682,6 +682,22 @@
         "https://www.mea.gov.in/travel-advisories?countryId=203",
         "https://www.mea.gov.in/FrontEnd/GetUserTravelAdvisoryListing?PLngId=1&countryId=203"
       ]
+    },
+    {
+      "id": "tuvalu-el-nino-2026-2027",
+      "country": "Tuvalu",
+      "type": "advisory",
+      "severity": "medium",
+      "title": "El Nino weather disruption risk through April 2027",
+      "summary": "UK FCDO advice updated on 2 December 2026 says El Nino is expected to affect Pacific rainfall and weather patterns from late 2026 through April 2027. Effects vary by location and may include heavy rainfall, flooding, disrupted travel and access to essential services, and increased tropical cyclone activity. The normal cyclone season is November to May, but cyclones can occur at any time.",
+      "since": "2026-12-02",
+      "until": "",
+      "lastChecked": "2026-12-20",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.gov.uk/foreign-travel-advice/tuvalu/safety-and-security",
+        "https://www.gov.uk/foreign-travel-advice/tuvalu/warnings-and-insurance"
+      ]
     }
   ]
 }

@@ -1430,9 +1430,12 @@
   "country": "Turkey",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "UNVERIFIED. The Ministry of Foreign Affairs page says Indian ordinary passport holders need a visa to enter Turkey; no published airside transit rule for Indians was found.",
+   "rule": "The MFA general FAQ says no transit visa is required if the passenger remains in the airport transit lounge. Indian-specific applicability, route-specific conditions and exemptions remain UNVERIFIED; confirm the exact itinerary with the airline and Turkish mission.",
    "maxHours": "UNVERIFIED",
-   "conditions": []
+   "conditions": [
+    "Remain in the international transit lounge under the general MFA rule.",
+    "Entry to Turkey, including an airport change, requires an appropriate Turkish visa."
+   ]
   },
   "landside": {
    "visaNeeded": "yes",
@@ -1446,18 +1449,21 @@
   "fee": "UNVERIFIED",
   "warnings": [
    "Holding a US, UK, Irish or Schengen visa or permit only makes you eligible for the one month e-Visa; it is not shown as an airside transit waiver.",
-   "Separate tickets or a bag re-check can force entry, so confirm the airside rule with the airline before booking."
+   "Separate tickets or a bag re-check can force entry, so confirm the airside rule with the airline before booking.",
+   "The Indian embassy says a Turkish visa is needed to transfer between Istanbul airports."
   ],
   "sources": [
-   "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "https://www.mfa.gov.tr/frequently-asked-questions.en.mfa",
+   "https://www.indembassyankara.gov.in/eoiank_pages/MjE3"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-20",
+  "confidence": "partial",
   "unverified": [
-   "Airside transit rule for Indians",
+   "Full text, present applicability and exemptions of the electronic airport transit visa notice at https://newdelhi-emb.mfa.gov.tr/Mission/ShowAnnouncement/409495",
+   "Maximum airside transit time",
    "Landside transit scheme",
-   "e-Visa fee and exact conditions",
-   "Whether Schengen visa holders in practice also qualify for airside waiver"
+   "e-Visa fee and all portal-specific conditions"
   ]
  },
  {
@@ -2633,27 +2639,29 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Indian citizens need a visa; the Tunis airport site says Indians may enter without a visa only on an organised tour with hotel voucher. A Tunisian transit visa exists but conditions not confirmed.",
+   "rule": "Indian citizens need a visa to enter Tunisia, unless covered by the MFA organised-tour exemption for a group of at least five people with a hotel accommodation voucher and return air ticket. No visa-free landside transit scheme for Indians was verified.",
    "maxHours": "UNVERIFIED",
    "scheme": "none found"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Tunisian embassy or consulate (transit visa application listed on embassy pages).",
+  "howToGet": "Contact the Tunisian embassy or consulate responsible for the country of residence for transit-specific guidance. MFA general guidance requires visa applicants to attend in person.",
   "fee": "UNVERIFIED",
   "warnings": [
    "Tunisia is not a usual connection from India.",
-   "Transit visa needs Interior Ministry approval per embassy pages.",
-   "No official airside rule found."
+   "Transit visa approval requirements, fee and permitted stay are UNVERIFIED.",
+   "No official airside transit exemption or time limit for Indian passport holders was found."
   ],
   "sources": [
-   "https://www.aeroportdetunis.com/visa_on_arrival_tunisia.php"
+   "https://back.diplomatie.gov.tn/storage/files/P5nMb6XXgrCwfKkpTn1HGTz6gglY8yKxRzvDd2Fp.pdf",
+   "https://back.diplomatie.gov.tn/index.php/api/get-page/48"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-20",
   "confidence": "thin",
   "unverified": [
-   "Airside rule",
-   "Transit visa fee and time limits"
+   "Airside transit rule and maximum connection time for Indian passport holders",
+   "Transit visa type, approval requirements, fee, processing time and permitted stay",
+   "Any landside transit scheme or supporting-visa waiver"
   ]
  },
  {
@@ -4631,33 +4639,40 @@
   "country": "Turkmenistan",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No published transit rule found; treat as needing the entry visa rule. evisa.gov.tm did not respond.",
+   "rule": "UK FCDO says no transit visa is needed for layover flights if remaining airside, but this page is framed for British passports. Indian-specific airside eligibility, maximum layover and airport conditions remain UNVERIFIED; confirm with the operating airline.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Not confirmed; check the entry visa rule for Indian citizens and ask the airline (Timatic) before booking.",
+   "visaNeeded": "yes",
+   "rule": "Indian travellers entering Turkmen territory need the appropriate visa. The State Migration Service requires a transit visa for passage through the country, plus passport and an onward destination visa where applicable.",
    "maxHours": "UNVERIFIED",
-   "scheme": "UNVERIFIED"
+   "scheme": "Transit visa, up to 5 days per New Delhi embassy fee chart"
   },
   "easedBy": [],
-  "landTransit": "Not applicable",
-  "howToGet": "Not applicable",
-  "fee": "UNVERIFIED",
+  "landTransit": "A transit visa is required. The published maximum is 5 days. Follow the route and border crossings approved for the transit and leave before visa expiry.",
+  "howToGet": "Arrange State Migration Service transit approval before travel through the embassy. The London embassy describes an invitation application with passport copy, adjoining-country visas, route and dates, form and questionnaire; approval can take one month. Confirm Indian submission details with the New Delhi embassy.",
+  "fee": "New Delhi embassy published transit visa fee, up to 5 days: USD 35 normal or USD 55 urgent. Invitation or other charges, if applicable, are UNVERIFIED.",
   "warnings": [
-   "Rules could not be confirmed from an official source; confirm with the embassy and your airline before booking.",
-   "Avoid separate tickets, as you may have to enter the country to re-check baggage."
+   "Indian-specific airside eligibility and maximum connection time remain UNVERIFIED; obtain airline confirmation.",
+   "Leaving the transit zone requires entry permission; separate tickets may require collecting baggage.",
+   "Transit visas are not tourist visas and the approved route must be followed.",
+   "Border crossings can close without notice."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://migration.gov.tm/api/v1/pages/detail/dyr-serhetden-gecmegin-tertibi/",
+   "https://migration.gov.tm/pages/dyr-serhetden-gecmegin-tertibi",
+   "https://india.tmembassy.gov.tm/en/consular-services/viza-application-of-turkmenistan",
+   "https://uk.tmembassy.gov.tm/en/consular-services/visa-info",
+   "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+  ],
+  "lastChecked": "2026-12-20",
+  "confidence": "partial",
   "unverified": [
-   "airside rule",
-   "landside rule",
-   "time limits",
-   "fee",
-   "easing visas"
+   "Indian-specific airside exemption",
+   "Airside maximum hours and operational conditions",
+   "Indian transit invitation submission checklist and additional charges",
+   "Third-country visa exemptions"
   ]
  },
  {
@@ -6882,28 +6897,30 @@
   },
   "landside": {
    "visaNeeded": "no",
-   "rule": "Visa on arrival for 1 month listed for Indians (secondary source)",
+   "rule": "No advance tourist visa is required: Indian ordinary passport holders may receive a visitor entry permit on arrival for up to 30 days, subject to passport validity, funds, accommodation and return or onward ticket conditions. This does not establish a separate airside transit exemption.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "Visitor entry permit on arrival, up to 30 days"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
   "howToGet": "Not applicable",
-  "fee": "UNVERIFIED",
+  "fee": "Published visitor entry permit fee is $100 for non-exempt nationalities under regulation 2(1)(b); India is not in Schedule 1. Confirm current collection and any later waiver. A separate airside transit fee is UNVERIFIED.",
   "warnings": [
-   "Funafuti is reached via Fiji; not a connection from India",
-   "Entry conditions not confirmed officially",
-   "Check onward ticket requirements with the airline"
+   "Airside transit rules and maximum connection times remain UNVERIFIED.",
+   "If entering Tuvalu, carry the passport, accommodation, funds and onward-ticket evidence required for a visitor permit.",
+   "Check Fiji or other connecting-country transit and entry requirements separately."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+   "https://www.un.int/tuvalu/tuvalu/consular-services",
+   "https://tuvalu-legislation.tv/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0003/2014-0003_2.pdf",
+   "https://www.mea.gov.in/vffin"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-20",
+  "confidence": "partial",
   "unverified": [
-   "official rule",
-   "fee",
-   "airside rule"
+   "Airside visa rule and maximum hours",
+   "Any separate airside transit fee",
+   "Current collection method and any later Indian-specific visitor-fee waiver"
   ]
  }
 ]
