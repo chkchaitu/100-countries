@@ -714,7 +714,7 @@
       "name": "Turkey",
       "trip": "FGH",
       "category": "conditional",
-      "rule": "Visa required. A single-entry e-visa valid one month is available with a valid Schengen, US, UK or Irish visa or residence permit.",
+      "rule": "Visa required. Indian ordinary passport holders with a valid Schengen member, US, UK or Irish visa or residence permit may obtain a single-entry e-Visa for a one-month stay if they meet the portal conditions.",
       "easedBy": [
         "US",
         "SC",
@@ -722,10 +722,12 @@
       ],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+        "https://www.indembassyankara.gov.in/eoiank_pages/MjE3"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-20",
+      "note": "Official MFA India entry confirmed. Supporting e-Visas are not accepted as supporting documents; the supporting visa or residence permit must be valid on entry. Confirm all conditions in the official portal before travel.",
+      "confidence": "official"
     },
     {
       "country": "Finland",
@@ -1235,14 +1237,16 @@
       "name": "Tunisia",
       "trip": "N",
       "category": "visa_required",
-      "rule": "Visa from the Tunisian embassy before travel; visa-free only for organised groups. No e-visa found.",
+      "rule": "Visa required before travel unless visiting in an organised tourist group of at least five people with a hotel accommodation voucher and a return air ticket, as specified in the Tunisian MFA visa-regime table.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_policy_of_Tunisia"
+        "https://back.diplomatie.gov.tn/storage/files/P5nMb6XXgrCwfKkpTn1HGTz6gglY8yKxRzvDd2Fp.pdf",
+        "https://back.diplomatie.gov.tn/index.php/api/get-page/48"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-20",
+      "note": "The official MFA table lists India as visa-required with a group-tour exemption in footnote (***). This is not a general visa-on-arrival entitlement. Confirm the group arrangements with the Tunisian mission before travel; no Indian e-Visa route was verified.",
+      "confidence": "official"
     },
     {
       "country": "Australia",
@@ -2203,15 +2207,18 @@
       "name": "Turkmenistan",
       "trip": "AJ",
       "category": "visa_required",
-      "rule": "Visa required for Indians. The Turkmen embassy in New Delhi page (read) says applications are made in person at the Consular Section with a Visa Verification Number or certified invitation letter issued by the State Migration Service (arranged via a licensed Turkmen travel agency), passport valid 6 months beyond departure, photo, and for stays of a month or more an original HIV/AIDS certificate. Embassy fees: single entry 10 days USD 35, 1 month USD 55, transit up to 5 days USD 35; processing 10 business days, expedited double fee. A new e-Visa portal was announced from 2 October 2026 with 24 hours to 7 business days processing, but registration for applicants was reported not yet possible (UNVERIFIED). Transit and tourist travel is normally tightly controlled and tourists are usually accompanied by a guide. Entry points include Ashgabat airport and land borders. No US/UK/Schengen/Canada visa waives or eases this. Yellow fever certificate: UNVERIFIED.",
+      "rule": "Visa required for Indian ordinary passport holders. The State Migration Service publishes a host-sponsored electronic tourist visa (e-TU): the inviting host in Turkmenistan submits the application at evisa.migration.gov.tm, rather than the traveller self-applying. Published electronic visas are single or double entry, permit a stay of up to one month and cannot be extended. Published fees are USD 40 single entry or USD 60 double entry; normal processing is 7 working days, urgent 3 working days and exceptional ultra-urgent 24 hours. The passport must have at least two blank visa pages and remain valid for 6 months after the e-visa expires. Indian-specific acceptance and successful live portal submission remain UNVERIFIED. The New Delhi embassy still publishes the conventional invitation-based visa route, normal fees of USD 35 for 10 days or USD 55 for one month, and 10-business-day processing. Confirm the applicable route with your Turkmen host and the embassy before paying. CDC says yellow fever vaccination is not required for entry.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
         "https://india.tmembassy.gov.tm/en/consular-services/viza-application-of-turkmenistan",
-        "https://en.wikipedia.org/wiki/Visa_policy_of_Turkmenistan"
+        "https://migration.gov.tm/api/v1/pages/detail/e-visa%20system/",
+        "https://migration.gov.tm/pages/e-visa%20system",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/turkmenistan"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: official e-Visa portal could not be reached (evisa.gov.tm did not resolve) and the embassy page may be dated; Indian-specific e-Visa eligibility and fees not confirmed. Caravanistan notes a Covid vaccination copy requirement in older rules, unconfirmed. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-20",
+      "note": "The electronic visa procedure and fees were read directly on the State Migration Service official page through its public content API. It requires an inviting host in Turkmenistan, not independent applicant registration. The evisa.migration.gov.tm portal timed out, so live operation, Indian-specific acceptance and the full upload checklist remain UNVERIFIED. Embassy and migration pages publish different conventional fees; use the New Delhi chart for embassy applications and do not confuse it with e-visa fees.",
+      "confidence": "partial"
     },
     {
       "country": "Belarus",
@@ -3334,16 +3341,20 @@
       "name": "Tuvalu",
       "trip": "AC",
       "category": "on_arrival",
-      "rule": "Indian ordinary passport holders are listed on India's MEA 'Visa Facility for Indian Nationals' page among countries giving visa or entry permit on arrival (search snippet; the full page returned 403 so details are not verified). Tuvalu's UN mission page says entry permits for a maximum of one month are issued on arrival with a passport valid 6 months from arrival, sufficient funds, proof of accommodation and a return or onward ticket. UK advice says visitors can enter without a visa for up to one month and extend via the Department of Immigration in Funafuti. Wikipedia says a AUD 100 fee applies for non-exempt nationals (unverified). Entry point: Funafuti (Funafuti International Airport) mainly. No US/UK/Schengen/Canada/Australia/NZ/Japan/Korea visa is needed or stated to ease. Yellow fever certificate rule UNVERIFIED.",
+      "rule": "Indian ordinary passport holders can receive a visitor entry permit on arrival for up to 30 days. India's MEA lists Tuvalu under visa-on-arrival facilities for ordinary Indian passports, and Tuvalu's UN mission says advance visas are not required for any nationality for stays up to 30 days. Carry a passport valid at least 6 months from arrival, sufficient funds, proof of accommodation and a return or onward ticket. The Immigration Regulations, 2022 revised edition, prescribe a $100 visitor permit fee for nationals not listed in Schedule 1; India is not listed. Tuvalu uses Australian dollars. The regulations allow a non-working visitor extension of up to 30 days for a further $100. Confirm current collection arrangements with Tuvalu immigration or a mission. Visitor permits do not allow employment, business, study or proselytising without the appropriate authorization. CDC says yellow fever vaccination is not required for entry.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
         "https://www.mea.gov.in/vffin",
-        "http://www.un.int/tuvalu/tuvalu/consular-services",
-        "https://www.gov.uk/foreign-travel-advice/tuvalu/entry-requirements"
+        "https://www.un.int/tuvalu/tuvalu/consular-services",
+        "https://tuvalu-legislation.tv/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0003/2014-0003_2.pdf",
+        "https://www.un.int/tuvalu/sites/www.un.int/files/Tuvalu/Images/immigrationregulations2014_1.pdf",
+        "https://www.gov.uk/foreign-travel-advice/tuvalu/safety-and-security",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tuvalu"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: MEA page and Tuvalu government site not readable, fee unclear (free per mission page and old regulations, AUD 100 per Wikipedia). Confirm with a Tuvalu mission. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-20",
+      "note": "Official MEA and Tuvalu mission pages were both read successfully. The $100 fee is in regulation 2(1)(b), and India is absent from the Schedule 1 fee-exempt list in both the mission-linked 2014 regulations and the government legislation site's 2022 revised edition. No claim of a free Indian visitor permit is supported by those regulations. Current airport collection method, photo requirements and any later Indian-specific fee waiver remain UNVERIFIED.",
+      "confidence": "official"
     }
   ]
 }

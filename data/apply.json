@@ -824,21 +824,17 @@
    {
     "label": "Turkish MFA pre-application system for sticker visa",
     "url": "https://www.mfa.gov.tr/pre-application-system-for-turkish-sticker-visa.en.mfa"
-   },
-   {
-    "label": "VFS Global Turkey, India (sticker visa centre page)",
-    "url": "https://visa.vfsglobal.com/ind/en/tur/apply-visa"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid passport; exact validity and blank page rules not confirmed on an official page, check the portal"
+    "note": "MFA requires expiry at least 60 days beyond the permitted stay, so at least 90 days for a 30-day stay, and advises at least six months of validity from arrival. Blank-page rules remain UNVERIFIED."
    },
    {
     "item": "Supporting visa or residence permit (e-Visa route only)",
-    "note": "Valid Schengen, US, UK or Ireland visa or residence permit, per Turkish MFA; must be valid when you apply and enter"
+    "note": "Valid Schengen, US, UK or Ireland visa or residence permit. The supporting document must be valid on entry; supporting e-Visas are not accepted, per the Indian embassy advisory."
    },
    {
     "item": "Online application data and personal details",
@@ -864,27 +860,31 @@
   "processing": "UNVERIFIED (e-Visa is usually near instant per secondary sources; sticker visa takes days to weeks per secondary sources)",
   "applyEarly": "UNVERIFIED (e-Visa use-within window of 180 days is from a secondary source)",
   "biometrics": "e-Visa: none, online only. Sticker visa: in-person submission at the mission or visa application centre, biometrics UNVERIFIED",
-  "centres": "UNVERIFIED (VFS Global Turkey India page exists; city list not read)",
+  "centres": "The Embassy of India in Ankara names Gateway Agency as providing paper-visa services in India on behalf of the Turkish Embassy and Consulate. Current centre cities, appointment links and biometrics are UNVERIFIED.",
   "warnings": [
    "The e-Visa is conditional: without a valid Schengen, US, UK or Ireland visa or residence permit, an Indian citizen cannot use it.",
    "The official portal is evisa.gov.tr only; look-alike agent sites charge extra fees.",
    "Stay on the e-Visa is single entry for 30 days.",
-   "Airlines check the supporting visa before boarding."
+   "Airlines check the supporting visa before boarding.",
+   "Supporting e-Visas are not accepted as the qualifying supporting document.",
+   "The Indian embassy says insurance is included in the paper-visa fee for Indian nationals; obtain the policy details from Gateway Agency."
   ],
   "unverified": [
-   "Fee",
-   "Processing time",
+   "Indian nationality visa fee",
+   "Processing time and advance-application window",
    "Photo rules for sticker visa",
    "Full sticker visa document checklist",
-   "VFS centre cities and biometrics",
-   "Passport validity rule"
+   "Current Gateway centre cities, appointment route and biometrics",
+   "Passport blank-page requirement"
   ],
   "sources": [
    "https://www.evisa.gov.tr/en/",
    "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
-   "https://www.mfa.gov.tr/pre-application-system-for-turkish-sticker-visa.en.mfa"
+   "https://www.mfa.gov.tr/pre-application-system-for-turkish-sticker-visa.en.mfa",
+   "https://www.indembassyankara.gov.in/eoiank_pages/MjE3",
+   "https://www.indembassyankara.gov.in/eoiank_pages/Mzg0"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-20",
   "confidence": "partial"
  },
  {
@@ -5606,8 +5606,17 @@
  {
   "country": "Tunisia",
   "route": "embassy",
-  "summary": "Indian passport holders generally need a visa for tourism, unless travelling in an organised group tour through a travel agency (reported by a secondary source, not confirmed officially). Contact the Embassy of Tunisia in New Delhi for the current visa procedure, forms and fee before applying, since no working official Tunisian visa page for India could be opened. Submit the application and passport in person or as the embassy directs.",
-  "applyLinks": [],
+  "summary": "Indian passport holders need a visa unless travelling in an organised tourist group of at least five people with a hotel accommodation voucher and return air ticket, according to the Tunisian MFA visa-regime table. The MFA says visa applicants must attend the Tunisian embassy or consulate responsible for their country of residence in person and explain the purpose and circumstances of travel. Contact the Tunisian Embassy in New Delhi for its current checklist, forms, appointment rules and Indian nationality fee. No Indian e-Visa route was verified.",
+  "applyLinks": [
+   {
+    "label": "Tunisian MFA visa regime by nationality (official PDF)",
+    "url": "https://back.diplomatie.gov.tn/storage/files/P5nMb6XXgrCwfKkpTn1HGTz6gglY8yKxRzvDd2Fp.pdf"
+   },
+   {
+    "label": "Tunisian MFA visa application guidance (official API page)",
+    "url": "https://back.diplomatie.gov.tn/index.php/api/get-page/48"
+   }
+  ],
   "formLinks": [],
   "documents": [
    {
@@ -5648,25 +5657,25 @@
   "biometrics": "UNVERIFIED (embassy submission in New Delhi is expected)",
   "centres": "New Delhi (Embassy of Tunisia, Vasant Vihar area per secondary sources). No visa centre found. UNVERIFIED",
   "warnings": [
-   "The domain tunisianembassy.in now shows an expired-domain placeholder page and is not a reliable source. Do not rely on it.",
+   "The domain tunisianembassy.in now displays a generic page claiming to represent the embassy, but its official status could not be independently confirmed. Do not rely on it for visa rules or fees.",
    "Sites such as tunisia-e-visa.com are private agents, not government portals.",
-   "Check whether the embassy will approve the visa itself; some Tunisian tourist visas need approval from the Ministry of Interior in Tunis, which can add time."
+   "The embassy-specific document checklist, appointment rules, fees and any prior approval requirements remain UNVERIFIED."
   ],
   "unverified": [
-   "Official embassy visa page for India",
-   "Fee",
-   "Processing time",
-   "Photo rules",
-   "Document checklist",
-   "Whether an e-visa exists for Indians",
-   "Appointment or walk-in rules",
-   "No working official apply link could be confirmed. Search for the official visa page."
+   "Indian nationality visa fee",
+   "Processing time and advance-application window",
+   "Photo rules and complete embassy-specific document checklist",
+   "Passport validity and blank-page requirements",
+   "Official embassy-specific visa page for India",
+   "Whether an Indian e-Visa route exists",
+   "Appointment procedure and any prior approval requirements"
   ],
   "sources": [
-   "https://www.tunisianembassy.in/"
+   "https://back.diplomatie.gov.tn/storage/files/P5nMb6XXgrCwfKkpTn1HGTz6gglY8yKxRzvDd2Fp.pdf",
+   "https://back.diplomatie.gov.tn/index.php/api/get-page/48"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-20",
+  "confidence": "partial"
  },
  {
   "country": "Afghanistan",
@@ -13075,11 +13084,19 @@
  },
  {
   "country": "Turkmenistan",
-  "route": "embassy",
-  "summary": "Turkmenistan is hard to visit. Tourists need an invitation (visa verification number) from a Turkmen licensed travel agency or State Migration Service, then apply at the Embassy of Turkmenistan in New Delhi with the form, photo, passport and fee. A new national e-visa portal was reported from 2 October 2026 but registration was reportedly not yet open; evisa.gov.tm did not load. The embassy is open to applicants only 10:00 to 12:00 on weekdays.",
+  "route": "mixed",
+  "summary": "For tourism, the State Migration Service publishes a host-sponsored electronic tourist visa (e-TU). Your inviting host in Turkmenistan must create the account and submit the application at evisa.migration.gov.tm with digital supporting documents and payment proof. The issued e-visa can be printed; it is single or double entry, allows up to one month and cannot be extended. Indian-specific acceptance and successful live portal submission remain UNVERIFIED. The New Delhi embassy still publishes its conventional in-person invitation-based process, so confirm the correct route with the host and embassy before applying.",
   "applyLinks": [
    {
-    "label": "Embassy of Turkmenistan in New Delhi: visa requirements and fees",
+    "label": "State Migration Service: official electronic visa procedure",
+    "url": "https://migration.gov.tm/pages/e-visa%20system"
+   },
+   {
+    "label": "Host application portal linked by the State Migration Service (timed out during this check)",
+    "url": "https://evisa.migration.gov.tm/"
+   },
+   {
+    "label": "New Delhi embassy: conventional visa requirements and fees",
     "url": "https://india.tmembassy.gov.tm/en/consular-services/viza-application-of-turkmenistan"
    }
   ],
@@ -13091,24 +13108,24 @@
   ],
   "documents": [
    {
-    "item": "Visa application form (2009 edition)",
-    "note": "One per person, dates DD-MM-YYYY, photo glued on"
-   },
-   {
     "item": "Passport",
-    "note": "Valid at least 6 months from departure, signed, with copy of first page on A4"
+    "note": "For e-visa: at least two blank visa pages and validity at least 6 months after the electronic visa expires. Embassy applications require the signed original passport and an A4 copy of its first page."
    },
    {
-    "item": "Visa verification number or certified letter of invitation",
-    "note": "From State Migration Service; valid 3 months"
+    "item": "Turkmen host and purpose documents",
+    "note": "The host in Turkmenistan submits the electronic application, supporting purpose documents and payment proof. The exact tourism upload checklist and Indian-specific acceptance are UNVERIFIED."
    },
    {
-    "item": "Fee",
-    "note": "Cash or cheque or draft payable to Embassy of Turkmenistan"
+    "item": "Conventional embassy visa application form and photo",
+    "note": "For embassy route only: one 2009-edition form with a passport-size photo taken within 6 months, glued to the form."
+   },
+   {
+    "item": "Visa verification number or certified invitation",
+    "note": "For conventional embassy route: issued by the State Migration Service and valid 3 months."
    },
    {
     "item": "HIV/AIDS certificate",
-    "note": "Only for stays of one month or more, issued within the last month"
+    "note": "Embassy route for stays of one month or more: original certificate issued within the last month by an embassy-certified provider."
    }
   ],
   "photo": {
@@ -13118,27 +13135,34 @@
    "notes": "Taken within 6 months; do not staple or fold.",
    "status": "unverified"
   },
-  "fee": "Single entry normal: USD 35 (10 days), 45 (20 days), 55 (1 month), 85 (2 months), 115 (3 months); urgent roughly double. Multiple entry 1 month USD 75. Children 7 to 16 pay 50%, under 7 free. Embassy page, 2026-10-16.",
-  "processing": "10 business days normal; 1 to 3 business days if urgent (extra 100% of fee)",
-  "applyEarly": "Invitation is valid 3 months, so apply within that window",
-  "biometrics": "Documents handed in at the embassy in New Delhi; fingerprints UNVERIFIED",
-  "centres": "New Delhi only (Embassy, C-11 West End Colony, New Delhi 110021)",
+  "fee": "Published e-visa fees: USD 40 single entry or USD 60 double entry for up to one month; passport replacement reissue USD 15. Urgent processing within 3 working days and processing outside working hours, on weekends or holidays increases the applicable fee by 100%. The exceptional 24-hour fee is UNVERIFIED. Separate New Delhi embassy chart: single entry normal/urgent USD 35/55 (10 days), 45/75 (20 days), 55/95 (1 month), 85/155 (2 months), 115/215 (3 months); multiple entry 1 month USD 75/135. Do not mix the embassy and electronic fee schedules. Read 2026-12-20.",
+  "processing": "Published e-visa: 7 working days normal, 3 working days urgent, exceptionally 24 hours ultra-urgent; checks can extend processing. Embassy: 10 business days normal or 1 to 3 business days expedited. The embassy prose says an extra 100%, but its urgent fee table lists different amounts; confirm the payable total.",
+  "applyEarly": "Arrange the sponsoring host first. Published e-visa processing is 7 working days but checks can extend it. For the conventional embassy route, the invitation is valid 3 months.",
+  "biometrics": "UNVERIFIED for the electronic route. Conventional applications are handed in at the New Delhi embassy; fingerprints are not specified on its page.",
+  "centres": "Electronic route: host in Turkmenistan applies online. Conventional route: Embassy of Turkmenistan, C-11 West End Colony, New Delhi 110021.",
   "warnings": [
-   "Tourist transit and guided-tour rules apply; an agency invitation is essential.",
-   "Embassy consular section is open only 10:00 to 12:00 on weekdays; call or email first.",
-   "Bounced cheques cost INR 1,000; fees are not refunded.",
-   "Information in the visa and the invitation must match the form exactly."
+   "The electronic application must be submitted by the inviting host in Turkmenistan, not by an independent traveller.",
+   "The host portal timed out during verification; Indian-specific acceptance and successful submission remain UNVERIFIED.",
+   "Electronic visas allow up to one month and are not extendable.",
+   "New Delhi embassy documents are accepted in person 10:00 to 12:00 on weekdays except holidays; confirm the applicable route first.",
+   "Published embassy urgent fee table and surcharge prose conflict; confirm the fee before payment.",
+   "E-visa fees are not refunded if the application is cancelled or refused."
   ],
   "unverified": [
+   "Indian-specific electronic visa acceptance and successful live portal submission",
+   "Full electronic tourism document checklist and photo specifications",
+   "Electronic ultra-urgent 24-hour fee",
+   "Fingerprints",
    "Photo background",
-   "New e-visa portal status",
-   "Fingerprints"
+   "Which conventional embassy requirements still apply to an electronic tourist visa"
   ],
   "sources": [
-   "https://india.tmembassy.gov.tm/en/consular-services/viza-application-of-turkmenistan"
+   "https://india.tmembassy.gov.tm/en/consular-services/viza-application-of-turkmenistan",
+   "https://migration.gov.tm/api/v1/pages/detail/e-visa%20system/",
+   "https://migration.gov.tm/pages/e-visa%20system"
   ],
-  "confidence": "official",
-  "lastChecked": "2026-10-16"
+  "confidence": "partial",
+  "lastChecked": "2026-12-20"
  },
  {
   "country": "Yemen",
@@ -13269,63 +13293,82 @@
  },
  {
   "country": "Tuvalu",
-  "route": "agency",
-  "summary": "Tuvalu has no embassy in India and no online portal that could be confirmed. Secondary sources say Indian passport holders get an entry permit (visa on arrival) for up to 30 days at Funafuti airport. Carry a passport valid 6 months, a return or onward ticket, proof of accommodation and proof of funds, and contact the nearest Tuvalu mission before you travel.",
+  "route": "visafree",
+  "summary": "No advance tourist visa application is required for a visit of up to 30 days: a visitor entry permit is issued on arrival. This is confirmed by Tuvalu's UN mission and India's MEA listing for Indian ordinary passports. Carry a passport valid 6 months from arrival, accommodation evidence, funds and a return or onward ticket. The published regulations prescribe a $100 fee for non-exempt nationalities; India is not on the exemption list. Confirm current fee collection and any later waiver with Tuvalu immigration or a mission.",
   "applyLinks": [
    {
-    "label": "Tuvalu consular services and visa notes (Tuvalu mission to the UN)",
-    "url": "http://www.un.int/tuvalu/tuvalu/consular-services"
+    "label": "Tuvalu UN mission: official visitor entry conditions",
+    "url": "https://www.un.int/tuvalu/tuvalu/consular-services"
+   },
+   {
+    "label": "Tuvalu government legislation: Immigration Regulations, 2022 revised edition",
+    "url": "https://tuvalu-legislation.tv/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0003/2014-0003_2.pdf"
+   },
+   {
+    "label": "India MEA: visa facilities for Indian ordinary passport holders",
+    "url": "https://www.mea.gov.in/vffin"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Immigration Regulations: visitor permit and arrival card forms in Schedule 2",
+    "url": "https://tuvalu-legislation.tv/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0003/2014-0003_2.pdf"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid at least 6 months from arrival, with a blank page"
+    "note": "Valid at least 6 months from arrival."
    },
    {
     "item": "Return or onward ticket",
-    "note": "Needed on arrival"
+    "note": "Required by the Tuvalu mission entry conditions."
    },
    {
     "item": "Proof of accommodation",
-    "note": "Hotel booking or host letter"
+    "note": "Required by the Tuvalu mission entry conditions."
    },
    {
     "item": "Proof of sufficient funds",
-    "note": "Bank statement or cash, sometimes asked"
+    "note": "Required by the Tuvalu mission entry conditions."
    },
    {
-    "item": "Application form",
-    "note": "Filled on arrival if the officer asks; sometimes required"
+    "item": "Arrival card",
+    "note": "Regulation 9 requires arriving passengers to complete Form 11 in Schedule 2, except commercial aircraft or vessel crew."
    }
   ],
   "photo": {
    "size": "UNVERIFIED",
    "background": "UNVERIFIED",
    "format": "UNVERIFIED",
-   "notes": "Photo rules not found on an official page; carry two passport size photos as a precaution.",
+   "notes": "No short-stay visitor-permit photo specification was confirmed. Do not confuse the two-photo requirement for a longer Permit to Enter and Reside with a visitor permit.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED (an official page was not found; secondary sources quote AUD 100, sold as visa on arrival)",
-  "processing": "On arrival (secondary sources)",
-  "applyEarly": "No advance application needed per secondary sources; check with a Tuvalu mission",
+  "fee": "Published visitor permit fee: $100 under regulation 2(1)(b) for nationals not in Schedule 1; India is not listed. Tuvalu uses Australian dollars. A non-working extension of up to 30 days costs a further $100 under regulation 2. Current airport collection method and any later Indian-specific waiver are UNVERIFIED. Regulations, 2022 revised edition, read 2026-12-20.",
+  "processing": "Entry permit issued on arrival for up to 30 days, per the Tuvalu UN mission.",
+  "applyEarly": "No advance tourist visa application for a stay up to 30 days. Confirm documents and current collection arrangements with a Tuvalu mission before travelling.",
   "biometrics": "No biometrics step in India found",
   "centres": "UNVERIFIED (no Tuvalu mission in India found; flights to Funafuti go via Fiji)",
   "warnings": [
-   "Flights are very infrequent (via Fiji), so book flights and accommodation first",
-   "Airlines may ask for proof you will be admitted; carry printed documents",
-   "Entry rules can change at short notice; confirm with a Tuvalu mission or the airline",
-   "Fee in AUD is paid in cash on arrival per secondary reports, so carry it"
+   "Visitor permits do not permit employment, ordinary business activities, study or proselytising; other authorization is required.",
+   "Carry sufficient Australian-dollar cash; UK official advice says Tuvalu has no ATMs and does not accept credit or debit card payments.",
+   "Confirm current fee collection and any later Indian-specific waiver with Tuvalu immigration or a mission.",
+   "Entry and transit requirements for the countries on the route to Tuvalu must be checked separately."
   ],
   "unverified": [
-   "Whether Indian citizens get visa on arrival, official fee, photo rules, and nearest mission for India (all only from the Tuvalu UN mission page and secondary sources)"
+   "Short-stay visitor photo specification",
+   "Current fee payment method and any later Indian-specific waiver",
+   "Nearest Tuvalu mission handling India enquiries",
+   "Airside transit rules"
   ],
   "sources": [
-   "http://www.un.int/tuvalu/tuvalu/consular-services"
+   "https://www.un.int/tuvalu/tuvalu/consular-services",
+   "https://tuvalu-legislation.tv/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0003/2014-0003_2.pdf",
+   "https://www.mea.gov.in/vffin",
+   "https://www.gov.uk/foreign-travel-advice/tuvalu/safety-and-security"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-20",
+  "confidence": "partial"
  },
  {
   "country": "Ukraine",
