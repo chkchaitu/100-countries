@@ -1594,19 +1594,20 @@
    "Hepatitis B",
    "MMR (measles)",
    "COVID-19 (up to date)",
-   "Routine vaccines"
+   "Routine vaccines",
+   "Polio (CDC recommends catching up if not fully vaccinated; fully vaccinated adults may consider a single lifetime booster)"
   ],
   "malaria": "none",
   "otherHealth": [
-   "CDC page shows only global notices (polio, measles). UK entry may need a visa or ETA depending on route; that is not a health rule."
+   "CDC lists global polio and measles notices. Its UK page also says poliovirus was identified in the UK in the past year. The polio recommendation is not an entry requirement."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/united-kingdom"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-21",
   "confidence": "partial",
   "unverified": [
-   "Only the CDC Travelers' Health country page was opened; destination health ministry and WHO ITH country list not checked."
+   "Destination health ministry and WHO country-list comparison not completed."
   ]
  },
  {
@@ -1776,38 +1777,37 @@
  {
   "country": "Uganda",
   "yellowFever": {
-   "entryRule": "Required for all travellers aged 1 year or older arriving in Uganda, including from India (CDC entry requirement; carry the international certificate)",
+   "entryRule": "Uganda Immigration announced on 2 October 2026 that a yellow fever vaccination certificate is no longer mandatory for entry. CDC still shows the older rule for arrivals aged 1 year or older. CDC recommends vaccination for travelers aged 9 months or older.",
    "riskInCountry": "yes",
    "vaccineAdvised": "yes"
   },
-  "requiredVaccines": [
-   {
-    "vaccine": "Yellow fever",
-    "when": "On arrival, for travellers aged 1 year or older (CDC: required for all arriving travellers)",
-    "note": "CDC says required for all arrivals, so carry the certificate even though India is not a risk country"
-   }
-  ],
+  "requiredVaccines": [],
   "recommendedVaccines": [
    "Hepatitis A",
    "Hepatitis B (unvaccinated, under 60 years)",
    "Typhoid",
    "Rabies (consider, dogs with rabies are common)",
-   "Cholera (consider, only for areas of active transmission)",
-   "Measles (MMR, up to date)"
+   "Measles (MMR, up to date)",
+   "Yellow fever (CDC recommends for travelers aged 9 months or older)"
   ],
   "malaria": "widespread (all of Uganda; prophylaxis advised: atovaquone-proguanil, doxycycline, mefloquine or tafenoquine)",
   "otherHealth": [
-   "CDC Level 2 notice (updated Aug 28, 2026): Ebola Bundibugyo virus disease in DR Congo and Uganda, practise enhanced precautions",
-   "CDC notes cholera localised to Adjumani and Amuru (last cases 9-12 months ago); vaccination may be considered"
+   "WHO declared the Uganda Ebola outbreak over on 27 August 2026. Ebola continues in the Democratic Republic of the Congo, and CDC still lists Level 2 enhanced precautions for Uganda. Uganda may screen travelers at entry points, including Entebbe.",
+   "CDC reports no active cholera transmission and does not recommend cholera vaccination for Uganda."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/uganda"
+   "https://www.immigration.go.ug/node/254",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/uganda",
+   "https://www.afro.who.int/countries/uganda/news/uganda-ends-ebola-outbreak-following-completion-42-day-countdown",
+   "https://www.gov.uk/foreign-travel-advice/uganda/health",
+   "https://www.immigration.go.ug/services/east-african-tourist-visa",
+   "https://www.immigration.go.ug/services/transit-visas"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-21",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)",
-   "Yellow fever entry rule is from CDC, WHO list not opened"
+   "Practical enforcement at the port of entry: CDC has not updated its older certificate rule and some Ugandan visa application checklists still list it.",
+   "The dated WHO yellow fever country list did not resolve the October Uganda notice."
   ]
  },
  {
@@ -3185,20 +3185,23 @@
    "Hepatitis A",
    "Hepatitis B",
    "Typhoid",
-   "Rabies (consider pre-exposure) (consider)",
-   "Measles (MMR, up to date)"
+   "Rabies (consider pre-exposure vaccination based on activities and access to care)",
+   "Measles (MMR, up to date)",
+   "Routine vaccines"
   ],
   "malaria": "none (CDC lists no malaria risk)",
   "otherHealth": [
-   "CDC notes rabies is present in some wildlife and dogs sometimes found"
+   "CDC notes that rabies occurs in some wildlife and that dogs with rabies are sometimes found.",
+   "The Indian Embassy and Dubai Consulate advise visitors to obtain adequate medical insurance before travel, including cashless treatment and medical repatriation to India. This advisory is not itself a border requirement."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/united-arab-emirates"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/united-arab-emirates",
+   "https://www.cgidubai.gov.in/content/Advisory_Medical_Insurance_27.10.2026.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-21",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; facts are from the CDC Travelers' Health page for the country (updated April 2025 for yellow fever entry rules)"
+   "WHO country list and destination health ministry cross-check not completed."
   ]
  },
  {
@@ -5578,16 +5581,18 @@
    "Hepatitis A",
    "Hepatitis B",
    "Measles (MMR)",
-   "Rabies (consider; dogs with rabies commonly found)"
+   "Rabies (consider; dogs with rabies commonly found)",
+   "Tick-borne encephalitis (consider for outdoor activities in tick areas; CDC recommends for extensive exposure)"
   ],
   "malaria": "none",
   "otherHealth": [
-   "CDC lists a tick-borne CCHF notice; avoid bug bites"
+   "CDC lists Crimean-Congo hemorrhagic fever under non-vaccine-preventable risks and recommends avoiding tick bites.",
+   "CDC lists a Level 1 global measles notice."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ukraine"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-21",
   "confidence": "partial",
   "unverified": [
    "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",

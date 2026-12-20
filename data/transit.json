@@ -1955,19 +1955,19 @@
   "country": "United Kingdom",
   "airside": {
    "visaNeeded": "yes",
-   "rule": "Required. India is on the Home Office list of Direct Airside Transit visa (DATV) nationalities, so an Indian passport holder needs a DATV to change planes without entering the UK, unless exempt. The airside route also requires arriving and leaving by air with a confirmed onward flight the same day from the same airport and the documents needed for the final destination.",
-   "maxHours": "24 hours (DATV validity as stated by a legal aggregator; the same-day onward flight rule is on the government visa requirements document)",
+   "rule": "Indian ordinary passport holders need a Direct Airside Transit visa (DATV) unless they qualify for an exemption. For airside transit without a visa, arrive and depart by air, have a confirmed flight from the same airport on the same day and have the documents needed at your destination.",
+   "maxHours": "Same-day departure for visa-free airside transit. A separate 24-hour DATV limit is UNVERIFIED.",
    "conditions": [
-    "confirmed onward flight departing the same day from the same airport",
-    "correct documents for the final destination (for example a visa if required)",
-    "arrive and depart by air"
+    "For visa-free airside transit: confirmed onward flight departing the same day from the same airport",
+    "Have the correct documents for the destination",
+    "Arrive and depart by air"
    ]
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Passing UK border control needs a Visitor in Transit visa (leave within 48 hours) or a Standard Visitor visa. The government document says nationals of all countries need a visa to transit landside unless they hold a listed visa, and that landside needs an onward flight before 23:59 the following day. No visa-free city transit scheme.",
+   "rule": "Indian ordinary passport holders who must pass UK border control need a Visitor in Transit visa to leave within 48 hours, a valid UK visa that permits entry, or a transit-without-visa exemption. For the exemption, arrive and depart by air, have a confirmed onward flight before 23:59 the following day and hold the correct destination documents.",
    "maxHours": "48 hours (Visitor in Transit visa, per gov.uk)",
-   "scheme": "none"
+   "scheme": "Conditional transit without visa under Home Office rules; admission is decided by a UK border officer."
   },
   "easedBy": [
    "US",
@@ -1977,24 +1977,25 @@
   ],
   "landTransit": "Not applicable",
   "howToGet": "Apply online through GOV.UK (Check if you need a visa, then Direct Airside Transit visa or Visitor in Transit visa) and attend biometrics at a visa application centre: https://www.gov.uk/transit-visa",
-  "fee": "Direct Airside Transit visa GBP 41.50 per gov.uk (may vary slightly by country). Visitor in Transit visa fee UNVERIFIED on official page.",
+  "fee": "Published GOV.UK fees: GBP 41.50 for Direct Airside Transit and GBP 74.50 for Visitor in Transit. The amount charged can vary by country.",
   "warnings": [
-   "A valid visa for Australia, Canada, New Zealand or the USA waives the DATV, but the exact conditions (valid, used or unused, travelling to that country) are in the government visa requirements document; check them before relying on it.",
-   "A Standard Visitor visa also removes the need for a transit visa. A UK ETA is not available to Indian citizens as they are visa nationals.",
-   "Travel to or from Ireland, the Channel Islands or Isle of Man needs a visitor visa, not a transit visa. Separate tickets or re-checking bags means passing border control."
+   "Airside: a valid visa for Australia, Canada, New Zealand or the US can qualify regardless of where you are travelling. A visa used to enter that country less than 6 months ago can also qualify on a reasonable journey from that country.",
+   "Landside: a valid visa for Australia, Canada, New Zealand or the US requires a valid ticket via the UK on a reasonable journey to or from that country. On a reasonable journey from that country, its visa can also qualify if used to enter less than 6 months ago. Other countries' eVisas and electronic residence permits are not accepted for this landside exemption.",
+   "The Home Office carrier list includes other qualifying residence permits and visas, with conditions. Transit without a visa is subject to the border officer's decision.",
+   "There is no airside transit to Ireland or elsewhere in the Common Travel Area. If you need to change airports or collect baggage, plan for border control. Check the specific visa rules for Ireland, the Channel Islands or the Isle of Man."
   ],
   "sources": [
+   "https://assets.publishing.service.gov.uk/media/6a708e7f2d9e185c82e5b444/UK_Visa_requirements_August_2026.pdf",
+   "https://assets.publishing.service.gov.uk/media/69c4144a23fcbcd838a6f6be/Transit-v9.pdf",
    "https://www.gov.uk/transit-visa",
    "https://www.gov.uk/transit-visa/direct-airside-transit-visa",
-   "https://assets.publishing.service.gov.uk/media/69c4144a23fcbcd838a6f6be/Transit-v9.pdf",
-   "https://assets.publishing.service.gov.uk/media/6a708e7f2d9e185c82e5b444/UK_Visa_requirements_August_2026.pdf"
+   "https://www.gov.uk/transit-visa/visitor-in-transit-visa"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-21",
   "confidence": "official",
   "unverified": [
-   "Visitor in Transit visa fee",
-   "Exact wording of the US/CA/AU/NZ visa exemption conditions (read only as a search snippet)",
-   "DATV 24 hour validity from an official page"
+   "Separate 24-hour DATV validity limit",
+   "Exact INR charges for the two transit visas"
   ]
  },
  {
@@ -2190,7 +2191,7 @@
   "country": "Uganda",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "UNVERIFIED. The official immigration page found only describes a Transit Visa for travellers passing through Uganda to a third country (valid 7 days, not extendable); it does not say whether airside transit at Entebbe is exempt.",
+   "rule": "UNVERIFIED. Uganda Immigration describes a visa for travelers passing through Uganda to a third country but does not state whether airside transfers at Entebbe are exempt.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
@@ -2202,22 +2203,24 @@
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Apply online through the Uganda immigration e-visa portal (immigration.go.ug lists the Transit Visa under services; the page returned HTTP 403 to my fetch, so the portal address was not confirmed).",
-  "fee": "USD 50 (per the Uganda immigration transit visa page seen in search results)",
+  "howToGet": "Apply through the online Uganda Immigration portal. A recent passport photo, passport biodata page with at least six months of validity, a letter explaining the transit and proof of permission to enter the destination are listed. The transit checklist still lists a yellow fever certificate, although Uganda Immigration says it is no longer mandatory for entry.",
+  "fee": "USD 50 plus a bank charge; non-refundable.",
   "warnings": [
-   "Airside exemption not confirmed on any official page; ask the airline before booking a self-transfer.",
-   "Transit visa is not extendable and valid only 7 days.",
-   "Official page blocked my fetch (HTTP 403), details come from the search snippet."
+   "An airside exemption is UNVERIFIED. Ask the airline before booking a self-transfer.",
+   "The transit visa is not extendable and is valid for no more than seven days.",
+   "Check the current transit visa upload requirements directly; the checklist still lists yellow fever despite the October entry notice."
   ],
   "sources": [
-   "https://www.immigration.go.ug/services/transit-visas"
+   "https://www.immigration.go.ug/services/transit-visas",
+   "https://www.immigration.go.ug/node/254",
+   "https://immigration.go.ug/mandatory-online-visa-applications-all-visa-prone-travellers-uganda"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-21",
+  "confidence": "partial",
   "unverified": [
-   "Airside transit rule",
-   "Indian-specific exemptions",
-   "Official page text (blocked)"
+   "Airside exemption and time limit at Entebbe",
+   "Indian-specific transit exemptions",
+   "Whether the live transit application still asks for yellow fever documentation"
   ]
  },
  {
@@ -3936,7 +3939,7 @@
   "country": "United Arab Emirates",
   "airside": {
    "visaNeeded": "no",
-   "rule": "No visa is needed if you stay in the airport transit area (secondary source evisa-uae.info; official ICP/government page not opened).",
+   "rule": "The UAE government says travellers who are not eligible for visa-free entry or visa on arrival need a pre-arranged transit visa if they intend to leave the airport. If your connection stays airside without passing immigration, this transit visa is not required. Confirm that your airline can transfer you and your baggage airside.",
    "maxHours": "UNVERIFIED",
    "conditions": [
     "stay airside"
@@ -3944,29 +3947,27 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Indians are not visa-on-arrival eligible per a secondary source. To leave the airport, get a 48-hour or 96-hour transit visa, applied through the airline (Emirates, Etihad). Emirates' page quotes approximately USD 10 (48-hour) and USD 49 (96-hour), single entry, non-extendable, valid with Emirates tickets outbound from Dubai. Secondary sources say 48-hour visa needs a layover of at least 8 hours, and Etihad stopover programs also issue them.",
+   "rule": "If you will pass immigration and cannot enter visa-free or get a visa on arrival, arrange a UAE visa before travel. Airline-sponsored transit visas are available for 48 or 96 hours, allow one entry and cannot be extended. Some Indian ordinary passport holders qualify for a visa on arrival with a qualifying foreign residence permit.",
    "maxHours": "96",
-   "scheme": "UAE 48-hour and 96-hour transit visas (airline-sponsored). Qualification for Indians via secondary source"
+   "scheme": "UAE airline-sponsored 48-hour and 96-hour single-entry transit visas."
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Apply through your airline (Emirates 'Manage your booking' or Terminal 3 visa office; Etihad for Abu Dhabi). Emirates page: https://www.emirates.com/us/english/before-you-fly/visa-passport-information/uae-visa-information",
-  "fee": "Approx. USD 10 (48-hour) and USD 49 (96-hour) per Emirates (search snippet; page returned 503)",
+  "howToGet": "Apply through your UAE-based airline, a travel agency or an airport hotel. The UAE government says transit visas must be approved before entry.",
+  "fee": "Current 48-hour and 96-hour transit visa charges are UNVERIFIED. Ask the issuing airline.",
   "warnings": [
-   "The transit visa must be on the airline that issues it; separate tickets may not qualify.",
-   "Overstay fines start at AED 100 per day (secondary source).",
-   "Emirates page returned 503 to automated fetch; confirm fees with the airline."
+   "Confirm any baggage recheck or terminal change that requires immigration with your airline.",
+   "The UAE Embassy publishes an AED 50 per day overstay fine for visitors staying beyond their permitted period."
   ],
   "sources": [
-   "https://www.emirates.com/us/english/before-you-fly/visa-passport-information/uae-visa-information",
-   "https://evisa-uae.info/uae-transit-visa"
+   "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/transit-visa",
+   "https://www.uae-embassy.org/visas-for-non-us-citizens"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-21",
   "confidence": "partial",
   "unverified": [
-   "official ICP/UAE government page",
-   "airside transit confirmation for Indians on an official page",
-   "whether US or other visas waive the transit visa for Indians"
+   "Airside time limits and carrier-specific baggage and ticketing conditions",
+   "Current transit visa fees and airline eligibility conditions"
   ]
  },
  {
@@ -6284,32 +6285,35 @@
   "country": "Ukraine",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No airside transit realistic: Ukraine has had no scheduled commercial passenger flights since the 2022 invasion, and I found no published transit rule. UNVERIFIED.",
+   "rule": "Ukraine’s airspace remains closed to normal civil air traffic, so scheduled passenger airside transit is not available. The underlying airport transit visa rule is UNVERIFIED.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Not a connection point. Entry is overland only and a visa is normally required for Indian citizens (UNVERIFIED; mfa.gov.ua returned 403 to my fetch).",
-   "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "rule": "Ukraine’s law requires a Ukrainian transit visa to cross Ukraine to a third country unless a legal or treaty exception applies. A Type B visa permits up to five days in Ukraine per transit. No India-specific exemption verified.",
+   "maxHours": "120 (5 days per transit, Type B visa)",
+   "scheme": "Type B transit visa"
   },
   "easedBy": [],
-  "landTransit": "Overland entry only, from neighbouring EU countries; rule UNVERIFIED.",
-  "howToGet": "Check the official immigration portal or the nearest embassy or consulate before booking; no official application route could be verified.",
-  "fee": "UNVERIFIED",
+  "landTransit": "Use authorised land crossings only. Type B is the visa for transit through Ukraine to a third country. The borders with Russia and Belarus are closed.",
+  "howToGet": "Apply for a Type B visa through a Ukrainian diplomatic mission. The rules require evidence of onward transit, such as a ticket or a destination visa if needed. Local submission arrangements are UNVERIFIED.",
+  "fee": "The general Type B consular tariff is USD 65, subject to treaty or reciprocity rules. The current fee for Indian nationals is UNVERIFIED.",
   "warnings": [
    "Active war: do not plan travel or connections via Ukraine.",
    "Check your government travel advisory."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://zakon.rada.gov.ua/laws/show/118-2017-%D0%BF/print",
+   "https://zakon.rada.gov.ua/laws/show/3773-17/print",
+   "https://www.gov.uk/foreign-travel-advice/ukraine",
+   "https://www.gov.uk/foreign-travel-advice/ukraine/entry-requirements"
+  ],
+  "lastChecked": "2026-12-21",
+  "confidence": "partial",
   "unverified": [
-   "airside transit rule",
-   "landside rule and time limit",
-   "fee",
-   "official application route"
+   "Underlying airside transit visa requirement if flights resume",
+   "India-specific transit exemptions, fee and New Delhi submission arrangements"
   ]
  },
  {

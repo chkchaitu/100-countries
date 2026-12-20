@@ -958,14 +958,17 @@
       "name": "United Kingdom",
       "trip": "K",
       "category": "visa_required",
-      "rule": "UK visa required (separate from Schengen); standard visitor fee about GBP 127.",
+      "rule": "Indian ordinary passport holders need a UK Standard Visitor visa before travel for tourism. The published Home Office fee is GBP 135 for up to 6 months. Your passport must be valid for your whole stay. A decision usually takes 3 weeks after applying, proving identity and providing documents.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+        "https://assets.publishing.service.gov.uk/media/6a708e7f2d9e185c82e5b444/UK_Visa_requirements_August_2026.pdf",
+        "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-april-2026"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-21",
+      "note": "Check GOV.UK for the fee charged where you apply.",
+      "confidence": "official"
     },
     {
       "country": "Ireland",
@@ -1039,14 +1042,17 @@
       "name": "Uganda",
       "trip": "L",
       "category": "evisa",
-      "rule": "e-visa required before arrival. The US CDC advised enhanced precautions on 28 Aug 2026 because of an outbreak in the DRC.",
+      "rule": "Indian ordinary passport holders must apply online for a visa before travel. A single-entry tourist visa costs USD 50 plus a bank charge, can be granted for up to three months, and requires a passport valid for at least six months. Uganda Immigration says decisions usually take 2 to 3 days after submission and payment. Carry the printed approval letter.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.immigration.go.ug/services/visa-exempt-countries",
+        "https://www.immigration.go.ug/services/tourist-visa",
+        "https://immigration.go.ug/mandatory-online-visa-applications-all-visa-prone-travellers-uganda"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-21",
+      "note": "Uganda lists India only under the diplomatic and official passport exemption. Travel within 90 days of approval or the approval expires.",
+      "confidence": "official"
     },
     {
       "country": "Ethiopia",
@@ -1858,21 +1864,20 @@
       "name": "United Arab Emirates",
       "trip": "H",
       "category": "conditional",
-      "rule": "Standard route: pre-arranged tourist e-visa (30 days single entry about USD 90 via airline/agent, 60 days about USD 177 per Emirates table, 96 hour transit USD 49, 48 hour USD 10). Conditional visa on arrival for Indian ordinary passport holders: 14 days AED 100, extendable once 14 days for AED 250; or 60 day AED 250 non extendable (Envoy), requires valid US visa or green card, UK residence permit or EU residence permit (official GDRFA/UAE embassy wording is green card or residence permit; some secondary sites say visa), documents valid 6 months, confirmed return ticket. Canada, Singapore, Japan, Korea, Australia, NZ: only residence permit qualifies, not a visitor visa. Schengen visa only: UNCERTAIN, probably does not qualify; confirm with airline. Indians with such eligibility may also apply online pre-arrival (GDRFA service fee AED 253).",
+      "rule": "Indian ordinary passport holders generally need a pre-arranged UAE tourist visa. The UAE Embassy asks for a passport valid for at least six months and a return or onward ticket. It lists 14-day visa on arrival for AED 100 (extendable once) and 60-day visa on arrival for AED 250 (not extendable) for Indians holding a qualifying US, UK or EU visa or residence permit. The embassy requires at least six months of document validity. Dubai GDRFA describes a US green card or UK or EU residence visa in its 14-day service summary, but lists a US visa or green card in the conditions. It publishes AED 253 for that separate entry visa service. Confirm your exact document with immigration and the airline before travel, especially if you only hold a short-stay visa.",
       "easedBy": [
         "US",
-        "UK",
-        "SC"
+        "UK"
       ],
       "status": "probable",
       "sources": [
         "https://www.uae-embassy.org/visas-for-non-us-citizens",
         "https://gdrfad.gov.ae/en/services/727c91b1-52eb-11ea-0320-0050569629e8",
-        "https://www.emirates.com/us/english/before-you-fly/visa-passport-information/uae-visa-information",
-        "https://www.envoyglobal.com/news-alert/united-arab-emirates-expands-visa-on-arrival-eligibility-for-nationals-of-six-countries"
+        "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-21",
+      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel.",
+      "confidence": "partial"
     },
     {
       "country": "Georgia",
@@ -3043,16 +3048,18 @@
       "name": "Ukraine",
       "trip": "AG",
       "category": "evisa",
-      "rule": "Indians need a visa. Ukraine's MFA entry regime table lists India as 'visa, including e-Visa', and the Ukrainian embassy in India says e-Visa is open to Indian citizens. E-Visa is single or double entry, 30 days, fee 20 USD single and 30 USD double (doubled for urgent), apply at evisa.mfa.gov.ua. Categories include tourism, private, business. Embassy-issued stickers are also possible. Passport validity and vaccination certificate: UNVERIFIED (no yellow fever requirement known). Martial law is in force and Ukrainian airspace is closed to civil flights, so entry is only overland via Poland, Romania, Moldova, Hungary or Slovakia. No waiver from US, UK, Schengen, Canada, Australia, NZ, Japan or Korea visas is known for Indians. Wikipedia says e-Visa for Indians was reintroduced from 17 Feb 2025.",
+      "rule": "Indian ordinary passport holders need a visa. India is listed in Ukraine’s e-Visa regulation. The e-Visa is available for tourism, private visits and business, among other purposes, for up to 30 days with one or two entries. Standard processing takes up to three working days and costs USD 20 for single entry or USD 30 for double entry. Urgent processing takes up to one working day and costs twice as much. Ukrainian airspace remains closed.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
-        "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/visa-information",
-        "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/entry-regime-ukraine-foreign-citizens",
-        "https://india.mfa.gov.ua/en/consular-issues/entry-and-stay-foreigners-ukraine/5333-oformlennya-jelektronnih-viz-dlya-vjizdu-v-ukrajinu"
+        "https://zakon.rada.gov.ua/laws/show/z0071-18/print",
+        "https://zakon.rada.gov.ua/laws/show/118-2017-%D0%BF/print",
+        "https://zakon.rada.gov.ua/laws/show/3773-17/print",
+        "https://www.gov.uk/foreign-travel-advice/ukraine"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Check the Ministry of External Affairs advisory before any travel; it could not be read. Official mfa.gov.ua pages returned 403 on direct fetch; content read only from search excerpts, so UNVERIFIED in full. Active war: MEA has advised Indians against travel to Ukraine (not re-read). Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-21",
+      "note": "Live access to the MFA application portal remains UNVERIFIED. Check official travel advice before making plans.",
+      "confidence": "official"
     },
     {
       "country": "Uruguay",

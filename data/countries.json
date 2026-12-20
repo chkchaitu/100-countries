@@ -4113,8 +4113,8 @@
    },
    {
     "name": "Westminster Abbey",
-    "note": "",
-    "fee": ""
+    "note": "Working church; check the official opening calendar before visiting.",
+    "fee": "GBP 32 adult"
    },
    {
     "name": "Oxford",
@@ -4151,7 +4151,7 @@
    }
   ],
   "cautions": [
-   "Needs its own visa, about 127 GBP; confirm on gov.uk",
+   "UK Standard Visitor visa required for Indian ordinary passport holders; published fee GBP 135 for up to 6 months.",
    "Cold, wet and short daylight in the cheap months",
    "Many castles and heritage railways open only Apr to Oct"
   ],
@@ -4159,10 +4159,12 @@
    "Ireland"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/United_Kingdom"
+   "https://www.westminster-abbey.org/visit-us/opening-times-and-prices",
+   "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+   "https://www.bankofengland.co.uk/banknotes"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-21",
+  "confidence": "partial",
   "iso": "gb",
   "currency": {
    "name": "Pound sterling",
@@ -4493,7 +4495,7 @@
    },
    {
     "name": "Uganda Museum",
-    "note": "",
+    "note": "Temporarily closed for renovation; reopening date UNVERIFIED",
     "fee": ""
    },
    {
@@ -4534,7 +4536,8 @@
    }
   ],
   "cautions": [
-   "US CDC advised enhanced precautions on 28 Aug 2026 (Bundibugyo virus outbreak in the DRC); check CDC and MEA"
+   "India issued advice on 23 May 2026 to avoid non-essential travel to Uganda in the context of the regional Ebola outbreak. The Indian Embassy in Kinshasa still posts the advice; any later change is UNVERIFIED.",
+   "WHO declared Uganda’s Ebola outbreak over on 27 August 2026. The outbreak in the neighbouring Democratic Republic of the Congo continues, and health screening may apply at Uganda entry points."
   ],
   "neighbours": [
    "Rwanda",
@@ -4542,10 +4545,13 @@
    "Tanzania"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Uganda"
+   "https://museums.tourism.go.ug/uganda-national-museum/",
+   "https://eoikinshasa.gov.in/public_files/assets/images/Kinshasa_popup_280526.jpg",
+   "https://www.afro.who.int/countries/uganda/news/uganda-ends-ebola-outbreak-following-completion-42-day-countdown",
+   "https://www.gov.uk/foreign-travel-advice/uganda/health"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-21",
+  "confidence": "partial",
   "iso": "ug",
   "currency": {
    "name": "Ugandan shilling",
@@ -8036,7 +8042,8 @@
   "cautions": [
    "Strict drug laws: even trace amounts; many OTC medicines (codeine) restricted",
    "Alcohol only in licensed venues; public displays of affection, swearing and photographing people can be offences; dress modestly in public places",
-   "Drones need permits; do not overstay (daily fines); keep return ticket and hotel booking for conditional visa"
+   "Drones need permits; do not overstay (daily fines); keep return ticket and hotel booking for conditional visa",
+   "Regional tensions can disrupt flights or close airspace at short notice, according to UK FCDO travel advice. This is a regional risk, not a confirmed suspension of India flights."
   ],
   "neighbours": [
    "Oman",
@@ -8044,11 +8051,13 @@
    "Qatar"
   ],
   "sources": [
+   "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
+   "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/safety-and-security",
    "https://www.uae-embassy.org/visas-for-non-us-citizens",
    "https://gdrfad.gov.ae/en/services/727c91b1-52eb-11ea-0320-0050569629e8"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "research",
+  "lastChecked": "2026-12-21",
+  "confidence": "partial",
   "notes": "Land by bus to Oman (Muscat) from Dubai possible; Oman visa for Indians (eVisa) not verified here. Qatar by air only (Saudi border). This conditional visa is a strong reason to keep a US/UK/EU stamp. Best months low budget: [10, 11, 4]; best weather: [11, 12, 1, 2, 3]. Warnings: Extreme heat above 45 C Jun to Sep; humidity, summer flash floods possible Mar to Apr; sandstorms Mar to Jun; Ramadan changes opening hours. Budget pieces: Budget hotel or hostel INR 3,000 to 5,500; food INR 1,200 to 2,200; Dubai Metro/Nol card INR 500 to 900; sights INR 500 to 1,000 (estimate) MEA: UNVERIFIED: MEA has not issued a standing UAE advisory in found sources; Indian Consulate Dubai and Embassy Abu Dhabi issue advisories on visa and overstay.",
   "iso": "ae",
   "currency": {
@@ -13919,16 +13928,16 @@
    "low": 4000,
    "high": 9000
   },
-  "transport": "No commercial flights into Ukraine since 2022. Route is a flight from India to Warsaw, Rzeszow, Bucharest or Chisinau, then train or bus across the border (for example Przemysl to Lviv). Inside Ukraine, Ukrzaliznytsia trains are the main reliable transport.",
+  "transport": "Ukraine’s airspace remains closed. Cross-border travel is overland through authorised crossings. Check current crossing conditions and rail or bus timetables before travel.",
   "experiences": [
    "Lviv coffee and chocolate culture",
    "Overnight train from Poland to Kyiv",
    "Carpathian hiking"
   ],
   "cautions": [
-   "Active war: missile and drone strikes, air raid alerts daily, no travel insurance usually covers it",
-   "Frontline and border regions, mined areas, and Crimea are off limits",
-   "Martial law curfews and checkpoints; carry passport at all times"
+   "Missile and drone strikes can affect all regions, including western Ukraine. Infrastructure attacks can cause power cuts.",
+   "The UK FCDO advises against all travel to most regions and against all but essential travel to parts of western Ukraine. Travel against advice may invalidate insurance.",
+   "Use only crossings controlled by the Ukrainian authorities. The borders with Belarus and Russia are closed."
   ],
   "neighbours": [
    "Poland",
@@ -13940,11 +13949,11 @@
    "Russia"
   ],
   "sources": [
-   "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/visa-information",
-   "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+   "https://www.gov.uk/foreign-travel-advice/ukraine",
+   "https://www.gov.uk/foreign-travel-advice/ukraine/entry-requirements"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-21",
+  "confidence": "partial",
   "trip": "AG",
   "iso": "ua",
   "currency": {

@@ -37,7 +37,7 @@
    },
    {
     "item": "Annual income",
-    "note": "If you have an income. Supporting proof of funds and employment is what the visa centre checks, exact list is shown in the online application."
+    "note": "If you have an income. The Home Office gives examples such as bank statements showing the source of funds and an employer letter confirming employment and earnings."
    },
    {
     "item": "Travel history for past 10 years",
@@ -57,7 +57,7 @@
    },
    {
     "item": "TB test certificate",
-    "note": "Only if visiting for more than 6 months."
+    "note": "Check the separate Home Office TB rules if coming for six months or more. They also depend on recent residence in a listed country."
    }
   ],
   "photo": {
@@ -68,7 +68,7 @@
    "status": "unverified"
   },
   "fee": "GBP 135 for a Standard Visitor visa (up to 6 months). Long-term visas: 2 year GBP 506, 5 year GBP 903, 10 year GBP 1,128 (gov.uk page read 2026-10-16). A separate visa application centre service charge may apply, UNVERIFIED.",
-  "processing": "Usually within 3 weeks of applying, proving identity and providing documents (GOV.UK, 2026-10-16). Faster decision services may exist, see GOV.UK.",
+  "processing": "Usually within 3 weeks of applying online, proving your identity and providing your documents.",
   "applyEarly": "Earliest you can apply is 3 months before you travel (GOV.UK).",
   "biometrics": "Yes. In-person appointment at a visa application centre to prove identity, give fingerprints and a photo, and provide documents. Passport is returned the same day. Appointment is booked inside the online application.",
   "centres": "UNVERIFIED (the UK visa application centre list for India was not opened; the gov.uk page only says the centre could be in another country).",
@@ -79,16 +79,19 @@
    "You must show you will leave at the end of the visit and can fund the trip and return travel."
   ],
   "unverified": [
-   "Photo specification",
+   "Photo specifications outside the normal in-person appointment",
    "Visa application centre cities and service charges in India",
-   "Exact proof-of-funds and employment document list",
-   "Passport blank page requirement"
+   "Exact INR checkout fee",
+   "Passport blank-page requirement"
   ],
   "sources": [
    "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+   "https://www.gov.uk/government/publications/visitor-visa-guide-to-supporting-documents/guide-to-supporting-documents-visiting-the-uk",
+   "https://www.gov.uk/tb-test-visa",
+   "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
    "https://www.gov.uk/standard-visitor"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-21",
   "confidence": "partial"
  },
  {
@@ -659,7 +662,7 @@
  {
   "country": "United Arab Emirates",
   "route": "online",
-  "summary": "UAE entry permits are issued by the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). Apply through the ICP Smart Services platform or the UAEICP smart app, or through a UAE sponsor or airline, in order to get the permit before travel. Details for Indian passport holders could not be confirmed on an official page.",
+  "summary": "The UAE government lists online application through ICP or Dubai GDRFA, and application through UAE airlines, licensed travel agents or hotels. Check which channel will sponsor your chosen visa. The UAE Embassy does not issue tourist visas for ordinary passports.",
   "applyLinks": [
    {
     "label": "ICP Smart Services Platform",
@@ -672,6 +675,10 @@
    {
     "label": "UAE government portal, Visa and Emirates ID",
     "url": "https://u.ae/en/information-and-services/visa-and-emirates-id"
+   },
+   {
+    "label": "UAE government tourist visa guide",
+    "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa"
    }
   ],
   "formLinks": [],
@@ -704,8 +711,8 @@
    "notes": "Not found",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED",
-  "processing": "UNVERIFIED",
+  "fee": "Standard 30- and 60-day tourist visa totals are UNVERIFIED and can depend on the channel. The UAE Embassy lists AED 100 for a 14-day visa on arrival and AED 250 for a non-extendable 60-day visa on arrival for eligible Indian passport holders.",
+  "processing": "ICP lists a two-day service completion time for its general visa issuance service. The turnaround for an ordinary tourist visa for an Indian passport holder is UNVERIFIED.",
   "applyEarly": "UNVERIFIED",
   "biometrics": "UNVERIFIED; expected to be none for a pre-arranged entry permit",
   "centres": "UNVERIFIED; the online ICP route needs no centre",
@@ -715,19 +722,22 @@
    "Check eligibility conditions for Indian passports on the official portal before booking."
   ],
   "unverified": [
-   "Fee",
-   "Processing",
-   "Photo rules",
-   "Document checklist",
-   "Indian-citizen specific rules",
-   "Whether a visa on arrival exists for Indian passports"
+   "Standard 30- and 60-day tourist visa totals",
+   "Photo dimensions and upload format for ordinary tourist visas",
+   "Full sponsor-specific checklist, proof of funds and blank pages",
+   "When to apply and biometrics for ordinary tourist visas",
+   "Acceptance of foreign visa or residence documents beyond UAE Embassy wording"
   ],
   "sources": [
-   "https://icp.gov.ae/en/",
-   "https://u.ae/en/information-and-services/visa-and-emirates-id"
+   "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa",
+   "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e60",
+   "https://www.uae-embassy.org/visas-for-non-us-citizens",
+   "https://gdrfad.gov.ae/en/services/727c91b1-52eb-11ea-0320-0050569629e8",
+   "https://u.ae/en/information-and-services/visa-and-emirates-id",
+   "https://icp.gov.ae/en/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-21",
+  "confidence": "partial"
  },
  {
   "country": "Russia",
@@ -5246,42 +5256,42 @@
  {
   "country": "Uganda",
   "route": "online",
-  "summary": "Apply for the Uganda e-visa on the official Uganda immigration portal before you travel. Fill the form, upload the documents and pay online, then print the approval letter. Carry the approval letter and your original yellow fever certificate to Entebbe. The Uganda High Commission in New Delhi handles other queries.",
+  "summary": "Apply online before travel. Upload the documents, pay online, then print the emailed approval letter. Bring the letter, passport, payment receipt and uploaded documents to immigration for biometric capture.",
   "applyLinks": [
    {
-    "label": "Uganda visa application steps and fees (immigration.go.ug)",
-    "url": "https://immigration.go.ug/mandatory-online-visa-applications-all-visa-prone-travellers-uganda"
+    "label": "Apply through the Uganda Immigration portal",
+    "url": "https://visas.immigration.go.ug/"
    },
    {
-    "label": "Uganda High Commission, New Delhi",
-    "url": "https://newdelhi.mofa.go.ug/"
+    "label": "Uganda single-entry tourist visa checklist",
+    "url": "https://www.immigration.go.ug/services/tourist-visa"
+   },
+   {
+    "label": "Uganda immigration online application steps and fees",
+    "url": "https://immigration.go.ug/mandatory-online-visa-applications-all-visa-prone-travellers-uganda"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid at least 6 months; blank pages needed"
+    "note": "Upload the biodata page; at least six months of validity"
    },
    {
     "item": "Passport photo",
-    "note": "Digital photo upload"
+    "note": "Upload a recent passport-size photo"
    },
    {
-    "item": "Yellow fever vaccination certificate",
-    "note": "Original needed at the airport on arrival"
+    "item": "Tour plan and travel itinerary or booking",
+    "note": "Required for tourism"
    },
    {
-    "item": "Return or onward ticket and itinerary",
-    "note": "Usually requested"
+    "item": "Accommodation",
+    "note": "Hotel booking or reservation; provide an address if staying elsewhere"
    },
    {
-    "item": "Accommodation booking or invitation",
-    "note": "Sometimes requested"
-   },
-   {
-    "item": "Printed e-visa approval letter",
-    "note": "Carry it when you fly"
+    "item": "Passport, printed approval letter, payment receipt and uploaded documents",
+    "note": "Bring to immigration for biometric capture"
    }
   ],
   "photo": {
@@ -5291,29 +5301,29 @@
    "notes": "Portal pages blocked automated checks. Read the upload rules on the portal.",
    "status": "unverified"
   },
-  "fee": "Single entry visa US$50 and single East African Tourist Visa US$100, as listed on the immigration.go.ug page (seen in search result 2026-10-16). Agent sites add service fees.",
-  "processing": "UNVERIFIED",
-  "applyEarly": "UNVERIFIED (apply well ahead of travel)",
-  "biometrics": "Online application. Fingerprints are normally taken at the airport on arrival (UNVERIFIED).",
+  "fee": "USD 50 for a single-entry Uganda tourist visa or USD 100 for the joint East African Tourist Visa. Fees are non-refundable and payments are subject to a bank charge.",
+  "processing": "Uganda Immigration says a decision is normally made within 2 to 3 days after submission and payment; it may ask for more information.",
+  "applyEarly": "Apply before you travel. Uganda Immigration says the approval expires after 90 days.",
+  "biometrics": "Report to immigration at the border or an immigration office for biometric capture.",
   "centres": "Online from anywhere in India; High Commission is in New Delhi (Vasant Vihar)",
   "warnings": [
-   "Use only the official portal; fake sites charge US$110 to US$200 extra (warned on a Uganda embassy page).",
-   "Yellow fever certificate is mandatory at entry.",
-   "The e-visa is an approval; the visa is issued at the border, so print the letter.",
-   "Uganda portal may be slow or blocked from some networks."
+   "Use the official Uganda Immigration portal.",
+   "Uganda Immigration says the yellow fever certificate is no longer mandatory for entry. Its joint East African Tourist Visa and Transit Visa pages still list the certificate in their application checklists.",
+   "Print the approval letter and bring it to immigration."
   ],
   "unverified": [
-   "Fee page opened only as a search result (site blocks scripts)",
-   "Processing time",
-   "Photo specs",
-   "Whether the portal is reachable from India today (it did not respond from our server)",
-   "Biometrics at airport"
+   "Exact photo dimensions, background, file format and upload limits",
+   "Live application portal availability: HTTP 502 from this network; its address is confirmed by immigration",
+   "Whether the transit and joint East African visa checklists have been updated in the live form"
   ],
   "sources": [
    "https://immigration.go.ug/mandatory-online-visa-applications-all-visa-prone-travellers-uganda",
-   "https://hcikampala.gov.in/pages/NjcNCg,,"
+   "https://www.immigration.go.ug/services/tourist-visa",
+   "https://www.immigration.go.ug/node/254",
+   "https://www.immigration.go.ug/services/east-african-tourist-visa",
+   "https://www.immigration.go.ug/services/transit-visas"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-21",
   "confidence": "partial"
  },
  {
@@ -13373,7 +13383,7 @@
  {
   "country": "Ukraine",
   "route": "online",
-  "summary": "Ukraine lists India as a visa country that can use the e-Visa (single or double entry, 30 days, tourism category) at the MFA e-Visa site. Register, fill the form, upload documents, pay, then wait for the visa by email. The Ukrainian embassy in New Delhi also takes paper applications. Under martial law, check the current travel advice and whether flights and borders are open before applying.",
+  "summary": "Indian passport holders are listed as eligible for Ukraine’s single- or double-entry e-Visa for visits of up to 30 days. Register on the MFA portal, fill in the form, upload the required documents and pay online. Print the e-Visa sent by email and carry it with your passport at entry and exit.",
   "applyLinks": [
    {
     "label": "Apply for the Ukraine e-Visa (MFA)",
@@ -13395,28 +13405,24 @@
   "formLinks": [],
   "documents": [
    {
-    "item": "Passport",
-    "note": "Valid for the stay; exact validity UNVERIFIED"
+    "item": "Passport biodata pages",
+    "note": "Upload scanned copies."
    },
    {
     "item": "Photo",
-    "note": "Digital photo uploaded online"
+    "note": "Upload a digital photograph with the form."
    },
    {
     "item": "Proof of funds",
-    "note": "Bank statement, usually required"
+    "note": "Show sufficient funds for the stay and return or onward travel, or their lawful availability in Ukraine."
    },
    {
-    "item": "Accommodation or invitation",
-    "note": "Hotel booking or invitation, usually required"
+    "item": "Proof of travel purpose",
+    "note": "Tourists must provide proof of tourism in Ukrainian or English."
    },
    {
-    "item": "Travel insurance",
-    "note": "Often required; exact rule UNVERIFIED"
-   },
-   {
-    "item": "Return ticket",
-    "note": "Usually required"
+    "item": "Medical insurance",
+    "note": "Valid policy with at least EUR 30,000 coverage or equivalent, unless an exception applies."
    }
   ],
   "photo": {
@@ -13426,9 +13432,9 @@
    "notes": "Pages blocked automated access (Cloudflare), so photo rules could not be read.",
    "status": "unverified"
   },
-  "fee": "Single entry e-Visa USD 20, double entry USD 30, doubled for urgent processing; non-refundable on refusal (Ukraine MFA visa information page, seen in an official search result 2026-10-16)",
-  "processing": "UNVERIFIED",
-  "applyEarly": "UNVERIFIED",
+  "fee": "USD 20 single-entry or USD 30 double-entry for an e-Visa. Urgent fees are double.",
+  "processing": "Three working days for a standard e-Visa or one working day for an urgent e-Visa.",
+  "applyEarly": "Apply no more than three months before travel and no later than three working days before travel for standard processing or one working day for urgent processing.",
   "biometrics": "E-Visa: no visit. Paper visa: embassy in New Delhi (details UNVERIFIED)",
   "centres": "New Delhi (embassy); other centres UNVERIFIED",
   "warnings": [
@@ -13438,17 +13444,16 @@
    "E-Visa tourism route availability for Indians should be confirmed on the site, as the list of countries changes"
   ],
   "unverified": [
-   "Processing time",
-   "Document list and photo rules",
-   "Early application window",
-   "Embassy appointment details",
-   "All four official pages returned 403 (Cloudflare) to automated checks, so only search result text was read"
+   "Digital photo dimensions, background, file type and file size",
+   "Current in-person consular appointment arrangements and local fee schedule",
+   "Live application portal availability"
   ],
   "sources": [
-   "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/visa-information",
-   "https://mfa.gov.ua/en/consular-affairs/entry-and-stay-foreigners-ukraine/entry-regime-ukraine-foreign-citizens"
+   "https://zakon.rada.gov.ua/laws/show/z0071-18/print",
+   "https://zakon.rada.gov.ua/laws/show/118-2017-%D0%BF/print",
+   "https://www.gov.uk/foreign-travel-advice/ukraine"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-21",
   "confidence": "partial"
  },
  {
