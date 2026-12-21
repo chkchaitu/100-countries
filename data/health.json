@@ -478,9 +478,10 @@
   "malaria": "none",
   "otherHealth": [],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/uzbekistan"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/uzbekistan",
+   "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
@@ -2315,12 +2316,12 @@
   ],
   "malaria": "widespread (all areas; prophylaxis advised: atovaquone-proguanil, doxycycline, mefloquine or tafenoquine)",
   "otherHealth": [
-   "CDC Level 1 notice (updated Sep 3, 2026): global dengue, take mosquito bite precautions"
+   "CDC Level 1 global dengue notice, updated 16 December 2026: take mosquito bite precautions."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/vanuatu"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)"
@@ -3154,23 +3155,23 @@
  {
   "country": "United States of America",
   "yellowFever": {
-   "entryRule": "UNVERIFIED (CDC Travelers' Health does not carry a page for the United States; I could not open an official entry rule. Please check CDC and the US Embassy)",
-   "riskInCountry": "unverified",
-   "vaccineAdvised": "unverified"
+   "entryRule": "Not required for arrivals from India, per the WHO country list.",
+   "riskInCountry": "no",
+   "vaccineAdvised": "no"
   },
   "requiredVaccines": [],
   "recommendedVaccines": [],
-  "malaria": "UNVERIFIED",
+  "malaria": "none",
   "otherHealth": [],
   "sources": [
-   "https://www.cdc.gov/yellow-fever/"
+   "https://www.cdc.gov/yellow-fever/",
+   "https://www.who.int/docs/default-source/documents/emergencies/travel-advice/yellow-fever-country-list-ith-travel.pdf",
+   "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "thin",
   "unverified": [
-   "CDC US country page returned 404",
-   "Yellow fever entry rule, vaccines and malaria not verified from an official source",
-   "Routine vaccines (MMR, polio, tetanus) are always sensible, but no source opened for the US"
+   "Current destination-specific health notices and vaccine guidance beyond yellow fever were not independently confirmed."
   ]
  },
  {
@@ -5616,12 +5617,15 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "CDC: all travelers should prevent mosquito bites (chikungunya vaccine generally not recommended)"
+   "CDC: all travelers should prevent mosquito bites (chikungunya vaccine generally not recommended).",
+   "CDC lists a Level 1 global measles notice and recommends that international travellers be fully vaccinated with MMR."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/uruguay"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/uruguay",
+   "https://www.who.int/docs/default-source/documents/emergencies/travel-advice/yellow-fever-country-list-ith-travel.pdf",
+   "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "partial",
   "unverified": [
    "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",

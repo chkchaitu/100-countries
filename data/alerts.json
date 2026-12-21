@@ -1,6 +1,6 @@
 {
   "about": "Active travel alerts for an Indian passport holder: airline suspensions, Indian embassy or MEA advisories, entry restrictions and closures. An alert stays listed until it is lifted. sourceLevel is official (official page read) or news (reported by news, official page not read yet).",
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-22",
   "alerts": [
     {
       "id": "saudi-arabia-air-india-suspension",
@@ -760,6 +760,38 @@
       "sourceLevel": "official",
       "sources": [
         "https://www.qantas.com/en-in/where-we-fly/international-flight-routes"
+      ]
+    },
+    {
+      "id": "uruguay-conditional-visa-waiver-indian-epassports",
+      "country": "Uruguay",
+      "type": "entry",
+      "severity": "medium",
+      "title": "Uruguay’s conditional visa waiver for Indian e-passport holders",
+      "summary": "Holders of an ordinary Indian passport with an electronic chip and a valid US, Canadian, UK or Schengen visa can enter without a Uruguayan consular visa for temporary tourism, business, congresses, conventions or seminars. First entry must be through Carrasco or Laguna del Sauce airport, or Montevideo or Colonia port. Verified on 22 December 2026; the official table does not state when the exception took effect.",
+      "since": "2026-12-22",
+      "until": "",
+      "lastChecked": "2026-12-22",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/regimen-visas-admision"
+      ]
+    },
+    {
+      "id": "uzbekistan-indian-visa-free-current-passport",
+      "country": "Uzbekistan",
+      "type": "entry",
+      "severity": "medium",
+      "title": "Uzbekistan requires the qualifying visa in your current passport",
+      "summary": "The Indian Embassy in Tashkent reiterated on 22 October 2026 that Indian visitors using the conditional visa exemption must hold the qualifying visa in their latest valid passport. Uzbek authorities do not accept qualifying visas in old or expired passports for this exemption. The 30-day scheme still requires a valid multiple-entry business or tourist visa from a listed country and a confirmed return or onward air ticket.",
+      "since": "2026-10-22",
+      "until": "",
+      "lastChecked": "2026-12-22",
+      "sourceLevel": "official",
+      "sources": [
+        "https://eoitashkent.gov.in/wp-content/uploads/2026/10/advisory-dt-oct-22-2026.pdf",
+        "https://eoitashkent.gov.in/wp-content/uploads/2026/10/Visa-Free-Alert.pdf",
+        "https://lex.uz/docs/8450765"
       ]
     }
   ]

@@ -537,29 +537,34 @@
   "country": "Uzbekistan",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No official or reliable transit source found for Indian passports.",
+   "rule": "The published five-day scheme covers visa-free transit entry at international airports. A separate rule for connections that never clear immigration is UNVERIFIED.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Not found.",
-   "maxHours": "UNVERIFIED",
-   "scheme": "UNVERIFIED"
+   "visaNeeded": "conditional",
+   "rule": "Indian citizens can enter visa-free in transit at Uzbek international airports for up to five days with an onward flight to a third country. The airline must notify Uzbek border authorities in advance.",
+   "maxHours": "120",
+   "scheme": "Five-day visa-free air transit"
   },
   "easedBy": [],
-  "landTransit": "Not applicable",
-  "howToGet": "Not applicable",
+  "landTransit": "The five-day exemption applies at international airports, not land crossings. Check the applicable entry rule before attempting a land transit.",
+  "howToGet": "Show the onward air ticket. Confirm before travel that your airline will submit your details to Uzbek border authorities.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "No published transit rule found; treat as needing the entry visa rule for Indians",
-   "Check with the airline before booking"
+   "The five-day scheme is for onward travel to a third country, not a round trip.",
+   "Confirm airside procedures and carrier participation with your airline before booking."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
+  "sources": [
+   "https://eoitashkent.gov.in/author/admin/page/17",
+   "https://lex.uz/docs/3810645"
+  ],
+  "lastChecked": "2026-12-22",
   "confidence": "thin",
   "unverified": [
-   "Everything: searches returned nothing usable"
+   "Separate fully airside rule and maximum connection time",
+   "Carrier participation and handling of separate tickets",
+   "Transit visa fee for Indian nationals if the exemption does not apply"
   ]
  },
  {
@@ -3911,23 +3916,26 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "A US visa (B-1/B-2, or C-1 for transit only) is needed to enter. Visa Waiver Program does not cover India.",
+   "rule": "A US visa (B-1/B-2, or C-1 for transit only) is needed to enter. Visa Waiver Program does not cover India. C-1 is for immediate and continuous transit; the maximum C-1 admission is 29 days, not a layover allowance.",
    "maxHours": "UNVERIFIED",
    "scheme": "none (Visa Waiver Program does not include India)"
   },
   "easedBy": [],
   "landTransit": "Cruise passengers who stop in a US port without landing may also need a C visa (State Dept search snippet).",
   "howToGet": "Apply for a visa via the US Department of State (travel.state.gov) and book an interview at a US consulate in India (C-1: DS-160 form).",
-  "fee": "UNVERIFIED (not confirmed on opened page)",
+  "fee": "USD 185 standard C-1 application fee; check the India appointment portal for the amount in rupees.",
   "warnings": [
    "The US page could not be opened (403); confirm on travel.state.gov.",
    "An expired US visa is not valid for entering the US in transit; the airline checks it before boarding.",
    "Checked baggage often has to be collected and re-checked, so you will pass immigration."
   ],
   "sources": [
-   "https://travel.state.gov/content/travel/en/us-visas/other-visa-categories/transit.html"
+   "https://travel.state.gov/content/travel/en/us-visas/other-visa-categories/transit.html",
+   "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-C/part-22/section-22.1",
+   "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-E/part-41/subpart-H/section-41.71",
+   "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/subpart-A/section-214.2"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "partial",
   "unverified": [
    "fee",
@@ -6325,29 +6333,36 @@
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "yes",
-   "rule": "Assume the normal entry visa is needed for Indian ordinary passport holders to leave the airport. UNVERIFIED against an official page.",
+   "visaNeeded": "conditional",
+   "rule": "If you clear immigration, the normal entry rules apply. An Indian passport holder needs a consular visa unless they meet the ordinary chip-passport, qualifying foreign visa, first-entry point and travel-purpose conditions in the Interior Ministry table. The waiver explicitly lists tourism, business and specified events, not transit itself.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "No separate landside transit scheme verified."
   },
-  "easedBy": [],
-  "landTransit": "Not applicable",
-  "howToGet": "Check the official immigration portal or the nearest embassy or consulate before booking; no official application route could be verified.",
+  "easedBy": [
+   "US",
+   "CA",
+   "UK",
+   "SC"
+  ],
+  "landTransit": "Normal admission rules apply when crossing immigration. Do not assume the conditional waiver is available at other land or sea crossings.",
+  "howToGet": "If you need a visa to enter Uruguay, contact the Uruguayan Embassy in New Delhi for the consular procedure. For a connection without entering Uruguay, confirm airside eligibility and baggage handling with the airline and immigration.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Official ministry site opened but the visa page for Indian citizens was not found.",
-   "Montevideo is rarely used for India connections; confirm with the airline."
+   "The published waiver does not explicitly cover a trip whose only purpose is transit.",
+   "The civil aviation publication does not establish an Indian passport exemption for passengers remaining airside. Confirm before booking."
   ],
   "sources": [
-   "https://www.gub.uy/ministerio-relaciones-exteriores/"
+   "https://www.gub.uy/ministerio-relaciones-exteriores/",
+   "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/regimen-visas-admision",
+   "https://www.gub.uy/tramites/inicio-solicitud-visas",
+   "https://www.mea.gov.in/Portal/ForeignRelation/Uruguay-Oct-2023.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "thin",
   "unverified": [
-   "airside transit rule",
-   "landside rule and time limit",
-   "fee",
-   "official application route"
+   "Pure airside visa requirement and connection time",
+   "Waiver eligibility when the only purpose is transit",
+   "Transit-specific fee or application route"
   ]
  },
  {
