@@ -746,6 +746,21 @@
         "https://www.cgidubai.gov.in/section/public-advisories/advisory-medical-insurance-27-10-2026/",
         "https://www.cgidubai.gov.in/content/Advisory_Medical_Insurance_27.10.2026.pdf"
       ]
+    },
+    {
+      "id": "australia-qantas-india-nonstop-pause-2027",
+      "country": "Australia",
+      "type": "flights",
+      "severity": "medium",
+      "title": "Qantas pauses nonstop flights between India and Australia in 2027",
+      "summary": "Qantas lists its nonstop Bengaluru to Sydney service as suspended in both directions from 28 March through 30 October 2027. Its seasonal nonstop service between Delhi and Melbourne operates until 27 March 2027. These are the only two India routes listed on the Qantas route page. That page does not give a restart date for Delhi to Melbourne.",
+      "since": "2027-03-28",
+      "until": "2027-10-30",
+      "lastChecked": "2026-12-21",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.qantas.com/en-in/where-we-fly/international-flight-routes"
+      ]
     }
   ]
 }
