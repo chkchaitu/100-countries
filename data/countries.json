@@ -1209,13 +1209,19 @@
    }
   ],
   "cautions": [
-   "30 days visa free only with a multiple entry visa from US, UK, Schengen, Canada and others plus onward ticket (from 1 Sep 2026); otherwise eVisa about US$25"
+   "Conditional 30-day visa-free entry requires a qualifying multiple-entry business or tourist visa in your current passport and a confirmed return or onward air ticket. Otherwise a single-entry tourist e-visa costs USD 20.",
+   "The Indian Embassy advises travellers carrying prescription medicines to bring a doctor's prescription and declare the medicines on arrival."
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Uzbekistan"
+   "https://en.wikipedia.org/wiki/Uzbekistan",
+   "https://eoitashkent.gov.in/travel-advisory/",
+   "https://eoitashkent.gov.in/wp-content/uploads/2026/10/Visa-Free-Alert.pdf",
+   "https://eoitashkent.gov.in/wp-content/uploads/2026/10/advisory-dt-oct-22-2026.pdf",
+   "https://lex.uz/docs/3810645",
+   "https://lex.uz/docs/8450765"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "plan",
   "iso": "uz",
   "currency": {
@@ -5819,14 +5825,17 @@
    }
   ],
   "cautions": [
-   "Avoid Jan to Mar (cyclone season)",
+   "Cyclone season normally runs from November to May. Follow local weather reports.",
+   "Mount Yasur is at Alert Level 2 (major unrest); confirm access before booking.",
    "Land diving is a respectful visit, remote"
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Vanuatu"
+   "https://en.wikipedia.org/wiki/Vanuatu",
+   "https://www.gov.uk/foreign-travel-advice/vanuatu/safety-and-security",
+   "https://www.vmgd.gov.vu/geohazards/volcanoes/yasur"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "plan",
   "iso": "vu",
   "currency": {
@@ -7910,13 +7919,13 @@
    },
    {
     "name": "Grand Canyon South Rim",
-    "note": "Canyon vistas and rim walks",
-    "fee": "Park pass about USD 35 per car UNVERIFIED"
+    "note": "The South Rim is open year-round. Check current NPS conditions for individual roads and services.",
+    "fee": "USD 35 per private vehicle, plus USD 100 per nonresident age 16 or older unless covered by an eligible pass. The Non-Resident Annual Pass costs USD 250."
    },
    {
     "name": "Yellowstone National Park",
-    "note": "Geysers and wildlife",
-    "fee": "About USD 35 per vehicle UNVERIFIED"
+    "note": "Most roads close to regular vehicles in winter. The North Entrance to Northeast Entrance road is generally open year-round, subject to conditions.",
+    "fee": "USD 35 per private vehicle, plus USD 100 per nonresident age 16 or older unless covered by an eligible pass. The Non-Resident Annual Pass costs USD 250."
    },
    {
     "name": "San Francisco and Golden Gate Bridge",
@@ -7936,7 +7945,7 @@
    {
     "name": "Route 66 or Death Valley",
     "note": "Unique: road trip heritage; lowest point in North America",
-    "fee": "Death Valley about USD 30 per vehicle UNVERIFIED"
+    "fee": "Death Valley: USD 30 per private vehicle for 7 days."
    }
   ],
   "bestMonths": [
@@ -7965,9 +7974,14 @@
   ],
   "sources": [
    "https://in.usembassy.gov/visas",
-   "https://www.federalregister.gov/documents/2026/08/03/2026-15726/visas-visa-bond-program"
+   "https://www.federalregister.gov/documents/2026/08/03/2026-15726/visas-visa-bond-program",
+   "https://www.nps.gov/deva/planyourvisit/fees.htm",
+   "https://www.nps.gov/grca/planyourvisit/conditions.htm",
+   "https://www.nps.gov/yell/planyourvisit/parkroads.htm",
+   "https://www.nps.gov/grca/planyourvisit/fees.htm",
+   "https://www.nps.gov/yell/planyourvisit/fees.htm"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "research",
   "notes": "Land to Mexico (Tijuana, Cancun not by land) and Canada (Niagara Rainbow Bridge, bus). Bahamas has e-visa/visa on arrival for Indians with US visa (not verified here). A valid US B1/B2 visa helps with many third country concessions (e.g. UAE conditional, Georgia waiver). Fees and bond policy volatile. Best months low budget: [4, 5, 9, 10]; best weather: [5, 6, 9, 10]. Warnings: Atlantic hurricanes Jun to Nov (Florida, Gulf); tornado season Apr to Jun in Plains; extreme heat Jun to Aug in southwest and Las Vegas; winter storms Dec to Mar; wildfires west Aug to Oct. Budget pieces: Hostel or motel INR 6,000 to 10,000; food INR 3,000 to 5,000; transit INR 800 to 1,500 (cities), car rental extra; sights INR 1,000 to 2,000 (estimate, taxes and tips extra) MEA: UNVERIFIED: MEA has issued advisories for Indian students and visitors on US laws and safety; current 2026 advisory not confirmed in search; check https://www.mea.gov.in/travel-advisories. Also US Presidential Proclamation 10998 (entry limits, 39 countries from 1 Jan 2026) does not list India per snippet, UNVERIFIED.",
   "iso": "us",
@@ -13984,7 +13998,7 @@
    },
    {
     "name": "Cabo Polonio",
-    "note": "Dune village with sea lion colony, no grid power",
+    "note": "Protected dune village and sea lion habitat. Access by authorised off-road transport from Puerta del Polonio, or on foot or horseback.",
     "fee": "UNVERIFIED"
    },
    {
@@ -14031,9 +14045,11 @@
   ],
   "sources": [
    "https://www.liveinuruguay.uy/entryprocedures",
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Uruguay"
+   "https://en.wikipedia.org/wiki/Visa_policy_of_Uruguay",
+   "https://uruguaynatural.com/es/places/cabo-polonio/",
+   "https://www.gov.uk/foreign-travel-advice/uruguay/safety-and-security"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "thin",
   "trip": "AF",
   "iso": "uy",

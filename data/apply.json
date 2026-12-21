@@ -125,7 +125,7 @@
    },
    {
     "item": "Passport",
-    "note": "Must be valid for travel to the US; generally valid at least 6 months beyond the stay unless exempt by country agreement."
+    "note": "CBP lists India as exempt from the extra six months of passport validity. The passport must be valid for the intended stay."
    },
    {
     "item": "Photo",
@@ -155,7 +155,7 @@
    "notes": "Embassy page links to Photograph Requirements but exact size and background were not read on an official page.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED (travel.state.gov blocked automated access and ustraveldocs needs JavaScript). Check the Visa fees page on ustraveldocs. The embassy page notes a consular exchange rate of 98 rupees per US dollar from 25 May 2026.",
+  "fee": "USD 185 standard B1/B2 application fee. Check the India appointment portal for the current amount in rupees. Any additional fee at issuance is UNVERIFIED.",
   "processing": "UNVERIFIED. Wait is mainly for appointment availability; check the Appointment wait times page on ustraveldocs.",
   "applyEarly": "UNVERIFIED. Expedited appointment requests are possible only with an already confirmed appointment and slots are very limited.",
   "biometrics": "Yes. Photo and fingerprints at a visa application centre appointment before the interview, then an interview at the US Embassy or a Consulate, unless interview waiver applies.",
@@ -167,18 +167,20 @@
    "A visa does not guarantee entry, and mistakes in the DS-160 can cause rescheduling."
   ],
   "unverified": [
-   "Fee amount",
+   "Local INR fee and any additional fee at issuance",
    "Photo size and background",
    "Processing and wait times",
    "Visa application centre cities",
-   "Interview waiver current eligibility rules"
+   "Current interview waiver eligibility"
   ],
   "sources": [
    "https://in.usembassy.gov/apply-for-a-nonimmigrant-visa",
    "https://in.usembassy.gov/visas/",
-   "https://www.ustraveldocs.com/"
+   "https://www.ustraveldocs.com/",
+   "https://www.cbp.gov/sites/default/files/2025-12/Six-Month%20Passport%20Validity%20Update%2020251218.pdf",
+   "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-C/part-22/section-22.1"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "partial"
  },
  {
@@ -4739,7 +4741,7 @@
  {
   "country": "Uzbekistan",
   "route": "online",
-  "summary": "Uzbekistan announced 30-day visa-free entry for some Indian citizens in late August 2026, reported to apply to those holding a valid multiple-entry visa from countries such as the US, UK, Schengen states, Canada, Australia, Japan, New Zealand or South Korea, with an onward ticket. Check the Indian Embassy in Tashkent's update page for the current rule. If you do not qualify, apply for the e-visa on the official portal, which is the main online route.",
+  "summary": "Since 1 September 2026, Indian citizens can enter visa-free for up to 30 days with a valid multiple-entry business or tourist visa from the United States, United Kingdom, a Schengen member state, Canada, Australia, New Zealand, Japan or South Korea and a confirmed return or onward air ticket. The qualifying visa must be in the latest valid passport and remain valid throughout the stay. Otherwise, tourists can apply for an e-visa, USD 20 for single entry and up to 30 days.",
   "applyLinks": [
    {
     "label": "Apply for the Uzbekistan e-visa (official portal)",
@@ -4754,54 +4756,57 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Validity rule UNVERIFIED; expect at least 6 months"
+    "note": "Upload the main passport page for the e-visa. A replacement passport requires a new e-visa. Minimum remaining validity for this route is UNVERIFIED."
    },
    {
     "item": "Digital photo",
-    "note": "Uploaded in the portal; specification UNVERIFIED"
+    "note": "Upload a photo to the e-visa portal. Dimensions, background and file format are UNVERIFIED."
    },
    {
-    "item": "Return or onward ticket",
-    "note": "Required for the visa-free route"
+    "item": "Email address",
+    "note": "The approved e-visa is sent to this address. Print it and carry it."
+   },
+   {
+    "item": "Confirmed return or onward air ticket",
+    "note": "Required for the conditional visa-free route."
    },
    {
     "item": "Qualifying foreign visa",
-    "note": "Only for the visa-free route, must remain valid during the stay"
-   },
-   {
-    "item": "Hotel booking and funds proof",
-    "note": "Sometimes asked; UNVERIFIED"
+    "note": "For conditional visa-free entry only. It must be a valid multiple-entry business or tourist visa in the current passport and remain valid throughout the stay."
    }
   ],
   "photo": {
    "size": "UNVERIFIED",
    "background": "UNVERIFIED",
    "format": "UNVERIFIED",
-   "notes": "The portal is a JavaScript app and could not be read.",
+   "notes": "The Indian Embassy confirms a photo upload. The official portal returned HTTP 502 during this check.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED",
-  "processing": "UNVERIFIED; an older UN mission page (2018) said e-visas were issued within 2 business days of filing",
-  "applyEarly": "UNVERIFIED; the 2018 notice said apply at least 3 business days before arrival",
-  "biometrics": "None expected for the e-visa; UNVERIFIED",
-  "centres": "No application centre needed for the e-visa; UNVERIFIED for Indian nationals",
+  "fee": "USD 20 single entry, USD 35 double entry, USD 50 multiple entry. Pay online by Visa or Mastercard.",
+  "processing": "The Uzbek e-visa regulation specifies 2 working days, excluding the day the application is submitted.",
+  "applyEarly": "Apply at least 3 working days before the planned date of travel.",
+  "biometrics": "UNVERIFIED.",
+  "centres": "Online e-visa. No application centre is listed in the Indian Embassy instructions.",
   "warnings": [
-   "The visa-free rule for Indians is new (Aug to Sep 2026) and only seen in secondary reports and search snippets; confirm before you travel.",
-   "Use only the official e-visa.gov.uz portal; look-alike sites charge extra.",
-   "Whether Indian passports are currently on the e-visa list could not be confirmed on the portal."
+   "The qualifying visa must be in your latest valid passport. A visa in an old or expired passport does not qualify.",
+   "Use only the official e-visa.gov.uz portal and print the approved e-visa."
   ],
   "unverified": [
-   "Fee",
-   "Processing time",
-   "Photo spec",
-   "Exact visa-free conditions on an official page",
-   "Whether India is on the e-visa list (portal needs JavaScript)",
-   "Indian Embassy Tashkent page (403)"
+   "Minimum passport validity for the e-visa",
+   "Exact photo specification and live online form",
+   "Biometrics",
+   "Any additional documents requested by the live portal"
   ],
   "sources": [
-   "https://e-visa.gov.uz/"
+   "https://e-visa.gov.uz/",
+   "https://eoitashkent.gov.in/author/admin/page/17",
+   "https://eoitashkent.gov.in/uzbekistan-visa/",
+   "https://eoitashkent.gov.in/wp-content/uploads/2026/10/Visa-Free-Alert.pdf",
+   "https://eoitashkent.gov.in/wp-content/uploads/2026/10/advisory-dt-oct-22-2026.pdf",
+   "https://lex.uz/docs/3810645",
+   "https://lex.uz/docs/8450765"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "thin"
  },
  {
@@ -13459,74 +13464,72 @@
  {
   "country": "Uruguay",
   "route": "embassy",
-  "summary": "Indian citizens need a consular tourist visa for Uruguay (the Interior Ministry visa table lists India as visa needed). Apply through the Uruguayan embassy in New Delhi, which sends the file to Uruguayan Migration for authorisation, then stamps the visa. Uruguay's own information site says authorisation usually takes at least 20 business days.",
+  "summary": "Check the published visa waiver first. If you need a visa, contact the Uruguayan Embassy in New Delhi. Uruguay’s general procedure calls for an in-person consular appointment. The consular officer interviews you and forwards the application to Uruguay Migration for authorisation.",
   "applyLinks": [
    {
-    "label": "Uruguay entry and visa guide (tourist visa documents)",
-    "url": "https://www.liveinuruguay.uy/entryprocedures"
+    "label": "Uruguay Foreign Ministry: Start a visa application",
+    "url": "https://www.gub.uy/tramites/inicio-solicitud-visas"
    },
    {
-    "label": "Uruguay visa regime table (India needs a visa)",
+    "label": "Uruguay Interior Ministry: Visa requirement and waiver conditions",
     "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/regimen-visas-admision"
    },
    {
-    "label": "Uruguay Ministry of Foreign Affairs (find the embassy for India)",
-    "url": "https://www.gub.uy/ministerio-relaciones-exteriores/"
+    "label": "Uruguay Foreign Ministry: Consular visa process",
+    "url": "https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/publicaciones/visas-para-ingresar-uruguay"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid at least 6 months after arrival, in good condition"
+    "note": "Valid at least 6 months after arrival."
    },
    {
     "item": "Photo",
-    "note": "One passport size photo, 5 x 5 cm"
+    "note": "One passport-size photo. New Delhi specifications are UNVERIFIED."
    },
    {
     "item": "Application form",
-    "note": "Completed and signed"
+    "note": "Ask the consular office which form it requires; the current form is UNVERIFIED."
    },
    {
-    "item": "Round trip ticket or reservation",
-    "note": "Required"
+    "item": "Travel reservation",
+    "note": "Required by the general official checklist."
    },
    {
-    "item": "Hotel reservation or other proof of accommodation and income",
-    "note": "Required"
-   },
-   {
-    "item": "Invitation letter",
-    "note": "Only if staying with a friend or relative (secondary source)"
+    "item": "Invitation letter or hotel reservation and proof of funds",
+    "note": "Listed on the general official checklist."
    }
   ],
   "photo": {
-   "size": "5 x 5 cm (one photo)",
+   "size": "Passport size; exact dimensions UNVERIFIED",
    "background": "UNVERIFIED",
-   "format": "Printed",
-   "notes": "From the Live in Uruguay official guide.",
-   "status": "verified"
+   "format": "UNVERIFIED",
+   "notes": "Uruguay’s general checklist asks for one passport-size photo. Confirm the New Delhi specification.",
+   "status": "unverified"
   },
-  "fee": "UNVERIFIED (no official fee found for India)",
-  "processing": "At least 20 business days for authorisation, per liveinuruguay.uy",
+  "fee": "UNVERIFIED for applicants in India. Confirm the amount and payment method with the embassy; the general government tariff is not an India-specific quote.",
+  "processing": "Uruguay Foreign Ministry says Migration authorisation usually takes at least 20 business days. Total turnaround in New Delhi is UNVERIFIED.",
   "applyEarly": "UNVERIFIED; apply well before travel, allow at least 1 to 2 months",
-  "biometrics": "Submission at the embassy in New Delhi expected; details UNVERIFIED",
-  "centres": "New Delhi (embassy; address and hours UNVERIFIED on an official page)",
+  "biometrics": "The general government procedure includes an in-person consular interview. Fingerprinting in New Delhi is UNVERIFIED.",
+  "centres": "Embassy of Uruguay in New Delhi, confirmed by India’s Ministry of External Affairs. Current address, hours and appointment channel UNVERIFIED.",
   "warnings": [
-   "Authorisation by Migration in Montevideo takes weeks, so do not buy non-refundable tickets first",
-   "Embassy contact details found only on agent sites; confirm the current embassy page before posting documents",
-   "Third party agents add service fees",
-   "Tourist visa stay is 90 days, extendable by 90 (official guide)"
+   "Check Interior Ministry waiver conditions before applying.",
+   "Confirm the current New Delhi checklist and fee before submitting documents.",
+   "Migration authorisation is required when a visa is needed.",
+   "The general procedure gives 60 days to issue an approved visa and another 60 days from stamping to enter Uruguay. These are not the permitted length of stay."
   ],
   "unverified": [
-   "Embassy page for India, appointment method, fee, processing at the embassy, photo background"
+   "Current India fee and payment method, local appointment channel, address and opening hours, form download, photo details, fingerprinting and total New Delhi processing time."
   ],
   "sources": [
-   "https://www.liveinuruguay.uy/entryprocedures",
-   "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/regimen-visas-admision"
+   "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/regimen-visas-admision",
+   "https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/publicaciones/visas-para-ingresar-uruguay",
+   "https://www.gub.uy/tramites/inicio-solicitud-visas",
+   "https://www.mea.gov.in/Portal/ForeignRelation/Uruguay-Oct-2023.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "partial"
  },
  {
@@ -15283,22 +15286,27 @@
  {
   "country": "Vanuatu",
   "route": "visafree",
-  "summary": "Vanuatu is treated here as visa-free for Indian tourists, but I could not confirm this on an official page, and a secondary source describes visa on arrival for up to 30 days. Before booking, check the official exempt-countries list on Vanuatu Immigration and carry a passport valid 6 months, an onward ticket, accommodation details and completed arrival and biosecurity forms.",
+  "summary": "India’s Ministry of External Affairs lists 30 days visa-free for Indian ordinary passport holders who meet the entry conditions. It lists 120 days separately as the maximum for a tourist visa, not as an automatic visa-free stay. Confirm the requirements before planning a stay over 30 days.",
   "applyLinks": [
    {
-    "label": "Vanuatu Immigration: visa-exempted countries (check India)",
+    "label": "Vanuatu Immigration: visa-exempt countries",
     "url": "https://immigration.gov.vu/visa-exempted-countries/"
    },
    {
-    "label": "Vanuatu Immigration: visitor visa information",
-    "url": "https://immigration.gov.vu/visit"
+    "label": "India MEA: visa facilities for Indian ordinary passports",
+    "url": "https://www.mea.gov.in/vffin"
    },
    {
     "label": "Vanuatu Tourism Office: immigration and visas",
     "url": "https://www.vanuatu.travel/en/things-to-know/travelling-to-vanuatu/immigration-visas"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Vanuatu Customs: Passenger Arrival Card (PDF)",
+    "url": "https://vanuatucustoms.gov.vu/images/Forms/border_control/PASSENGER_ARRIVAL_CARD_INT.pdf"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
@@ -15313,8 +15321,8 @@
     "note": "Where you will stay"
    },
    {
-    "item": "Arrival and biosecurity declarations",
-    "note": "Completed before landing; check current forms on Vanuatu Immigration"
+    "item": "Passenger Arrival Card",
+    "note": "Complete it on the aircraft. Declare items covered by the biosecurity questions."
    },
    {
     "item": "Proof of funds",
@@ -15332,28 +15340,26 @@
    "notes": "",
    "status": "unverified"
   },
-  "fee": "A visa on request is 5,150 VT through the principal immigration officer per the Vanuatu Tourism Office; whether Indians pay anything on arrival is UNVERIFIED.",
+  "fee": "UNVERIFIED for Indian tourists. The Vanuatu Tourism Office quotes 5,150 VUV for a visa on request; this is not a confirmed charge for Indian arrivals.",
   "processing": "Not applicable",
   "applyEarly": "Not applicable",
   "biometrics": "UNVERIFIED",
   "centres": "Not applicable",
   "warnings": [
-   "Status unconfirmed: official site immigration.gov.vu blocks automated access (403). Open the visa-exempted-countries page and check whether India is listed, and how many days.",
-   "Stay limits quoted vary: 120 days for exempt nationalities, 30 days for a visitor visa, 30 days VoA for Indians in a secondary source. Do not assume 120 days.",
-   "Visa-free entry bars work or business activity.",
-   "Rule checked 2026-10-16; no end date found."
+   "India MEA lists 30 days. Confirm requirements with Vanuatu Immigration before planning a longer stay."
   ],
   "unverified": [
-   "Whether India is on the official exempt list",
-   "Allowed stay for Indians",
-   "Fees for Indians",
-   "Biometrics",
-   "Arrival form name and link"
+   "Exact arrival charge for Indian tourists",
+   "On-arrival biometrics or photo requirement",
+   "How Indian passport holders obtain a stay over 30 days"
   ],
   "sources": [
-   "https://www.vanuatu.travel/en/things-to-know/travelling-to-vanuatu/immigration-visas"
+   "https://www.vanuatu.travel/en/things-to-know/travelling-to-vanuatu/immigration-visas",
+   "https://biosecurity.gov.vu/index.php/travellers",
+   "https://vanuatucustoms.gov.vu/images/Forms/border_control/PASSENGER_ARRIVAL_CARD_INT.pdf",
+   "https://www.mea.gov.in/vffin"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-22",
   "confidence": "thin"
  }
 ]

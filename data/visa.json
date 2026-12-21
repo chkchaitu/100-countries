@@ -277,7 +277,7 @@
       "name": "Uzbekistan",
       "trip": "D",
       "category": "conditional",
-      "rule": "30 days visa-free only with a valid multiple-entry visa from the US, UK, Schengen, Canada, Australia, New Zealand, Japan or South Korea and an onward air ticket (rule from 1 Sep 2026); the stay must fall within that visa. Otherwise e-visa, about US$25 for one month.",
+      "rule": "Since 1 September 2026, Indian citizens can enter visa-free for up to 30 days with a valid multiple-entry business or tourist visa from the United States, United Kingdom, a Schengen member state, Canada, Australia, New Zealand, Japan or South Korea and a confirmed return or onward air ticket. The qualifying visa must be in the latest valid passport and remain valid throughout the stay. Otherwise, tourists can apply for an e-visa, USD 20 for single entry and up to 30 days.",
       "easedBy": [
         "US",
         "SC",
@@ -290,11 +290,14 @@
       ],
       "status": "confirmed",
       "sources": [
-        "https://www.gazeta.uz/en/2026/09/03/india-visa-uzbekistan",
-        "https://eoitashkent.gov.in/uzbekistan-visa"
+        "https://eoitashkent.gov.in/author/admin/page/17",
+        "https://eoitashkent.gov.in/wp-content/uploads/2026/10/Visa-Free-Alert.pdf",
+        "https://eoitashkent.gov.in/wp-content/uploads/2026/10/advisory-dt-oct-22-2026.pdf",
+        "https://lex.uz/docs/3810645",
+        "https://lex.uz/docs/8450765"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-22",
+      "note": "If you do not qualify for the exemption, obtain the appropriate Uzbek visa before travelling. E-visa passport validity beyond the stay is UNVERIFIED."
     },
     {
       "country": "Azerbaijan",
@@ -1303,14 +1306,15 @@
       "name": "Vanuatu",
       "trip": "O",
       "category": "visa_free",
-      "rule": "Visa-free, 120 days (confirm with Vanuatu immigration).",
+      "rule": "India’s Ministry of External Affairs lists 30 days visa-free for Indian ordinary passport holders who meet the entry conditions. It lists 120 days separately as the maximum for a tourist visa, not as an automatic visa-free stay. Confirm the requirements before planning a stay over 30 days.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.mea.gov.in/vffin",
+        "https://www.vanuatu.travel/en/things-to-know/travelling-to-vanuatu/immigration-visas"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-22",
+      "note": "UNVERIFIED: how Indian passport holders obtain a stay over 30 days and whether they pay an arrival charge."
     },
     {
       "country": "Samoa",
@@ -1847,17 +1851,16 @@
       "name": "United States of America",
       "trip": "H",
       "category": "visa_required",
-      "rule": "B1/B2 visitor visa needed (stay set by CBP up to 6 months). MRV application fee about USD 185 (not re-verified today, UNVERIFIED); a new USD 250 Visa Integrity Fee was enacted 4 Jul 2025 and collection start was uncertain through 2026 (UNCERTAIN, check consulate). Visa bond pilot (USD 5,000 to 15,000) covers designated countries; India not listed in snippets found, UNVERIFIED; the programme was formalised by a Federal Register rule dated 3 Aug 2026. Apply in country of residence/nationality; interview waiver rules tightened (UNVERIFIED). US consular exchange rate 98 INR per USD from 25 May 2026. ESTA not available for Indians. Wait times for appointments vary.",
+      "rule": "Indian ordinary passport holders need a visitor visa for tourism or business. India is not in the Visa Waiver Program, so an Indian passport does not qualify for ESTA. The standard B1/B2 application fee is USD 185. CBP lists India as exempt from the extra six months of passport validity; the passport must be valid for the intended stay. CBP decides the period of admission. Appointment waits vary.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
-        "https://in.usembassy.gov/visas",
-        "https://www.federalregister.gov/documents/2026/08/03/2026-15726/visas-visa-bond-program",
-        "https://visasnews.com/en/new-250-visa-integrity-fee-what-it-means-for-b1-b2-applicants",
-        "https://www.ellis.com/resources/visa-integrity-fee"
+        "https://www.cbp.gov/sites/default/files/2025-12/Six-Month%20Passport%20Validity%20Update%2020251218.pdf",
+        "https://www.dhs.gov/visa-waiver-program",
+        "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-C/part-22/section-22.1"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-22",
+      "note": "UNVERIFIED: current consular exchange rate, collection of the Visa Integrity Fee, current visa bond designations, interview waiver and India appointment waiting times. Check current instructions before travel."
     },
     {
       "country": "United Arab Emirates",
@@ -3065,17 +3068,23 @@
       "country": "Uruguay",
       "name": "Uruguay",
       "trip": "AF",
-      "category": "visa_required",
-      "rule": "Visa required for Indian ordinary passport holders, per Wikipedia's Indian visa table (Timatic based; Indian ordinary passports are not on the exempt list). Apply at a Uruguayan embassy or consulate (Uruguay has no mission in India that was verified; likely handled via another mission, UNVERIFIED). Tourist visa documents per Uruguayan government site: passport valid 6 months, photo, form, round trip ticket, hotel or accommodation proof and income proof; stay 90 days, extendable 90 days. A consulate in Miami charges 54 USD. Whether a valid US, UK, Canada or Schengen visa waives the visa for Indians is UNVERIFIED (Uruguay applies this to some nationalities only). Yellow fever certificate: not known to be required, UNVERIFIED.",
-      "easedBy": [],
-      "status": "probable",
-      "sources": [
-        "https://www.liveinuruguay.uy/entryprocedures",
-        "https://en.wikipedia.org/wiki/Visa_policy_of_Uruguay",
-        "https://embassyofuruguay.us/miami/index.php/tourism-visa"
+      "category": "conditional",
+      "rule": "Holders of an ordinary Indian passport with an electronic chip and a valid US, Canadian, UK or Schengen visa can enter without a Uruguayan consular visa for temporary tourism, business, congresses, conventions or seminars. First entry must be through Carrasco or Laguna del Sauce airport, or Montevideo or Colonia port. Otherwise a prior consular visa with authorisation from Uruguay Migration is required. The general application page asks for a passport valid at least six months after arrival. The Foreign Ministry says Migration authorisation usually takes at least 20 business days. The current India fee is UNVERIFIED.",
+      "easedBy": [
+        "US",
+        "CA",
+        "UK",
+        "SC"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: gub.uy visa page returned 404; no official Indian-specific list read. Check with the nearest Uruguayan mission and Timatic before booking. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "status": "confirmed",
+      "sources": [
+        "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/regimen-visas-admision",
+        "https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/publicaciones/visas-para-ingresar-uruguay",
+        "https://www.gub.uy/tramites/inicio-solicitud-visas",
+        "https://www.mea.gov.in/Portal/ForeignRelation/Uruguay-Oct-2023.pdf"
+      ],
+      "lastChecked": "2026-12-22",
+      "note": "Official admissions table footnotes 5 and 12. Exact effective date, waiver-specific stay length and any required remaining validity or multiple entries on the foreign visa are UNVERIFIED. Confirm before travel."
     },
     {
       "country": "Venezuela",
