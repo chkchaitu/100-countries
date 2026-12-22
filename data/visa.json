@@ -49,14 +49,16 @@
       "name": "Vietnam",
       "trip": "A",
       "category": "evisa",
-      "rule": "e-visa, up to 90 days.",
+      "rule": "Indian ordinary passport holders can apply online for an e-visa for up to 90 days. The fee is USD 25 for single entry or USD 50 for multiple entry. Your passport must be valid for at least 6 months from arrival. A separate visa exemption allows up to 30 days on Phu Quoc only, if arriving from abroad directly or staying in the international transit area at a Vietnamese airport before continuing to the island. It does not allow entry to mainland Vietnam.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://vietnam.travel/plan-your-trip/visa-requirements",
+        "https://vietnamembassydelhi.in/e-visa-application"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-23",
+      "note": "The Embassy of Vietnam in India advises allowing 5 to 30 working days after the Immigration Department receives a complete, paid application, while Vietnam Tourism quotes 3 to 5 working days. The Vietnam Immigration Department, not the embassy, issues e-visas.",
+      "confidence": "official"
     },
     {
       "country": "Cambodia",
@@ -2571,16 +2573,20 @@
       "name": "Yemen",
       "trip": "AI",
       "category": "visa_required",
-      "rule": "Visa required before travel (US State Dept page read says all visitors need a visa; the Yemeni embassy in Washington was reported not issuing tourist visas). Sponsor or invitation usually needed and permission from Tourist Police to travel outside Sanaa (Canada advisory). A medical certificate for infectious disease may be requested. Stay length, fee, yellow fever rules and Indian-specific rules: UNVERIFIED. India's MEA has an advisory telling Indians who need to travel to Yemen to register with the Indian Embassy in Riyadh (search snippet only, page returned 403). The US advisory is Level 4 Do Not Travel (10 Oct 2026). No eased entry for US/UK/Schengen or other visas is known.",
+      "rule": "Indian-specific visa requirements are UNVERIFIED. The UK and Canadian governments advise their travellers to get a visa before travel; Canada says Yemen does not issue visas at ports of entry. India withdrew its 2017 travel restrictions on 10 July 2026. India’s Ministry of External Affairs still advises against non-essential travel.",
       "easedBy": [],
       "status": "probable",
       "sources": [
         "https://travel.state.gov/en/international-travel/travel-advisories/yemen.html",
         "https://ye.usembassy.gov/travel-advisory-yemen-october-10-2026",
-        "https://travel.gc.ca/destinations/yemen"
+        "https://travel.gc.ca/destinations/yemen",
+        "https://www.eoiriyadh.gov.in/content/274354.pdf",
+        "https://www.gov.uk/foreign-travel-advice/yemen/entry-requirements",
+        "https://www.mea.gov.in/advisories-details?74="
       ],
       "lastChecked": "2026-10-16",
-      "note": "Check the Ministry of External Affairs advisory before any travel; it could not be read. UNVERIFIED: no Yemeni government page or full MEA page read. Not a realistic leisure destination: MEA advises against travel and Indian travel to Yemen is restricted. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "note": "If travel is unavoidable, the Ministry of External Affairs says to assess local security, avoid active conflict zones and register with the Indian Embassy in Riyadh. UNVERIFIED: Yemeni requirements specific to Indian ordinary passport holders, sponsorship, stay length, fees, processing and passport validity.",
+      "confidence": "partial"
     },
     {
       "country": "Libya",
@@ -3090,16 +3096,16 @@
       "country": "Venezuela",
       "name": "Venezuela",
       "trip": "AF",
-      "category": "evisa",
-      "rule": "Indian ordinary passport holders are not on Venezuela's visa exempt list, so a tourist e-visa is needed. Since 2026 the Venezuelan foreign ministry issues tourist and business visas online, delivered by email, to be printed and shown at the border (older rule was an in person consulate visit). Passport must be valid 6 months from arrival. Visitors should hold proof of funds and onward or return ticket. Fee, stay length and Indian specific processing could not be verified. Yellow fever certificate rule for Indians: UNVERIFIED. No US/UK/Schengen/Canada/Australia/NZ/Japan/Korea visa waiver or easing was found.",
+      "category": "visa_required",
+      "rule": "Indian ordinary passport holders need a visa before travelling. The Embassy of India in Caracas directs them to apply at the Venezuelan embassy or consulate responsible for their place of legal residence. Online tourist visa eligibility, passport validity, permitted stay, the fee and processing time are UNVERIFIED.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_policy_of_Venezuela",
-        "https://www.fragomen.com/insights/venezuela-introduction-of-electronic-visa-system-for-tourist-and-business-travelers.html"
+        "https://www.eoicaracas.gov.in/visa-requirements-indians.php"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Check the Ministry of External Affairs advisory before any travel; it could not be read. UNVERIFIED: official ministry site and US Embassy Caracas page failed to load (header overflow); fee and stay length not confirmed. MEA advisory not checked. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-23",
+      "note": "The visa requirement is confirmed. Ask the Venezuelan mission which submission route applies to your Indian passport before paying or submitting documents.",
+      "confidence": "partial"
     },
     {
       "country": "Suriname",

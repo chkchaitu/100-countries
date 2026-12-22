@@ -43,36 +43,38 @@
   "country": "Vietnam",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Not required if you arrive on an international flight, stay in the international transit area and leave on another international flight. Source is a tourism site, not the government.",
+   "rule": "No Vietnamese visa is required if you stay in the international transit area until your onward flight to a third country. Articles 23 to 25 of the immigration law apply.",
    "maxHours": "UNVERIFIED",
    "conditions": [
-    "stay in the international transit area",
-    "international to international flights"
+    "Stay in the international transit area",
+    "Carry your passport and an onward ticket to a third country",
+    "Carry a visa for that country if required"
    ]
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Vietnam does not issue a separate transit visa to Indians per a tourism guide. Leaving the airport needs the e-visa (guide quotes USD 25 single entry, USD 50 multiple, unverified). A domestic connecting flight means immigration at the first airport.",
+   "rule": "If you need to clear immigration, for example to collect bags or continue on a domestic flight, you ordinarily need a Vietnamese entry visa. Article 25 allows consideration of a visa for the transit period if a Vietnamese international tourism company arranges the tour.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found (Phu Quoc exemption applies to arrivals from abroad, details unverified)"
+   "scheme": "A separate Phu Quoc-only exemption allows up to 30 days under the island entry rules. It does not allow mainland entry."
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Official e-visa portal: https://evisa.gov.vn/ (opened, official; only the homepage notice was read).",
-  "fee": "UNVERIFIED (guide says USD 25 single entry)",
+  "howToGet": "Apply for an entry e-visa at https://evisa.gov.vn/. Confirm with your airline whether the connection requires you to clear immigration.",
+  "fee": "No visa fee for eligible airside transit. Entry e-visa: USD 25 single entry or USD 50 multiple entry.",
   "warnings": [
-   "A domestic onward flight inside Vietnam means clearing immigration and needing a visa",
-   "Airlines check documents at check-in and may deny boarding"
+   "If you must collect your bags or clear immigration for a connection, check entry visa requirements before travel.",
+   "Confirm that your airline and airport can keep you in the international transit area for your itinerary."
   ],
   "sources": [
-   "https://evisa.gov.vn/",
-   "https://www.vietnamtourism.com/en/do-indians-need-a-visa-for-vietnam-transit"
+   "https://investdanang.gov.vn/documents/37916/163631/Law+on+entry%2C+exit%2C+transit+and+residence+of+foreigners+in+VN+2014.pdf/78c16692-4ade-46ef-eaeb-6b4fe5fa397f?t=1658302012082&download=true",
+   "https://vietnam.travel/plan-your-trip/visa-requirements",
+   "https://vietnamembassydelhi.in/e-visa-application"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-23",
+  "confidence": "official",
   "unverified": [
-   "Official transit rule text",
-   "Fee on the official portal"
+   "Airport or airline limits on airside connections",
+   "Availability and fees for the transit-tour visa in practice"
   ]
  },
  {
@@ -944,14 +946,17 @@
  {
   "country": "Vatican",
   "airside": {
-   "visaNeeded": "unverified",
-   "rule": "No airport in Vatican City, so airside transit does not apply. No published transit rule found; entry is through Italy, so treat as needing an Italian Schengen visa.",
+   "visaNeeded": "no",
+   "rule": "Vatican City has no commercial airport. If connecting in Italy, Indian ordinary passport holders do not need an Italian airport transit visa for an onward flight outside Schengen when they stay in the international transit area.",
    "maxHours": "UNVERIFIED",
-   "conditions": []
+   "conditions": [
+    "Stay in the international transit area.",
+    "Confirm that the airport and airline permit an airside connection on your itinerary."
+   ]
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Leaving the airport means entering the Schengen area, which needs a Schengen short-stay visa for Indian citizens. No visa-free transit scheme for Indians found.",
+   "rule": "An Indian ordinary passport holder needs a Schengen short-stay visa to clear Italian immigration and visit Vatican City. An onward flight within Schengen also requires entry into the Schengen area.",
    "maxHours": "Not applicable (visa needed)",
    "scheme": "none"
   },
@@ -963,14 +968,13 @@
    "Reached via Rome airports in Italy; Italy has no airport transit visa for Indians, but leaving the airport needs a Schengen visa."
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en"
+   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
+   "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-23",
+  "confidence": "partial",
   "unverified": [
-   "Any Vatican-specific rule",
-   "Maximum airside layover length",
-   "Any exemptions for Indians with US or other visas"
+   "Maximum airside layover and airport-specific connection arrangements."
   ]
  },
  {

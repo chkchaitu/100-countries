@@ -50,14 +50,14 @@
    "Rabies (consider)",
    "Measles (MMR, up to date)"
   ],
-  "malaria": "some areas (rural areas only; none in Hanoi, Ho Chi Minh City, Da Nang, Hai Phong, Nha Trang, Quy Nhon)",
+  "malaria": "Some rural areas, with rare cases in the Mekong and Red River deltas. CDC lists no malaria transmission in Da Nang, Hai Phong, Hanoi, Ho Chi Minh City, Nha Trang or Quy Nhon.",
   "otherHealth": [
-   "CDC notes dengue risk"
+   "CDC Level 1 Global Dengue notice, updated 16 December 2026: take usual precautions, including preventing mosquito bites."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/vietnam"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-23",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
@@ -4534,19 +4534,22 @@
    "Typhoid",
    "Rabies (consider, vaccine hard to get locally)",
    "Measles (MMR)",
-   "Cholera (may be considered, presumed present)"
+   "Cholera (may be considered, presumed present)",
+   "Polio (stay up to date; CDC says previously fully vaccinated adults may receive one lifetime booster)"
   ],
-  "malaria": "widespread (all areas below 2,500 m; prophylaxis advised; CDC notice June 11, 2026 reports rising malaria cases including previously low-risk areas)",
+  "malaria": "Widespread below 2,500 m; CDC recommends preventive medicine for travellers to affected areas. The separate June 2026 malaria notice was removed; routine malaria guidance remains.",
   "otherHealth": [
-   "CDC Level 2 notice (Sept 23, 2026): circulating poliovirus, be up to date on polio vaccine",
+   "CDC Level 2 Global Polio notice updated 9 December 2026 includes Yemen; stay up to date with polio vaccination.",
    "CDC notice Aug 26, 2026: paratyphoid fever cases in returning travellers",
    "CDC notes dengue, Zika, leishmaniasis and Rift Valley fever risk",
    "CDC global measles notice: be fully vaccinated with MMR"
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/yemen"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/yemen",
+   "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+   "https://wwwnc.cdc.gov/travel/notices/level2/malaria-yemen"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-23",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC yellow fever table dated April 23, 2025)"
@@ -5635,7 +5638,7 @@
  {
   "country": "Venezuela",
   "yellowFever": {
-   "entryRule": "Required only if arriving from Brazil (travellers 1 year or older, includes layovers over 12 hours in Brazil). Not required for direct arrival from India",
+   "entryRule": "CDC lists a certificate requirement for travellers aged 1 year or older arriving from Brazil, including airport layovers over 12 hours in Brazil. A separate Venezuela entry requirement for arrivals from India is UNVERIFIED.",
    "riskInCountry": "yes",
    "vaccineAdvised": "some areas"
   },
@@ -5645,20 +5648,21 @@
    "Hepatitis B",
    "Typhoid (consider)",
    "Measles (MMR)",
-   "Yellow fever (most areas; not Caracas, Valencia, Distrito Capital and some other areas)"
+   "Yellow fever (recommended for La Guaira; check the CDC destination page for other areas)"
   ],
   "malaria": "some areas",
   "otherHealth": [
-   "Malaria in areas below 1,700 m and Angel Falls"
+   "Malaria in areas below 1,700 m and Angel Falls",
+   "On 2 December 2026, CDC issued a Level 2 notice after yellow fever cases were reported in La Guaira. CDC now recommends vaccination for travellers to La Guaira."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/venezuela"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/venezuela",
+   "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-venezuela"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-23",
   "confidence": "partial",
   "unverified": [
-   "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",
-   "Destination health ministry not checked; confirm with the embassy before travel"
+   "The Venezuelan health ministry and an India-specific yellow fever entry rule could not be independently verified. Confirm entry requirements with the Venezuelan mission, especially if transiting a yellow fever risk country."
   ]
  },
  {
