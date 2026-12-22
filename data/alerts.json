@@ -7,16 +7,17 @@
       "country": "Saudi Arabia",
       "type": "flights",
       "severity": "high",
-      "title": "Air India Saudi flights suspended until 31 December; Akasa suspensions extend into January",
-      "summary": "Air India announced on 29 November 2026 that its flights to and from Jeddah, Dammam and Riyadh remain suspended until 31 December 2026. Passengers with confirmed bookings issued on or before 27 November for travel up to 31 December can request a one-time complimentary date change, subject to availability, or cancel for a full refund. Rescheduled travel may be to or from any operational Air India station in Saudi Arabia and must be completed by 14 January 2027. Akasa Air announced on 28 November that Jeddah flights remain suspended until 10 January 2027 inclusive and Riyadh flights until 31 January 2027 inclusive. Affected Akasa passengers can request a full refund, credited to the original payment source within seven days, or reschedule at no additional cost. Passengers who booked through travel partners should contact them. IndiGo's 27 November notice covered select Jeddah and Madinah resumptions and Riyadh and Dammam cancellations through 7 December. That cancellation period has passed; the current IndiGo schedule after 7 December is UNVERIFIED here. The latest Air India Express Saudi Arabia schedule has not been verified here.",
+      "title": "Air India and IndiGo suspend some Saudi flights through 31 December; Akasa suspensions extend into January",
+      "summary": "Air India announced on 29 November 2026 that its flights to and from Jeddah, Dammam and Riyadh remain suspended until 31 December 2026. Passengers with confirmed bookings issued on or before 27 November for travel up to 31 December can request a one-time complimentary date change, subject to availability, or cancel for a full refund. Rescheduled travel may be to or from any operational Air India station in Saudi Arabia and must be completed by 14 January 2027. Akasa Air announced on 28 November that Jeddah flights remain suspended until 10 January 2027 inclusive and Riyadh flights until 31 January 2027 inclusive. Affected Akasa passengers can request a full refund, credited to the original payment source within seven days, or reschedule at no additional cost. Passengers who booked through travel partners should contact them. IndiGo said on 7 December 2026 that its flights to and from Riyadh and Dammam remain suspended through 31 December 2026, inclusive. Its 27 November notice announced the resumption of select Jeddah and Madinah flights; current schedules for those two cities have not been verified here. The latest Air India Express Saudi Arabia schedule has not been verified here.",
       "since": "2026-10-17",
       "until": "2027-01-31",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-22",
       "sourceLevel": "official",
       "sources": [
         "https://x.com/airindia/status/2126979651050582334",
         "https://x.com/AkasaAir/status/2126613596646027664",
-        "https://x.com/IndiGo6E/status/2126341642131247146"
+        "https://x.com/IndiGo6E/status/2126341642131247146",
+        "https://x.com/IndiGo6E/status/2129928921315737744"
       ]
     },
     {
