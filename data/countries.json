@@ -1996,23 +1996,23 @@
   "places": [
    {
     "name": "St Peter's Basilica",
-    "note": "Entry free",
+    "note": "Entry free. The official opening hours are 07:00 to 19:00 through 28 March 2027.",
     "fee": "free"
    },
    {
     "name": "Vatican Museums",
-    "note": "",
-    "fee": "about ₹2,000 to ₹2,500"
+    "note": "Normally open Monday to Saturday, 08:00 to 20:00, last entry 18:00. Check the official calendar for holidays and last-Sunday openings.",
+    "fee": "EUR 20 walk-up or EUR 25 booked online through 31 December 2026; EUR 22 walk-up or EUR 27 booked online from 1 January 2027."
    },
    {
     "name": "St Peter's dome",
-    "note": "",
-    "fee": "about ₹800 to ₹1,500"
+    "note": "Official dome visits offer stairs or a lift to the terrace. Check the booking page for prices.",
+    "fee": "UNVERIFIED"
    },
    {
     "name": "Sistine Chapel",
-    "note": "",
-    "fee": ""
+    "note": "On the Vatican Museums visit on the date shown on the ticket.",
+    "fee": "Included in Vatican Museums admission"
    }
   ],
   "bestMonths": [
@@ -2026,8 +2026,8 @@
   "experiences": [
    {
     "name": "Climb the dome of St Peter's",
-    "note": "",
-    "priceInr": 800
+    "note": "Price UNVERIFIED; check the official dome booking page.",
+    "priceInr": null
    },
    {
     "name": "Wednesday papal audience",
@@ -2042,10 +2042,15 @@
    "Italy"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Vatican_City"
+   "https://en.wikipedia.org/wiki/Vatican_City",
+   "https://www.basilicasanpietro.va/en/opening-hours",
+   "https://www.basilicasanpietro.va/en/products/the-dome",
+   "https://www.museivaticani.va/content/dam/museivaticani/pdf/utilities/calendario_musei.pdf",
+   "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/tariffe-e-biglietti.html",
+   "https://economy-finance.ec.europa.eu/euro/use-euro/euro-outside-euro-area_en"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-23",
+  "confidence": "partial",
   "iso": "va",
   "currency": {
    "name": "Euro",
@@ -11568,16 +11573,15 @@
    "low": 3000,
    "high": 8000
   },
-  "transport": "No direct flights from India known. Commercial flights are limited and routes change (Aden and Sanaa airports, via Cairo, Amman or Gulf hubs, UNVERIFIED). Internal travel needs permits, checkpoints and armed escorts are common.",
+  "transport": "Canada’s travel advisory says commercial options to leave Yemen are extremely limited and can be suspended without notice. Routes through Aden or Sanaa and direct flights from India are UNVERIFIED.",
   "experiences": [
    "Wander Sanaa's old quarter, if ever safe",
    "Socotra dragon blood trees",
    "Hadramawt mud cities"
   ],
   "cautions": [
-   "US advisory Level 4 Do Not Travel: terrorism, kidnapping, landmines, unrest",
-   "MEA advises Indians to register with the Embassy in Riyadh and avoid travel",
-   "Houthi and government areas have separate rules, and many roads are closed"
+   "India withdrew its 2017 travel restrictions in July 2026. The Ministry of External Affairs still advises against non-essential travel, says to avoid active conflict zones and strongly advises registration with the Indian Embassy in Riyadh.",
+   "Canada advises against all travel, including to Socotra, citing armed conflict, terrorism and kidnapping."
   ],
   "neighbours": [
    "Saudi Arabia",
@@ -11585,10 +11589,12 @@
   ],
   "sources": [
    "https://travel.state.gov/en/international-travel/travel-advisories/yemen.html",
-   "https://travel.gc.ca/destinations/yemen"
+   "https://travel.gc.ca/destinations/yemen",
+   "https://www.eoiriyadh.gov.in/content/274354.pdf",
+   "https://www.mea.gov.in/advisories-details?74="
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-23",
+  "confidence": "partial",
   "trip": "AI",
   "iso": "ye",
   "currency": {
@@ -14111,7 +14117,7 @@
    "low": 4500,
    "high": 12000
   },
-  "transport": "No direct flights from India. Typical route is via Istanbul, Madrid, Panama City or Bogota to Caracas (Maiquetia). Many international airlines have cut or resumed Venezuela routes, so check current schedules. Inside the country use domestic flights, long distance buses and 4x4 tours for remote areas.",
+  "transport": "The UK FCDO reports limited commercial flights to and from Venezuela. Caracas Maiquetia resumed commercial flights on 1 September 2026 with limited capacity. Check the current schedule and connection with your airline. Within Venezuela, options include domestic flights, long-distance buses and 4x4 tours for remote areas.",
   "experiences": [
    "Flight over Angel Falls",
    "Roraima trek",
@@ -14121,7 +14127,8 @@
   "cautions": [
    "High crime and kidnapping risk in cities; many Western governments advise against travel",
    "Shortages of fuel, power and cash; US dollars widely used, cards often fail",
-   "Remote and border areas have armed groups; check current advisories and MEA notices before going"
+   "The UK FCDO advises against all travel to parts of Venezuela, including within 40 km of the borders with Colombia, Brazil and Guyana, and against all but essential travel elsewhere.",
+   "The UK FCDO says Venezuela prohibits importing, possessing and using vaping devices, including devices that do not contain nicotine."
   ],
   "neighbours": [
    "Colombia",
@@ -14130,10 +14137,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Visa_policy_of_Venezuela",
-   "https://ve.usembassy.gov/visas"
+   "https://ve.usembassy.gov/visas",
+   "https://www.gov.uk/foreign-travel-advice/venezuela",
+   "https://www.gov.uk/foreign-travel-advice/venezuela/entry-requirements"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-23",
+  "confidence": "partial",
   "trip": "AF",
   "iso": "ve",
   "currency": {
