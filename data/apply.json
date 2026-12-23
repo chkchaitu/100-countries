@@ -5337,7 +5337,7 @@
  {
   "country": "Zambia",
   "route": "online",
-  "summary": "Create an account on the Zambia Department of Immigration e-services portal and apply for the e-visa (Form 16). Upload the documents as jpeg, tiff or png and pay online by card. Print the approval letter and receipt and show them at the Zambian port of entry.",
+  "summary": "Indian ordinary passport holders must obtain e-visa approval before travel. Create an account on the Zambia Immigration e-services portal and complete Form 16. Upload documents as JPG, PNG or TIFF and pay online by card. Bring the printed approval letter and receipt to the port of entry.",
   "applyLinks": [
    {
     "label": "Apply for the Zambia e-visa (official portal)",
@@ -5345,76 +5345,85 @@
    },
    {
     "label": "Zambia visa types, fees and e-visa steps",
-    "url": "https://www.zambiaimmigration.gov.zm/for-visitors"
+    "url": "https://www.zambiaimmigration.gov.zm/for-visitors/"
    },
    {
-    "label": "KAZA UNIVISA (Zambia and Zimbabwe)",
-    "url": "https://www.zambiaimmigration.gov.zm/kaza-univisa"
+    "label": "Tourism visa document checklist",
+    "url": "https://www.zambiaimmigration.gov.zm/for-visitors/visa-requirements-by-purpose-of-visit/"
+   },
+   {
+    "label": "Nationalities requiring visa approval before travel",
+    "url": "https://www.zambiaimmigration.gov.zm/nationals-requiring-visa-prior-to-travel/"
    }
   ],
   "formLinks": [],
   "documents": [
    {
-    "item": "Passport",
-    "note": "Valid at least 6 months from entry, at least 3 full blank pages"
+    "item": "Passport and copy",
+    "note": "Passport valid at least 6 months from entry, with at least 3 full blank pages"
+   },
+   {
+    "item": "Passport-sized photo",
+    "note": "Upload a scan or digital copy"
+   },
+   {
+    "item": "Signed cover letter",
+    "note": "Address it to the Director-General of Immigration"
+   },
+   {
+    "item": "Hotel booking",
+    "note": "Upload with the tourism application"
    },
    {
     "item": "Return air ticket",
-    "note": "For air arrivals"
+    "note": "Upload a copy if arriving by air"
    },
    {
-    "item": "Host or hotel physical address",
-    "note": "Required"
-   },
-   {
-    "item": "Funds for stay",
-    "note": "Mainly for land arrivals; may be asked"
-   },
-   {
-    "item": "Uploaded scans",
-    "note": "jpeg, tiff or png"
-   },
-   {
-    "item": "Yellow fever certificate",
-    "note": "Sometimes required if coming from a risk country"
+    "item": "Funds for stay and departure",
+    "note": "Required for land and water arrivals"
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
+   "size": "Passport-sized; exact dimensions UNVERIFIED",
    "background": "UNVERIFIED",
-   "format": "Uploads must be jpeg, tiff or png",
-   "notes": "Photo specs not stated on the page read.",
+   "format": "JPG, PNG or TIFF",
+   "notes": "The tourism checklist does not give dimensions or background colour.",
    "status": "unverified"
   },
-  "fee": "Single entry US$25, double entry US$40, multiple entry US$75 (90 day validity), KAZA UNIVISA US$50, as on the official visitors page, read 2026-10-16. A small card charge may apply.",
+  "fee": "Single entry US$25, double entry US$40 and multiple entry US$75. The ordinary visa is valid for entry for 90 days from issue.",
   "processing": "UNVERIFIED",
   "applyEarly": "UNVERIFIED",
   "biometrics": "None stated for e-visa. Not verified for arrival.",
   "centres": "Online; no centre in India needed",
   "warnings": [
-   "Whether Indian nationals can use e-visa or must use another route is only implied (page says all who ordinarily need a visa can apply); check the portal.",
+   "Get the approval letter before departure. Indian ordinary passport holders are not eligible for a regular visa on arrival.",
    "Under 16s cannot apply alone; add them to an adult application.",
    "Bring the approval letter and receipt.",
-   "KAZA UNIVISA gives 30 days and is not valid if you overnight in Botswana."
+   "India is not on the KAZA UNIVISA eligibility list."
   ],
   "unverified": [
-   "Processing time",
-   "Photo specs",
-   "Indian-specific eligibility",
-   "Full document list for e-visa"
+   "Processing time and how early to apply",
+   "Exact photo dimensions and background",
+   "Biometrics at the port of entry"
   ],
   "sources": [
    "https://www.zambiaimmigration.gov.zm/for-visitors",
    "https://www.zambiaimmigration.gov.zm/kaza-univisa",
-   "https://eservices.zambiaimmigration.gov.zm/"
+   "https://eservices.zambiaimmigration.gov.zm/",
+   "https://www.zambiaimmigration.gov.zm/nationals-requiring-visa-prior-to-travel/",
+   "https://www.zambiaimmigration.gov.zm/for-visitors/",
+   "https://www.zambiaimmigration.gov.zm/for-visitors/visa-requirements-by-purpose-of-visit/",
+   "https://www.zambiaimmigration.gov.zm/arriving-departing-zambia/",
+   "https://www.zambiaimmigration.gov.zm/wp-content/uploads/2024/08/Public-Notice.pdf",
+   "https://www.zambiaimmigration.gov.zm/kaza-univisa/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-24",
   "confidence": "official"
  },
  {
   "country": "Zimbabwe",
-  "route": "online",
-  "summary": "Apply on the official Zimbabwe eVisa platform: start the application, upload documents and pay. Print the approval and carry it. Options are single, double and multiple entry, or KAZA UNIVISA for Zimbabwe plus Zambia.",
+  "route": "mixed",
+  "summary": "Indian ordinary passport holders may apply online or pay for a visa on arrival. Zimbabwe Immigration encourages applying online and completing the Zimbabwe Entry Declaration Form before travel. If applying online, print and carry the approval.",
   "applyLinks": [
    {
     "label": "Start a Zimbabwe eVisa application",
@@ -5427,61 +5436,78 @@
    {
     "label": "Track your eVisa application",
     "url": "https://www.evisa.gov.zw/app/index.html#/track"
+   },
+   {
+    "label": "Category B visa rules and entry declaration",
+    "url": "https://www.zimimmigration.gov.zw/?p=7186"
+   },
+   {
+    "label": "Holiday visa document checklist",
+    "url": "https://www.zimimmigration.gov.zw/?p=7259"
+   },
+   {
+    "label": "Zimbabwe Immigration visa fees",
+    "url": "https://www.zimimmigration.gov.zw/?page_id=6958"
    }
   ],
   "formLinks": [],
   "documents": [
    {
-    "item": "Passport",
-    "note": "Valid for the stay; confirm months on the portal"
+    "item": "Passport biodata page scan",
+    "note": "Passport validity requirement for Indian travellers is UNVERIFIED"
    },
    {
     "item": "Passport photo",
-    "note": "Upload"
+    "note": "Include with the holiday visa application"
    },
    {
-    "item": "Itinerary and accommodation",
-    "note": "Usually requested"
+    "item": "Proof of residence",
+    "note": "Include with the application"
    },
    {
-    "item": "Return ticket",
-    "note": "Usually requested"
+    "item": "Destination address",
+    "note": "Provide the address where you will stay"
    },
    {
-    "item": "Payment card",
-    "note": "Online fee"
+    "item": "Host invitation and proof of residence or ID",
+    "note": "Include if staying with a resident"
    }
   ],
   "photo": {
    "size": "UNVERIFIED",
    "background": "UNVERIFIED",
    "format": "UNVERIFIED",
-   "notes": "Rules are on the portal application screens.",
+   "notes": "Zimbabwe Immigration lists a passport photo but does not state its technical specifications.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED. The FAQ says the actual cost is stated in your approval response and may change if the department changes your visa type.",
-  "processing": "About 7 working days on average (official FAQ, read 2026-10-16).",
-  "applyEarly": "Apply at least 3 weeks before travel (official FAQ). Single entry and KAZA valid 1 month, double entry 3 months, multiple 6 months from issue.",
+  "fee": "Ordinary single entry: US$30 online or at the port of entry, per Zimbabwe Immigration. The approval states the actual charge if the department changes the visa type. Other fees for Indian passport holders are UNVERIFIED.",
+  "processing": "About 7 working days on average, according to the official eVisa FAQ.",
+  "applyEarly": "Apply at least 3 weeks before travel. The official FAQ lists e-visa validity from issue as 3 months for single entry and 6 months for double or multiple entry. This is not the permitted length of stay.",
   "biometrics": "None stated.",
-  "centres": "Online; no centre in India needed",
+  "centres": "Online or at a Zimbabwe port of entry for eligible visa-on-arrival applicants.",
   "warnings": [
    "Immigration can change the visa type and the cost during processing.",
    "Payment is not refunded if the visa is refused or unused.",
    "Name must match the passport or the eVisa is invalid; changes need a new application.",
-   "Entry can still be denied by officers."
+   "Entry can still be denied by officers.",
+   "India is not on the published KAZA UNIVISA eligibility list."
   ],
   "unverified": [
-   "Fee for Indian nationals",
-   "Photo specs",
-   "Document list",
-   "Whether Indian citizens are in the visa on arrival category"
+   "India-specific fees for double or multiple entry",
+   "Photo dimensions, background and file format",
+   "Minimum passport validity and permitted tourist stay for Indian nationals",
+   "Biometrics"
   ],
   "sources": [
    "https://www.evisa.gov.zw/",
-   "https://www.evisa.gov.zw/faq.html"
+   "https://www.evisa.gov.zw/faq.html",
+   "https://www.zimimmigration.gov.zw/?p=7186",
+   "https://www.zimimmigration.gov.zw/?p=7259",
+   "https://www.zimimmigration.gov.zw/?page_id=6958",
+   "https://www.zambiaimmigration.gov.zm/kaza-univisa/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "partial"
+  "lastChecked": "2026-12-24",
+  "confidence": "official"
  },
  {
   "country": "Botswana",
@@ -5764,7 +5790,7 @@
    "https://mfa.gov.af/en/tourist-visa/",
    "https://econsulate.mfa.gov.af/InfoVisa.aspx"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-24",
   "confidence": "partial"
  },
  {
@@ -13223,59 +13249,81 @@
  },
  {
   "country": "eSwatini",
-  "route": "online",
-  "summary": "Indian passport holders do not need a visa for tourist visits to eSwatini. The official tourism site's visa checker lists India among the nationalities that need no visa, for a stay of up to 30 days (extendable by a further 30 days at the Ministry of Home Affairs). Carry a full passport valid at least three months after the travel dates and normal trip documents for immigration. Confirm with an eSwatini mission before travel as the list can change.",
+  "route": "embassy",
+  "summary": "Indian ordinary passport holders need a visa in advance. The High Commission in Kuala Lumpur, accredited to India, publishes a consular process. Eswatini also operates a government eVisa portal, but its India-specific eligibility, fee and processing time could not be verified. Do not plan on obtaining a visa at the border.",
   "applyLinks": [
    {
-    "label": "Official eSwatini visa guide and visa checker (India is on the no-visa list)",
-    "url": "https://www.thekingdomofeswatini.com/visa-guide/"
+    "label": "Eswatini High Commission in Kuala Lumpur: visa information",
+    "url": "https://eswatinikualalumpur.org/visa-information/"
+   },
+   {
+    "label": "Eswatini government eVisa portal (confirm India eligibility before using)",
+    "url": "https://evisa.gov.sz/"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Kuala Lumpur High Commission visa application form",
+    "url": "https://eswatinikualalumpur.org/wp-content/uploads/2024/07/visa_form.pdf"
+   }
+  ],
   "documents": [
    {
-    "item": "Passport",
-    "note": "Full passport valid at least three months after the travel dates"
+    "item": "Original passport",
+    "note": "The High Commission lists at least 30 days after the intended stay and four blank pages. The tourism guide says at least three months after travel; meet the longer validity period and confirm with the mission."
    },
    {
-    "item": "Return or onward ticket",
-    "note": "Commonly asked at the border; not stated on the official page"
+    "item": "Visa application form",
+    "note": "Two copies."
    },
    {
-    "item": "Accommodation details and funds",
-    "note": "Sometimes asked at the border; not stated on the official page"
+    "item": "Two passport-size colour photographs",
+    "note": "Exact dimensions and background UNVERIFIED."
    },
    {
-    "item": "Yellow fever certificate",
-    "note": "Only if arriving from a yellow fever risk country; not stated on the official page"
+    "item": "Confirmed return air ticket",
+    "note": "Electronic ticket."
+   },
+   {
+    "item": "Accommodation confirmation",
+    "note": ""
+   },
+   {
+    "item": "Proof of funds",
+    "note": "Three months of bank statements."
    }
   ],
   "photo": {
-   "size": "",
-   "background": "",
-   "format": "",
-   "notes": "No visa, so no photo needed.",
+   "size": "Passport size; exact dimensions UNVERIFIED",
+   "background": "UNVERIFIED",
+   "format": "Two colour photographs",
+   "notes": "The Kuala Lumpur High Commission does not publish exact dimensions or specify a background on its visa information page.",
    "status": "unverified"
   },
-  "fee": "No visa fee for India nationals for tourism, per the official visa guide page checked 2026-10-16",
-  "processing": "Not applicable (visa free)",
-  "applyEarly": "Not applicable",
-  "biometrics": "None for a visa; border checks on arrival",
-  "centres": "Not applicable. Eswatini's mission accredited to India is the High Commission in Kuala Lumpur, Malaysia, per the tourism site.",
+  "fee": "Kuala Lumpur High Commission published fee for a three-month single-entry visa: MYR 83 / USD 30. Confirm the currency, method and amount payable before applying. India-specific eVisa fees are UNVERIFIED.",
+  "processing": "Kuala Lumpur High Commission: within 10 working days. It asks applicants to check the application status within five working days. eVisa timing is UNVERIFIED.",
+  "applyEarly": "Allow for the mission’s published 10-working-day processing period plus any time needed to submit the application. The earliest application date is UNVERIFIED.",
+  "biometrics": "UNVERIFIED. The mission lists documents and submission hours but does not state a biometrics rule.",
+  "centres": "Eswatini High Commission in Kuala Lumpur, accredited to India. Ask the mission whether it accepts submissions from India by post or through a representative.",
   "warnings": [
-   "Visa-free stay is up to 30 days; a further 30 days can be requested from the Ministry of Home Affairs; over 60 days needs a Temporary Residence Permit.",
-   "The tourism site says its list is guidance only and may change; check with the mission before booking.",
-   "If you transit through South Africa, South African visa rules apply separately."
+   "India is not on the visa-free list published by the accredited High Commission.",
+   "Passport validity guidance differs: the accredited mission says 30 days after the intended stay, while the tourism guide says three months after travel. Meet the longer validity period and confirm with the mission.",
+   "South African entry and transit rules apply separately."
   ],
   "unverified": [
-   "Border document requirements such as return ticket and funds",
-   "Yellow fever rule",
-   "The Ministry of Home Affairs list itself (the gov.sz link did not load)"
+   "India-specific eVisa eligibility, fee and timing",
+   "Exact photo dimensions and background",
+   "Biometrics",
+   "Postal or representative submissions from India and earliest application date",
+   "Border document requirements beyond the published passport guidance"
   ],
   "sources": [
-   "https://www.thekingdomofeswatini.com/visa-guide/"
+   "https://www.thekingdomofeswatini.com/visa-guide/",
+   "https://eswatinikualalumpur.org/visa-information/",
+   "https://eswatinikualalumpur.org/wp-content/uploads/2024/07/visa_form.pdf",
+   "https://evisa.gov.sz/VisaRequirementDocuments"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-24",
   "confidence": "partial"
  },
  {

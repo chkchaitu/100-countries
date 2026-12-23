@@ -1144,44 +1144,57 @@
       "name": "Eswatini",
       "trip": "M",
       "category": "visa_required",
-      "rule": "Visa required in advance; no visa on arrival.",
+      "rule": "Indian ordinary passport holders need a visa before travelling. Do not rely on visa on arrival. The High Commission in Kuala Lumpur lists a three-month single-entry visa at MYR 83 / USD 30 and processing within 10 working days. The High Commission asks for a passport valid for at least 30 days after the intended stay and four blank pages; the national tourism guide advises validity for at least three months after travel. Meet the longer validity period and confirm with the mission before travel. India-specific online eligibility and fees are UNVERIFIED.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
         "https://safarifind.com/blog/do-indian-citizens-need-an-eswatini-visa-in-2026",
         "https://www.peninsulavisa.com/visa-requirements/india-to-eswatini",
-        "https://www.thekingdomofeswatini.com/visa-guide"
+        "https://www.thekingdomofeswatini.com/visa-guide",
+        "https://eswatinikualalumpur.org/visa-information/",
+        "https://www.thekingdomofeswatini.com/visa-guide/",
+        "https://evisa.gov.sz/VisaRequirementDocuments"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-24",
+      "note": "India is not on the visa-free list published by the Eswatini High Commission accredited to India. The published consular and tourism passport-validity rules differ.",
+      "confidence": "partial"
     },
     {
       "country": "Zimbabwe",
       "name": "Zimbabwe",
       "trip": "M",
-      "category": "evisa",
-      "rule": "e-visa or visa on arrival, 1 month.",
+      "category": "on_arrival",
+      "rule": "Indian ordinary passport holders are in Category B: get a visa on arrival or apply online before travel. The visa validity period is not the permitted stay.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.zimimmigration.gov.zw/?p=7186",
+        "https://www.evisa.gov.zw/faq.html",
+        "https://www.zimimmigration.gov.zw/?page_id=6958"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-24",
+      "note": "Zimbabwe Immigration encourages applying online and completing the entry declaration before travel. The published ordinary single-entry fee is US$30 online or on arrival. Your e-visa approval states the actual charge if the visa type changes.",
+      "confidence": "official"
     },
     {
       "country": "Zambia",
       "name": "Zambia",
       "trip": "M",
       "category": "evisa",
-      "rule": "e-visa, 90 days.",
+      "rule": "Apply online and obtain e-visa approval before travel. Ordinary single, double and multiple entry visas are valid for entry for 90 days from issue. Tourists can stay up to 90 days in 12 months from first entry, but may be granted fewer days at first.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.zambiaimmigration.gov.zm/nationals-requiring-visa-prior-to-travel/",
+        "https://www.zambiaimmigration.gov.zm/for-visitors/",
+        "https://www.zambiaimmigration.gov.zm/arriving-departing-zambia/",
+        "https://www.zambiaimmigration.gov.zm/wp-content/uploads/2024/08/Public-Notice.pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-24",
+      "note": "Indian ordinary passport holders need advance clearance. Carry the approval letter and receipt. Passport must have at least 6 months of validity from entry and 3 full blank pages. Standard fees: US$25 single entry, US$40 double entry and US$75 multiple entry.",
+      "confidence": "official"
     },
     {
       "country": "Botswana",
@@ -2485,15 +2498,18 @@
       "name": "Afghanistan",
       "trip": "AI",
       "category": "visa_required",
-      "rule": "Visa required before travel for Indian passport holders. Issued by Afghan missions (Taliban administration); no e-visa or on-arrival route was verified. Stay length, fee, passport validity, entry points and yellow fever certificate rules are UNVERIFIED (one aggregator says 30 days single entry and 100 USD, treat as unconfirmed). US/UK/Schengen/Canada/Australia/NZ/Japan/Korea visas do not ease entry. India has no formal visa-free arrangement. Flights from India are limited and conditions change often.",
+      "rule": "Indian ordinary passport holders need a visa before travel and are not eligible for the fully online eVisa route listed by the Afghan Consulate General in Mumbai. Mumbai publishes a single-entry tourist visa with a 30-day stay and three months of validity from issue. Standard service is free for Indian citizens; expedited service costs USD 50. Processing time and minimum passport validity are UNVERIFIED.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
         "https://www.peninsulavisa.com/visa-requirements/india-to-afghanistan",
-        "https://www.akbartravels.com/visa/afghanistan-visa"
+        "https://www.akbartravels.com/visa/afghanistan-visa",
+        "https://mumbai.mfa.gov.af/visa-services/",
+        "https://econsulate.mfa.gov.af/InfoVisa.aspx"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Check the Ministry of External Affairs advisory before any travel; it could not be read. UNVERIFIED: no official Afghan or Indian MEA page confirming Indian tourist visa rules was read; sources are aggregators and disagree on fees. Tourism is strongly discouraged by most governments. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-24",
+      "note": "The Afghan Consulate General in Mumbai publishes these India-specific fees and entry terms. The general USD 80 fee does not apply to the Mumbai Indian tourist visa row. Current processing time, passport validity, and eligible entry points remain UNVERIFIED.",
+      "confidence": "partial"
     },
     {
       "country": "Iran",

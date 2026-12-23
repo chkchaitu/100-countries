@@ -4925,8 +4925,8 @@
    },
    {
     "name": "Mlilwane Wildlife Sanctuary",
-    "note": "",
-    "fee": ""
+    "note": "Day visitors: 6 am to 6 pm. Cashless.",
+    "fee": "ZAR 95 per person per day"
    },
    {
     "name": "Sibebe Rock",
@@ -4963,17 +4963,20 @@
    }
   ],
   "cautions": [
-   "Visa on arrival suspended; visas only through missions",
-   "Optional: re entry to South Africa by land is unverified"
+   "Indian ordinary passport holders need a visa before travel. Do not rely on visa on arrival. Check the application record for the consular route.",
+   "South African entry and transit rules apply separately."
   ],
   "neighbours": [
    "South Africa"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Eswatini"
+   "https://en.wikipedia.org/wiki/Eswatini",
+   "https://eswatinikualalumpur.org/visa-information/",
+   "https://www.thekingdomofeswatini.com/visa-guide/",
+   "https://biggameparks.org/rates"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-24",
+  "confidence": "partial",
   "iso": "sz",
   "currency": {
    "name": "Swazi lilangeni",
@@ -4989,8 +4992,8 @@
   "places": [
    {
     "name": "Victoria Falls",
-    "note": "",
-    "fee": "about ₹5,000 on the Zimbabwe side"
+    "note": "Zimbabwe side, Rainforest Main Gate",
+    "fee": "US$58 for an international day visitor (ZimParks 2026 tariff)"
    }
   ],
   "bestMonths": [
@@ -5026,16 +5029,19 @@
   ],
   "cautions": [
    "Falls fullest Mar to May, lowest Sep to Dec",
-   "Budget about US$50 for visas; KAZA Univisa eligibility for Indians not confirmed"
+   "The ordinary single-entry Zimbabwe visa is US$30. India is not on the published KAZA UNIVISA eligibility list."
   ],
   "neighbours": [
    "Zambia",
    "Botswana"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Zimbabwe"
+   "https://en.wikipedia.org/wiki/Zimbabwe",
+   "https://www.zimparks.org.zw/media/2026/02/De-Gazetted-Tariff-2026.pdf",
+   "https://www.zimimmigration.gov.zw/?page_id=6958",
+   "https://www.zambiaimmigration.gov.zm/kaza-univisa/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-24",
   "confidence": "thin",
   "iso": "zw",
   "currency": {
@@ -5092,18 +5098,21 @@
    }
   ],
   "cautions": [
-   "Devil's Pool closed when the water is high (Mar to May)",
-   "Budget a Zambia e visa"
+   "Devil's Pool opens only when water levels and current are safe. Book a slot with a registered guide.",
+   "Get your Zambia e-visa approval before travel. India is not on the KAZA UNIVISA eligibility list."
   ],
   "neighbours": [
    "Zimbabwe",
    "Botswana"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Zambia"
+   "https://en.wikipedia.org/wiki/Zambia",
+   "https://www.zambiatourism.com/yes-devils-pool-is-open/",
+   "https://www.zambiaimmigration.gov.zm/nationals-requiring-visa-prior-to-travel/",
+   "https://www.zambiaimmigration.gov.zm/kaza-univisa/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-24",
+  "confidence": "partial",
   "iso": "zm",
   "currency": {
    "name": "Zambian kwacha",
@@ -11143,7 +11152,7 @@
    "low": 3000,
    "high": 9000
   },
-  "transport": "No reliable direct Indian flights verified; usual routes go through Dubai, Istanbul or Tehran hubs, subject to airline availability. Domestic travel is by road and limited flights. Security makes independent travel hard.",
+  "transport": "Kam Air advertises flights between Delhi and Kabul in both directions. Current flight dates, frequency and seat availability are UNVERIFIED. Travel within Afghanistan and at land borders involves serious security risks.",
   "experiences": [
    "Bamiyan valley trekking",
    "Herat old city walk",
@@ -11163,10 +11172,12 @@
    "China"
   ],
   "sources": [
-   "https://islamabad.mfa.gov.af/tourism-in-afghanistan/"
+   "https://islamabad.mfa.gov.af/tourism-in-afghanistan/",
+   "https://www.kamair.com/destination-detail/delhi/",
+   "https://www.gov.uk/foreign-travel-advice/afghanistan"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-24",
+  "confidence": "partial",
   "trip": "AI",
   "iso": "af",
   "currency": {
@@ -11175,10 +11186,10 @@
    "symbol": "؋"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
-   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
-   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained.",
-   "Official tourism text contains historical descriptions and does not establish current safe access or opening status. Current Indian travel advice and airline schedules could not be verified."
+   "Attraction fees, opening status, safe access and experience availability were not verified. Tourism listings describe destinations but do not confirm safe access.",
+   "Budget, season and transport estimates are planning figures, not verified prices.",
+   "The Afghan central bank pages timed out, so the existing currency name, code and symbol were not independently reconfirmed.",
+   "Current Indian travel advice and specific airline schedules were not verified."
   ]
  },
  {
