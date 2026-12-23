@@ -1980,12 +1980,14 @@
    "Rabies (consider, dogs with rabies are common)",
    "Measles (MMR, up to date)"
   ],
-  "malaria": "some areas (eastern areas bordering Mozambique and South Africa, including all of Lubombo; prophylaxis advised: atovaquone-proguanil, doxycycline, mefloquine or tafenoquine)",
-  "otherHealth": [],
+  "malaria": "Some eastern areas bordering Mozambique and South Africa: all of Lubombo and the eastern halves of Hhohho, Manzini and Shiselweni. CDC advises preventive malaria medicine in these areas.",
+  "otherHealth": [
+   "CDC Level 1 global measles notice: be fully vaccinated with MMR."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/eswatini"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-24",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)"
@@ -2009,15 +2011,15 @@
   ],
   "malaria": "widespread (all areas; prophylaxis advised: atovaquone-proguanil, doxycycline, mefloquine or tafenoquine)",
   "otherHealth": [
-   "CDC notes localised cholera in Manicaland, Mashonaland Central and East, and Midlands; vaccination may be considered"
+   "CDC notes localised cholera in Manicaland, Mashonaland Central and Midlands; vaccination may be considered for travel to affected areas."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/zimbabwe"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-24",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)"
+   "WHO international travel and health country list and Zimbabwe health ministry guidance were not verified. Yellow fever rules, vaccine advice and malaria guidance are from CDC."
   ]
  },
  {
@@ -2025,7 +2027,7 @@
   "yellowFever": {
    "entryRule": "Required only if arriving from or transiting a risk country (travellers aged 1 year or older, includes airport layovers over 12 hours in a risk country). Not required for travellers arriving directly from India, as India is not a risk country",
    "riskInCountry": "partial",
-   "vaccineAdvised": "some areas"
+   "vaccineAdvised": "generally not recommended"
   },
   "requiredVaccines": [],
   "recommendedVaccines": [
@@ -2039,17 +2041,19 @@
   ],
   "malaria": "widespread (all areas; prophylaxis advised: atovaquone-proguanil, doxycycline, mefloquine or tafenoquine)",
   "otherHealth": [
-   "CDC Level 2 notice (updated Sep 23, 2026): global polio, be up to date on polio vaccine",
-   "CDC says cholera transmission is widespread in Zambia; vaccination may be considered"
+   "CDC Level 2 notice (updated December 9, 2026): global polio. Be up to date on polio vaccination.",
+   "CDC says cholera transmission is widespread in Zambia; vaccination may be considered.",
+   "The Zambia National Public Health Institute offers online health self-screening before arrival."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/zambia"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/zambia",
+   "https://poe-screening.znphi.co.zm/welcome/travellers.html"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-24",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)",
-   "Yellow fever areas of risk in Zambia not itemised; CDC advises vaccine except for North-Western and Western Provinces"
+   "The WHO international travel and health country list was not checked. Yellow fever entry and vaccine guidance here is from CDC; vaccination is generally not recommended in North-Western or Western Province and is not recommended elsewhere.",
+   "No nationwide mandatory pre-travel screening requirement was confirmed."
   ]
  },
  {
@@ -4390,7 +4394,7 @@
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/afghanistan",
    "https://ihpoe.mohfw.gov.in/assets/pdf/advisory_Poliovirus_guideline_for_travellers_from_Endemic_Countries.pdf"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-24",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and Afghanistan health ministry not checked; destination yellow fever and malaria guidance is from CDC.",

@@ -2449,61 +2449,69 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Leaving the airport at Harare or Victoria Falls needs a Zimbabwe visa; the official eVisa platform (evisa.gov.zw) handles applications. No free transit scheme found.",
+   "rule": "Indian ordinary passport holders clearing immigration at Harare or Victoria Falls need a Zimbabwe visa. Zimbabwe Immigration lists India in Category B, eligible for a visa on arrival or an online visa. No free landside transit scheme verified.",
    "maxHours": "UNVERIFIED",
    "scheme": "none found"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Apply on the official Zimbabwe eVisa platform (evisa.gov.zw).",
-  "fee": "UNVERIFIED",
+  "howToGet": "Apply through the official eVisa platform or get an ordinary visa at the port of entry if clearing immigration.",
+  "fee": "US$30 for an ordinary single-entry visa online or at the port of entry. A dedicated transit fee is UNVERIFIED.",
   "warnings": [
    "No official airside transit rule found.",
-   "KAZA Univisa is a tourist visa covering Zambia and Zimbabwe, not a transit permit.",
-   "Carry your Zimbabwe visa approval if you plan to leave the airport."
+   "KAZA UNIVISA is a tourist visa, not a transit permit; India is not on its published eligibility list.",
+   "If you apply online and need to clear immigration, carry the visa approval."
   ],
   "sources": [
-   "https://www.evisa.gov.zw/faq.html"
+   "https://www.evisa.gov.zw/faq.html",
+   "https://www.zimimmigration.gov.zw/?p=7186",
+   "https://www.zimimmigration.gov.zw/?page_id=6958",
+   "https://www.zambiaimmigration.gov.zm/kaza-univisa/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-24",
+  "confidence": "partial",
   "unverified": [
-   "Airside transit rule",
-   "Visa category and fee for Indians"
+   "Airside transit visa rule and maximum time",
+   "Any separate transit visa type, fee or free scheme"
   ]
  },
  {
   "country": "Zambia",
   "airside": {
-   "visaNeeded": "unverified",
-   "rule": "UNVERIFIED. The Zambia Department of Immigration page lists only a Transit Visa for overland transit; no airside airport transit rule was found.",
+   "visaNeeded": "no",
+   "rule": "No transit visa is required for direct air transit or for travellers who remain within the airport and do not clear immigration.",
    "maxHours": "UNVERIFIED",
-   "conditions": []
+   "conditions": [
+    "Stay within the airport without clearing immigration."
+   ]
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Leaving the airport needs a Zambian visa; Indian citizens would apply for an e-visa or normal visa. The official Transit Visa is described for people transiting overland.",
+   "rule": "Indian ordinary passport holders need advance visa approval to clear immigration and enter Zambia. For a delayed flight with an overnight stop, immigration may issue a report order allowing transit passengers to stay at a prescribed hotel.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none"
+   "scheme": "Discretionary report order for delayed overnight connections"
   },
   "easedBy": [],
   "landTransit": "Transit Visa is for foreign nationals who need a visa and transit overland, valid up to 7 days.",
-  "howToGet": "Zambia Department of Immigration e-visa portal (zambiaimmigration.gov.zm).",
+  "howToGet": "If you need to clear immigration as part of a planned connection, apply for a Zambia e-visa before travel. The Transit Visa is for overland travel.",
   "fee": "USD 25 for the overland transit visa (Zambia Department of Immigration)",
   "warnings": [
-   "Official transit visa is for land transit, not for plane changes.",
-   "KAZA Univisa covers Zambia and Zimbabwe for tourism only.",
-   "Airside exemption at Lusaka not confirmed."
+   "The overland Transit Visa is not needed for direct air transit.",
+   "If you need to clear immigration to collect bags or check in again, the airside exemption does not cover that entry.",
+   "Do not count on the discretionary report order for a planned overnight stop."
   ],
   "sources": [
    "https://www.zambiaimmigration.gov.zm/for-visitors",
-   "https://www.zambiaimmigration.gov.zm/kaza-univisa"
+   "https://www.zambiaimmigration.gov.zm/kaza-univisa",
+   "https://www.zambiaimmigration.gov.zm/for-visitors/visa-requirements-by-purpose-of-visit/",
+   "https://www.zambiaimmigration.gov.zm/arriving-departing-zambia/",
+   "https://www.zambiaimmigration.gov.zm/nationals-requiring-visa-prior-to-travel/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-24",
   "confidence": "partial",
   "unverified": [
-   "Airside transit rule",
-   "Indian visa category"
+   "Maximum time for airside transit",
+   "Airside transfer facilities for particular flights or terminals"
   ]
  },
  {
@@ -5202,7 +5210,7 @@
    "https://mumbai.mfa.gov.af/visa-services/",
    "https://econsulate.mfa.gov.af/InfoVisa.aspx"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-24",
   "confidence": "partial",
   "unverified": [
    "Airside transit visa exemption for Indian passport holders",
