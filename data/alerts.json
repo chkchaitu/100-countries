@@ -42,14 +42,16 @@
       "type": "other",
       "severity": "medium",
       "title": "China visa applications now go to the embassy or consulate, from 26 October 2026",
-      "summary": "The Chinese Embassy in New Delhi and the Consulate General in Mumbai now take visa applications directly. Apply online first at consular.mfa.gov.cn/VISA, then submit your passport and documents in person within 30 days of the approval email. Residents of Maharashtra and Karnataka apply through Mumbai. Residents of Bihar, Jharkhand, Odisha, Chhattisgarh and West Bengal apply through the Embassy in New Delhi for now. Everyone else applies through the Embassy in New Delhi. Fingerprints are waived until 31 December 2026 for short-term visas of up to 180 days. Processing takes 7 working days, or 4 with express service. Fees for Indian passport holders start at Rs 2,900 for a single entry. Fees are paid when you collect the visa, by bank-issued demand draft. The Embassy and Consulates temporarily do not accept cash or personal cheques.",
+      "summary": "The Chinese Embassy in New Delhi and the Consulate General in Mumbai now take visa applications directly. Apply online first at consular.mfa.gov.cn/VISA, then submit your passport and documents in person within 30 days of the approval email. Residents of Maharashtra and Karnataka apply through Mumbai. Residents of Bihar, Jharkhand, Odisha, Chhattisgarh and West Bengal apply through the Embassy in New Delhi for now. Everyone else applies through the Embassy in New Delhi. The Chinese Embassy in New Delhi has extended its fingerprint and on-site photo waiver for short-term visa stays of up to 180 days through 31 December 2027. The published fingerprint waiver for Mumbai covers stays of up to 180 days through 31 December 2026; a Mumbai extension has not been verified. Processing takes 7 working days, or 4 with express service. The embassy has extended reduced visa fees for Indian passport holders through 31 December 2027. A single-entry visa still costs Rs 2,900 under the embassy schedule. Fees are paid when you collect the visa, by bank-issued demand draft. The Embassy and Consulates temporarily do not accept cash or personal cheques.",
       "since": "2026-10-26",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-23",
       "sourceLevel": "official",
       "sources": [
         "https://mumbai.china-consulate.gov.cn/eng/lsyw/visa/",
-        "https://mumbai.china-consulate.gov.cn/eng/lsyw/IN/202610/t20261022_12044989.htm"
+        "https://mumbai.china-consulate.gov.cn/eng/lsyw/IN/202610/t20261022_12044989.htm",
+        "https://in.china-embassy.gov.cn/eng/embassy_news/202612/t20261216_12080956.htm",
+        "https://in.china-embassy.gov.cn/lsfw/tzts/202612/t20261216_12080916.htm"
       ]
     },
     {
