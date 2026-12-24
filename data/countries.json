@@ -2896,8 +2896,8 @@
    },
    {
     "name": "Butrint",
-    "note": "Add if time allows",
-    "fee": "UNVERIFIED current admission price; consult the Butrint operator ticket page."
+    "note": "The operator lists entry hours of 08:30 to 18:00 from April to October and 09:00 to 15:00 from November to March. Park closing times are 20:00 and 17:30, respectively.",
+    "fee": "Individual admission: 1,000 lek through 31 December 2026; 1,200 lek from 1 January 2027. Group admission: 800 lek per person through 31 December 2026; 1,000 lek per person from 1 January 2027."
    }
   ],
   "bestMonths": [
@@ -2914,7 +2914,7 @@
   "experiences": [
    {
     "name": "Dajti Express cable car",
-    "note": "Tirana. The operator lists the cable car as closed on Tuesdays. Check its current timetable before visiting.",
+    "note": "Tirana. The cable car normally closes on Tuesdays, except when Tuesday is a public holiday. Buy tickets at the lower station; the operator does not publish current prices online.",
     "priceInr": null
    },
    {
@@ -2941,10 +2941,15 @@
    "https://butrint.al/",
    "https://albania.al/",
    "https://www.bankofalbania.org/Banknotes_and_Coins/",
-   "https://dajtiekspres.com/"
+   "https://dajtiekspres.com/",
+   "https://butrint.al/perditesimi-i-tarifave-te-hyrjes-ne-parkun-kombetar-te-butrintit/",
+   "https://butrint.al/merr-bileten-tende/",
+   "https://butrint.al/informacion-per-vizitoret/",
+   "https://dajtiekspres.com/rates-and-opening-hours/",
+   "https://www.bankofalbania.org/Markets/Official_exchange_rate/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-25",
+  "confidence": "partial",
   "iso": "al",
   "currency": {
    "name": "Albanian lek",
@@ -2952,9 +2957,9 @@
    "symbol": "L"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
-   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
-   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
+   "Bunk'Art and Skanderbeg Square fees and opening status, Dajti ticket prices, Koman Lake ferry and Osum Canyon rafting, and current cross-border bus schedules and fares were not verified.",
+   "Seasonal budget recommendations and INR estimates remain planning figures, not verified prices.",
+   "The Bank of Albania confirms the currency is the lek; the code and symbol were not independently reconfirmed."
   ]
  },
  {
@@ -3941,7 +3946,7 @@
   "experiences": [
    {
     "name": "Tobotronc alpine slide at Naturland",
-    "note": "5.3 km ride. Included in the park general-entry ticket; prices vary by age and season. May close without notice in adverse weather; check with the operator.",
+    "note": "5.3 km ride. Naturland lists one ride with the Aventura ticket: EUR 42 advance or EUR 45 otherwise for ages 14 and over, EUR 37 advance or EUR 40 otherwise for ages 7 to 13. The ride is not available every day; check the operator calendar, date-specific tickets and weather.",
     "priceInr": null
    },
    {
@@ -3961,10 +3966,13 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Andorra",
    "https://visitandorra.com/en/activities/tobotronc-at-naturland",
-   "https://visitandorra.com/en/visitor-information"
+   "https://visitandorra.com/en/visitor-information",
+   "https://visitandorra.com/en/visitor-information/banks-and-currency-exchange/",
+   "https://web.naturland.ad/en/tickets",
+   "https://web.naturland.ad/en/schedule"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-25",
+  "confidence": "partial",
   "iso": "ad",
   "currency": {
    "name": "Euro",
@@ -3972,9 +3980,8 @@
    "symbol": "€"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
-   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
-   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
+   "Caldea current standalone prices and date-specific opening remain UNVERIFIED; the operator blocked automated access.",
+   "Budget-season recommendations, daily INR budgets, bus fares and live ski and attraction availability were not fully verified. Naturland prices are published ticket prices, not a quote for a specific date."
   ]
  },
  {
@@ -10555,7 +10562,8 @@
   "cautions": [
    "Luanda is among the costliest cities for visitors",
    "Landmine remnants remain in some rural areas, stay on marked roads",
-   "Street crime in Luanda, avoid displaying valuables"
+   "Street crime in Luanda, avoid displaying valuables",
+   "UK FCDO advises against all but essential travel to Cabinda province outside Cabinda city, and within 1 km of the DR Congo border in Lunda Norte except official crossings and their access roads."
   ],
   "neighbours": [
    "Democratic Republic of the Congo",
@@ -10566,10 +10574,12 @@
   "sources": [
    "https://www.mea.gov.in/vffin",
    "https://en.wikipedia.org/wiki/Visa_policy_of_Angola",
-   "https://www.indembangola.gov.in/"
+   "https://www.indembangola.gov.in/",
+   "https://www.gov.uk/foreign-travel-advice/angola",
+   "https://www.gov.uk/foreign-travel-advice/angola/safety-and-security"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-25",
+  "confidence": "partial",
   "trip": "W",
   "iso": "ao",
   "currency": {
@@ -10578,9 +10588,9 @@
    "symbol": "Kz"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
-   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
-   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
+   "Current attraction fees, hours, seasonal closures, transport prices and availability, budget-season recommendations and daily INR estimates remain UNVERIFIED.",
+   "Miradouro da Lua’s current opening status is UNVERIFIED.",
+   "The currency code and symbol were not independently reconfirmed."
   ]
  },
  {
@@ -10645,6 +10655,7 @@
   ],
   "cautions": [
    "Deep Sahara and border areas often need permits and an escort; check the MEA and home advisories",
+   "The Government of Canada reports that the Algeria to Morocco land border remains closed. It also advises against travel in several other border areas due to security risks.",
    "Cash economy and limited card use; carry euros to exchange",
    "Photography of government buildings and military sites is restricted"
   ],
@@ -10659,10 +10670,11 @@
   "sources": [
    "https://embnewdelhi.mfa.gov.dz/en/consular-services/civil-status-1/entry-visa-to-algeria-1",
    "https://www.mfa.gov.dz/services-for-foreigners/entry-visa-to-algeria",
-   "https://embnewdelhi.mfa.gov.dz/en/discover-algeria/about-algeria"
+   "https://embnewdelhi.mfa.gov.dz/en/discover-algeria/about-algeria",
+   "https://travel.gc.ca/destinations/algeria"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-25",
+  "confidence": "partial",
   "trip": "AA",
   "iso": "dz",
   "currency": {
@@ -10671,9 +10683,10 @@
    "symbol": "د.ج"
   },
   "unverified": [
-   "Full monthly profile verification incomplete on 15 December 2026. Current attraction fees and opening status, budget-season recommendations, transport prices and availability, and experience availability were not all confirmed from current official sources.",
-   "Daily INR budgets and any remaining INR attraction or transport estimates are planning figures, not verified current quotes.",
-   "Currency code and symbol were not independently reconfirmed for every country in this pass; existing values are retained."
+   "Current attraction fees, opening status and seasonal closures, transport prices and availability, and experience availability have not all been confirmed.",
+   "Daily INR estimates are planning figures, not verified prices.",
+   "The Algerian dinar name and DZD code were confirmed; the local symbol was not independently verified.",
+   "Exact Sahara permit and escort requirements for Indian travellers remain UNVERIFIED."
   ]
  },
  {
