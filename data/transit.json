@@ -1954,9 +1954,11 @@
    "Check Spanish or French airport transit rules separately for your flights."
   ],
   "sources": [
-   "https://visitandorra.com/en/visitor-information/passports-visas-and-customs/"
+   "https://visitandorra.com/en/visitor-information/passports-visas-and-customs/",
+   "https://www.govern.ad/en/ministries-and-secretaries-of-state/ministry-of-foreign-affairs/travel-to-andorra",
+   "https://visitandorra.com/en/visitor-information/"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-25",
   "confidence": "official",
   "unverified": []
  },
@@ -4950,7 +4952,7 @@
   },
   "landside": {
    "visaNeeded": "depends",
-   "rule": "Indian tourists are visa-exempt for up to 30 days per entry and 90 days per year. A separate transit visa allows up to 5 days, must be used within 60 days of issue and permits one or two entries without extension. Whether a transit-only landside stop can use the tourism exemption is UNVERIFIED; confirm with the migration service or mission.",
+   "rule": "The government’s 30-day per entry and 90-day annual waiver for Indians is for tourism. A separate transit visa allows up to 5 days, must be used within 60 days of issue and permits one or two entries without extension. How a transit-only landside stop is handled for Indian passports is UNVERIFIED. Confirm with the migration service or the competent Angolan mission.",
    "maxHours": "Tourism waiver: up to 30 days; transit visa: up to 5 days",
    "scheme": "Tourism waiver or consular transit visa, subject to purpose"
   },
@@ -4964,10 +4966,11 @@
   ],
   "sources": [
    "https://consuladogeral-angola.pt/servicos/visto/visto-de-transito/",
+   "https://governo.gov.ao/noticias/1046/governo/decreto-presidencial/angola-isenta-cidadaos-de-98-paises-de-vistos-de-turismo",
    "https://evisa.ao/ao/",
    "https://www.mea.gov.in/vffin"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-25",
   "confidence": "partial",
   "unverified": [
    "Airside transit exemption for Indians",
@@ -5006,7 +5009,7 @@
    "https://www.aeroport-alger.com/fr/formalites_visa_algerie.php",
    "https://www.mfa.gov.dz/services-for-foreigners/entry-visa-to-algeria"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-25",
   "confidence": "partial",
   "unverified": [
    "Airside visa requirement or exemption for Indian passport holders",

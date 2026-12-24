@@ -1090,22 +1090,31 @@
    "riskInCountry": "no",
    "vaccineAdvised": "no"
   },
-  "requiredVaccines": [],
+  "requiredVaccines": [
+   {
+    "vaccine": "Yellow fever",
+    "when": "Travellers aged 1 year or older arriving from a country with yellow fever transmission risk",
+    "note": "Not required on an itinerary from India with no risk-country exposure. Airport-transit trigger UNVERIFIED."
+   }
+  ],
   "recommendedVaccines": [
    "Hepatitis A",
    "Hepatitis B",
    "Measles-mumps-rubella (MMR) up to date, per CDC"
   ],
   "malaria": "none",
-  "otherHealth": [],
-  "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/albania"
+  "otherHealth": [
+   "CDC lists a global measles notice (Level 1, updated May 28, 2025). CDC recommends being fully vaccinated against measles before international travel."
   ],
-  "lastChecked": "2026-12-15",
+  "sources": [
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/albania",
+   "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf?sfvrsn=bf42ac59_4&download=true"
+  ],
+  "lastChecked": "2026-12-25",
   "confidence": "partial",
   "unverified": [
-   "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked.",
-   "Whether airport transit through a yellow fever risk country triggers the certificate requirement."
+   "Whether airport transit through a yellow fever risk country triggers the certificate requirement. The CDC and WHO Albania entries do not specify an airport-transit threshold.",
+   "Albanian health ministry entry rules and insurance requirements were not independently verified."
   ]
  },
  {
@@ -1514,16 +1523,17 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "CDC page for Andorra lists a global measles notice (Level 1, updated May 28, 2025): be fully vaccinated against measles (MMR).",
-   "CDC yellow fever: vaccine not recommended and not required for entry (updated April 23, 2025). WHO list and Andorran health ministry not checked."
+   "CDC lists a global measles notice (Level 1, updated May 28, 2025): be fully vaccinated against measles (MMR).",
+   "CDC does not recommend yellow fever vaccine for Andorra and lists no entry requirement. Andorra is not listed in WHO’s yellow fever risk and requirements annex."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/andorra"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/andorra",
+   "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf?sfvrsn=bf42ac59_4&download=true"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-25",
   "confidence": "partial",
   "unverified": [
-   "Only the CDC Travelers' Health country page was opened; destination health ministry and WHO ITH country list not checked."
+   "Andorran health ministry guidance was not independently confirmed. WHO annex was revised in January 2023; current CDC guidance was also checked."
   ]
  },
  {
@@ -4123,7 +4133,7 @@
  {
   "country": "Angola",
   "yellowFever": {
-   "entryRule": "Required for all travellers (CDC: vaccine required for all arriving travellers 9 months and older). Certificate needed even from India",
+   "entryRule": "Required for all arriving travellers aged 9 months and older, including those coming from India. CDC and the WHO country annex agree.",
    "riskInCountry": "yes",
    "vaccineAdvised": "yes"
   },
@@ -4131,7 +4141,7 @@
    {
     "vaccine": "Yellow fever",
     "when": "All arriving travellers aged 9 months and older",
-    "note": "CDC entry requirement"
+    "note": "CDC and WHO both list this entry requirement."
    }
   ],
   "recommendedVaccines": [
@@ -4147,16 +4157,18 @@
   "otherHealth": [
    "CDC lists a global polio notice (Level 2, updated December 9, 2026): make sure polio vaccines are up to date before any international travel.",
    "CDC reports poliovirus identified in this country in the past year, with increased exposure risk for travellers. This does not by itself change India's notified polio-country list.",
+   "CDC also lists a global measles notice (Level 1, updated May 28, 2025). CDC advises travellers to be fully vaccinated against measles. This is not an entry requirement.",
    "For return to India from Angola, travellers aged 9 months and older need a valid yellow fever certificate from an authorised centre. It becomes valid 10 days after vaccination. The Indian Embassy in Luanda warns of quarantine for up to 6 days without a valid certificate."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/angola",
-   "https://www.indembangola.gov.in/pdf/whats/Notice_for_attention_whatsnew.pdf"
+   "https://www.indembangola.gov.in/pdf/whats/Notice_for_attention_whatsnew.pdf",
+   "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf?sfvrsn=bf42ac59_4&download=true"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-25",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"
+   "Angolan health ministry and any newer WHO country-specific notice were not independently confirmed. The WHO yellow fever annex used here was revised in January 2023."
   ]
  },
  {
@@ -4188,12 +4200,13 @@
    "CDC reports poliovirus identified in this country in the past year, with increased exposure risk for travellers. This does not by itself change India's notified polio-country list."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/algeria"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/algeria",
+   "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf?sfvrsn=bf42ac59_4&download=true"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-25",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"
+   "CDC and the WHO International Travel and Health list agree on yellow fever requirements, including airport transit of more than 12 hours in a risk country. Algerian health ministry guidance and any change to India-specific polio documentation were not independently verified."
   ]
  },
  {
