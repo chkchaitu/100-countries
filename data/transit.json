@@ -3278,8 +3278,8 @@
   "country": "Argentina",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Argentina’s Decree 616/2010 allows qualifying onward passengers with a confirmed ticket who are declared to immigration by their carrier to transit without a consular visa if they leave within 12 hours. For a same-airport connection, stay within the airport. The Argentine Embassy in New Delhi says less than 12 hours. The Atlas previously cited a stricter 6-hour limit from Mumbai that could not be reconfirmed in this check. Confirm with the airline and Argentine immigration before relying on a connection of 6 hours or more.",
-   "maxHours": "Less than 12 hours per New Delhi; confirm connections of 6 hours or more",
+   "rule": "Argentina’s Decree 616/2010 allows qualifying onward passengers with a confirmed ticket who are declared to immigration by their carrier to transit without a consular visa if they leave within 12 hours. For a same-airport connection, stay within the airport. The Argentine Embassy in New Delhi says less than 12 hours. The Argentine Consulate General in Mumbai gives a stricter limit of less than 6 hours. Confirm with the airline and Argentine immigration before relying on a connection of 6 hours or more.",
+   "maxHours": "Less than 12 hours per New Delhi; less than 6 hours per Mumbai",
    "conditions": [
     "Hold a confirmed ticket to another country and be declared as an onward passenger by the carrier",
     "Remain within the airport for a same-airport connection",
@@ -3313,7 +3313,7 @@
   "lastChecked": "2026-12-26",
   "confidence": "partial",
   "unverified": [
-   "How the airline or airport handles connections of 6 hours or more; the previously cited Mumbai limit was not reconfirmed.",
+   "How the airline or airport handles connections of 6 hours or more given the conflicting guidance from New Delhi and Mumbai.",
    "Dedicated transit-visa fee"
   ]
  },
