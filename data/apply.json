@@ -324,7 +324,7 @@
    "notes": "The tourist stream page lists no photo specification. Facial biometrics are collected if requested.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED. The official pricing page loads the amount by script. Secondary sites report AUD 250 base charge for offshore Tourist stream from 1 July 2026, but this was not confirmed on an official page. Biometrics centres also charge a service fee.",
+  "fee": "AUD 250 standard base application charge for an Indian ordinary passport holder applying outside Australia in the Tourist stream. Migration Regulations 1994, Schedule 1, item 1236(2)(a)(vi). Separate biometrics centre service fees may apply.",
   "processing": "UNVERIFIED. The Department says to use its visa processing time guide tool, which shows recently decided applications and is a guide only.",
   "applyEarly": "UNVERIFIED. Apply well before travel and do not book flights until the visa is granted in writing.",
   "biometrics": "From 26 October 2026, applicants in India may be required to give fingerprints and a facial image. The Department of Home Affairs will tell you if you must, and how. Depending on your case you may be asked to attend an Australian Biometrics Collection Centre in person, or to give biometrics digitally through the Australian Immi App. If you gave biometrics at a centre before and hold a valid passport, you may be able to use the app at no cost. This applies only to new applications lodged from 26 October 2026, not to applications already submitted. Processing times are not expected to change if you complete the biometrics promptly. Which Indian cities have centres and the service fee: UNVERIFIED.",
@@ -337,20 +337,18 @@
    "Only a registered migration agent, legal practitioner or exempt person can give immigration assistance; use the official ImmiAccount, not lookalike sites."
   ],
   "unverified": [
-   "Fee amount in AUD",
-   "Processing time",
-   "Photo specification",
-   "Biometrics centre cities and VFS service fee",
-   "How early you can apply",
-   "Home Affairs visitor and transit visa detail pages returned a JavaScript shell on 15 December 2026; the full document checklist was not reverified."
+   "Current processing times for an individual case, how early to apply and any separate photo requirements",
+   "India biometrics centre cities and VFS service fee; the provider page returned HTTP 403",
+   "The Tourist stream detail page returned a partial JavaScript shell. The full document checklist was not reverified."
   ],
   "sources": [
    "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
    "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/biometrics",
    "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing",
-   "https://india.highcommission.gov.au/ndli/vm_Biometric_collection_requirements_for_Australia_visa_applicants_in_India.html"
+   "https://india.highcommission.gov.au/ndli/vm_Biometric_collection_requirements_for_Australia_visa_applicants_in_India.html",
+   "https://www.legislation.gov.au/F1996B03551/2026-12-16/2026-12-16/text/original/pdf/1"
   ],
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-26",
   "confidence": "partial"
  },
  {
@@ -4259,7 +4257,7 @@
  {
   "country": "Argentina",
   "route": "embassy",
-  "summary": "If you hold a valid US B1/B2, B2, J, B1, O, P, E or H-1B visa or a Green Card, you can enter for tourism for up to 90 days with no visa or AVE (since 28 Aug 2025). Otherwise apply for a consular tourist visa with the Embassy of Argentina in New Delhi: follow the Embassy tourist visa page, send or submit the documents, then attend the appointment with originals and two photos. The visa is free for Indian nationals.",
+  "summary": "Eligible holders of a valid US B1/B2, B2, J, B1, O, P1, P2, P3, E or H-1B visa or Green Card can visit for tourism for up to 90 days with no Argentine visa or AVE. Other Indian ordinary passport holders need a consular tourist visa, which is free for Indian nationals. For New Delhi, email the documents to the Visa Section for verification and wait for an appointment, then submit the hard copies, bring the original passport and two photos, and attend the interview.",
   "applyLinks": [
    {
     "label": "Embassy of Argentina in India: tourist visa steps and documents",
@@ -4268,9 +4266,22 @@
    {
     "label": "Embassy of Argentina in India: all visa categories",
     "url": "https://eindi.cancilleria.gob.ar/en/consular-services"
+   },
+   {
+    "label": "Embassy of Argentina in India: general application instructions",
+    "url": "https://eindi.cancilleria.gob.ar/en/00-all-general-considerations-regarding-visa-application-process"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "2026 consular visa application form in English (PDF)",
+    "url": "https://cgmum.cancilleria.gob.ar/userfiles/visa_form_2026_-_english.pdf"
+   },
+   {
+    "label": "2026 consular visa application form in Spanish (PDF)",
+    "url": "https://cgmum.cancilleria.gob.ar/userfiles/visa_form_2026_-_spanish.pdf"
+   }
+  ],
   "documents": [
    {
     "item": "Original passport",
@@ -4278,7 +4289,7 @@
    },
    {
     "item": "Visa application form",
-    "note": "Fully answered and signed; the exact download link UNVERIFIED"
+    "note": "One signed form per traveler. New Delhi allows handwritten or digital completion, requires blue ink for the signature, and asks for three separate single-sided pages. Mumbai asks for handwritten completion in blue ink."
    },
    {
     "item": "Cover letter",
@@ -4313,8 +4324,8 @@
    "status": "verified"
   },
   "fee": "Free for Indian nationals under a bilateral agreement (Embassy page updated 2026-03-02)",
-  "processing": "Mumbai consulate says generally 8 business days, varying with visa type, completion of requirements and tourist-season workload. New Delhi processing time remains UNVERIFIED.",
-  "applyEarly": "Mumbai consulate requires applications at least 6 weeks before expected travel. New Delhi lead time remains UNVERIFIED.",
+  "processing": "New Delhi says visa stamping normally takes up to 3 working days after the interview; total processing time, including pre-interview verification and scheduling, is UNVERIFIED. Mumbai says applications generally take 8 business days, depending on visa type, fulfilment of requirements and workload.",
+  "applyEarly": "New Delhi and Mumbai both say to apply at least 6 weeks before expected travel.",
   "biometrics": "Hard-copy submission and interview at the Consular Section in New Delhi; fingerprints UNVERIFIED",
   "centres": "Embassy of Argentina in New Delhi. The Consulate General in Mumbai also accepts transitory-category applications from Indians residing anywhere in India, by appointment after email document verification.",
   "warnings": [
@@ -4324,16 +4335,17 @@
    "Documents often need notarization and Spanish translation."
   ],
   "unverified": [
-   "New Delhi processing time and lead time",
-   "New Delhi form download and appointment booking method",
+   "New Delhi total time from initial email to passport collection, including appointment wait",
    "Fingerprints"
   ],
   "sources": [
    "https://eindi.cancilleria.gob.ar/en/01-tourist-visa",
    "https://eindi.cancilleria.gob.ar/en/consular-services",
-   "https://cgmum.cancilleria.gob.ar/en/how-obtain-visa-visit-argentina"
+   "https://cgmum.cancilleria.gob.ar/en/how-obtain-visa-visit-argentina",
+   "https://cgmum.cancilleria.gob.ar/en/content/visa-application-form",
+   "https://eindi.cancilleria.gob.ar/en/00-all-general-considerations-regarding-visa-application-process"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-26",
   "confidence": "official"
  },
  {
@@ -4903,7 +4915,12 @@
     "url": "https://evisa.mfa.am/"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Armenian embassy entry visa application form (PDF, for embassy applications)",
+    "url": "https://www.mfa.am/filemanager/consular/visa/2022/01-ARM-VISA-APPLICATION-2022.pdf"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
@@ -4941,9 +4958,9 @@
    "notes": "The e-visa portal is a JavaScript app and could not be read",
    "status": "unverified"
   },
-  "fee": "Published MFA visitor-visa fees: up to 21 days AMD 3,000 (USD 8); up to 120 days AMD 15,000 (USD 39). Fees are non-refundable. The eVisa checkout total and any payment surcharge remain UNVERIFIED.",
+  "fee": "The Armenian Embassy in India publishes non-refundable visitor visa fees of AMD 3,000 (USD 8) up to 21 days and AMD 15,000 (USD 39) up to 120 days. The eVisa checkout total and any payment surcharge are UNVERIFIED.",
   "processing": "Up to 3 working days (evisa.mfa.am and the Embassy of Armenia to India)",
-  "applyEarly": "UNVERIFIED. Apply well before travel; processing is up to 3 working days.",
+  "applyEarly": "For an embassy or consulate application, apply no more than four months before the visit under Article 10(6) of the Law on Foreigners. The earliest eVisa application date is UNVERIFIED.",
   "biometrics": "None for the e-visa. Embassy route applications are made at an Armenian embassy; the Embassy of Armenia to India is in New Delhi.",
   "centres": "Online. Embassy route: Embassy of Armenia, New Delhi.",
   "warnings": [
@@ -4953,18 +4970,20 @@
    "Temporary exemption runs from 1 July 2026 to 1 July 2027 and includes India. It requires a physical residence card or passport sticker from the US, EU, Schengen area, UAE, Bahrain, Qatar, Saudi Arabia, Kuwait or Oman, valid at least 6 months from entry. Required identifying details must be in Latin script."
   ],
   "unverified": [
-   "eVisa checkout total and any payment surcharge",
-   "eVisa photo and upload specifications",
-   "How early to apply",
-   "Portal content requires JavaScript"
+   "eVisa checkout total and payment surcharge",
+   "eVisa photo and upload requirements, earliest submission date and any biometrics requirement. The portal returned only its application shell.",
+   "The embassy invitation-template link returned 404; no replacement was verified. The invitation requirement itself remains in the embassy checklist."
   ],
   "sources": [
    "https://india.mfa.am/en/visaforindians",
    "https://evisa.mfa.am/",
    "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
-   "https://www.mfa.am/en/fees/"
+   "https://www.mfa.am/en/fees/",
+   "https://india.mfa.am/en/fees/",
+   "https://www.arlis.am/hy/acts/231843/print/act",
+   "https://www.mfa.am/filemanager/consular/visa/2022/01-ARM-VISA-APPLICATION-2022.pdf"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-26",
   "confidence": "partial"
  },
  {
@@ -6093,12 +6112,12 @@
   "summary": "Indian citizens need a visa. The Antigua and Barbuda High Commission says it no longer issues visas and that all applications are made online through the eVisa portal. Create the application, upload photo and scanned documents, pay by card, then print the electronic entry visa letter.",
   "applyLinks": [
    {
-    "label": "Apply for the Antigua and Barbuda eVisa",
-    "url": "https://abevisa.com/"
+    "label": "Antigua and Barbuda High Commission: visa rules and official eVisa link",
+    "url": "https://antigua-barbuda.com/ova_sev/visas/"
    },
    {
-    "label": "High Commission page: visa rules and eVisa",
-    "url": "https://antigua-barbuda.com/ova_sev/visas"
+    "label": "Antigua and Barbuda Immigration Department: general visa information and official eVisa link",
+    "url": "https://immigration.gov.ag/visa-services/general-visa-information/"
    }
   ],
   "formLinks": [],
@@ -6139,7 +6158,7 @@
    "notes": "Unaltered photo. Supporting documents must be scanned in full colour from originals; photocopies are not accepted.",
    "status": "verified"
   },
-  "fee": "eVisa amount UNVERIFIED because the portal blocked access. A separate tourist visa on arrival for eligible holders of valid US, Canadian, UK or Schengen visas or residence cards costs USD 100 per person, including children.",
+  "fee": "The eVisa fee depends on visa type. The Immigration Department FAQ directs applicants to check the fee in the portal; the amount for Indian ordinary passports remains UNVERIFIED. The separate tourist visa on arrival for eligible holders of qualifying visas or residence cards costs USD 100 per person, including children.",
   "processing": "Normally 7 working days; may extend to 15 days and, exceptionally, 30 days, per the Immigration Department FAQ.",
   "applyEarly": "The Immigration Department advises applying at least 7 working days before departure; allow longer if extra checks are needed.",
   "biometrics": "The Immigration Department FAQ says fingerprints are taken on arrival. Upload the required photograph with the application.",
@@ -6147,7 +6166,7 @@
   "warnings": [
    "Visa on arrival is conditional on a qualifying valid US, Canadian, UK or Schengen visa or residence card, a tourism or casual visit purpose, funds and a return ticket. It permits a single-entry stay up to 30 days.",
    "The Immigration Department requires passport validity for 6 months from arrival; the High Commission page says from departure. Confirm the discrepancy or meet the stricter wording.",
-   "Apply through the portal linked from the official High Commission; abevisa.com blocked automated access.",
+   "The High Commission and Immigration Department link to https://evisa.immigration.gov.ag/agEvisa-app/ . This portal could not be reached during verification; the previously listed abevisa.com returned HTTP 403.",
    "The eVisa fee is non-refundable. Supporting documents must be full-colour scans of originals."
   ],
   "unverified": [
@@ -6159,9 +6178,14 @@
    "https://antigua-barbuda.com/ova_sev/visas",
    "https://immigration.gov.ag/visa-services/visa-application-process",
    "https://immigration.gov.ag/faqs/visa-faqs",
-   "https://immigration.gov.ag/visa-services/visa-on-arrival"
+   "https://immigration.gov.ag/visa-services/visa-on-arrival",
+   "https://antigua-barbuda.com/ova_sev/visas/",
+   "https://immigration.gov.ag/frequently-asked-questions/visa-faqs/",
+   "https://immigration.gov.ag/visa-services/general-visa-information/",
+   "https://immigration.gov.ag/visa-services/visa-application-process/",
+   "https://immigration.gov.ag/visa-services/visa-on-arrival/"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-26",
   "confidence": "partial"
  },
  {

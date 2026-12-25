@@ -602,35 +602,38 @@
   "country": "Armenia",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No official or reliable transit source found for Indian passports.",
-   "maxHours": "UNVERIFIED",
-   "conditions": []
+   "rule": "Article 13(3) allows foreigners who stay in the transit zone without entering Armenia to remain there for up to 48 hours, except in emergencies. The law does not separately spell out an airport transit visa requirement for Indian ordinary passports.",
+   "maxHours": "48 hours under Article 13(3), except in emergencies",
+   "conditions": [
+    "Remain in the transit zone without entering Armenia."
+   ]
   },
   "landside": {
    "visaNeeded": "depends",
-   "rule": "Landside transit requires entry permission. Indian ordinary passport holders may apply for an eVisa or use visa on arrival with a qualifying foreign visa or residence permit. From 1 July 2026 to 1 July 2027, Indians with a qualifying residence permit from the US, EU, Schengen area or listed Gulf states can enter visa-free for up to 180 days in one year. The physical residence card or passport sticker must have at least 6 months validity from entry and the required identifying details in Latin script.",
-   "maxHours": "Up to 180 days in one year under the temporary exemption; otherwise per visa",
-   "scheme": "Entry visa or applicable exemption"
+   "rule": "Entering Armenia during transit requires entry permission. Article 13 generally limits transit through Armenia to 72 hours and requires a ticket to a third country or a visa for that country. A land-border transit visa may also be issued without that ticket or visa. The 1 July 2026 to 1 July 2027 exemption for qualifying physical foreign residence permit holders is a separate entry basis.",
+   "maxHours": "72 hours under the transit rule, except in emergencies; separate visitor entry rules can differ",
+   "scheme": "Transit entry visa or another valid entry basis"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "For entry, follow the Embassy of Armenia in India checklist and the official eVisa portal. A separate airside transit rule for Indian passports was not found on the official pages read.",
+  "howToGet": "Article 10 lists a dedicated transit entry visa for a stay of up to three days. It can be issued by Armenian diplomatic or consular offices abroad. The precise submission steps for Indian residents are UNVERIFIED. For entry on a visitor visa or exemption, use the Embassy of Armenia in India checklist.",
   "fee": "Published MFA transit-visa fees: single entry AMD 10,000 (USD 26); multiple entry with one-year validity AMD 18,000 (USD 47). Non-refundable.",
   "warnings": [
-   "Airside transit rules and any dedicated transit visa remain UNVERIFIED.",
-   "A foreign visit visa and a foreign residence permit are not interchangeable for the temporary exemption."
+   "Confirm that your itinerary can be handled entirely airside, particularly before booking separate tickets. India-specific airport transit visa instructions are UNVERIFIED.",
+   "A foreign visitor visa cannot be used in place of a residence permit for the temporary exemption."
   ],
   "sources": [
    "https://india.mfa.am/en/visaforindians",
    "https://www.mfa.am/en/visa",
    "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
-   "https://www.mfa.am/en/fees/"
+   "https://www.mfa.am/en/fees/",
+   "https://www.arlis.am/hy/acts/231843/print/act"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-26",
   "confidence": "partial",
   "unverified": [
-   "Airside visa requirement for Indian passport holders",
-   "Dedicated transit stay duration and application procedure for an Indian resident"
+   "India-specific confirmation of whether a separate airside visa is required and Zvartnots baggage or transfer handling for an individual itinerary.",
+   "Exact dedicated transit visa filing steps for Indian residents."
   ]
  },
  {
@@ -2691,21 +2694,21 @@
   "airside": {
    "visaNeeded": "yes",
    "rule": "Indian ordinary passport holders are not on the Home Affairs Transit Without Visa eligibility list and need an appropriate Australian visa even for an airside stop. Indian official passport holders are separately listed as eligible if they meet every TWOV condition.",
-   "maxHours": "72 (visa validity)",
+   "maxHours": "Up to 72 hours per stay on a subclass 771 visa",
    "conditions": [
     "onward ticket"
    ]
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Same Transit Visa (subclass 771), valid up to 72 hours, or a visitor visa. No visa free scheme for Indians.",
-   "maxHours": "72",
-   "scheme": "TWOV list does not include India"
+   "rule": "An appropriate Australian visa is required. A subclass 771 Transit visa allows up to 72 hours per stay; a suitable visitor visa is another entry basis. Ordinary Indian passports are not eligible for Transit Without Visa.",
+   "maxHours": "72 hours per stay on a subclass 771 visa",
+   "scheme": "Not eligible for TWOV on an ordinary Indian passport"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Apply online via ImmiAccount with Form 876 (Department of Home Affairs).",
-  "fee": "Free (Australian embassy pages)",
+  "howToGet": "Follow Home Affairs’ subclass 771 instructions before travel. Apply while outside Australia. The detailed current Form 876 submission instructions were not reverified.",
+  "fee": "No visa application charge for subclass 771 under Schedule 1, item 1224.",
   "warnings": [
    "This record concerns ordinary Indian passports. Official passport holders have a separate TWOV exception.",
    "TWOV requires an eligible document, onward flight within 8 hours, destination documents and no immigration clearance.",
@@ -2713,14 +2716,15 @@
   ],
   "sources": [
    "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/transit-771/travellers-eligible-to-transit-without-visa",
-   "https://burma.embassy.gov.au/rang/Transit_visa_Subclass_771.html"
+   "https://burma.embassy.gov.au/rang/Transit_visa_Subclass_771.html",
+   "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/transit-771",
+   "https://www.legislation.gov.au/F1996B03551/2026-12-16/2026-12-16/text/original/pdf/1",
+   "https://www.legislation.gov.au/F1996B03551/2026-12-16/2026-12-16/text/original/pdf/2"
   ],
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-26",
   "confidence": "partial",
   "unverified": [
-   "Whether a US, UK or Canadian visa eases it",
-   "Subclass 771 detail page returned a JavaScript shell; current 72-hour stay, fee and submission instructions were not fully reverified.",
-   "Home Affairs TWOV eligibility was rechecked on 15 December 2026: only Indian official passports are listed, not ordinary passports. The separate subclass 771 fee and current submission procedure were not fully reverified."
+   "Current Form 876 submission instructions: the Home Affairs detail page loaded only a partial JavaScript shell. The Federal Register instrument link attempted returned a homepage shell."
   ]
  },
  {
@@ -3274,12 +3278,13 @@
   "country": "Argentina",
   "airside": {
    "visaNeeded": "no",
-   "rule": "The Argentine Consulate General in Mumbai says passengers transiting to other destinations who stay on the premises of an Argentine international airport for less than 6 hours do not need a visa stamped in their passport. Whether a longer connection qualifies is UNVERIFIED.",
-   "maxHours": "Less than 6 hours",
+   "rule": "Argentina’s Decree 616/2010 allows qualifying onward passengers with a confirmed ticket who are declared to immigration by their carrier to transit without a consular visa if they leave within 12 hours. For a same-airport connection, stay within the airport. The Argentine Embassy in New Delhi says less than 12 hours. The Atlas previously cited a stricter 6-hour limit from Mumbai that could not be reconfirmed in this check. Confirm with the airline and Argentine immigration before relying on a connection of 6 hours or more.",
+   "maxHours": "Less than 12 hours per New Delhi; confirm connections of 6 hours or more",
    "conditions": [
-    "Remain on the international airport premises",
-    "Continue to another destination",
-    "Confirm baggage and terminal arrangements do not require immigration entry"
+    "Hold a confirmed ticket to another country and be declared as an onward passenger by the carrier",
+    "Remain within the airport for a same-airport connection",
+    "Confirm baggage and terminal arrangements do not require immigration entry",
+    "Confirm any connection of 6 hours or more with the airline and Argentine immigration"
    ]
   },
   "landside": {
@@ -3295,18 +3300,20 @@
   "howToGet": "Apply through an Argentine mission if a visa is needed. Mumbai accepts email document submission for verification, followed by an appointment and mandatory interview; apply at least 6 weeks before travel.",
   "fee": "Tourist consular visa: free for Indian nationals, per the Embassy in New Delhi. Dedicated transit-visa fee UNVERIFIED.",
   "warnings": [
-   "The airport exemption is strictly less than 6 hours.",
+   "Confirm with the airline and Argentine immigration before relying on a connection of 6 hours or more.",
    "Airport changes, baggage collection or immigration entry need separate entry eligibility.",
    "The US-document exemption is for tourism only; US C1 transit visas are not included."
   ],
   "sources": [
    "https://cgmum.cancilleria.gob.ar/en/how-obtain-visa-visit-argentina",
-   "https://eindi.cancilleria.gob.ar/en/01-tourist-visa"
+   "https://eindi.cancilleria.gob.ar/en/01-tourist-visa",
+   "https://eindi.cancilleria.gob.ar/en/00-all-general-considerations-regarding-visa-application-process",
+   "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-26",
   "confidence": "partial",
   "unverified": [
-   "Airside transit of 6 hours or longer",
+   "How the airline or airport handles connections of 6 hours or more; the previously cited Mumbai limit was not reconfirmed.",
    "Dedicated transit-visa fee"
   ]
  },
@@ -6611,10 +6618,11 @@
   "easedBy": [
    "US",
    "UK",
-   "CA"
+   "CA",
+   "SC"
   ],
   "landTransit": "Not applicable",
-  "howToGet": "Use the eVisa application linked from the official High Commission at https://antigua-barbuda.com/ova_sev/visas . The linked abevisa.com portal blocked automated access.",
+  "howToGet": "Use the official eVisa link published by the Immigration Department or High Commission. The linked immigration.gov.ag application could not be reached during this check.",
   "fee": "Same-day controlled-area transit: no visa application. Eligible tourist visa on arrival: USD 100 per passenger, including children. eVisa and dedicated transit-visa fees UNVERIFIED.",
   "warnings": [
    "Stay in the controlled airport area for the same-day airside exemption.",
@@ -6624,9 +6632,12 @@
   "sources": [
    "https://immigration.gov.ag/visa-services/visa-application-process",
    "https://immigration.gov.ag/visa-services/visa-on-arrival",
-   "https://antigua-barbuda.com/ova_sev/visas"
+   "https://antigua-barbuda.com/ova_sev/visas",
+   "https://antigua-barbuda.com/ova_sev/visas/",
+   "https://immigration.gov.ag/visa-services/general-visa-information/",
+   "https://immigration.gov.ag/visa-services/visa-on-arrival/"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-26",
   "confidence": "partial",
   "unverified": [
    "Dedicated transit-visa and eVisa fees",
