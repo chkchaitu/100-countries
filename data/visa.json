@@ -320,7 +320,7 @@
       "name": "Armenia",
       "trip": "D",
       "category": "evisa",
-      "rule": "e-visa for Indian ordinary passport holders with travel insurance plus a valid visa or residence permit from the EU/Schengen, USA, Australia, NZ, South Korea, UK, Canada, Russia or Japan, or a residence permit from the UAE, Saudi Arabia, Kuwait, Qatar, Bahrain or Oman. Visa on arrival at the border with the same documents. Without them, an invitation, return ticket and bank statements are also needed. Holders of a US, EU, Schengen or Gulf residence permit (valid 6 months or more) are visa exempt for up to 180 days from 1 Jul 2026 to 1 Jul 2027.",
+      "rule": "Indian ordinary passport holders can apply for an eVisa with medical travel insurance and either a qualifying foreign visa or residence permit, or a return ticket reservation, local invitation and proof of funds. For the first route, qualifying visas or residence permits are from the EU, Schengen area, US, Australia, New Zealand, South Korea, UK, Canada, Russia or Japan. Only residence permits qualify from the UAE, Saudi Arabia, Kuwait, Qatar, Bahrain or Oman. The same list applies to visa on arrival, but Gulf residence permits must be a physical card or passport sticker. The passport must be valid for the whole stay, and eVisa processing takes three working days. From 1 July 2026 to 1 July 2027, holders of an eligible physical US, EU, Schengen or listed Gulf residence permit valid for at least six months on arrival can stay visa-free for up to 180 days in one year. See the embassy for the permit format.",
       "easedBy": [
         "US",
         "SC",
@@ -330,10 +330,12 @@
       ],
       "status": "confirmed",
       "sources": [
-        "https://india.mfa.am/en/visaforindians"
+        "https://india.mfa.am/en/visaforindians",
+        "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf"
       ],
-      "lastChecked": "2026-11-03",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-26",
+      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel.",
+      "confidence": "official"
     },
     {
       "country": "Japan",
@@ -1279,15 +1281,17 @@
       "name": "Australia",
       "trip": "O",
       "category": "visa_required",
-      "rule": "Visitor visa (subclass 600), online, AUD 250. From 26 October 2026, new applications lodged in India may also need biometrics (fingerprints and a facial image), at an Australian Biometrics Collection Centre or through the Australian Immi App. Home Affairs tells you if you must give them.",
+      "rule": "Apply online for the Visitor visa (subclass 600). The standard base charge for an Indian ordinary passport holder applying outside Australia in the Tourist stream is AUD 250. From 26 October 2026, new applications lodged in India may require fingerprints and a facial image. Home Affairs tells you if you must provide biometrics and whether to use an Australian Biometrics Collection Centre or the Australian Immi App.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
         "https://india.highcommission.gov.au/ndli/vm_Biometric_collection_requirements_for_Australia_visa_applicants_in_India.html",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.legislation.gov.au/F1996B03551/2026-12-16/2026-12-16/text/original/pdf/1"
       ],
-      "lastChecked": "2026-11-02",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-26",
+      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel.",
+      "confidence": "official"
     },
     {
       "country": "New Zealand",
@@ -1559,7 +1563,7 @@
       "name": "Argentina",
       "trip": "Q",
       "category": "conditional",
-      "rule": "Visa required (consular visa, free for Indian nationals, up to 90 days). No visa or AVE needed for holders of a valid US B1/B2, B2, J, B1, O, P, E or H-1B visa or a Green Card (90 days of validity may be required from entry).",
+      "rule": "Indian ordinary passport holders need a consular tourist visa unless they hold a valid US B1/B2, B2, J, B1, O, P1, P2, P3, E or H-1B visa or US Green Card. Eligible holders can visit for tourism for up to 90 days without a consular visa or AVE. At least 90 days of remaining validity on the US document may be required at entry. The consular tourist visa is free for Indian nationals. For the consular application, the passport must be valid at least six months from intended entry and have two completely blank pages.",
       "easedBy": [
         "US"
       ],
@@ -1567,8 +1571,9 @@
       "sources": [
         "https://eindi.cancilleria.gob.ar/en/01-tourist-visa"
       ],
-      "lastChecked": "2026-11-03",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-26",
+      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel.",
+      "confidence": "official"
     },
     {
       "country": "Brazil",
@@ -3219,7 +3224,7 @@
       "name": "Antigua and Barbuda",
       "trip": "AE",
       "category": "evisa",
-      "rule": "Visa required, applied online through the official eVisa portal (abevisa.com; the High Commission in London no longer issues visas). Visa on arrival at USD 100 (about INR 8,800) for up to 30 days is allowed to people who need a visa but hold a valid US, Canadian, UK or Schengen visa or residence card valid at least 6 months. Passport valid 6 months beyond departure, onward or return ticket, accommodation confirmation and proof of funds. eVisa fee for Indians UNVERIFIED. Yellow fever certificate only for arrivals from endemic countries (UNVERIFIED), not required from India directly. Australia, NZ, Japan, Korea visas do not ease entry as far as found.",
+      "rule": "Indian ordinary passport holders need a visa. Apply online before travel unless eligible for a tourist visa on arrival. The single-entry tourist visa on arrival costs USD 100 per person, including children, and allows a stay of up to 30 days. It is available for qualifying holders of a valid US, Canadian, UK or Schengen visa or residence card, subject to purpose of visit, sufficient funds and a return ticket. Immigration specifies a passport with at least six months of validity from arrival for the eVisa application and at least six months of passport validity for visa on arrival. The High Commission uses six months from departure in its general visitor guidance. The eVisa fee and permitted stay for Indian ordinary passports are UNVERIFIED.",
       "easedBy": [
         "US",
         "SC",
@@ -3229,11 +3234,15 @@
       "status": "confirmed",
       "sources": [
         "https://antigua-barbuda.com/ova_sev/visas",
-        "https://abevisa.com/",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://antigua-barbuda.com/ova_sev/visas/",
+        "https://immigration.gov.ag/visa-services/countries-exempt-from-visa/",
+        "https://immigration.gov.ag/visa-services/visa-application-process/",
+        "https://immigration.gov.ag/visa-services/visa-on-arrival/"
       ],
-      "lastChecked": "2026-11-03",
-      "note": "UNVERIFIED: eVisa fee and stay length for Indians; immigration.gov.ag not read. High Commission page is official. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-26",
+      "note": "The High Commission and Immigration Department link to the government eVisa portal, but it could not be reached in this check. Immigration specifies six months of passport validity, not six months of remaining validity on the qualifying third-country visa or residence card.",
+      "confidence": "partial"
     },
     {
       "country": "Saint Kitts and Nevis",

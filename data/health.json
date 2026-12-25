@@ -531,13 +531,14 @@
   "malaria": "none",
   "otherHealth": [],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/armenia"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/armenia",
+   "https://india.mfa.am/en/visaforindians",
+   "https://www.who.int/docs/default-source/documents/emergencies/travel-advice/yellow-fever-country-list-ith-travel.pdf"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-26",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
-   "Whether the destination applies any extra health declaration or insurance rule is not verified"
+   "Destination health ministry entry declarations were not verified. The Armenian Embassy in India separately confirms medical travel insurance for eVisa and embassy visa applications."
   ]
  },
  {
@@ -2224,12 +2225,13 @@
   "malaria": "none",
   "otherHealth": [
    "CDC notes Japanese encephalitis risk in the Murray River area and Outer Torres Strait Islands: vaccine for long stays or higher risk activity there",
-   "CDC lists a Level 2 global polio notice updated 9 December 2026 and says poliovirus has been identified in Australia in the past year. This does not add Australia to India's notified polio-country list."
+   "CDC lists a Level 2 global polio notice updated 9 December 2026 and says poliovirus has been identified in Australia in the past year. This does not add Australia to India's notified polio-country list.",
+   "CDC reports a diphtheria outbreak primarily in the Northern Territory, Western Australia and South Australia. CDC advises travellers to be up to date on diphtheria vaccination, including a Td or Tdap booster within the last 10 years for adults."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/australia"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-26",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)",
@@ -2674,7 +2676,7 @@
  {
   "country": "Argentina",
   "yellowFever": {
-   "entryRule": "Not required (CDC: vaccine is not required for entry)",
+   "entryRule": "Not required for Indian citizens, according to the Argentine Embassy in India. CDC also lists no yellow fever vaccine requirement for entry.",
    "riskInCountry": "partial",
    "vaccineAdvised": "some areas"
   },
@@ -2688,14 +2690,16 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "CDC lists dengue, leishmaniasis",
-   "WHO lists Argentina as certified malaria-free in 2019. CDC lists no malaria prophylaxis recommendation on its current Argentina country page."
+   "CDC lists dengue and leishmaniasis.",
+   "WHO lists Argentina as certified malaria-free in 2019."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/argentina",
-   "https://www.who.int/news-room/fact-sheets/detail/malaria"
+   "https://www.who.int/news-room/fact-sheets/detail/malaria",
+   "https://eindi.cancilleria.gob.ar/en/00-all-general-considerations-regarding-visa-application-process",
+   "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-26",
   "confidence": "partial",
   "unverified": [
    "Yellow fever guidance is from CDC; the WHO malaria fact sheet was also read. WHO ITH country list and destination health ministry were not checked.",
@@ -5850,12 +5854,14 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "Dengue and Zika risk (CDC)"
+   "Dengue and Zika risk (CDC)",
+   "WHO lists Antigua and Barbuda as malaria-free since 2012."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/antigua-and-barbuda"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/antigua-and-barbuda",
+   "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-26",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and destination health ministry not checked; data from CDC Travelers' Health only"

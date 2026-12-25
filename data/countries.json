@@ -1308,8 +1308,8 @@
   "places": [
    {
     "name": "Garni and Geghard",
-    "note": "",
-    "fee": "about ₹300"
+    "note": "The Garni museum listing gives daily hours of 10:00 to 21:30. This listing does not cover Geghard.",
+    "fee": "Garni museum-reserve: AMD 1,500 standard admission; children under 12 free."
    },
    {
     "name": "Republic Square",
@@ -1360,15 +1360,17 @@
    }
   ],
   "cautions": [
-   "The Armenia and Azerbaijan border is closed: route through Georgia"
+   "Armenia’s borders with Azerbaijan and Türkiye are closed to regular overland travel. The UK Foreign Office advises against travel within 5 km of Armenia’s eastern border with Azerbaijan and on the M16/H26 road between Ijevan and Noyemberyan."
   ],
   "neighbours": [],
   "sources": [
    "https://en.wikipedia.org/wiki/Armenia",
    "https://armenia.travel/",
-   "https://www.tatever.am/en"
+   "https://www.tatever.am/en",
+   "https://garni.mus.am/en/",
+   "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-26",
   "confidence": "plan",
   "iso": "am",
   "currency": {
@@ -5552,7 +5554,7 @@
    }
   ],
   "cautions": [
-   "Indian ordinary passport holders need an appropriate visa. Current Visitor 600 fee and processing time are UNVERIFIED here; check Home Affairs before paying or booking."
+   "Indian ordinary passport holders need an appropriate Australian visa. The standard base fee for the offshore Tourist stream of Visitor visa 600 is AUD 250. Check the Home Affairs processing time guide before booking."
   ],
   "neighbours": [
    "New Zealand"
@@ -5560,9 +5562,10 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Australia",
    "https://parksaustralia.gov.au/uluru/plan/passes",
-   "https://www.sydneyoperahouse.com/tours/sydney-opera-house-tour"
+   "https://www.sydneyoperahouse.com/tours/sydney-opera-house-tour",
+   "https://www.legislation.gov.au/F1996B03551/2026-12-16/2026-12-16/text/original/pdf/1"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-26",
   "confidence": "plan",
   "iso": "au",
   "currency": {
@@ -6698,7 +6701,7 @@
   "places": [
    {
     "name": "Iguazu Falls",
-    "note": "Argentine side",
+    "note": "Argentine side. National Parks lists daily hours of 8 am to 6 pm, with last entry at 4 pm.",
     "fee": "ARS 60,000 general admission, effective 1 June 2026 (Argentina National Parks)."
    },
    {
@@ -6755,9 +6758,10 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Argentina",
    "https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/tarifas",
-   "https://www.indembarg.gov.in/"
+   "https://www.indembarg.gov.in/",
+   "https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/horarios-como-llegar"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-26",
   "confidence": "plan",
   "iso": "ar",
   "currency": {
@@ -14652,7 +14656,9 @@
    "Sailing at Antigua Sailing Week",
    "Snorkelling at Cades Reef",
    "Zip lining in the rainforest",
-   "Boat trip to Barbuda"
+   "Boat trip to Barbuda",
+   "Clarence House guided tour: National Parks Authority lists USD 20 or EC$50 per person, by reservation",
+   "Rum in the Ruins at Dow’s Hill Fortification: National Parks Authority lists USD 25 or EC$65 per person, by reservation"
   ],
   "cautions": [
    "Very high costs and the beaches vary with sea conditions",
@@ -14665,10 +14671,10 @@
   ],
   "sources": [
    "https://antigua-barbuda.com/ova_sev/visas",
-   "https://abevisa.com/",
-   "https://www.nationalparksantigua.com/"
+   "https://www.nationalparksantigua.com/",
+   "https://www.nationalparksantigua.com/book-now/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-26",
   "confidence": "thin",
   "trip": "AE",
   "iso": "ag",
