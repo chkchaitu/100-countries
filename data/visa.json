@@ -183,19 +183,14 @@
       "name": "Bahrain",
       "trip": "C",
       "category": "evisa",
-      "rule": "e-visa or visa on arrival, 14 days; on arrival for holders of a valid UAE, UK, US, Saudi or Schengen visa.",
-      "easedBy": [
-        "US",
-        "UK",
-        "SC"
-      ],
+      "rule": "Visa required. India is listed as eligible for both an eVisa and a visa on arrival, subject to conditions. Check the official portal for eligibility, permitted stay, fees and required documents for your trip.",
+      "easedBy": [],
       "status": "confirmed",
       "sources": [
         "https://www.evisa.gov.bh/list-of-online-visa-country.html",
-        "https://www.evisa.gov.bh/list-of-onarrival-visa-country.html",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.evisa.gov.bh/list-of-onarrival-visa-country.html"
       ],
-      "lastChecked": "2026-11-05",
+      "lastChecked": "2026-12-27",
       "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
     },
     {
@@ -306,13 +301,16 @@
       "name": "Azerbaijan",
       "trip": "D",
       "category": "evisa",
-      "rule": "e-visa, 30 days (airport kiosk about US$30; prior e-visa for land borders).",
+      "rule": "Apply for a single-entry ASAN e-visa before travel. It allows a stay of up to 30 days. An ordinary Indian passport alone does not qualify for an airport visa on arrival. The Azerbaijani embassy in Abu Dhabi lists an exception for qualifying UAE residents.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://newdelhi.mfa.gov.az/en/category/asan-visa-e-visa",
+        "https://azerbaijan.travel/tourist-visa-to-azerbaijan",
+        "https://airport.az/en/procedures/international-arrival/",
+        "https://abudhabi.mfa.gov.az/en/category/visa"
       ],
-      "lastChecked": "2026-10-16",
+      "lastChecked": "2026-12-27",
       "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
     },
     {
@@ -582,10 +580,10 @@
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/entry-and-residence/how-to-apply",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.bmi.gv.at/202/fremdenpolizei_und_grenzkontrolle/visumpflichtige_laender/start.html",
+        "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/entry-and-residence/how-to-apply"
       ],
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-12-27",
       "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
     },
     {
@@ -1356,7 +1354,7 @@
       "name": "Bahamas",
       "trip": "P",
       "category": "conditional",
-      "rule": "Visa required for Indian ordinary passports. No visa needed if you hold a valid visa for, or permanent residence in, the US, UK, Canada or a Schengen country.",
+      "rule": "Visa required for Indian ordinary passports unless you hold a valid visa for, or permanent residence in, the US, UK, Canada or a Schengen country. The passport must be valid for at least 6 months at entry.",
       "easedBy": [
         "US",
         "UK",
@@ -1365,10 +1363,10 @@
       ],
       "status": "confirmed",
       "sources": [
-        "https://mofa.gov.bs/consular-services/needs-visas-enter-bahamas",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://mofa.gov.bs/consular-services/needs-visas-enter-bahamas/",
+        "https://www.immigration.gov.bs/entry-requirements/"
       ],
-      "lastChecked": "2026-11-04",
+      "lastChecked": "2026-12-27",
       "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
     },
     {

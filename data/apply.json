@@ -1583,7 +1583,12 @@
     "url": "https://visa.vfsglobal.com/ind/en/aut/attend-centre"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Austria Schengen visa application form (Visa C)",
+    "url": "https://www.oesterreich.gv.at/dam/jcr:1366e2b9-574b-4e7c-b6a4-01825af7a806/VisamformularC1_062024.pdf"
+   }
+  ],
   "documents": [
    {
     "item": "Passport",
@@ -1620,10 +1625,10 @@
   ],
   "photo": {
    "size": "35 x 45 mm",
-   "background": "UNVERIFIED (embassy points to ICAO criteria and a photo criteria PDF)",
-   "format": "Colour, ICAO compliant",
-   "notes": "The European Commission requires an ICAO-compliant photo. The previously recorded Austrian 35 x 45 mm specification could not be reverified because the mission pages returned 404.",
-   "status": "unverified"
+   "background": "UNVERIFIED",
+   "format": "ICAO compliant",
+   "notes": "Austrian government guidance specifies a 35 x 45 mm portrait. The detailed photo criteria link returned HTTP 404.",
+   "status": "partial"
   },
   "fee": "Standard Schengen visa: EUR 90; children aged 6 to under 12: EUR 45; under 6: no visa fee. Other exemptions may apply. Pay the INR equivalent as instructed by the mission or VFS; current conversion and VFS service charge UNVERIFIED.",
   "processing": "The European Commission gives a normal Schengen processing time of 15 days, extendable to 45 days for further examination or documents. The current New Delhi tourism checklist could not be read, so its local working-day wording is UNVERIFIED.",
@@ -1637,18 +1642,20 @@
    "A Schengen visa issued by Austria is meant for trips where Austria is the main destination."
   ],
   "unverified": [
-   "VFS service fee",
-   "Photo background colour",
-   "Contents of the tourism checklist PDF",
-   "Current VFS centre list",
-   "Five previously cited Austrian foreign ministry pages and both tourism-checklist PDF candidates returned HTTP 404 on 15 December 2026. VFS returned 403. Current mission-specific documents, photo rules, appointment arrangements and centre details remain UNVERIFIED."
+   "VFS service fee and current INR conversion",
+   "Photo background and any India-specific photo instructions",
+   "Current New Delhi tourism checklist, local processing wording, and mission-specific documents",
+   "Current VFS centre list and appointments; both linked pages returned HTTP 403"
   ],
   "sources": [
-   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
+   "https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/travels-to-austria/entry-and-residence/how-to-apply",
+   "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/visum_fuer_oesterreich/Seite.3550010",
+   "https://www.oesterreich.gv.at/dam/jcr:1366e2b9-574b-4e7c-b6a4-01825af7a806/VisamformularC1_062024.pdf",
    "https://visa.vfsglobal.com/ind/en/aut/book-an-appointment",
    "https://visa.vfsglobal.com/ind/en/aut/attend-centre"
   ],
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-27",
   "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
@@ -3454,7 +3461,7 @@
  {
   "country": "Bahrain",
   "route": "online",
-  "summary": "Apply for the Bahrain eVisa on the official national portal, evisa.gov.bh, which states it is the only official site. Check the tourist visa type for Indian passports on the portal, pay online and carry the approval. Do not use agent sites that claim to act for the government.",
+  "summary": "Apply on Bahrain’s official eVisa portal. Use the eligibility check to see available visa types and conditions, complete the form and attach the required documents. Pay the application fee first and the visa fee after approval. Keep the application reference number.",
   "applyLinks": [
    {
     "label": "Apply for the Bahrain eVisa (official portal)",
@@ -3465,15 +3472,11 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Commonly 6 months validity, UNVERIFIED on official page"
+    "note": "Check validity requirements for your visa type; not verified for Indian applicants."
    },
    {
-    "item": "Photo and passport scan",
-    "note": "Uploaded online"
-   },
-   {
-    "item": "Return ticket and hotel booking",
-    "note": "Commonly asked, UNVERIFIED"
+    "item": "Supporting documents",
+    "note": "The official process requires attachments. The exact India-specific visitor visa checklist is UNVERIFIED."
    }
   ],
   "photo": {
@@ -3483,7 +3486,7 @@
    "notes": "Not shown without a session",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED on an official page. Secondary sites quote BD 10 for a 14 day single entry; confirm on the portal.",
+  "fee": "UNVERIFIED for Indian applicants. The official portal charges the application fee first and the visa fee only after approval.",
   "processing": "UNVERIFIED",
   "applyEarly": "UNVERIFIED",
   "biometrics": "UNVERIFIED; online",
@@ -3492,20 +3495,22 @@
    "The portal says payment of the application fee does not guarantee approval and is not refunded if refused.",
    "Holding a visa does not guarantee entry.",
    "Portal warns against other websites or companies offering visa help.",
-   "Eligibility conditions for Indian passports need checking on the portal."
+   "India is listed as eligible to apply online. Use the portal eligibility check for the specific visa and its conditions."
   ],
   "unverified": [
    "Fee",
    "Processing time",
    "Photo rules",
    "Document list",
-   "Indian eligibility conditions"
+   "Visa-specific eligibility conditions for Indian applicants"
   ],
   "sources": [
-   "https://evisa.gov.bh/index.html"
+   "https://evisa.gov.bh/index.html",
+   "https://evisa.gov.bh/VisaBhr2En.html",
+   "https://www.evisa.gov.bh/list-of-online-visa-country.html"
   ],
-  "lastChecked": "2026-11-05",
-  "confidence": "thin"
+  "lastChecked": "2026-12-27",
+  "confidence": "partial"
  },
  {
   "country": "Jordan",
@@ -4989,38 +4994,34 @@
  {
   "country": "Azerbaijan",
   "route": "online",
-  "summary": "Apply for the ASAN e-visa on the official portal evisa.gov.az, upload the passport scan and a photo, and pay online. Print or save the approval and carry it on arrival. Processing is normally about 3 working days with an urgent option.",
+  "summary": "Apply before travel through the official ASAN e-visa portal. Standard applications normally take up to 3 working days; urgent applications take up to 3 hours. The e-visa is for a single entry and allows a stay of up to 30 days.",
   "applyLinks": [
    {
     "label": "Apply for the Azerbaijan e-visa (ASAN Visa)",
     "url": "https://evisa.gov.az/"
    },
    {
-    "label": "About the e-visa: fees and rules",
-    "url": "https://evisa.gov.az/information"
+    "label": "ASAN Visa guidance from the Azerbaijani Embassy in New Delhi",
+    "url": "https://newdelhi.mfa.gov.az/en/category/asan-visa-e-visa"
+   },
+   {
+    "label": "Azerbaijan Tourism Board visa guidance",
+    "url": "https://azerbaijan.travel/tourist-visa-to-azerbaijan"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid at least 3 months beyond the stay (secondary source, UNVERIFIED)"
+    "note": "Valid for at least 3 months beyond the e-visa expiry date. Application details must match the travel document used to enter."
    },
    {
-    "item": "Digital passport photo",
-    "note": "Uploaded online"
+    "item": "Passport scan, separate photo and accommodation evidence",
+    "note": "UNVERIFIED: the live ASAN upload requirements could not be opened."
    },
    {
-    "item": "Passport scan",
-    "note": "Uploaded online"
-   },
-   {
-    "item": "Payment card",
-    "note": "Fee paid online"
-   },
-   {
-    "item": "Hotel booking or itinerary",
-    "note": "Sometimes asked; UNVERIFIED"
+    "item": "Payment method",
+    "note": "The live ASAN checkout could not be opened; accepted payment methods and final total are UNVERIFIED."
    }
   ],
   "photo": {
@@ -5030,30 +5031,31 @@
    "notes": "Portal returned 403 to scripts so specs could not be read",
    "status": "unverified"
   },
-  "fee": "Official search snippet of evisa.gov.az/information: e-visa fee 20 US dollars plus a 9 US dollar service fee (total 29 USD). Page itself blocked scripts; retrieved 2026-10-16. Urgent processing costs more (about 60 USD per a secondary source, UNVERIFIED).",
-  "processing": "About 3 working days standard (secondary sources); urgent option exists. UNVERIFIED on official page.",
-  "applyEarly": "UNVERIFIED. Secondary sources say apply at least 10 days before travel.",
+  "fee": "The New Delhi embassy quotes USD 20 for standard and USD 60 for urgent. The State Migration Service calls USD 20 the standard state fee. The total including any ASAN service charge is UNVERIFIED; the live checkout could not be read.",
+  "processing": "Up to 3 working days standard or 3 hours urgent, according to the Azerbaijani Embassy in New Delhi and the Azerbaijan Tourism Board.",
+  "applyEarly": "Baku airport advises applying at least 3 working days before planned arrival for the standard e-visa.",
   "biometrics": "None for the e-visa.",
   "centres": "Online only. Embassy of Azerbaijan is in New Delhi (not checked).",
   "warnings": [
-   "Use only evisa.gov.az; many agent sites charge far more.",
-   "Check the exact fee and stay length on the portal before paying.",
-   "Indian passport holders cannot assume visa on arrival; get the e-visa first.",
-   "Land border entry rules can differ from air entry; check before travel."
+   "Use the official evisa.gov.az portal.",
+   "Check the total displayed at official checkout before paying.",
+   "An ordinary Indian passport alone does not qualify for an airport visa on arrival.",
+   "Most foreign visitors need prior permission to enter by land; an e-visa alone is not sufficient."
   ],
   "unverified": [
-   "fee confirmed only from a search snippet",
-   "photo specs",
-   "passport validity rule",
-   "processing time on official page",
-   "early application window"
+   "Live ASAN country selector for India, checkout total and any added service charge; ASAN portal and information pages returned HTTP 403",
+   "Live upload requirements, photo specifications, and accommodation evidence",
+   "Visa validity window: the Azerbaijan Tourism Board says 90 days, while the New Delhi embassy says 30 days. Check the dates on the issued e-visa."
   ],
   "sources": [
    "https://evisa.gov.az/",
-   "https://evisa.gov.az/information"
+   "https://newdelhi.mfa.gov.az/en/category/asan-visa-e-visa",
+   "https://azerbaijan.travel/tourist-visa-to-azerbaijan",
+   "https://migration.gov.az/en/page/49",
+   "https://airport.az/en/procedures/international-arrival/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-27",
+  "confidence": "partial"
  },
  {
   "country": "Taiwan",
@@ -6191,7 +6193,7 @@
  {
   "country": "Bahamas",
   "route": "online",
-  "summary": "Indian citizens need a visa unless they hold a valid US, UK, Canadian or Schengen visa or residence status (then no Bahamas visa is needed). Everyone else applies for an Electronic Entry Visa on the Ministry of Foreign Affairs eVisa portal, uploading photo and PDF documents and paying by card. Standard processing is 7 to 10 business days, and an interview at a Bahamas overseas office may be requested.",
+  "summary": "Indian citizens need a visa unless they hold a valid visa for, or permanent residence in, the US, UK, Canada or a Schengen country. If you need a visa, apply for an Electronic Entry Visa on the Ministry of Foreign Affairs portal and pay by card. The ministry lists PDF supporting documents and gives conflicting PDF and JPG instructions for the photo. Standard processing is 7 to 10 business days, and an interview may be required.",
   "applyLinks": [
    {
     "label": "Bahamas eVisa online services (instructions, fees)",
@@ -6222,8 +6224,8 @@
     "note": "More than 6 months validity"
    },
    {
-    "item": "Digital photograph (jpg)",
-    "note": "Must meet the photo specification PDF"
+    "item": "Digital passport photograph",
+    "note": "Follow the photo specification PDF. The ministry page lists PDF in its visitor visa instructions and JPG in its checklist. Confirm the accepted upload format in the portal."
    },
    {
     "item": "Scanned supporting documents (PDF)",
@@ -6262,15 +6264,16 @@
   ],
   "unverified": [
    "Which visa office an applicant in India would be assigned",
-   "How early to apply"
+   "How early to apply",
+   "Actual photo upload format accepted by the portal: ministry instructions say PDF; checklist says JPG"
   ],
   "sources": [
-   "https://mofa.gov.bs/evisa-online-services",
-   "https://mofa.gov.bs/consular-services/needs-visas-enter-bahamas",
+   "https://mofa.gov.bs/evisa-online-services/",
+   "https://mofa.gov.bs/consular-services/needs-visas-enter-bahamas/",
    "https://mofa.gov.bs/wp-content/uploads/2020/06/eVISA-photoSpecification-1v1-20200415-1.pdf"
   ],
-  "lastChecked": "2026-11-04",
-  "confidence": "official"
+  "lastChecked": "2026-12-27",
+  "confidence": "partial"
  },
  {
   "country": "Belarus",

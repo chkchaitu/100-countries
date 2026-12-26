@@ -1,6 +1,6 @@
 {
   "about": "Active travel alerts for an Indian passport holder: airline suspensions, Indian embassy or MEA advisories, entry restrictions and closures. An alert stays listed until it is lifted. sourceLevel is official (official page read) or news (reported by news, official page not read yet).",
-  "lastChecked": "2026-12-23",
+  "lastChecked": "2026-12-27",
   "alerts": [
     {
       "id": "saudi-arabia-air-india-suspension",
@@ -634,7 +634,7 @@
       "summary": "The road operator reports winter closure until early May 2027. The exact reopening date is not stated. The date below records when this closure was checked here; the closure start date is UNVERIFIED.",
       "since": "2026-12-15",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-27",
       "sourceLevel": "official",
       "sources": [
         "https://www.grossglockner.at/en"
@@ -812,6 +812,37 @@
       "sources": [
         "https://www.mea.gov.in/advisories-details?74=",
         "https://www.eoiriyadh.gov.in/content/274354.pdf"
+      ]
+    },
+    {
+      "id": "austria-vienna-airport-rail-closure-2026",
+      "country": "Austria",
+      "type": "closure",
+      "severity": "medium",
+      "title": "Vienna airport rail connections changed during city rail closure",
+      "summary": "The S-Bahn section between Wien Praterstern and Wien Hauptbahnhof is closed until the end of October 2027. Trains do not stop at Rennweg or Wien Mitte on that section. A City Airport Train replacement bus serves Wien Mitte; ÖBB Railjet and Intercity services still run between Vienna Airport and Wien Hauptbahnhof.",
+      "since": "2026-09-07",
+      "until": "2027-10-31",
+      "lastChecked": "2026-12-27",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.wien.info/en/travel-info/arrival-departure/airport-to-center/important-information-for-airport-travellers-2026-2027-1118558"
+      ]
+    },
+    {
+      "id": "bahamas-ebola-entry-screening",
+      "country": "Bahamas",
+      "type": "entry",
+      "severity": "medium",
+      "title": "Bahamas may screen travellers after recent travel to Ebola-affected countries",
+      "summary": "The Bahamas says foreign nationals who have been in the Democratic Republic of the Congo, Uganda or South Sudan within 30 days of arrival may face enhanced health screening and possible quarantine or isolation. This is based on recent travel, not passport nationality.",
+      "since": "2026-05-26",
+      "until": "",
+      "lastChecked": "2026-12-27",
+      "sourceLevel": "official",
+      "sources": [
+        "https://mofa.gov.bs/ebola-bundibugyo-virus-disease-in-the-democratic-republic-of-the-congo-surrounding-countries/",
+        "https://www.gov.uk/foreign-travel-advice/the-bahamas/entry-requirements"
       ]
     }
   ]
