@@ -325,13 +325,14 @@
   "malaria": "none",
   "otherHealth": [],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bahrain"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bahrain",
+   "https://travelhealthpro.org.uk/countries/bahrain"
   ],
-  "lastChecked": "2026-11-05",
+  "lastChecked": "2026-12-27",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
-   "Whether the destination applies any extra health declaration or insurance rule is not verified"
+   "Destination health ministry and the detailed WHO ITH country list were not confirmed. Yellow fever was cross-checked against CDC and UK NaTHNaC.",
+   "Any extra health declaration or insurance rule remains unverified."
   ]
  },
  {
@@ -503,15 +504,19 @@
    "Measles (MMR, up to date)"
   ],
   "malaria": "none",
-  "otherHealth": [],
-  "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/azerbaijan"
+  "otherHealth": [
+   "The Indian Embassy in Baku asks Indian visitors to carry a copy of their medical insurance papers. This is embassy guidance, not a verified entry requirement."
   ],
-  "lastChecked": "2026-10-16",
+  "sources": [
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/azerbaijan",
+   "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who",
+   "https://www.indianembassybaku.gov.in/page/advisory/"
+  ],
+  "lastChecked": "2026-12-27",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
-   "Whether the destination applies any extra health declaration or insurance rule is not verified"
+   "Destination health ministry and WHO yellow fever entry list not independently checked. CDC says yellow fever vaccination is not required.",
+   "Any separate health declaration or formal entry insurance requirement was not verified."
   ]
  },
  {
@@ -940,9 +945,10 @@
   "malaria": "none",
   "otherHealth": [],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/austria"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/austria",
+   "https://www.who.int/teams/global-malaria-programme/elimination/countries-and-territories-certified-malaria-free-by-who"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-27",
   "confidence": "partial",
   "unverified": [
    "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
@@ -2355,18 +2361,19 @@
    "Hepatitis A",
    "Hepatitis B",
    "Typhoid (consider, for rural areas, long stays or visiting friends and relatives)",
-   "Rabies (consider, dogs with rabies are common)",
+   "Rabies (consider for higher-risk activities or limited access to prompt treatment)",
    "Measles (MMR, up to date)"
   ],
   "malaria": "none",
   "otherHealth": [],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/the-bahamas"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/the-bahamas",
+   "https://travelhealthpro.org.uk/countries/the-bahamas"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-27",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)"
+   "Destination health ministry and the detailed WHO ITH country list were not confirmed. Yellow fever was cross-checked against CDC and UK NaTHNaC."
   ]
  },
  {

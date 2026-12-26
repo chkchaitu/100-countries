@@ -364,35 +364,40 @@
  {
   "country": "Bahrain",
   "airside": {
-   "visaNeeded": "no",
-   "rule": "An insurer page says Bahrain has no transit visa and none is needed if you stay airside. Not official.",
+   "visaNeeded": "unverified",
+   "rule": "The airport publishes an airside transfer route. An explicit visa exemption and any maximum connection time for Indian ordinary passports are UNVERIFIED. Confirm with your airline if a connection requires immigration.",
    "maxHours": "UNVERIFIED",
    "conditions": [
-    "stay airside"
+    "Follow the Transfer signs if your connection stays airside."
    ]
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Leaving the airport needs a visit visa (visa on arrival or e-visa for Indians per an insurer page, unconfirmed).",
+   "rule": "A visa is needed if you enter Bahrain. India is on the official eVisa and visa-on-arrival eligibility lists, subject to conditions.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "Gulf Air offers a conditional stopover hotel program. It is not a visa waiver, and immigration can refuse entry."
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Bahrain eVisa portal (not opened).",
+  "howToGet": "Check the entry visa type and conditions at evisa.gov.bh. Check Gulf Air’s transit terms separately if you want to use its stopover hotel program.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Insurer source only",
-   "Check the eVisa portal for current rules"
+   "Confirm with your airline if you must clear immigration. An airport transfer route is not proof of a visa exemption.",
+   "Gulf Air stopover hotel eligibility does not guarantee entry."
   ],
   "sources": [
-   "https://www.tataaig.com/travel-insurance/bahrain-transit-visa-for-indians"
+   "https://www.bahrainairport.bh/airport-process/transfer-process",
+   "https://www.bahrainairport.bh/passenger/passports-visas",
+   "https://www.evisa.gov.bh/list-of-online-visa-country.html",
+   "https://www.evisa.gov.bh/list-of-onarrival-visa-country.html",
+   "https://www.gulfair.com/explore/explore-bahrain/transit-in-bahrain"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-27",
+  "confidence": "partial",
   "unverified": [
-   "Official rule",
-   "Fees"
+   "Indian nationality-specific airside visa exemption and time limit",
+   "Visa fees for Indian travellers",
+   "Current airport city tour booking and any visa terms"
   ]
  },
  {
@@ -572,30 +577,42 @@
  {
   "country": "Azerbaijan",
   "airside": {
-   "visaNeeded": "unverified",
-   "rule": "No official or reliable transit source found for Indian passports.",
-   "maxHours": "UNVERIFIED",
-   "conditions": []
+   "visaNeeded": "no",
+   "rule": "No Azerbaijani transit visa for an international connection of up to 24 hours if you stay in the designated airport transit area, hold documents allowing entry to your destination, and have a confirmed onward ticket from the same airport.",
+   "maxHours": "24 hours",
+   "conditions": [
+    "Stay in the designated transit area.",
+    "Hold a confirmed onward flight ticket from the same airport and documents permitting entry at your destination.",
+    "Baku airport publishes airside transfer routes within and between Terminal 1 and Terminal 2 North."
+   ]
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Not found.",
-   "maxHours": "UNVERIFIED",
-   "scheme": "UNVERIFIED"
+   "visaNeeded": "yes",
+   "rule": "If you pass immigration, you need an Azerbaijani visa that permits entry. A transit visa for travel to a third country permits a stay of up to 5 days within its 30-day validity; another valid Azerbaijani visa that permits entry can also be used.",
+   "maxHours": "Not applicable (visa needed)",
+   "scheme": "No visa-free landside scheme for ordinary Indian passports verified."
   },
   "easedBy": [],
-  "landTransit": "Not applicable",
-  "howToGet": "Not applicable",
+  "landTransit": "Land entry is restricted and generally requires prior permission; holding a visa does not remove that requirement.",
+  "howToGet": "For landside transit, contact the Azerbaijani Embassy in New Delhi about applying through its consular visa application portal. A qualifying traveller may instead obtain an Azerbaijani entry visa before travel.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "No published transit rule found; treat as needing the entry visa rule for Indians",
-   "Check with the airline before booking"
+   "If you must collect checked baggage, recheck with a carrier, or otherwise pass immigration, arrange an Azerbaijani visa before departure. Confirm baggage transfer with your airline."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://london.mfa.gov.az/en/category/visa-information/tranzit-vizasi",
+   "https://migration.gov.az/en/page/49",
+   "https://mfa.gov.az/en/category/covid-19-pandemiyasi-ile-elaqedar-azerbaycan-respublikasina-giris-qaydalar",
+   "https://newdelhi.mfa.gov.az/en/category/general-information-about-visa-and-how-to-obtain-a-visa-at-the-embassy",
+   "https://airport.az/en/guidelines-for-passengers/3.2.1/",
+   "https://airport.az/en/guidelines-for-passengers/3.2.2/",
+   "https://airport.az/en/guidelines-for-passengers/3.2.3/",
+   "https://airport.az/en/guidelines-for-passengers/3.2.4/"
+  ],
+  "lastChecked": "2026-12-27",
+  "confidence": "partial",
   "unverified": [
-   "Everything: searches returned nothing usable"
+   "India-specific transit visa fee, and airline handling of self-transfers or separate tickets."
   ]
  },
  {
@@ -1169,14 +1186,14 @@
    "Changing airports or terminals outside the transit area counts as entry."
   ],
   "sources": [
+   "https://www.bmi.gv.at/202/fremdenpolizei_und_grenzkontrolle/visumpflichtige_laender/start.html",
    "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
-   "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en"
+   "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
   ],
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-27",
   "confidence": "partial",
   "unverified": [
-   "Maximum airside layover length",
-   "Any exemptions for Indians with US or other visas"
+   "Maximum airside layover length"
   ]
  },
  {
@@ -2866,7 +2883,7 @@
   "country": "Bahamas",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "UNVERIFIED. No airside transit rule found.",
+   "rule": "UNVERIFIED. Nassau airport says arriving passengers go to Bahamas Immigration first, but does not publish an exception or a visa rule for an airside connection.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
@@ -2885,17 +2902,19 @@
   "howToGet": "Bahamas eVisa platform (Ministry of Foreign Affairs, mofa.gov.bs).",
   "fee": "UNVERIFIED",
   "warnings": [
-   "The waiver covers entry, check that the visa is valid and used.",
-   "Carry the visa with your passport.",
-   "Official Schengen visa also waives (not in the allowed code list)."
+   "If your connection requires Bahamas immigration, follow the normal entry rules. Nassau airport describes immigration as the first step for arrivals.",
+   "Carry proof of the qualifying visa or permanent residence with your valid passport if using the waiver."
   ],
   "sources": [
-   "https://mofa.gov.bs/consular-services/needs-visas-enter-bahamas"
+   "https://nassaulpia.com/help/customs-immigration/",
+   "https://mofa.gov.bs/consular-services/needs-visas-enter-bahamas/",
+   "https://mofa.gov.bs/evisa-online-services/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-27",
   "confidence": "partial",
   "unverified": [
-   "Airside transit rule"
+   "Airside transit rule or exemption for Indian passports",
+   "Whether the carrier can transfer you without Bahamas immigration on your exact itinerary"
   ]
  },
  {

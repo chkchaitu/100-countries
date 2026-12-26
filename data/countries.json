@@ -820,20 +820,22 @@
    },
    {
     "name": "Bahrain Grand Prix",
-    "note": "12 to 14 Mar 2027, about 2026 three day grandstand",
-    "priceInr": 17700
+    "note": "12 to 14 Mar 2027 at Bahrain International Circuit. Check the organizer for current grandstand prices.",
+    "priceInr": null
    }
   ],
   "cautions": [
-   "Gulf conflict since 28 Feb 2026 has not ended; US advisory Level 3; read mea.gov.in before booking",
+   "The UK FCDO warns that regional tensions can cause sudden travel disruption, including flight cancellations or airspace closures. Check current Indian MEA and airline notices before booking.",
    "Ramadan runs about 8 Feb to 8 Mar 2027, with Eid on 9 Mar: opening hours change"
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Bahrain"
+   "https://www.gov.uk/foreign-travel-advice/bahrain",
+   "https://www.bahraingp.com/blog/events/f1-2027/",
+   "https://www.bahrain.com/en/currency-and-payments"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-27",
+  "confidence": "partial",
   "iso": "bh",
   "currency": {
    "name": "Bahraini dinar",
@@ -1266,7 +1268,7 @@
    "low": 3100,
    "high": 6000
   },
-  "transport": "Baku to Gobustan is about 65 km, 1h, about ₹2,000 by taxi. Tbilisi to Baku by bus or flight; the train costs about ₹4,200 to ₹9,800 and may not be open to Indians.",
+  "transport": "Fly to Baku from Tbilisi unless you already have permission to enter Azerbaijan by land. The Azerbaijan-Georgia rail exception applies to citizens of Azerbaijan and foreign citizens entitled to visa-free entry; an ordinary Indian passport requiring an e-visa does not qualify. For Gobustan, confirm local transport and fares before travel.",
   "experiences": [
    {
     "name": "Yanar Dag",
@@ -1285,20 +1287,26 @@
    }
   ],
   "cautions": [
-   "The Armenia and Azerbaijan border is closed: route through Georgia"
+   "Do not plan to cross the Armenia-Azerbaijan border. Most foreign visitors need prior permission to enter Azerbaijan by land; a tourist e-visa alone is not enough."
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Azerbaijan"
+   "https://mfa.gov.az/en/category/covid-19-pandemiyasi-ile-elaqedar-azerbaycan-respublikasina-giris-qaydalar",
+   "https://azerbaijan.travel/practical-information",
+   "https://www.gov.uk/foreign-travel-advice/azerbaijan/entry-requirements"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-27",
+  "confidence": "partial",
   "iso": "az",
   "currency": {
    "name": "Azerbaijani manat",
    "code": "AZN",
    "symbol": "₼"
-  }
+  },
+  "unverified": [
+   "Gobustan entry fee, remaining attraction fees and opening hours, budget-season recommendations and local transport prices were not verified.",
+   "The tourism board confirms Azerbaijani manat (AZN); the manat symbol was not independently verified."
+  ]
  },
  {
   "country": "Armenia",
@@ -2493,12 +2501,12 @@
    "Italy"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Austria",
    "https://www.austria.info/en-us/",
    "https://www.schoenbrunn.at/en/tickets-and-prices/all-tickets-tours",
-   "https://www.grossglockner.at/en"
+   "https://www.grossglockner.at/en",
+   "https://european-union.europa.eu/principles-countries-history/eu-countries/austria_en"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-27",
   "confidence": "plan",
   "iso": "at",
   "currency": {
@@ -5887,7 +5895,7 @@
    {
     "name": "Atlantis",
     "note": "Skip unless you want it",
-    "fee": "day pass about US$150 and up"
+    "fee": "Day pass prices vary by date and season"
    }
   ],
   "bestMonths": [
@@ -5916,8 +5924,8 @@
    },
    {
     "name": "Leap of Faith slide, Atlantis",
-    "note": "",
-    "priceInr": 13000
+    "note": "Included with an Atlantis Aquaventure day pass; the pass price varies by date and season",
+    "priceInr": null
    }
   ],
   "cautions": [
@@ -5925,10 +5933,13 @@
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Bahamas"
+   "https://www.atlantisbahamas.com/daybooking",
+   "https://www.bahamas.com/plan-your-trip/island-faq",
+   "https://www.bahamas.com/events/junkanoo",
+   "https://www.bahamas.com/natural-wonders/queens-staircase"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-27",
+  "confidence": "partial",
   "iso": "bs",
   "currency": {
    "name": "Bahamian dollar",
