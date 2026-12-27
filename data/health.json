@@ -235,14 +235,14 @@
    "Cholera (consider for areas of active transmission such as Chittagong division)",
    "Measles (MMR, up to date)"
   ],
-  "malaria": "some areas (Chittagong Hill Tracts, Chattogram, Cox's Bazar, Mymensingh division districts, Sylhet division districts and others; prophylaxis advised there)",
+  "malaria": "CDC advises malaria prevention medicine for the Chittagong Hill Tracts (Bandarban, Khagrachari and Rangamati), Chattogram, Cox's Bazar, Mymensingh, Netrakona, Sherpur, Kurigram, Habiganj, Moulvibazar, Sunamganj and Sylhet. CDC reports no malaria transmission in Dhaka.",
   "otherHealth": [
    "CDC notes dengue risk"
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh"
   ],
-  "lastChecked": "2026-11-05",
+  "lastChecked": "2026-12-28",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
@@ -2438,7 +2438,7 @@
  {
   "country": "Barbados",
   "yellowFever": {
-   "entryRule": "Required only if arriving from or transiting a risk country; aged 1 year and over. Arrivals from Guyana or Trinidad and Tobago are exempt unless an outbreak is occurring",
+   "entryRule": "Required for travellers aged 1 year or older arriving from a yellow fever risk country. Travellers arriving from Guyana or Trinidad and Tobago are exempt unless an outbreak is occurring. India is not a yellow fever risk country. If connecting in a risk country, check with Barbados Immigration or your airline whether the route triggers the requirement.",
    "riskInCountry": "no",
    "vaccineAdvised": "no"
   },
@@ -2454,7 +2454,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/barbados"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-28",
   "confidence": "partial",
   "unverified": [
    "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
@@ -3317,7 +3317,7 @@
  {
   "country": "Belgium",
   "yellowFever": {
-   "entryRule": "Not required from India (CDC: yellow fever vaccine not required for entry)",
+   "entryRule": "Not required from India. CDC and WHO list no yellow fever vaccination requirement.",
    "riskInCountry": "no",
    "vaccineAdvised": "no"
   },
@@ -3332,9 +3332,10 @@
   "malaria": "none",
   "otherHealth": [],
   "sources": [
+   "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf?sfvrsn=be429f2_1",
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/belgium"
   ],
-  "lastChecked": "2026-11-06",
+  "lastChecked": "2026-12-28",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; facts are from the CDC Travelers' Health page for the country (updated April 2025 for yellow fever entry rules)"
@@ -3889,7 +3890,7 @@
  {
   "country": "Belarus",
   "yellowFever": {
-   "entryRule": "Not required from India. CDC: vaccine not required (no condition listed)",
+   "entryRule": "Not required from India. CDC and WHO list no yellow fever vaccination requirement.",
    "riskInCountry": "no",
    "vaccineAdvised": "no"
   },
@@ -3904,9 +3905,10 @@
    "Typhoid: CDC says most travellers are at low risk"
   ],
   "sources": [
+   "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf?sfvrsn=be429f2_1",
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/belarus"
   ],
-  "lastChecked": "2026-11-05",
+  "lastChecked": "2026-12-28",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"

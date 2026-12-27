@@ -1670,7 +1670,7 @@
    },
    {
     "label": "Belgian Embassy India: visa for Belgium if you live in India",
-    "url": "http://india.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-belgium-if-you-live-india"
+    "url": "https://india.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-belgium-if-you-live-india"
    },
    {
     "label": "VFS Belgium visa application centres in India",
@@ -1680,11 +1680,11 @@
   "formLinks": [
    {
     "label": "Visa C for Tourism: required documents (PDF)",
-    "url": "http://india.diplomatie.belgium.be/sites/default/files/2026-04/visa_c-for_tourism%20%286%29.pdf"
+    "url": "https://india.diplomatie.belgium.be/sites/default/files/2026-04/visa_c-for_tourism%20%286%29.pdf"
    },
    {
     "label": "List of supporting documents for short stay visas in India (PDF)",
-    "url": "http://india.diplomatie.belgium.be/sites/default/files/2023-06/List%20of%20supporting%20documents%20to%20be%20submitted%20by%20applicants%20for%20short%20stay%20visas%20in%20India.pdf"
+    "url": "https://india.diplomatie.belgium.be/sites/default/files/2023-06/List%20of%20supporting%20documents%20to%20be%20submitted%20by%20applicants%20for%20short%20stay%20visas%20in%20India.pdf"
    }
   ],
   "documents": [
@@ -1694,7 +1694,7 @@
    },
    {
     "item": "Completed and signed Schengen visa application form",
-    "note": "One per traveller."
+    "note": "One signed form per traveller. The embassy tourism checklist also asks for a recent white-background colour photo glued to the form."
    },
    {
     "item": "Travel medical insurance",
@@ -1706,7 +1706,7 @@
    },
    {
     "item": "Proof of funds",
-    "note": "Recent bank statements. Sweden states a guide of SEK 700 per day of stay."
+    "note": "The India supporting-document list asks for an original private bank statement covering the last 3 months, stamped and signed by the bank, and income tax return acknowledgments for the last 2 assessment years. Add evidence of sponsorship if relevant."
    },
    {
     "item": "Proof of employment or business and ties to India",
@@ -1722,37 +1722,38 @@
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
-   "background": "UNVERIFIED",
-   "format": "Taken live at the VFS centre",
-   "notes": "The embassy page says your picture is taken live at the visa application centre for all applicants, so no printed photo is mentioned.",
-   "status": "unverified"
+   "size": "5 x 3 cm",
+   "background": "White",
+   "format": "One recent colour print glued to the application form. The VFS centre also takes a live photo.",
+   "notes": "The embassy tourism checklist asks for the printed photo and the main application page states a live photo is taken at VFS.",
+   "status": "verified"
   },
   "fee": "EUR 90 handling fee for a short stay C visa (EUR 45 for ages 6 to 12, free under 6), paid in INR at the embassy rate; VFS service fee INR 2750 inclusive of taxes (Belgian Embassy page, updated 13 Oct 2026).",
-  "processing": "UNVERIFIED (not stated on the pages read; the common Schengen rule is 15 calendar days, up to 45).",
-  "applyEarly": "UNVERIFIED on the Belgian page. The online form stays valid for 30 days, so book the VFS visit before it expires.",
+  "processing": "Normally 15 calendar days from submission; up to 45 calendar days in individual cases under the Schengen rules.",
+  "applyEarly": "Schengen guidance says no earlier than 6 months and at least 15 calendar days before travel. The embassy tourism PDF instead says submit no earlier than 3 months and at least 1 month ahead. Confirm your appointment window with VFS. The VisaOnWeb form is deleted if not confirmed within 30 days.",
   "biometrics": "Yes: photo taken live and fingerprints where required, in person at the VFS centre.",
   "centres": "Belgian VFS centres in India; see the VFS attend-centre page (cities not itemised here).",
   "warnings": [
    "The online form is deleted after 30 days if you do not confirm it at the VFS centre.",
    "The service fee is charged even for applicants exempt from the visa fee.",
    "The handling fee is non-refundable and must be proven at submission.",
-   "Only official passport holders and EU family members apply directly at the embassy; ordinary applicants go through VFS."
+   "Ordinary applicants use VFS; the embassy lists exceptions for official passport holders, EU family members and VIPs with a mission appointment."
   ],
   "unverified": [
-   "Processing time on a Belgian page",
-   "Photo size and background",
-   "How early to apply",
-   "List of VFS centre cities",
-   "Contents of tourism PDF (not read)"
+   "VFS centre cities: VFS site returned 403.",
+   "Whether VFS accepts Belgian tourist applications filed more than 3 months before travel, despite differing general Schengen guidance."
   ],
   "sources": [
+   "https://india.diplomatie.belgium.be/sites/default/files/2024-05/Schengen%20Common%20Information%20Sheet%20%28April%202024%29.pdf",
+   "https://india.diplomatie.belgium.be/sites/default/files/2026-04/visa_c-for_tourism%20%286%29.pdf",
+   "https://india.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-belgium-if-you-live-india",
+   "https://india.diplomatie.belgium.be/sites/default/files/2023-06/List%20of%20supporting%20documents%20to%20be%20submitted%20by%20applicants%20for%20short%20stay%20visas%20in%20India.pdf",
    "http://india.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-belgium-if-you-live-india",
    "https://visaonweb.diplomatie.be/",
    "https://visa.vfsglobal.com/ind/en/bel/attend-centre"
   ],
-  "lastChecked": "2026-11-06",
-  "confidence": "official",
+  "lastChecked": "2026-12-28",
+  "confidence": "partial",
   "schengenNote": "Applies the Schengen short-stay rules; apply through this country's own mission or visa centre."
  },
  {
@@ -3999,62 +4000,46 @@
  {
   "country": "Bangladesh",
   "route": "mixed",
-  "summary": "Fill in the online visa form at visa.gov.bd, print it, then submit it with documents and two photos at a Bangladesh visa application centre or the High Commission. The visa fee is free for Indian citizens; the centre charges a service fee. Delhi and Chennai missions have their own routes not verified here.",
+  "summary": "Fill in and print the application at visa.gov.bd. Submit it with your documents using the instructions for the Bangladesh mission serving your address. The Kolkata mission names new visa centres in Kolkata and Siliguri from 1 December 2026. The published tourist checklist is not confirmation that the centres are currently accepting tourist applications.",
   "applyLinks": [
    {
     "label": "Fill the Bangladesh online visa form",
     "url": "https://visa.gov.bd/"
    },
    {
-    "label": "Tourist visa requirements (Bangladesh Visa Application Centre, India)",
-    "url": "https://www.bdvisa.com/tourist-visa.html"
+    "label": "Tourist visa requirements (Bangladesh Deputy High Commission, Kolkata)",
+    "url": "https://kolkata.mofa.gov.bd/pages/static-pages/6952668b35ce18e1c05a9f0d"
    },
    {
-    "label": "Visa fee and service fee",
-    "url": "https://www.bdvisa.com/visa-service-fees.html"
-   },
-   {
-    "label": "Centre addresses and timings",
-    "url": "https://www.bdvisa.com/contact.html"
+    "label": "Replacement Kolkata and Siliguri visa centres (mission circular)",
+    "url": "https://kolkata.mofa.gov.bd/pages/files/circular-new-visa-application-centre-6cs7v4-6b068db216ca1df4d9ec1276"
    }
   ],
   "formLinks": [],
   "documents": [
    {
-    "item": "Online application form (printed)",
-    "note": "Filled at visa.gov.bd. A stay address in Bangladesh is compulsory."
+    "item": "Online application form (printed and signed)",
+    "note": "Fill it in at visa.gov.bd. Have your intended address in Bangladesh ready."
    },
    {
-    "item": "Original passport",
-    "note": "At least 6 months valid, with photocopy. Old passports also required if any."
+    "item": "Original passport and photocopy",
+    "note": "The Kolkata mission asks for a valid passport. Confirm the minimum remaining validity with the centre."
    },
    {
-    "item": "Two photographs",
-    "note": "45 x 35 mm, white background, not older than 6 months."
+    "item": "Two recent colour photographs",
+    "note": "45 x 35 mm on a white background."
    },
    {
     "item": "Proof of residence",
-    "note": "Aadhaar, voter ID, ration card, driving licence or PAN card."
+    "note": "The Kolkata mission lists Aadhaar, voter ID, ration card or driving licence."
    },
    {
-    "item": "Copy of Aadhaar card",
-    "note": "Listed in general requirements."
+    "item": "Copy of old passport",
+    "note": "If you have one."
    },
    {
     "item": "Proof of profession and NOC",
-    "note": "For professionals; copy of professional ID."
-   },
-   {
-    "item": "Latest electricity bill copy",
-    "note": "Listed in tourist requirements."
-   },
-   {
-    "item": "Double vaccination certificate (WHO approved)",
-    "note": "Listed in general requirements; check if still enforced."
-   },
-   {
-    "item": "Host ID copy",
-    "note": "Only if staying at a Bangladeshi national's residence."
+    "note": "For government employees, from the competent authority."
    }
   ],
   "photo": {
@@ -4064,31 +4049,33 @@
    "notes": "Not older than 6 months.",
    "status": "verified"
   },
-  "fee": "Visa fee free for Indian citizens. Centre service fee INR 699.5 plus taxes, total INR 825, per the centre site (read 2026-10-16).",
+  "fee": "No government visa fee for Indian citizens. The current Swift Gateway Global Services fee in Kolkata and Siliguri is UNVERIFIED.",
   "processing": "UNVERIFIED",
   "applyEarly": "UNVERIFIED",
-  "biometrics": "UNVERIFIED. The application is submitted in person at the centre.",
-  "centres": "Kolkata, Siliguri, Guwahati, Bongaigaon and Silchar (Bangladesh Visa Application Centre for the Deputy High Commission Kolkata). Submission 9am to 3pm, collection 1pm to 5pm, Monday to Friday. Other missions in India (New Delhi, Chennai, Mumbai, Agartala) UNVERIFIED.",
+  "biometrics": "UNVERIFIED. Check submission and appointment instructions with your centre or mission.",
+  "centres": "From 1 December 2026, Swift Gateway Global Services (SGGS) serves residents of West Bengal, Bihar, Jharkhand, Odisha and Chhattisgarh through two centres. Kolkata: Cimsys Towers, Plot Y-13, Block EP & GP, Sector V, Salt Lake City, Kolkata 700091. Siliguri: City Mall, first floor, Sevoke Road, Siliguri, Darjeeling 734001. Other centres, submission hours and appointment rules are UNVERIFIED.",
   "warnings": [
-   "Take your old passports; applications without them can be treated as incomplete.",
-   "Beware of touts and fake visa promises; the centre says there are no agents.",
-   "Centres close on Bangladeshi and Indian holidays.",
-   "Submission rules at the High Commission in New Delhi were not verified, so check with that mission."
+   "Do not submit at the former DU Digital offices in Kolkata or Siliguri.",
+   "Check with your mission or centre before visiting to confirm which visa categories it currently accepts and whether it requires an appointment.",
+   "Other missions may use a different submission route."
   ],
   "unverified": [
-   "Processing time",
-   "How early to apply",
-   "Biometrics",
-   "New Delhi, Chennai and Mumbai submission details",
-   "Official mission pages (delhi and kolkata mofa.gov.bd did not resolve)"
+   "Current tourist visa acceptance and appointment rules",
+   "Current SGGS service charge, submission hours and processing time",
+   "How early to apply and biometrics",
+   "India-specific minimum remaining passport validity under the new centre instructions",
+   "New Delhi, Chennai, Mumbai, Agartala and Assam submission details"
   ],
   "sources": [
    "https://visa.gov.bd/",
+   "https://kolkata.mofa.gov.bd/pages/static-pages/6952668b35ce18e1c05a9f0d",
+   "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kolkata-mofa/2026/10/c672149c-815a-4b85-bdf4-fa2c5f85d213.pdf",
+   "https://kolkata.mofa.gov.bd/pages/files/circular-new-visa-application-centre-6cs7v4-6b068db216ca1df4d9ec1276",
    "https://www.bdvisa.com/tourist-visa.html",
    "https://www.bdvisa.com/visa-service-fees.html",
    "https://www.bdvisa.com/contact.html"
   ],
-  "lastChecked": "2026-11-05",
+  "lastChecked": "2026-12-28",
   "confidence": "partial"
  },
  {
@@ -6278,23 +6265,23 @@
  {
   "country": "Belarus",
   "route": "mixed",
-  "summary": "Belarus has an e-visa for citizens of 68 listed countries via the E-Pasluga portal (7 days, EUR 60 plus EUR 6 fee for most nationalities), but whether India is on that list could not be confirmed, so check on the portal. The sure route is the Embassy of Belarus in New Delhi: email india.consul@mfa.gov.by for an appointment, then submit the application in person with documents, and pay the fee in rupees at the bank. The embassy page also describes a 30-day visa-free entry through Minsk airport for Indians who hold a multiple-entry Schengen or EU visa that has been used, plus insurance and funds.",
+  "summary": "Indian passport holders can apply online for a Belarus e-visa through E-Pasluga (service 3.04.01). It is single entry, valid for up to 30 days and available for tourism. The embassy says no visa support documents or consular visit are required for an e-visa. Carry a digital or printed copy. The documents and photo listed below are for the separate embassy route in New Delhi, which requires an email appointment, personal submission and bank payment in rupees.",
   "applyLinks": [
+   {
+    "label": "Apply for an e-visa on E-Pasluga",
+    "url": "https://e-pasluga.by/en_US/services/visas-and-travel/30401e-visa-issuance"
+   },
    {
     "label": "Embassy of Belarus in India: visa rules and appointment by email",
     "url": "https://india.mfa.gov.by/en/consular_issues/visas/"
    },
    {
-    "label": "Belarus e-visa rules (Ministry of Foreign Affairs)",
-    "url": "https://mfa.gov.by/en/visa/general/evisa"
+    "label": "Belarusian Embassy: e-visa launch for Indian citizens",
+    "url": "https://india.mfa.gov.by/ru/embassy/news/d3ec3f79f8769773.html"
    },
    {
-    "label": "E-visa issuance service on E-Pasluga",
-    "url": "https://e-pasluga.by/en_US/services/visas-and-travel/30401e-visa-issuance"
-   },
-   {
-    "label": "Visa-free entry via Minsk airport for Indians (embassy page)",
-    "url": "https://india.mfa.gov.by/en/consular_issues/visas/visa_free"
+    "label": "Belarusian Embassy: visa-free entry via Minsk",
+    "url": "https://india.mfa.gov.by/en/consular_issues/visas/visa_free/"
    }
   ],
   "formLinks": [
@@ -6344,28 +6331,31 @@
    "notes": "Full face covering 70 to 80 percent of the picture; no sunglasses or hat unless ethnic or religious",
    "status": "verified"
   },
-  "fee": "Embassy page: 60 EUR payable in INR (120 EUR urgent), paid at the bank by reference to surname, not at the embassy. E-visa: 60 EUR consular fee for most nationalities plus 6 EUR service fee (mfa.gov.by, read 2026-10-16).",
+  "fee": "E-visa: EUR 66 total (EUR 60 consular fee plus EUR 6 service fee). Children under 14 pay only EUR 6. The embassy lists Visa International and Mastercard Worldwide for online payment. Paper visa: EUR 60 standard or EUR 120 urgent, payable in rupees at the bank at the embassy rate.",
   "processing": "Embassy: 5 days standard; about 48 hours express for extra fee if available. E-visa: considered within 7 calendar days.",
-  "applyEarly": "Embassy recommends applying not later than one month before the visit; e-visa application at least 7 days before entry.",
+  "applyEarly": "For an embassy visa, apply at least one month before travel as the embassy recommends. For the e-visa, allow seven calendar days for processing; start earlier if possible.",
   "biometrics": "Applicant must submit documents personally at the Embassy in New Delhi by prior email appointment (Monday to Thursday 09:30 to 12:30). Biometrics not mentioned.",
   "centres": "New Delhi only (Embassy of Belarus)",
   "warnings": [
    "Appointment is by email only (india.consul@mfa.gov.by), not by phone.",
    "The embassy states it works with no agents, so beware of facilitation offers.",
-   "Belarus is not in the Schengen area; the visa does not allow travel to the EU. Transit through Russia needs a Russian transit visa.",
-   "Register within the stated days after arrival if staying in private apartments."
+   "A Belarusian e-visa cannot be used to enter Belarus directly from Russia. It does not authorise direct entry into Russia from Belarus.",
+   "Consult the embassy about registration deadlines if staying in private accommodation. Hotels arrange registration."
   ],
   "unverified": [
-   "Whether India is among the 68 e-visa countries",
-   "Visa-free route requires used multiple-entry Schengen or EU visa (embassy page), recheck before travel",
-   "Exact tourist visa support document steps"
+   "E-Pasluga account, live application and payment flow not tested.",
+   "Exact visa support document accepted for each paper application."
   ],
   "sources": [
+   "https://e-pasluga.by/en_US/services/visas-and-travel/30401e-visa-issuance",
+   "https://india.mfa.gov.by/ru/embassy/news/d3ec3f79f8769773.html",
+   "https://mfa.gov.by/en/visa/ru_visa_types/",
+   "https://india.mfa.gov.by/en/consular_issues/visas/visa_free/",
    "https://india.mfa.gov.by/en/consular_issues/visas/",
    "https://mfa.gov.by/en/visa/general/evisa",
    "https://india.mfa.gov.by/en/consular_issues/visas/visa_free"
   ],
-  "lastChecked": "2026-11-05",
+  "lastChecked": "2026-12-28",
   "confidence": "official"
  },
  {
@@ -13746,31 +13736,35 @@
    "status": "unverified"
   },
   "centres": "Not applicable",
-  "lastChecked": "2026-11-05",
+  "lastChecked": "2026-12-28",
   "country": "Barbados",
-  "summary": "Indian passport holders do not need a visa for tourism in Barbados (visa-free entry for Indians, checked 2026-10-16). Before you fly, complete the free online Immigration and Customs form on the government travel portal (opens 72 hours before arrival) and save the receipt. Carry a return ticket and proof of where you will stay.",
+  "summary": "India’s Ministry of External Affairs lists Barbados as visa-free for tourism and short business for Indian ordinary passport holders. Before you fly, complete the online Immigration and Customs form on the official portal, available from 72 hours before arrival. Save the emailed receipt and carry a valid return ticket and the full address where you will stay.",
   "applyLinks": [
    {
     "label": "Complete the online Immigration and Customs (ED) form",
     "url": "https://www.travelform.gov.bb/"
    },
    {
-    "label": "Official visa-free travel rules (Barbados Digital, government)",
-    "url": "https://barbadosdigital.com/articles/visa-free-travel"
+    "label": "Visa-free destinations for Indian ordinary passport holders (India MEA)",
+    "url": "https://www.mea.gov.in/vffin"
    },
    {
-    "label": "Barbados Immigration Department",
-    "url": "https://www.immigration.gov.bb"
+    "label": "Barbados Immigration Department visa information",
+    "url": "https://immigration.gov.bb/pages/Visa_Requirements.aspx"
    },
    {
     "label": "Online ED card guide (Visit Barbados)",
     "url": "https://www.visitbarbados.org/online-ed-card"
+   },
+   {
+    "label": "Entry documents (Visit Barbados)",
+    "url": "https://www.visitbarbados.org/plan-your-trip/visa-and-entry-requirements"
    }
   ],
   "documents": [
    {
     "item": "Passport",
-    "note": "Must be valid for the whole stay; some airlines ask for 6 months"
+    "note": "Must be valid for the duration of your stay."
    },
    {
     "item": "Return or onward ticket",
@@ -13778,40 +13772,42 @@
    },
    {
     "item": "Proof of accommodation",
-    "note": "Booking or host address, asked for on the form and sometimes at the border"
+    "note": "Provide the full address where you will stay."
    },
    {
-    "item": "Immigration and Customs form receipt (QR or printout)",
-    "note": "Free, online, opens 72 hours before arrival"
+    "item": "Immigration and Customs form receipt",
+    "note": "Complete online starting 72 hours before arrival. Save the emailed receipt on your phone or print it."
    },
    {
-    "item": "Proof of funds",
-    "note": "Only sometimes required"
+    "item": "Evidence of personal support",
+    "note": "Listed by the official Barbados tourism board."
    },
    {
     "item": "Yellow fever certificate",
     "note": "Only if arriving from a yellow fever risk country (check the UK FCDO page for the rule)"
    }
   ],
-  "fee": "No visa or arrival-form fee found. Departure tax: UNVERIFIED (usually included in the air ticket).",
-  "processing": "Instant receipt by email after submitting the online form",
+  "fee": "No visa application fee for a visa-free visit. The airport says its charges are included in your airline ticket. Use the official arrival form, not a paid intermediary.",
+  "processing": "Visit Barbados says the receipt is emailed on submission.",
   "applyEarly": "Form opens 72 hours before arrival; complete it within that window, before check-in",
   "biometrics": "UNVERIFIED",
   "warnings": [
-   "Stay limit conflict: the government Barbados Digital page says Indian citizens may stay a maximum of 30 days in aggregate per year, while an older Foreign Ministry list (May 2025) says no visa and up to 180 days a calendar year. Plan for 30 days and confirm with Barbados Immigration before a longer trip.",
-   "Overstaying can lead to a fine or detention. Extensions are applied for with the Immigration Department.",
-   "Tourism and short business visits only; working needs a work permit.",
-   "Only use travelform.gov.bb, which is free. Paid look-alike ED card sites exist."
+   "India’s Ministry of External Affairs lists 90 days visa-free, but the maximum stay for Indian passports is not confirmed by Barbados Immigration in this check. Confirm with Barbados Immigration before relying on 90 days.",
+   "Work is not covered by visa-free tourist entry.",
+   "Use the official Immigration and Customs form at travelform.gov.bb, not a paid look-alike."
   ],
   "unverified": [
-   "Stay limit for Indians (30 vs 180 days, sources conflict)",
+   "Maximum stay for Indian ordinary passports confirmed by Barbados Immigration",
    "Biometrics at the border",
-   "Departure tax amount",
-   "travelform.gov.bb and the May 2025 PDF block automated checks (429/403)"
+   "Arrival form portal returned HTTP 429; the official tourism board guide opened",
+   "May 2025 Barbados Foreign Ministry visa PDF returned HTTP 403"
   ],
   "sources": [
-   "https://barbadosdigital.com/articles/visa-free-travel",
+   "https://www.mea.gov.in/vffin",
+   "https://www.visitbarbados.org/plan-your-trip/visa-and-entry-requirements",
    "https://www.visitbarbados.org/online-ed-card",
+   "https://gaia.bb/frequently-asked-questions/",
+   "https://barbadosdigital.com/articles/visa-free-travel",
    "https://www.gov.uk/foreign-travel-advice/barbados/entry-requirements",
    "https://www.immigration.gov.bb"
   ],
