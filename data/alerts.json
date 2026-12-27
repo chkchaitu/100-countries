@@ -157,13 +157,15 @@
       "country": "Bangladesh",
       "type": "closure",
       "severity": "medium",
-      "title": "DU Digital Bangladesh visa centres in Kolkata and Siliguri closed after 30 November",
-      "summary": "The Bangladesh Deputy High Commission in Kolkata announced on 17 November 2026 that its visa outsourcing contract with DU Digital Global Ltd ends on 30 November 2026 and will not be renewed. The Bangladesh visa application centres operated by DU Digital in Kolkata and Siliguri stopped operating at their current addresses after that date. The notice asks applicants not to submit visa applications at those centres after 30 November. The name and address of the new visa application centre will be announced in a separate notice. A replacement centre name and address could not be verified on 1 December.",
+      "title": "Bangladesh visa centres in Kolkata and Siliguri moved on 1 December",
+      "summary": "The Deputy High Commission in Kolkata announced replacement visa centres run by Swift Gateway Global Services from 1 December 2026. The new Kolkata centre is at Cimsys Towers, Plot Y-13, Block EP & GP, Sector V, Salt Lake City. The Siliguri centre is on the first floor of City Mall, Sevoke Road. Do not use the former DU Digital offices. The notice covers West Bengal, Bihar, Jharkhand, Odisha and Chhattisgarh.",
       "since": "2026-11-17",
       "until": "",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-28",
       "sourceLevel": "official",
       "sources": [
+        "https://kolkata.mofa.gov.bd/pages/files/circular-new-visa-application-centre-6cs7v4-6b068db216ca1df4d9ec1276",
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kolkata-mofa/2026/10/c672149c-815a-4b85-bdf4-fa2c5f85d213.pdf",
         "https://kolkata.mofa.gov.bd/pages/files/6afc42c316ca1df4d9e85e29",
         "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kolkata-mofa/2026/10/a6d13ba1-2e13-4147-99ae-a3ace04543a0.pdf"
       ]

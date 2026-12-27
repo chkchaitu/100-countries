@@ -128,15 +128,16 @@
       "name": "Bangladesh",
       "trip": "B2",
       "category": "visa_required",
-      "rule": "Visa required in advance, no visa on arrival. Government fee waived for Indians, small service charge. Tourist visa issuance was reported paused in early 2026 and resuming in October 2026, so confirm it is open. The Ministry of External Affairs has a standing advisory against travel there.",
+      "rule": "Apply for a tourist visa before travel. Complete and print the official online form and submit it with your documents. Bangladesh charges Indian citizens no government visa fee. Confirm with the mission that tourist applications are being accepted and check current Indian Ministry of External Affairs travel advice before booking.",
       "easedBy": [],
       "status": "probable",
       "sources": [
+        "https://visa.gov.bd/",
+        "https://kolkata.mofa.gov.bd/pages/static-pages/6952668b35ce18e1c05a9f0d",
         "https://btwvisas.com/visa-guide/bangladesh-visa",
-        "https://openthemagazine.com/world/bangladesh-to-resume-tourist-visa-services-in-india-agartaladhaka-bus-route-set-for-possible-comeback",
-        "https://visa.gov.bd/"
+        "https://openthemagazine.com/world/bangladesh-to-resume-tourist-visa-services-in-india-agartaladhaka-bus-route-set-for-possible-comeback"
       ],
-      "lastChecked": "2026-10-16",
+      "lastChecked": "2026-12-28",
       "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
     },
     {
@@ -1410,15 +1411,16 @@
       "name": "Barbados",
       "trip": "P",
       "category": "visa_free",
-      "rule": "Visa-free for tourism. Barbados Digital (government) says Indian citizens may stay a maximum of 30 days in aggregate per year; an older Foreign Ministry list said 180 days, so confirm with Barbados Immigration before a longer trip.",
+      "rule": "Indian ordinary passport holders can visit without a visa for tourism or short business, according to India’s Ministry of External Affairs, which lists 90 days. The maximum stay has not been confirmed with Barbados Immigration. Check with Barbados Immigration before relying on 90 days.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
+        "https://www.mea.gov.in/vffin",
         "https://barbadosdigital.com/articles/visa-free-travel",
         "https://www.gov.uk/foreign-travel-advice/barbados/entry-requirements",
         "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
       ],
-      "lastChecked": "2026-11-05",
+      "lastChecked": "2026-12-28",
       "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
     },
     {
@@ -1965,14 +1967,16 @@
       "name": "Belgium",
       "trip": "H",
       "category": "visa_required",
-      "rule": "Schengen short stay (type C) visa required, up to 90 days in any 180 days. Fee EUR 90 (about INR 9,590; EUR 45 for ages 6 to 12, free under 6) plus the Belgian VFS service fee of INR 2,750 including taxes, and travel insurance (about EUR 30,000 cover). Apply 6 months to 15 days before travel at the VFS centre; apply at the country of main destination. A US, UK or Canada visa does NOT waive the Schengen visa for Indians. ETIAS does not apply to Indians (visa required nationals). Since 10 April 2026 short-stay visitors declare their arrival in Belgium online through My Address in Belgium (MAB) instead of at the town hall (Belgian Embassy page). EES biometric entry system live since 10 Apr 2026 per a secondary source (probable).",
+      "rule": "Schengen short stay (type C) visa required, up to 90 days in any 180 days. Fee EUR 90 (paid in INR at the embassy rate; EUR 45 for ages 6 to 12, free under 6) plus the Belgian VFS service fee of INR 2,750 including taxes, and travel insurance (about EUR 30,000 cover). General Schengen guidance says to apply 6 months to 15 days ahead. The Belgian embassy tourism checklist says 3 months to 1 month ahead. Confirm the filing window with VFS and apply to the country of main destination. A US, UK or Canada visa does NOT waive the Schengen visa for Indians. ETIAS does not apply to Indians (visa required nationals). Since 10 April 2026 short-stay visitors declare their arrival in Belgium online through My Address in Belgium (MAB) instead of at the town hall (Belgian Embassy page). EES biometric entry system live since 10 Apr 2026 per a secondary source (probable).",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
+        "https://india.diplomatie.belgium.be/sites/default/files/2024-05/Schengen%20Common%20Information%20Sheet%20%28April%202024%29.pdf",
+        "https://india.diplomatie.belgium.be/sites/default/files/2026-04/visa_c-for_tourism%20%286%29.pdf",
         "https://india.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-belgium-if-you-live-india",
         "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en"
       ],
-      "lastChecked": "2026-11-06",
+      "lastChecked": "2026-12-28",
       "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
     },
     {
@@ -2252,19 +2256,23 @@
       "country": "Belarus",
       "name": "Belarus",
       "trip": "AG",
-      "category": "conditional",
-      "rule": "Visa free for up to 30 days for Indians, but only under conditions set out by the Belarus embassy in India (page read): arrive and leave via Minsk National Airport (the Belarus MFA page lists other airports too, but the India embassy page names Minsk only), not from or to Russia. Required: valid ordinary passport (90 days beyond departure per MFA), at least EUR 25 per day in funds, medical insurance of EUR 10,000 valid in Belarus (can be bought at the airport), a valid multiple entry EU or Schengen visa that has already been used with an entry stamp, and a ticket showing departure from Minsk within 30 days. Register with local Interior Ministry within 5 days if staying more than 5 days (hotels do it). An e-visa for Indians was reported (EUR 60 plus EUR 6 service per Wikipedia) but UNVERIFIED from official sources. Only a Schengen/EU multiple entry visa eases entry; US, UK, Canada, Japan visas do not replace it. Yellow fever certificate: UNVERIFIED.",
+      "category": "evisa",
+      "rule": "Indian ordinary passport holders can apply for a single-entry e-visa for stays up to 30 days, including tourism, since 18 September 2026. Apply through E-Pasluga; allow up to 7 calendar days. The fee is EUR 66 (EUR 60 plus EUR 6 service fee); under 14s pay only EUR 6. Do not enter Belarus from Russia on the Belarusian e-visa. A separate visa-free option allows stays up to 30 days through Minsk National Airport, excluding flights to or from Russia. It requires an ordinary passport valid at least 90 days beyond departure, a valid multiple-entry EU or Schengen visa already used with an entry stamp, a confirmed ticket out of Minsk within 30 days, at least EUR 25 per day per the embassy, and medical insurance covering at least EUR 10,000 in Belarus. Confirm the current funds and registration requirements with the embassy before travel, particularly for private stays.",
       "easedBy": [
         "SC"
       ],
       "status": "confirmed",
       "sources": [
-        "https://india.mfa.gov.by/en/consular_issues/visas/visa_free",
+        "https://india.mfa.gov.by/ru/embassy/news/d3ec3f79f8769773.html",
         "https://mfa.gov.by/en/visa/freemove/airport",
+        "https://india.mfa.gov.by/en/consular_issues/visas/visa_free/",
+        "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf?sfvrsn=be429f2_1",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/belarus",
+        "https://india.mfa.gov.by/en/consular_issues/visas/visa_free",
         "https://www.belarus.by/en/travel/travel-visas/visa-free-travel-program-belarus"
       ],
-      "lastChecked": "2026-11-05",
-      "note": "Without a used multiple entry Schengen visa the visa free route is closed and a regular visa or e-visa is needed (e-visa details UNVERIFIED). Check MEA and your airline before travel. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-28",
+      "note": "The Belarusian foreign ministry lists additional airports and gives different funds and registration wording from the embassy in India. For the visa-free option, confirm the applicable airport, funds and deadline with the embassy. The sources still specify a passport entry stamp for the used EU or Schengen visa; acceptance of an electronic entry record instead is UNVERIFIED. CDC and WHO list no yellow fever vaccination requirement."
     },
     {
       "country": "Moldova",

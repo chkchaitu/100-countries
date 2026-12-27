@@ -270,32 +270,34 @@
   "country": "Bangladesh",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "An agency page says Indians need a Bangladesh transit visa. No official page opened.",
+   "rule": "The Bangladesh embassy in Paris says passengers in international transit may be issued an airport transit visa. It does not say whether Indian ordinary passport holders need one to stay airside. Confirm with the airline and Bangladesh immigration before booking.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Indians need a visa to enter; no visa on arrival per an insurer page. No transit scheme found.",
-   "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "rule": "Arrange a visa before travel if you need to enter Bangladesh. The Bangladesh embassy in Paris lists an airport transit visa, but access to it for Indian ordinary passport holders is UNVERIFIED.",
+   "maxHours": "UNVERIFIED for Indian passports",
+   "scheme": "The embassy in Paris lists a general airport transit visa valid until the next flight, up to 72 hours; confirm eligibility with a Bangladesh mission in India."
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Bangladesh visa portal or the High Commission; not opened.",
-  "fee": "UNVERIFIED",
+  "howToGet": "Check with the Bangladesh mission serving your address. The official online visa form is at visa.gov.bd.",
+  "fee": "Bangladesh embassy in Paris lists a general airport transit visa fee of USD 20 or equivalent. The fee and eligibility for Indian ordinary passport holders are UNVERIFIED.",
   "warnings": [
-   "Agency claim that a transit visa is needed, unconfirmed by an official page",
-   "Land borders with India are not a transit route covered here"
+   "Do not assume you can get an airport transit visa or stay airside without one. Check with your airline and a Bangladesh mission before booking.",
+   "Land borders with India are not covered here."
   ],
   "sources": [
+   "https://visa.gov.bd/",
+   "https://paris.mofa.gov.bd/pages/static-pages/visa-on-arrival-72qplv-6a7f16eb18224a6f09fdd573",
    "https://www.akbartravels.com/in/visas/bangladesh-transit-visa"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-28",
+  "confidence": "partial",
   "unverified": [
-   "Airside rule",
-   "Transit visa fee and validity"
+   "Whether Indian ordinary passport holders need a visa for a wholly airside connection",
+   "Eligibility, fee and validity for Indians under the airport transit or consular transit categories"
   ]
  },
  {
@@ -2993,33 +2995,38 @@
   "country": "Barbados",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Not required: secondary source says holders of any passport can transit visa-free for 24 hours (except Afghanistan)",
-   "maxHours": "24 hours (secondary source)",
-   "conditions": []
+   "rule": "Barbados Immigration lists a visa exemption for passengers connecting to another destination within 12 hours. Direct Transit Passengers wait in the arrivals terminal and are escorted to the departure lounge. The airport FAQ says connecting passengers generally clear Immigration and Customs, so confirm whether your flight uses Direct Transit with your airline.",
+   "maxHours": "12 hours for the Direct Transit procedure",
+   "conditions": [
+    "Onward flight to another destination within 12 hours",
+    "Confirm the transfer procedure with your airline."
+   ]
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Entry visa status of Indians not confirmed in this check",
-   "maxHours": "UNVERIFIED",
-   "scheme": "24 hour general transit"
+   "visaNeeded": "no",
+   "rule": "Indian ordinary passport holders can use visa-free visitor entry under the usual entry conditions, per India’s Ministry of External Affairs. If you have to clear immigration, be ready to show a valid passport, return or onward ticket and your stay address if applicable. Confirm the permitted stay with Barbados Immigration.",
+   "maxHours": "UNVERIFIED for landside transit",
+   "scheme": "Ordinary visa-free visitor entry, not the Direct Transit procedure"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
   "howToGet": "Not applicable if transiting airside; for entry check Barbados immigration",
-  "fee": "UNVERIFIED",
+  "fee": "No visa fee for eligible direct transit or visa-free visitor entry. The airport says transfer charges, where applicable, are included in your ticket.",
   "warnings": [
-   "Not a realistic connection point from India",
-   "Do not rely on this without airline confirmation"
+   "Ask your airline whether your connection uses Direct Transit or requires you to clear Immigration and Customs. Check separately for any transit visa needed at airports outside Barbados."
   ],
   "sources": [
+   "https://www.mea.gov.in/vffin",
+   "https://www.visitbarbados.org/plan-your-trip/visa-and-entry-requirements",
+   "https://gaia.bb/frequently-asked-questions/",
+   "https://immigration.gov.bb/pages/Visa_Requirements.aspx",
    "https://en.wikipedia.org/wiki/Visa_policy_of_Barbados"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-28",
+  "confidence": "partial",
   "unverified": [
-   "Official page blocked or not reachable; only Wikipedia visa-policy summary read, so rule is secondary evidence",
-   "Official Barbados source not opened",
-   "Entry rule for Indians"
+   "Exact eligible flight and baggage combinations for the escorted Direct Transit procedure",
+   "Barbados Immigration confirmation of maximum visa-free visitor stay for Indian ordinary passports"
   ]
  },
  {
@@ -4135,38 +4142,41 @@
  {
   "country": "Belgium",
   "airside": {
-   "visaNeeded": "unverified",
-   "rule": "UNVERIFIED for India. The Belgian Foreign Affairs page confirms that certain nationalities need an airport transit (A) visa even airside at Brussels Airport, and refers to the European Commission list, which was not opened. A US visa holder travelling to or from the USA, a US green card holder, and spouses and children of EU citizens are exempt (Belgian embassy page).",
+   "visaNeeded": "no",
+   "rule": "Indian ordinary passport holders do not need a Belgian airport transit visa for a confirmed non-Schengen to non-Schengen connection that remains in the international transit area. India is not listed for Belgium in the EU country-specific annex and is not on the common Schengen airport transit visa list.",
    "maxHours": "UNVERIFIED",
    "conditions": [
-    "valid US visa travelling to or from the USA (exemption for A-list nationals)"
+    "Confirmed onward ticket to a non-Schengen destination",
+    "Remain in the international transit area without passport control",
+    "Verify with the airline whether baggage must be collected or check-in repeated landside"
    ]
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Entry into Belgium (Schengen) needs a Schengen visa for Indian citizens.",
+   "rule": "Indian citizens need a valid Schengen visa or other document authorising Schengen entry when passing Belgian passport control, including for a connecting flight to another Schengen airport or a landside baggage re-check.",
    "maxHours": "UNVERIFIED",
    "scheme": "none"
   },
-  "easedBy": [
-   "US"
-  ],
+  "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Airport transit visa via Visa on Web / TLScontact if required; Schengen visa for landside entry.",
-  "fee": "UNVERIFIED",
+  "howToGet": "No Belgian airport transit visa application for eligible airside connections. If entering Schengen and a visa is needed, apply for a type C visa through the appropriate Schengen country. For Belgium applications in India, use VisaOnWeb and Belgian VFS.",
+  "fee": "No visa fee for eligible Belgian airside transit. Belgian short-stay Schengen visa fees apply if a type C visa is needed.",
   "warnings": [
-   "Baggage re-check or two Schengen airports in one trip can force a full entry visa (UK embassy page wording).",
-   "Confirm India's status on the European Commission A-visa list before booking."
+   "Confirm that your full itinerary stays airside. A second Schengen airport, change of airport or baggage reclaim can require Schengen entry.",
+   "Another Schengen country may impose different airport transit visa rules."
   ],
   "sources": [
+   "https://india.diplomatie.belgium.be/sites/default/files/2024-05/Schengen%20Common%20Information%20Sheet%20%28April%202024%29.pdf",
+   "https://india.diplomatie.belgium.be/en/travel-belgium/visa-belgium/visa-belgium-if-you-live-india",
+   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
+   "https://unitedkingdom.diplomatie.belgium.be/en/travel-belgium/visa-belgium/airport-transit",
    "http://unitedkingdom.diplomatie.belgium.be/en/travel-belgium/visa-belgium/airport-transit",
    "http://unitedstates.diplomatie.belgium.be/en/visa-belgium/airport-transit-visa-visa"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "partial",
+  "lastChecked": "2026-12-28",
+  "confidence": "official",
   "unverified": [
-   "whether India is on the EU A-visa list",
-   "fee"
+   "Maximum stay in the international transit area for specific overnight itineraries."
   ]
  },
  {
@@ -4737,27 +4747,31 @@
    ]
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Transit by other means is allowed within 2 days with a Belarusian visa or visa-free status. Whether Indian citizens get visa-free entry via Minsk airport (30 day scheme) was not opened and is unverified.",
-   "maxHours": "48 (transit through Belarus within 2 days including entry day)",
-   "scheme": "UNVERIFIED"
+   "visaNeeded": "yes",
+   "rule": "A Belarusian visa is normally needed to pass border control. At Minsk, qualified Indian travellers can use the separate 30-day airport visa-free entry rules, including a used, valid multiple-entry EU or Schengen visa and no flights to or from Russia. Without the exemption, arrange an appropriate Belarusian visa before travel.",
+   "maxHours": "2 days including the day of entry for transit through Belarus; separate airport visitor entry scheme allows up to 30 days.",
+   "scheme": "Minsk 30-day conditional airport visa-free entry"
   },
-  "easedBy": [],
+  "easedBy": [
+   "SC"
+  ],
   "landTransit": "Foreign citizens in transit must enter and leave within 2 days including the day of entry, except unintended delays.",
-  "howToGet": "Not applicable for airside; for entry see the Belarus MFA e-visa page (mfa.gov.by/en/visa/).",
+  "howToGet": "No visa application for eligible airside transit. For a Type B transit visa, consult the Belarusian embassy in India. The Indian e-visa is a short-stay entry visa for supported purposes such as tourism, not a Type B transit visa.",
   "fee": "UNVERIFIED",
   "warnings": [
    "Few Indian routes connect through Minsk and many airlines avoid Belarusian airspace; check the airline.",
    "Separate tickets or baggage re-check may force entry."
   ],
   "sources": [
-   "https://www.mfa.gov.by/en/visa/viezd_vyezd/transit/"
+   "https://india.mfa.gov.by/en/consular_issues/visas/visa_free/",
+   "https://www.mfa.gov.by/en/visa/viezd_vyezd/transit/",
+   "https://india.mfa.gov.by/ru/embassy/news/d3ec3f79f8769773.html"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "official",
+  "lastChecked": "2026-12-28",
+  "confidence": "partial",
   "unverified": [
-   "Indian citizens visa-free airport entry",
-   "fee"
+   "India-specific Type B transit fee.",
+   "Airport visa-free entry beyond Minsk: MFA lists other airports, while the embassy in India names Minsk."
   ]
  },
  {

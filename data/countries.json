@@ -583,15 +583,18 @@
    }
   ],
   "cautions": [
-   "The Ministry of External Affairs has a standing advisory against travel; read it first",
-   "Tourist visa issuance was reported paused around Feb 2026 and resuming Oct 2026: confirm it is open",
-   "Visa is free with a service charge of about ₹825"
+   "Check the latest Indian Ministry of External Affairs travel advice before booking.",
+   "The UK FCDO advises against all but essential travel to the Chittagong Hill Tracts: Bandarban, Khagrachari and Rangamati.",
+   "Kolkata and Siliguri have replacement visa centres from 1 December 2026. Confirm tourist application acceptance and any centre fee before visiting. Bangladesh charges Indian citizens no government visa fee."
   ],
   "neighbours": [],
   "sources": [
+   "https://kolkata.mofa.gov.bd/pages/static-pages/6952668b35ce18e1c05a9f0d",
+   "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kolkata-mofa/2026/10/c672149c-815a-4b85-bdf4-fa2c5f85d213.pdf",
+   "https://www.gov.uk/foreign-travel-advice/bangladesh",
    "https://en.wikipedia.org/wiki/Bangladesh"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-28",
   "confidence": "plan",
   "iso": "bd",
   "currency": {
@@ -6145,13 +6148,14 @@
    }
   ],
   "cautions": [
-   "Hurricane season Jun to Nov, highest risk Aug to Oct: buy flexible tickets and insurance"
+   "Atlantic hurricane season runs from 1 June to 30 November. The basin is usually most active from mid-August to mid-October. Check local forecasts and consider flexible tickets and travel insurance."
   ],
   "neighbours": [],
   "sources": [
+   "https://www.nhc.noaa.gov/climo/",
    "https://en.wikipedia.org/wiki/Barbados"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-28",
   "confidence": "plan",
   "iso": "bb",
   "currency": {
@@ -8399,17 +8403,17 @@
    },
    {
     "name": "Atomium and Mini Europe",
-    "note": "Bizarre 1958 structure",
-    "fee": "Atomium about EUR 16 UNVERIFIED"
+    "note": "1958 landmark, usually open 10:00 to 18:00. Closed for annual maintenance from 18 January through 5 February 2027.",
+    "fee": "Atomium EUR 17 adult; Atomium plus Mini-Europe EUR 35 adult."
    },
    {
     "name": "Bruges canals and belfry",
-    "note": "Medieval town; canal tour about EUR 12",
-    "fee": "Belfry about EUR 15 UNVERIFIED"
+    "note": "Medieval town and belfry. The belfry is closed on Christmas Day and New Year’s Day and may close in stormy weather. Canal tour price UNVERIFIED.",
+    "fee": "Belfry adult EUR 15 on regular winter weekdays; EUR 16 on weekends, in summer and 26 to 31 December."
    },
    {
     "name": "Ghent Gravensteen and graffiti street",
-    "note": "Castle and street art",
+    "note": "Castle and street art. The Winter Wonder Castle programme is closed on 31 December and 1 January.",
     "fee": "Castle about EUR 14 UNVERIFIED"
    },
    {
@@ -8461,10 +8465,14 @@
    "France"
   ],
   "sources": [
+   "https://atomium.be/tickets",
+   "https://atomium.be/atomium-opening_hours",
+   "https://www.museabrugge.be/en/visit/locations/belfort",
+   "https://historischehuizen.stad.gent/en/castle-counts/visit/winter-wonder-castle-2026",
    "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en",
    "https://www.atlys.com/blog/schengen-visa-fees-2026"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-28",
   "confidence": "research",
   "notes": "Belgium is the central hub: train to Amsterdam 2 hours, Luxembourg 3 hours, Paris 1.5 hours, Cologne 2 hours. Also an EU/NATO capital where Indian Embassy is based. Best months low budget: [3, 4, 5, 9, 10]; best weather: [5, 6, 7, 8, 9]. Warnings: Rain frequent year round; cool winters; heatwaves in July; Flanders floods possible; Christmas markets Dec. Budget pieces: Hostel or budget hotel INR 4,500 to 7,000; food INR 1,800 to 3,000; transit INR 600 to 1,000; sights INR 500 to 900 (estimate) MEA: UNVERIFIED: no MEA advisory for Belgium found; Indian Embassy Brussels.",
   "iso": "be",
@@ -9899,13 +9907,13 @@
    },
    {
     "name": "Mir Castle",
-    "note": "UNESCO castle complex",
-    "fee": "UNVERIFIED"
+    "note": "UNESCO castle complex; museum normally open daily 10:00 to 19:00, last entry 18:20. The operator publishes occasional altered hours.",
+    "fee": "Courtyard and parks free; museum ticket charged. Standard museum price UNVERIFIED."
    },
    {
     "name": "Nesvizh Castle",
-    "note": "Radziwill palace and park, UNESCO",
-    "fee": "UNVERIFIED"
+    "note": "Radziwill palace and park, UNESCO. Palace normally open 10:00 to 19:00; palace ticket office closes 18:00.",
+    "fee": "Palace ensemble BYN 30 adults or BYN 15 pupils and students."
    },
    {
     "name": "Belovezhskaya Pushcha",
@@ -9949,7 +9957,7 @@
   ],
   "cautions": [
    "Sanctions and political tension mean many airlines and cards do not work, carry cash in USD or EUR",
-   "Check MEA and your own government advisories; land borders with Poland, Lithuania, Latvia and Ukraine are restricted",
+   "The UK FCDO advises against all travel to Belarus. Check Indian government guidance and the status of your specific land crossing before planning overland travel.",
    "Visa free entry needs strict paperwork, officers may refuse entry if any item is missing"
   ],
   "neighbours": [
@@ -9960,10 +9968,13 @@
    "Latvia"
   ],
   "sources": [
+   "https://mirzamak.by/",
+   "https://niasvizh.by/en/uslugi-i-tseny/",
+   "https://www.gov.uk/foreign-travel-advice/belarus",
    "https://india.mfa.gov.by/en/consular_issues/visas/visa_free",
    "https://www.belarus.by/en/travel/travel-visas/visa-free-travel-program-belarus"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-28",
   "confidence": "thin",
   "trip": "AG",
   "iso": "by",
