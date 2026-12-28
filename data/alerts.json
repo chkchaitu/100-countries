@@ -846,6 +846,37 @@
         "https://mofa.gov.bs/ebola-bundibugyo-virus-disease-in-the-democratic-republic-of-the-congo-surrounding-countries/",
         "https://www.gov.uk/foreign-travel-advice/the-bahamas/entry-requirements"
       ]
+    },
+    {
+      "id": "saudi-arabia-tourist-visa-rules-dec-2026",
+      "country": "Saudi Arabia",
+      "type": "entry",
+      "severity": "medium",
+      "title": "Saudi Arabia extends single-entry tourist stays to 90 days and revises eligibility",
+      "summary": "From 25 December 2026, a single-entry Saudi tourist visa is valid for three months and allows a stay of 90 days. A multiple-entry visa is valid for one year and allows 90 days total. The revised rules cover holders of valid US, UK or Schengen visit visas and qualifying US, UK, EU or Schengen residence permits. The new text does not state a prior-use requirement for those visit visas. It also covers Gulf Cooperation Council residents whose permits are valid for at least three months, and no longer lists a profession requirement. The regulation does not add Indian passport holders as a group to the direct eVisa list. Separate conditions apply to the routes for credit card holders, event ticket holders and tourism packages; those conditions and how the revised rules are applied at check-in or on arrival have not been verified.",
+      "since": "2026-12-25",
+      "until": "",
+      "lastChecked": "2026-12-28",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4002689",
+        "https://www.uqn.gov.sa/decisions-and-regulations/4002688"
+      ]
+    },
+    {
+      "id": "south-korea-premium-card-visa-documents-2027",
+      "country": "South Korea",
+      "type": "entry",
+      "severity": "medium",
+      "title": "South Korea visa centre waives bank statements and tax returns for three eligible cards",
+      "summary": "From 4 January 2027, the Korea Visa Application Centre serving the New Delhi embassy jurisdiction says short-term visa applicants holding HDFC Bank Infinia, ICICI Bank Emeralde or SBI Aurum can omit bank statements and income tax returns. Applicants must file in person, submit three months of credit card statements, attach copies of both sides of the card with the security code masked, and pay the visa fee with that card. The notice does not specify which Emeralde variants qualify. This exemption has not been verified for other Korean consular jurisdictions in India.",
+      "since": "2027-01-04",
+      "until": "",
+      "lastChecked": "2026-12-28",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.visaforkorea-id.com/"
+      ]
     }
   ]
 }
