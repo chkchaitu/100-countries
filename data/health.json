@@ -267,16 +267,19 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "CDC notes dengue risk"
+   "CDC notes dengue risk",
+   "Bhutan’s Ministry of Health says WHO certified malaria elimination on 16 December 2026."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bhutan"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bhutan",
+   "https://moh.gov.bt/events/bhutan-achieves-who-certification-of-malaria-elimination",
+   "https://bhutan.travel/faqs"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-29",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
-   "Whether the destination applies any extra health declaration or insurance rule is not verified"
+   "WHO International Health Regulations country list not independently read for the yellow fever entry rule. CDC says no yellow fever vaccine is required.",
+   "Any separate health declaration requirements remain unverified."
   ]
  },
  {
@@ -3619,15 +3622,15 @@
  {
   "country": "Bolivia",
   "yellowFever": {
-   "entryRule": "CDC states vaccine is required for all arriving travellers aged 1 year and older (UNVERIFIED against Bolivian ministry, which may limit this to those from risk countries). Carry a certificate to be safe",
+   "entryRule": "UNVERIFIED for travellers arriving from India. CDC says proof is required for all arrivals aged 1 year and older; UK travel advice says it is required when arriving from a yellow fever risk country. Bolivia's health ministry guide calls vaccination mandatory but does not spell out the current India-specific rule. The New Delhi embassy lists a certificate for visa applicants visiting high-risk endemic areas. Check with the embassy before travel.",
    "riskInCountry": "partial",
    "vaccineAdvised": "some areas"
   },
   "requiredVaccines": [
    {
     "vaccine": "Yellow fever",
-    "when": "CDC: all arriving travellers aged 1 year and older",
-    "note": "Not confirmed from a Bolivian official source; carry the certificate"
+    "when": "CDC: all arriving travellers aged 1 year and older; UK travel advice: arrivals from yellow fever risk countries.",
+    "note": "The current border requirement for an itinerary from India is UNVERIFIED. Confirm with the Bolivian Embassy in New Delhi."
    }
   ],
   "recommendedVaccines": [
@@ -3639,17 +3642,21 @@
   ],
   "malaria": "some areas",
   "otherHealth": [
-   "CDC malaria areas: all areas below 2,500 m; none in La Paz",
+   "CDC malaria areas: all areas below 2,500 m; none in La Paz city.",
+   "PAHO's 10 December 2026 yellow fever alert reports five confirmed cases in Bolivia in 2026 through epidemiological week 47; the most recent onset reported was 16 April.",
    "Dengue travel notice (CDC, updated October 02, 2026)"
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
+   "https://www.minsalud.gob.bo/component/jdownloads?task=download.send&id=104%3Aguia-de-salud-del-viajero&catid=4&Itemid=689",
+   "https://www.gov.uk/foreign-travel-advice/bolivia/entry-requirements",
+   "https://embajadas.cancilleria.gob.bo/india/visas/",
+   "https://www.paho.org/sites/default/files/2026/12/10dec2026pheyellowfeveralertfinalen.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-29",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only",
-   "Bolivia entry rule for travellers from India not confirmed from a Bolivian official source"
+   "Current yellow fever border rule and transit exceptions for travellers from India; government sources differ on scope. The embassy's visa checklist is not a border rule."
   ]
  },
  {
@@ -4310,15 +4317,19 @@
   "malaria": "none",
   "otherHealth": [
    "CDC notes dengue, Zika and New World screwworm risk",
-   "CDC global measles notice: be fully vaccinated with MMR"
+   "CDC global measles notice: be fully vaccinated with MMR",
+   "WHO certified Belize malaria-free in June 2023."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/belize"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/belize",
+   "https://www.who.int/news/item/21-06-2023-belize-certified-malaria-free-by-who",
+   "https://www.who.int/docs/default-source/documents/emergencies/travel-advice/yellow-fever-vaccination-requirements-country-list-2020-en.pdf",
+   "https://travel.gc.ca/destinations/belize"
   ],
-  "lastChecked": "2026-11-06",
+  "lastChecked": "2026-12-29",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC yellow fever table dated April 23, 2025)"
+   "CDC and Canada say no yellow fever certificate is required. WHO’s 2020 table lists a certificate for arrivals from or airport transit through risk countries. Direct arrivals from India do not trigger either rule; current practice after a risk-country stop is UNVERIFIED. The Belize health ministry’s current entry rule was not found."
   ]
  },
  {
@@ -4655,7 +4666,7 @@
  {
   "country": "Benin",
   "yellowFever": {
-   "entryRule": "Required for all travellers (age 9 months or older), including those arriving directly from India",
+   "entryRule": "CDC lists a yellow fever certificate as required for all arrivals aged 9 months or older, including direct arrivals from India. Benin’s September 2026 health notice says routine vaccination-card checks stopped at air, sea and land entry points. Carry the certificate; the notice does not establish that the underlying requirement was repealed.",
    "riskInCountry": "yes",
    "vaccineAdvised": "yes"
   },
@@ -4663,7 +4674,7 @@
    {
     "vaccine": "Yellow fever",
     "when": "Entry to the country, age 9 months or older",
-    "note": "CDC lists the certificate as required for all arriving travellers, including those coming directly from India"
+    "note": "CDC lists the certificate as required; Benin’s September 2026 notice says routine card checks stopped."
    }
   ],
   "recommendedVaccines": [
@@ -4678,17 +4689,20 @@
   ],
   "malaria": "widespread (all areas; prophylaxis advised)",
   "otherHealth": [
-   "CDC Level 2 notice (Sept 23, 2026): circulating poliovirus, be up to date on polio vaccine",
+   "CDC Level 2 notice (December 9, 2026) still lists circulating poliovirus in Benin. Be up to date on polio vaccination.",
    "CDC global measles notice: be fully vaccinated with MMR",
    "CDC notes dengue risk"
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/benin"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/benin",
+   "https://evisa.bj/articles/yellow-fever-vaccination-card-checks-at-points-of-entry-into-benin/0225cd59-9365-4534-94ee-c1e3cdc996c7",
+   "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+   "https://www.who.int/docs/default-source/documents/emergencies/travel-advice/yellow-fever-vaccination-requirements-country-list-2020-en.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-29",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC yellow fever table dated April 23, 2025)"
+   "CDC and WHO list a certificate requirement. Benin’s September 2026 notice says card checks stopped, but whether the underlying legal requirement changed is UNVERIFIED."
   ]
  },
  {

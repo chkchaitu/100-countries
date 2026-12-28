@@ -309,23 +309,28 @@
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Not found.",
+   "visaNeeded": "no",
+   "rule": "Indian citizens who clear immigration use Bhutan's ordinary entry rules. No visa is required, but an entry permit and the Sustainable Development Fee normally apply. No separate landside transit scheme has been verified.",
    "maxHours": "UNVERIFIED",
    "scheme": "UNVERIFIED"
   },
   "easedBy": [],
-  "landTransit": "Not applicable",
+  "landTransit": "Ordinary entry rules apply if you cross the border. The Indian consulate says Phuentsholing-only day visitors can use a registered QR code and ID instead of a permit; this is not a through-transit scheme.",
   "howToGet": "Not applicable",
   "fee": "UNVERIFIED",
   "warnings": [
-   "No published transit rule found; treat as needing the entry rule for Indians"
+   "Paro airside transit remains UNVERIFIED. Confirm whether you will clear immigration before booking."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://bhutan.travel/visa",
+   "https://www.cgiphuentsholing.gov.in/page/guidelines-for-indians-visiting-bhutan",
+   "https://boi.gov.in/boi/contents/travelling-abroad/indian-citizens/entry-to-bhutan"
+  ],
+  "lastChecked": "2026-12-29",
+  "confidence": "partial",
   "unverified": [
-   "Everything: no source opened"
+   "Paro airside transit availability, rule and maximum connection time",
+   "Any separate landside transit waiver, duration or fee"
   ]
  },
  {
@@ -4471,28 +4476,28 @@
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Not confirmed; check the entry visa rule for Indian citizens and ask the airline (Timatic) before booking.",
-   "maxHours": "UNVERIFIED",
-   "scheme": "UNVERIFIED"
+   "visaNeeded": "conditional",
+   "rule": "Bolivia publishes a landside transit visa for travellers entering on their way to a third country. Confirm with the New Delhi embassy whether the transit visa or an ordinary entry visa is appropriate for your Indian passport and itinerary.",
+   "maxHours": "15 calendar days (visa validity)",
+   "scheme": "Bolivian transit visa, valid for up to 15 calendar days"
   },
   "easedBy": [],
-  "landTransit": "Not applicable",
-  "howToGet": "Not applicable",
-  "fee": "UNVERIFIED",
+  "landTransit": "If you enter Bolivia on the way to a third country, ask the Bolivian Embassy in New Delhi whether its transit visa applies to your land itinerary.",
+  "howToGet": "Contact the Bolivian Embassy in New Delhi. It lists a sworn visa application, passport valid for at least 6 months and tickets to a third country.",
+  "fee": "Free under the New Delhi consular tariff, item V-6.",
   "warnings": [
-   "Rules could not be confirmed from an official source; confirm with the embassy and your airline before booking.",
-   "Avoid separate tickets, as you may have to enter the country to re-check baggage."
+   "The airside rule and any exceptions for Indian passport holders are UNVERIFIED; confirm with the embassy and airline before booking.",
+   "Avoid separate tickets if you cannot confirm whether you must clear immigration to re-check baggage."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://embajadas.cancilleria.gob.bo/india/visas/",
+   "https://embajadas.cancilleria.gob.bo/india/arancel-consular/"
+  ],
+  "lastChecked": "2026-12-29",
+  "confidence": "partial",
   "unverified": [
-   "airside rule",
-   "landside rule",
-   "time limits",
-   "fee",
-   "easing visas"
+   "Airside rule and time limit",
+   "Exemptions and specific applicability to Indian airport or land connections"
   ]
  },
  {
@@ -5148,14 +5153,14 @@
   "fee": "UNVERIFIED",
   "warnings": [
    "Belize is rarely a connection point from India; plan on a visa unless you hold a waiver visa.",
-   "The waiver also covers a multiple entry Schengen visa, which this list could not map to the spec's code set, so it is not in easedBy.",
    "Do not rely on aggregator claims of free airside transit."
   ],
   "sources": [
    "https://immigration.gov.bz/visa/visa-who-qualify/",
-   "https://immigration.gov.bz/visa/visa-requirements/"
+   "https://immigration.gov.bz/visa/visa-requirements/",
+   "https://www.mea.gov.in/vffin"
   ],
-  "lastChecked": "2026-11-06",
+  "lastChecked": "2026-12-29",
   "confidence": "partial",
   "unverified": [
    "Airside transit without entry",
@@ -5500,27 +5505,29 @@
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "No published transit rule found; treat as needing the entry visa rule for Indian citizens. Check the entry visa requirement before planning a city stay.",
+   "visaNeeded": "yes",
+   "rule": "If you pass immigration and enter Benin, follow the ordinary entry rule for Indian passport holders and obtain an e-visa before travel. No separate landside transit waiver was verified.",
    "maxHours": "UNVERIFIED",
    "scheme": "UNVERIFIED"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Not applicable",
+  "howToGet": "For a connection that requires entry into Benin, apply for the entry e-visa at evisa.bj. A separate transit visa route is UNVERIFIED.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Aggregator pages are the only source; confirm with the Benin embassy or official e-visa portal.",
-   "Benin is a rare connection from India."
+   "For a domestic transfer, airport exit or separate-ticket baggage collection, ask the carrier whether you will pass immigration. The airside rule for Indian passports is UNVERIFIED."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://www.mea.gov.in/vffin",
+   "https://evisa.bj/"
+  ],
+  "lastChecked": "2026-12-29",
+  "confidence": "partial",
   "unverified": [
-   "Airside transit rule for Indian passport holders",
+   "Pure airside transit rule for Indian passport holders",
    "Maximum airside hours",
-   "Transit visa fee",
-   "Official application route"
+   "Transit-specific visa or fee",
+   "Any separate landside transit waiver"
   ]
  },
  {

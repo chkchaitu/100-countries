@@ -6361,7 +6361,7 @@
  {
   "country": "Belize",
   "route": "embassy",
-  "summary": "Indian nationals are listed as needing a visa for Belize. Apply at the nearest Belizean diplomatic or consular mission with the visa form, passport, flight itinerary, employment letter and six months of bank statements. No Belize mission in India was found, so confirm with the Belize immigration ministry which mission handles Indian applicants.",
+  "summary": "Indian ordinary passport holders who do not qualify for the up-to-30-day entry waiver must apply at the nearest Belizean diplomatic or consular mission with the visa form, passport, flight itinerary, employment letter and six months of bank statements. Which mission accepts applications from India remains UNVERIFIED.",
   "applyLinks": [
    {
     "label": "How to apply for a Belize visa",
@@ -6430,7 +6430,7 @@
   "centres": "UNVERIFIED. The Belize immigration page says apply at the nearest Belizean diplomatic or consular mission; no mission in India was found.",
   "warnings": [
    "The fee for Indian nationals is much higher than for most nationalities.",
-   "A US visitor visa or US permanent residence may exempt you from the fees (fees page note, which says the fees do not apply to US residents or US visitor visa holders); check the entry rule with Belize immigration.",
+   "For visits up to 30 days, a valid multiple-entry US, Canadian or Schengen visa or a valid US or Canadian Permanent Resident Card waives the Belize entry visa. The fee page separately says fees do not apply to US permanent residents and US visitor visa holders; that wording does not expand the entry waiver.",
    "Visa stay is 30 days from entry; longer needs an extension in Belize.",
    "Check which mission accepts applications from India before sending documents."
   ],
@@ -6438,7 +6438,7 @@
    "Which Belize mission serves applicants in India",
    "Processing time",
    "Photo rules",
-   "Exact rule for Indians holding a US visa"
+   "Biometrics"
   ],
   "sources": [
    "https://immigration.gov.bz/visa/visa-how-to-apply/",
@@ -6446,81 +6446,106 @@
    "https://immigration.gov.bz/visa/visa-fees/",
    "https://immigration.gov.bz/visa/visa-who-qualify/"
   ],
-  "lastChecked": "2026-11-06",
+  "lastChecked": "2026-12-29",
   "confidence": "partial"
  },
  {
   "country": "Benin",
   "route": "online",
-  "summary": "Apply online for the Benin e-visa on the official platform evisa.bj before travel, upload your passport and photo, and pay online. Print the approval and carry it with your passport and yellow fever certificate. Fees and exact document list were not readable on the official page (JavaScript form), so check them on the 'costs' page of the portal.",
+  "summary": "Start your application on evisa.bj with your email address, passport number and expiry date. Follow the confirmation email, complete the personal, visa, travel and passport sections, then pay online. Use the reference number to track your application. Required uploads and photo specifications remain UNVERIFIED.",
   "applyLinks": [
    {
     "label": "Apply for the Benin e-visa (official portal)",
     "url": "https://evisa.bj/"
+   },
+   {
+    "label": "Benin e-visa application steps",
+    "url": "https://evisa.bj/comment-ca-marche"
+   },
+   {
+    "label": "Benin e-visa FAQ",
+    "url": "https://evisa.bj/foire-aux-questions"
+   },
+   {
+    "label": "Official Benin e-visa fees",
+    "url": "https://evisa.bj/articles/costs-of-entry-visas-to-benin/8c948600-ca08-443e-bac9-33aae6583b54"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid for at least 6 months and with a blank page (stated by secondary sites, UNVERIFIED on the official page)"
+    "note": "The application starts with your passport number and expiry date. Minimum remaining validity and blank-page rules are UNVERIFIED."
    },
    {
-    "item": "Digital passport photo",
-    "note": "Uploaded in the online form"
+    "item": "Email address",
+    "note": "Confirm your email address and follow the confirmation link to complete the application."
    },
    {
-    "item": "Scan of passport data page",
-    "note": "Uploaded online"
-   },
-   {
-    "item": "Return or onward ticket and accommodation details",
-    "note": "Usually asked, UNVERIFIED"
+    "item": "Personal, visa, travel and passport details",
+    "note": "The official guide lists these four parts of the form. Required uploads, including a photo or passport scan, are UNVERIFIED."
    },
    {
     "item": "Yellow fever vaccination certificate",
-    "note": "Portal carries a notice about yellow fever card checks at entry; read it before travel"
+    "note": "Carry it for travel. The September 2026 Benin notice says routine card checks stopped; CDC still lists an entry requirement."
    }
   ],
   "photo": {
    "size": "UNVERIFIED",
    "background": "UNVERIFIED",
    "format": "UNVERIFIED",
-   "notes": "Digital upload in the e-visa form; rules not readable on the official page",
+   "notes": "Whether a photo upload is required, and the specifications, are UNVERIFIED.",
    "status": "unverified"
   },
   "fee": "Official evisa.bj costs page (read 2026-11-06, article dated 2020): applying yourself 30 days single entry 50 EUR, 30 days multiple 75 EUR, 90 days multiple 100 EUR; through an embassy 60, 85 and 110 EUR. Not confirmed as Indian-specific, but the page lists one price for all applicants.",
-  "processing": "UNVERIFIED (secondary sites say 1 to 2 business days)",
-  "applyEarly": "UNVERIFIED",
+  "processing": "1 to 96 hours, according to the official e-visa FAQ.",
+  "applyEarly": "Apply at least 7 days before entry, and no more than 90 days before entry, according to the official e-visa FAQ.",
   "biometrics": "No visit to a centre in India for the e-visa. Secondary sources say biometrics may be taken on arrival in Benin, UNVERIFIED",
-  "centres": "Not applicable (online). UNVERIFIED whether Benin has a mission in India",
+  "centres": "Self-service applications are online. India’s MEA says Benin reopened its resident embassy in New Delhi in May 2025. Whether the embassy accepts in-person e-visa applications is UNVERIFIED.",
   "warnings": [
    "Use only evisa.bj. Sites such as beninevisa.com and benin-visa.com say they are not affiliated with the government and add service fees.",
-   "Carry your yellow fever certificate; the official portal flags checks at entry points.",
-   "Apply well before the flight and keep a printed copy of the approval."
+   "Carry your yellow fever certificate. CDC lists it as required from age 9 months, but Benin’s September 2026 notice says routine card checks at entry stopped.",
+   "Apply at least 7 days before entry and keep a printed copy of the approval."
   ],
   "unverified": [
-   "Processing time",
-   "Photo rules",
-   "Full document list",
+   "Photo requirement and specifications",
+   "Required uploads and full document list",
+   "Minimum passport validity and blank pages",
    "Biometrics on arrival",
-   "Mission in India"
+   "In-person application services at the New Delhi embassy"
   ],
   "sources": [
    "https://evisa.bj/",
-   "https://evisa.bj/articles/costs-of-entry-visas-to-benin/8c948600-ca08-443e-bac9-33aae6583b54"
+   "https://evisa.bj/articles/costs-of-entry-visas-to-benin/8c948600-ca08-443e-bac9-33aae6583b54",
+   "https://evisa.bj/comment-ca-marche",
+   "https://evisa.bj/foire-aux-questions",
+   "https://www.mea.gov.in/Portal/ForeignRelation/India-Benin26new.pdf",
+   "https://evisa.bj/articles/yellow-fever-vaccination-card-checks-at-points-of-entry-into-benin/0225cd59-9365-4534-94ee-c1e3cdc996c7",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/benin"
   ],
-  "lastChecked": "2026-11-06",
-  "confidence": "thin"
+  "lastChecked": "2026-12-29",
+  "confidence": "partial"
  },
  {
   "country": "Bolivia",
   "route": "embassy",
-  "summary": "Indian citizens need a visa for Bolivia. Bolivia runs an official online visa request system at visas.cancilleria.gob.bo; start there to file the request and see which Bolivian mission handles it. Bolivia has no clearly confirmed embassy in India, so applicants usually go through a Bolivian mission abroad, which must be confirmed before you plan.",
+  "summary": "Indian ordinary passport holders need a tourist visa. Contact the Bolivian Embassy in New Delhi to confirm how to submit the application. The embassy links to the Foreign Ministry's online visa request system. Do not treat submission as an issued visa.",
   "applyLinks": [
+   {
+    "label": "Bolivian Embassy in New Delhi: visa requirements",
+    "url": "https://embajadas.cancilleria.gob.bo/india/visas/"
+   },
    {
     "label": "Bolivia online visa request system (Foreign Ministry)",
     "url": "https://visas.cancilleria.gob.bo/#/"
+   },
+   {
+    "label": "Bolivian Embassy in New Delhi: consular contacts",
+    "url": "https://embajadas.cancilleria.gob.bo/india/contactos/"
+   },
+   {
+    "label": "Bolivian Embassy in New Delhi: consular tariff",
+    "url": "https://embajadas.cancilleria.gob.bo/india/arancel-consular/"
    },
    {
     "label": "Bolivia Foreign Ministry home page",
@@ -6531,60 +6556,69 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid at least 6 months (secondary sources, UNVERIFIED)"
+    "note": "Valid for at least 6 months."
    },
    {
-    "item": "Passport photo",
-    "note": "Recent, colour"
+    "item": "Sworn visa application form",
+    "note": "Use the Foreign Ministry visa request system linked by the embassy."
    },
    {
-    "item": "Return ticket and hotel booking or invitation letter",
-    "note": "Usually asked"
+    "item": "Recent passport photo",
+    "note": "4 x 4, red background. The embassy does not specify units or digital file format on this page."
    },
    {
-    "item": "Bank statements or proof of funds",
-    "note": "Usually asked"
+    "item": "Travel itinerary or return tickets",
+    "note": "The New Delhi embassy lists either."
+   },
+   {
+    "item": "Hotel reservation or registered invitation letter",
+    "note": "If using an invitation, it must come from a legal resident of Bolivia and be registered and authorised by DIGEMIG."
+   },
+   {
+    "item": "Proof of funds",
+    "note": "Bank statement, credit card, or both."
    },
    {
     "item": "Yellow fever vaccination certificate",
-    "note": "Often required, especially for tropical areas"
-   },
-   {
-    "item": "Travel insurance",
-    "note": "Sometimes asked"
+    "note": "The embassy lists this for visa applicants visiting high-risk endemic areas. Check the separate border health rule with the embassy."
    }
   ],
   "photo": {
-   "size": "UNVERIFIED",
-   "background": "UNVERIFIED",
+   "size": "4 x 4 (units not stated)",
+   "background": "Red",
    "format": "UNVERIFIED",
-   "notes": "Not readable; the visa system page needs JavaScript",
-   "status": "unverified"
+   "notes": "Recent photo. The New Delhi embassy does not state the number of copies or digital file specifications.",
+   "status": "partial"
   },
-  "fee": "UNVERIFIED (secondary sites quote about USD 30 for embassy visa; not confirmed)",
+  "fee": "UNVERIFIED for Indian passport holders. New Delhi tariff V-2 lists USD 30 for a tourist visa subject to reciprocity, with no India-specific rate stated. Confirm what you will pay before submitting.",
   "processing": "UNVERIFIED",
   "applyEarly": "UNVERIFIED",
   "biometrics": "UNVERIFIED",
-  "centres": "UNVERIFIED. No Bolivian mission in India was confirmed on an official page",
+  "centres": "Consular section, Embassy of Bolivia, New Delhi. Check the official contacts page and ask how to submit.",
   "warnings": [
-   "India is listed by Bolivian embassy sites among countries needing a visa applied for in advance at a mission, so do not count on a visa at the border.",
-   "Confirm which Bolivian embassy accepts Indian applicants before booking flights.",
-   "Complete the free SIGEMIG pre-registration on the Bolivian migration site if still required (secondary source)."
+   "The Foreign Ministry lists India in Group II. Apply before travel; current availability of a visa on arrival is UNVERIFIED.",
+   "Confirm the fee, appointment and submission process with the Embassy of Bolivia in New Delhi before booking.",
+   "Whether SIGEMIG pre-registration is required for Indian visitors is UNVERIFIED."
   ],
   "unverified": [
-   "Fee",
-   "Processing",
-   "Photo rules",
-   "Document list",
-   "Which mission covers India",
-   "Biometrics"
+   "Exact fee for Indian passports",
+   "Processing time and application lead time",
+   "Photo units, copy count and digital format",
+   "Appointment and submission procedure",
+   "Biometrics",
+   "SIGEMIG requirement for Indian visitors"
   ],
   "sources": [
    "https://visas.cancilleria.gob.bo/#/",
-   "https://cancilleria.gob.bo/mre/"
+   "https://cancilleria.gob.bo/mre/",
+   "https://embajadas.cancilleria.gob.bo/india/",
+   "https://embajadas.cancilleria.gob.bo/india/contactos/",
+   "https://embajadas.cancilleria.gob.bo/india/visas/",
+   "https://embajadas.cancilleria.gob.bo/india/arancel-consular/",
+   "https://cancilleria.gob.bo/mre/wp-content/uploads/2026/12/Visas-002.jpg"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-29",
+  "confidence": "partial"
  },
  {
   "country": "Bosnia and Herz.",
@@ -13824,9 +13858,9 @@
    "status": "unverified"
   },
   "centres": "Not applicable",
-  "lastChecked": "2026-11-06",
+  "lastChecked": "2026-12-29",
   "country": "Bhutan",
-  "summary": "Indians do not need a visa for Bhutan; you need a free entry permit instead. Apply online on the Bhutan immigration portal before travel, or at the point of entry (Paro airport or Phuentsholing land border), carrying a valid passport (6 months validity) or Voter ID card. A Sustainable Development Fee is paid per night of stay.",
+  "summary": "Indians do not need a visa for Bhutan; you need a free entry permit instead. Apply online on the Bhutan immigration portal before travel, or at the point of entry (Paro airport or Phuentsholing land border), carrying a valid passport (6 months validity) or Voter ID card. A Sustainable Development Fee is paid per night of stay. Phuentsholing-only day visitors can use the pedestrian terminal with advance online registration, a QR code and ID instead of an entry permit.",
   "applyLinks": [
    {
     "label": "Official Bhutan visa and permit page (Indian visitors section)",
@@ -13856,7 +13890,7 @@
    },
    {
     "item": "Travel insurance",
-    "note": "Consulate says tourists should have it for the whole trip; can be bought at the Phuentsholing pedestrian terminal"
+    "note": "Bhutan Tourism says insurance has not been mandatory since 23 April 2024, but strongly recommends it. The Indian consulate also recommends it and says it can be bought at the Phuentsholing pedestrian terminal."
    },
    {
     "item": "Department of Tourism certified accommodation, and a tour guide",
@@ -13867,12 +13901,12 @@
     "note": "Paid when the permit is applied for, online or in person"
    }
   ],
-  "fee": "Entry permit: no fee payable in advance (bhutan.travel). Sustainable Development Fee for Indians: INR 1,200 per person per night (children 6 to 12: INR 600, under 6: free), confirmed by the Indian consulate in Phuentsholing and bhutan.travel FAQ. 24 hour visits to Samtse, Phuentsholing, Gelephu and Samdrup Jongkhar border towns are SDF free until August 2027.",
+  "fee": "Entry permit: no fee payable in advance. Sustainable Development Fee: INR 1,200 per person per night; INR 600 for children aged 6 to 11; free for children under 6. Visits of up to 24 hours within the designated zones of Samtse, Phuentsholing, Gelephu and Samdrup Jongkhar are exempt from the fee until August 2027.",
   "processing": "Reviewed online; bhutan.travel says visa applications are reviewed within 5 working days (permits for Indians not stated separately)",
   "applyEarly": "Apply online before travel to avoid queues at the border; exact lead time UNVERIFIED",
   "biometrics": "UNVERIFIED",
   "warnings": [
-   "Not a visa but a mandatory permit: you cannot enter Bhutan without it.",
+   "Apply for an entry permit unless a local exception applies. The Indian consulate says Phuentsholing-only day visitors can use the pedestrian terminal with advance online registration, a QR code and ID instead of an entry permit.",
    "The Royal Consulate in Kolkata does not issue permits; only the Department of Immigration in Bhutan does.",
    "Waiting at the border can be long when many people apply at once.",
    "The SDF amount and its end date can change; confirm on immi.gov.bt or bhutan.travel before booking."
