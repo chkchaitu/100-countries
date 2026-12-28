@@ -674,16 +674,19 @@
    }
   ],
   "cautions": [
-   "Indians pay a Sustainable Development Fee of about ₹1,200 a night and need a permit",
-   "Jun to Aug monsoon: leeches and landslides",
+   "Indians normally need an entry permit and pay a Sustainable Development Fee of INR 1,200 per night. A 24-hour fee waiver applies inside four designated border-town zones until August 2027.",
+   "A certified guide is required to visit monuments and dzongs. Some charge an entry fee payable on arrival.",
+   "Monsoon rains can trigger landslides and close roads. The rains mainly affect southern Bhutan from late June or July into September.",
    "Paro Tsechu and Thimphu Tshechu are busy"
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Bhutan"
+   "https://en.wikipedia.org/wiki/Bhutan",
+   "https://bhutan.travel/faqs",
+   "https://www.gov.uk/foreign-travel-advice/bhutan/safety-and-security"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-29",
+  "confidence": "partial",
   "iso": "bt",
   "currency": {
    "name": "Bhutanese ngultrum",
@@ -9290,8 +9293,8 @@
   ],
   "cautions": [
    "Altitude sickness: La Paz is 3,600 m and Uyuni region over 3,600 m; acclimatise and consider medication",
-   "Fuel, road blockades and strikes can disrupt buses and flights; keep buffer days; fake police and express kidnapping scams reported in cities",
-   "Yellow fever vaccine and malaria care for lowlands; India MEA advisory not checked (UNVERIFIED)"
+   "Fuel shortages, road blockades and strikes can disrupt transport. The UK FCDO advises against all but essential travel to Chapare, including Villa Tunari and highways 4 and 24 through Chapare. It also reports an ongoing strike affecting intercity transport. Scams involving fake police and express kidnapping have been reported in cities.",
+   "Yellow fever risk and malaria precautions apply in some lowland areas; no India-specific advisory was confirmed."
   ],
   "neighbours": [
    "Peru",
@@ -9302,10 +9305,11 @@
   ],
   "sources": [
    "https://www.bolivianlife.com/travel-tips/bolivia-entry-requirements-visa-sigemig-yellow-fever",
-   "https://lovebolivia.com/bolivia-visa-requirements-2026-by-nationality/"
+   "https://lovebolivia.com/bolivia-visa-requirements-2026-by-nationality/",
+   "https://www.gov.uk/foreign-travel-advice/bolivia"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-29",
+  "confidence": "partial",
   "trip": "AF",
   "iso": "bo",
   "currency": {
@@ -10903,8 +10907,8 @@
    },
    {
     "name": "Caracol",
-    "note": "Largest Maya site in Belize in Chiquibul forest",
-    "fee": "About BZD 15 to 20 (Rs 650 to 850), UNVERIFIED"
+    "note": "Largest Maya site in Belize in Chiquibul forest; open daily 8 am to 5 pm, last tour at 2 pm",
+    "fee": "BZD 25 for a non-resident adult"
    },
    {
     "name": "Actun Tunichil Muknal",
@@ -10913,8 +10917,8 @@
    },
    {
     "name": "Xunantunich and San Ignacio",
-    "note": "Maya temple and Cayo adventure base",
-    "fee": "UNVERIFIED"
+    "note": "Maya temple and Cayo adventure base; Xunantunich opens daily 8 am to 5 pm",
+    "fee": "BZD 25 for a non-resident adult at Xunantunich"
    },
    {
     "name": "Placencia and Hopkins",
@@ -10948,8 +10952,8 @@
    "Garifuna drumming in Hopkins"
   ],
   "cautions": [
-   "Costs are high for Asia travellers, and the repatriation fee is large for Indians",
-   "Petty crime and some violent crime in Belize City south side",
+   "Costs can be high for travellers from India; the reported separate repatriation fee for Indians is UNVERIFIED",
+   "Canada advises against non-essential travel to Southside Belize City, south of Haulover Creek, due to gang and drug-related violence",
    "Hurricane season June to November"
   ],
   "neighbours": [
@@ -10958,10 +10962,14 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Belize",
-   "https://belize.org"
+   "https://belize.org",
+   "https://ticketing.nichbelize.org/product/caracol/",
+   "https://ticketing.nichbelize.org/product/xunantunich/",
+   "https://travel.gc.ca/destinations/belize",
+   "https://immigration.gov.bz/visa/visa-fees/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-29",
+  "confidence": "partial",
   "trip": "AD",
   "iso": "bz",
   "currency": {
@@ -11884,7 +11892,7 @@
    "Walk the Slave Route in Ouidah"
   ],
   "cautions": [
-   "The far north near Burkina Faso and Niger borders has terrorism risk; check the MEA and other advisories before visiting Pendjari and W national parks",
+   "The UK FCDO advises against all travel to Pendjari National Park and adjacent hunting grounds, Parc du W and specified northern border areas due to terrorism and kidnapping.",
    "Malaria is common: take prophylaxis and carry a yellow fever certificate",
    "Carry the printed e-visa; motorbike taxis are a main road-accident risk"
   ],
@@ -11896,10 +11904,11 @@
   ],
   "sources": [
    "https://evisa.bj/",
-   "https://evisa.bj/articles/yellow-fever-vaccination-card-checks-at-points-of-entry-into-benin/0225cd59-9365-4534-94ee-c1e3cdc996c7"
+   "https://evisa.bj/articles/yellow-fever-vaccination-card-checks-at-points-of-entry-into-benin/0225cd59-9365-4534-94ee-c1e3cdc996c7",
+   "https://www.gov.uk/foreign-travel-advice/benin"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-29",
+  "confidence": "partial",
   "trip": "T",
   "iso": "bj",
   "currency": {

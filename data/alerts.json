@@ -1,6 +1,6 @@
 {
   "about": "Active travel alerts for an Indian passport holder: airline suspensions, Indian embassy or MEA advisories, entry restrictions and closures. An alert stays listed until it is lifted. sourceLevel is official (official page read) or news (reported by news, official page not read yet).",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-29",
   "alerts": [
     {
       "id": "saudi-arabia-air-india-suspension",
@@ -876,6 +876,21 @@
       "sourceLevel": "official",
       "sources": [
         "https://www.visaforkorea-id.com/"
+      ]
+    },
+    {
+      "id": "bolivia-intercity-transport-strike-december-2026",
+      "country": "Bolivia",
+      "type": "advisory",
+      "severity": "medium",
+      "title": "Public transport strike may disrupt intercity travel in Bolivia",
+      "summary": "The UK Foreign, Commonwealth and Development Office says an ongoing public transport strike may disrupt travel between Bolivian cities. Taxis are still operating. Some bus tickets marked condicionado do not guarantee arrival at the destination. The advisory says to allow extra time and not attempt to cross roadblocks. This is general travel disruption, not a restriction on Indian passport holders.",
+      "since": "2026-12-02",
+      "until": "",
+      "lastChecked": "2026-12-29",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.gov.uk/foreign-travel-advice/bolivia"
       ]
     }
   ]
