@@ -892,6 +892,37 @@
       "sources": [
         "https://www.gov.uk/foreign-travel-advice/bolivia"
       ]
+    },
+    {
+      "id": "bangladesh-mea-security-advisory-dec-2026",
+      "country": "Bangladesh",
+      "type": "advisory",
+      "severity": "high",
+      "title": "India advises its nationals in Bangladesh to limit movement and avoid protests",
+      "summary": "On 28 December 2026, India’s Ministry of External Affairs advised Indian nationals in Bangladesh to exercise utmost caution, limit movement, and avoid protests, crowds and non-essential travel, particularly around campuses. It advised Indian students to stay in their hostels or on campus if security worsens. The ministry also asks Indian nationals to keep travel documents up to date, monitor reliable local news and official advisories, and follow local authorities’ instructions.",
+      "since": "2026-12-28",
+      "until": "",
+      "lastChecked": "2026-12-29",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.mea.gov.in/advisories-details?80="
+      ]
+    },
+    {
+      "id": "cuba-easa-airspace-advisory-dec-2026",
+      "country": "Cuba",
+      "type": "flights",
+      "severity": "high",
+      "title": "EASA advises affected airlines to avoid Cuban airspace until 4 January",
+      "summary": "On 28 December 2026, the European Union Aviation Safety Agency advised operators covered by its bulletin not to fly in the Havana Flight Information Region at any altitude. The bulletin applies to operators subject to EU air operations rules and to EASA-authorised third-country operators when flying to, from or within the EU. It is valid until 4 January 2027 unless reviewed earlier. This is an aviation safety recommendation, not a blanket airspace closure or a change to Cuba’s entry rules.",
+      "since": "2026-12-28",
+      "until": "2027-01-04",
+      "lastChecked": "2026-12-29",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.easa.europa.eu/en/node/144756",
+        "https://www.easa.europa.eu/conflict-zone-node-export/144756"
+      ]
     }
   ]
 }
