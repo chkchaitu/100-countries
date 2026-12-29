@@ -923,6 +923,21 @@
         "https://www.easa.europa.eu/en/node/144756",
         "https://www.easa.europa.eu/conflict-zone-node-export/144756"
       ]
+    },
+    {
+      "id": "cuba-indian-embassy-security-advisory-dec-2026",
+      "country": "Cuba",
+      "type": "advisory",
+      "severity": "high",
+      "title": "India advises its nationals in Cuba to limit movement and avoid crowds",
+      "summary": "On 28 December 2026, the Indian Embassy in Havana advised Indian nationals in Cuba to exercise utmost caution, limit movement and avoid non-essential travel and crowded places following air strikes. The embassy asks them to keep travel documents ready and up to date, monitor reliable news and official advisories, and follow instructions from local authorities. The notice gives no end date and does not announce a change to entry rules.",
+      "since": "2026-12-28",
+      "until": "",
+      "lastChecked": "2026-12-29",
+      "sourceLevel": "official",
+      "sources": [
+        "https://eoihavana.gov.in/public-advisories.php"
+      ]
     }
   ]
 }
