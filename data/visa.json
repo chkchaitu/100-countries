@@ -18,14 +18,16 @@
       "name": "Brunei",
       "trip": "A",
       "category": "visa_required",
-      "rule": "Visa required. Apply before travel at the Brunei High Commission in New Delhi (short visit visa: INR 1,000 single entry, INR 2,500 multiple entry, processing 5 working days).",
+      "rule": "Visa required before travel from the Brunei High Commission in New Delhi. Short visit visa: INR 1,000 single entry or INR 2,500 multiple entry. Your passport must be valid at least 6 months past intended entry and have at least 6 unmarked pages. Allow at least 5 working days for processing.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
         "https://www.mfa.gov.bn/india-newdelhi/SitePages/consularservices.aspx",
-        "https://www.mfa.gov.bn/Pages/Visa-Information.aspx"
+        "https://www.mfa.gov.bn/Pages/Visa-Information.aspx",
+        "https://www.mfa.gov.bn/missions-abroad/in/consular-services",
+        "https://www.mfa.gov.bn/visa-information"
       ],
-      "lastChecked": "2026-11-08",
+      "lastChecked": "2026-12-30",
       "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
     },
     {
@@ -647,17 +649,19 @@
       "name": "Bosnia and Herzegovina",
       "trip": "FGH",
       "category": "conditional",
-      "rule": "Visa-free for up to 30 days per stay (90 in 6 months) with a valid multiple-entry Schengen/EU or US visa; otherwise visa required.",
+      "rule": "Indian ordinary passport holders generally need a visa. The Indian Embassy in Budapest lists a valid multiple-entry Schengen visa or a valid residence permit issued by a Schengen country, EU member state or the US. These documents may allow entry and transit without a separate Bosnian visa. Confirm with the Bosnian Embassy in New Delhi before relying on a US visa or a non-Schengen EU visa alone.",
       "easedBy": [
-        "US",
         "SC"
       ],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.eoibudapest.gov.in/page/visiting-bosnia-and-herzegovina-tips/",
+        "https://bhembassy.no/index.php/embassy/news/22-visas",
+        "https://sps.gov.ba/en/information-for-foreigners/entry-of-aliens-to-bih/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-30",
+      "note": "The Bosnian embassy in Norway gives a general waiver limit of 30 days and lists a broader set of visas than the India-specific notice. Confirm the exact stay limit. For a Bosnian visa application, the Service for Foreigners Affairs says passport validity must exceed visa validity by at least three months. India-specific fees and processing time are UNVERIFIED."
     },
     {
       "country": "Montenegro",
@@ -1205,14 +1209,15 @@
       "name": "Botswana",
       "trip": "M",
       "category": "evisa",
-      "rule": "e-visa, up to 3 months.",
+      "rule": "Indian ordinary passport holders need a visa before travelling. Botswana provides an official e-visa portal. Confirm the maximum tourist stay before booking.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.un.org/sites/un2.un.org/files/entry_and_visa_requirements_lldc3.pdf"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-30",
+      "note": "Botswana government guidance hosted by the UN lists India as visa-required and gives the official e-visa portal. The guidance is for a conference and does not establish a general tourist stay limit, fee, processing time or passport validity."
     },
     {
       "country": "Namibia",
@@ -1581,14 +1586,17 @@
       "name": "Brazil",
       "trip": "Q",
       "category": "visa_required",
-      "rule": "Visa required in advance for Indians, even with a US or Schengen visa.",
+      "rule": "Indian ordinary passport holders need a Brazilian visitor visa (VIVIS) before travel. The Indian Embassy advises a passport valid for at least 6 months and a return ticket. New Delhi e-consular says visa processing may take 10 to 15 business days.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.eoibrasilia.gov.in/pdf/Advisory%20for%20Indian%20Nationals%20Visiting%20Brazil.pdf",
+        "https://www2.camara.leg.br/legin/fed/lei/2017/lei-13445-24-maio-2017-784925-publicacaooriginal-152812-pl.html",
+        "https://ec-novadelhi.itamaraty.gov.br/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-30",
+      "note": "The official India-specific visa fee, third-country visa exemptions and implementation of a 10-year visitor visa remain UNVERIFIED."
     },
     {
       "country": "Chile",

@@ -1,6 +1,6 @@
 {
   "about": "Active travel alerts for an Indian passport holder: airline suspensions, Indian embassy or MEA advisories, entry restrictions and closures. An alert stays listed until it is lifted. sourceLevel is official (official page read) or news (reported by news, official page not read yet).",
-  "lastChecked": "2026-12-29",
+  "lastChecked": "2026-12-30",
   "alerts": [
     {
       "id": "saudi-arabia-air-india-suspension",
@@ -651,7 +651,7 @@
       "summary": "The Sydney Opera House Tour operator says tours are not available on 25 December 2026 or 31 December 2026. These are two separate dates, not a continuous closure, and the notice concerns tours rather than all performances or venues. Other tour dates remain subject to availability.",
       "since": "2026-12-25",
       "until": "2026-12-31",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-30",
       "sourceLevel": "official",
       "sources": [
         "https://www.sydneyoperahouse.com/tours/sydney-opera-house-tour"
@@ -887,7 +887,7 @@
       "summary": "The UK Foreign, Commonwealth and Development Office says an ongoing public transport strike may disrupt travel between Bolivian cities. Taxis are still operating. Some bus tickets marked condicionado do not guarantee arrival at the destination. The advisory says to allow extra time and not attempt to cross roadblocks. This is general travel disruption, not a restriction on Indian passport holders.",
       "since": "2026-12-02",
       "until": "",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-30",
       "sourceLevel": "official",
       "sources": [
         "https://www.gov.uk/foreign-travel-advice/bolivia"
@@ -933,10 +933,26 @@
       "summary": "On 28 December 2026, the Indian Embassy in Havana advised Indian nationals in Cuba to exercise utmost caution, limit movement and avoid non-essential travel and crowded places following air strikes. The embassy asks them to keep travel documents ready and up to date, monitor reliable news and official advisories, and follow instructions from local authorities. The notice gives no end date and does not announce a change to entry rules.",
       "since": "2026-12-28",
       "until": "",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-30",
       "sourceLevel": "official",
       "sources": [
         "https://eoihavana.gov.in/public-advisories.php"
+      ]
+    },
+    {
+      "id": "bosnia-and-herzegovina-schengen-travel-fraud",
+      "country": "Bosnia and Herz.",
+      "type": "advisory",
+      "severity": "medium",
+      "title": "Indian Embassy warns of Schengen travel and job scams via Bosnia and Herzegovina",
+      "summary": "The Indian Embassy in Budapest said some Indian nationals were detained after agents took money for promised Schengen visas, jobs or entry and encouraged them to cross from Bosnia and Herzegovina without proper documents. Permission to enter Bosnia and Herzegovina does not grant Schengen entry or work rights. The embassy asks those already in Bosnia and Herzegovina on such a promise not to attempt a crossing and to contact its consular team for help returning to India.",
+      "since": "2026-12-10",
+      "until": "",
+      "lastChecked": "2026-12-30",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.eoibudapest.gov.in/section/news/advisory-travel-fraud-and-illegal-entry-into-the-schengen-area-via-bosnia-and-herzegovina/",
+        "https://www.eoibudapest.gov.in/content/Advisory-on-BiH.pdf"
       ]
     }
   ]

@@ -144,11 +144,13 @@
    "Measles (MMR, up to date)"
   ],
   "malaria": "none",
-  "otherHealth": [],
+  "otherHealth": [
+   "CDC lists a global measles notice. International travellers should be fully vaccinated against measles."
+  ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/brunei"
   ],
-  "lastChecked": "2026-11-08",
+  "lastChecked": "2026-12-30",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
@@ -1055,7 +1057,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bosnia-and-herzegovina"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-30",
   "confidence": "partial",
   "unverified": [
    "Destination health ministry and WHO ITH country list not opened; entry rule is from the CDC Travelers' Health page (updated April 23, 2025). Insurance requirements not checked."
@@ -2094,9 +2096,10 @@
   "malaria": "some areas (Chobe incl. Chobe National Park, Ngamiland, Okavango, Francistown and North-East, Ghanzi and others; none in Gaborone; prophylaxis advised: atovaquone-proguanil, doxycycline, mefloquine or tafenoquine)",
   "otherHealth": [],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/botswana"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/botswana",
+   "https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-30",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)"
@@ -2719,7 +2722,7 @@
  {
   "country": "Brazil",
   "yellowFever": {
-   "entryRule": "Not required (CDC: vaccine is not required for entry)",
+   "entryRule": "Not required to enter Brazil. The Indian Embassy says a valid yellow fever vaccination certificate is mandatory for re-entry into India from Brazil and becomes valid 10 days after vaccination.",
    "riskInCountry": "partial",
    "vaccineAdvised": "some areas"
   },
@@ -2733,16 +2736,17 @@
    "Measles (MMR), if not fully vaccinated"
   ],
   "malaria": "some areas",
-  "otherHealth": [],
-  "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/brazil"
+  "otherHealth": [
+   "CDC lists a global measles notice. International travellers should be fully vaccinated against measles."
   ],
-  "lastChecked": "2026-10-16",
+  "sources": [
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/brazil",
+   "https://www.eoibrasilia.gov.in/pdf/Advisory%20for%20Indian%20Nationals%20Visiting%20Brazil.pdf"
+  ],
+  "lastChecked": "2026-12-30",
   "confidence": "partial",
   "unverified": [
-   "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
-   "CDC lists no entry rule for travellers from India specifically; India is not a yellow fever risk country",
-   "Brazilian health ministry not opened"
+   "Brazilian health ministry travel guidance not verified; the Indian Embassy and CDC confirm that the certificate is not required for entry into Brazil."
   ]
  },
  {
