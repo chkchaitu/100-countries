@@ -4170,7 +4170,7 @@
  {
   "country": "Brazil",
   "route": "embassy",
-  "summary": "Indians need a visitor visa and the eVisa is not open to Indian citizens (it is for US, Canada and Australia passports). Fill in the online RER form, then book an in-person appointment through the e-consular system of the Embassy of Brazil in New Delhi. Take the originals and fee payment to the appointment.",
+  "summary": "For tourism, Indian ordinary passport holders need a Brazilian visitor visa before travel. Complete the online RER form and use the e-consular system for your jurisdiction to request the service and arrange in-person document submission. Brazil has e-consular systems for both New Delhi and Mumbai.",
   "applyLinks": [
    {
     "label": "Book an appointment: Embassy of Brazil New Delhi e-consular",
@@ -4179,6 +4179,10 @@
    {
     "label": "Embassy of Brazil New Delhi: visa requirements for all visa types",
     "url": "https://www.gov.br/mre/pt-br/embaixada-nova-delhi/embassy-of-brazil-in-new-delhi/visas/visa-application-requirements-all-visas-types"
+   },
+   {
+    "label": "Consulate General of Brazil in Mumbai: e-consular",
+    "url": "https://ec-mumbai.itamaraty.gov.br/"
    }
   ],
   "formLinks": [],
@@ -4219,11 +4223,11 @@
    "notes": "Taken in the last 6 months, ICAO compliant per embassy list.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED (embassy page blocks automated checks; a secondary site says INR 8,000, not confirmed)",
-  "processing": "10 to 15 business days due to high demand (e-consular notice, 2026-10-16)",
+  "fee": "UNVERIFIED for Indian visitor visa applicants. Confirm the fee and payment method with the consular post.",
+  "processing": "New Delhi: may take 10 to 15 business days due to high demand. Mumbai: visa processing and return take 10 days from receipt of all required documents at the in-person appointment.",
   "applyEarly": "Apply early; slots are limited and may not be available at short notice (e-consular notice).",
   "biometrics": "In-person document submission at the appointment in New Delhi; fingerprints UNVERIFIED",
-  "centres": "Embassy of Brazil, New Delhi (e-consular system). A Mumbai consulate is mentioned by secondary sources only: UNVERIFIED.",
+  "centres": "Embassy of Brazil in New Delhi and Consulate General of Brazil in Mumbai, both using e-consular. Jurisdiction split UNVERIFIED.",
   "warnings": [
    "Walk-ins are no longer accepted at the counter; book first.",
    "Completing the online form is not the same as submitting.",
@@ -4231,19 +4235,21 @@
    "Leave buffer time between visa issue and travel."
   ],
   "unverified": [
-   "Fee",
-   "Photo size",
+   "Indian VIVIS fee and payment method",
+   "Full document checklist and photo dimensions",
    "Fingerprints",
-   "Yellow fever rule",
-   "Mumbai consulate",
-   "Full embassy page (gov.br returned 429)"
+   "Whether a yellow fever certificate is ever required as visa application paperwork",
+   "Mumbai and New Delhi jurisdiction split",
+   "Indian business e-visa eligibility and 10-year visitor visa implementation"
   ],
   "sources": [
    "https://ec-novadelhi.itamaraty.gov.br/",
    "https://brazil.vfsevisa.com/",
-   "https://www.gov.br/mre/pt-br/embaixada-nova-delhi/embassy-of-brazil-in-new-delhi/visas/visa-application-requirements-all-visas-types"
+   "https://www.gov.br/mre/pt-br/embaixada-nova-delhi/embassy-of-brazil-in-new-delhi/visas/visa-application-requirements-all-visas-types",
+   "https://ec-mumbai.itamaraty.gov.br/",
+   "https://www.eoibrasilia.gov.in/pdf/Advisory%20for%20Indian%20Nationals%20Visiting%20Brazil.pdf"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-30",
   "confidence": "partial"
  },
  {
@@ -5520,7 +5526,7 @@
  {
   "country": "Botswana",
   "route": "mixed",
-  "summary": "Apply on the Botswana e-visa portal if it is working, or file Form 1 in person at a Botswana mission or immigration office. There is no Botswana mission in India that we could confirm, so the online route is the practical one for travellers in India.",
+  "summary": "Start at the official Botswana e-visa portal. Botswana has a High Commission in New Delhi; confirm its current instructions if you need to apply through the mission.",
   "applyLinks": [
    {
     "label": "Apply on the Botswana e-Visa portal",
@@ -5561,11 +5567,11 @@
    "notes": "Portal has a Photo Requirements page; not read. Form 1 route asks for two colour passport size photos.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED on an official page we could open. Secondary sources list BWP 300 single and BWP 500 multiple entry.",
-  "processing": "Form 1 route 7 to 14 days per gov.bw (seen in search result). Online time UNVERIFIED.",
+  "fee": "UNVERIFIED for Indian tourist applications. Check the fee before you apply.",
+  "processing": "UNVERIFIED for Indian tourist applications. Confirm the timing before you book.",
   "applyEarly": "UNVERIFIED",
   "biometrics": "Online route: none stated. Form 1 route is in person.",
-  "centres": "UNVERIFIED (no confirmed mission in India)",
+  "centres": "Botswana High Commission, New Delhi. Confirm its current address, appointments and submission process directly before visiting.",
   "warnings": [
    "The e-visa portal has been suspended before; have a fallback.",
    "Check that Indians need a visa and which route applies on the portal's country list.",
@@ -5573,17 +5579,17 @@
    "Plan well ahead of the safari booking dates."
   ],
   "unverified": [
-   "Fee",
-   "Photo specs",
-   "Mission covering India",
-   "Gov.bw page did not respond from our server (listed from search result)",
-   "Indian eligibility"
+   "Indian tourist visa fee, processing time and maximum stay",
+   "Tourist passport validity and current Form 1 or online supporting documents",
+   "Digital photo specs",
+   "Current New Delhi counter address and submission procedure"
   ],
   "sources": [
-   "https://evisa.gov.bw/"
+   "https://evisa.gov.bw/",
+   "https://www.un.org/sites/un2.un.org/files/entry_and_visa_requirements_lldc3.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-30",
+  "confidence": "partial"
  },
  {
   "country": "Namibia",
@@ -6623,22 +6629,26 @@
  {
   "country": "Bosnia and Herz.",
   "route": "embassy",
-  "summary": "Indian citizens need a visa to enter, exit or transit Bosnia and Herzegovina. Indian passport holders who hold a valid multiple-entry Schengen, US or EU state visa, or a residence permit of those, may enter without a visa (per BiH embassy pages for other countries; check the India entry). Otherwise apply at a Bosnian mission, and confirm which one covers India on the Foreign Ministry page.",
+  "summary": "If you need a visa, contact the Embassy of Bosnia and Herzegovina in New Delhi. The Indian Embassy in Budapest lists a valid multiple-entry Schengen visa or a valid residence permit issued by a Schengen country, EU member state or the US. If your document is not listed, confirm with the Bosnian embassy before travel.",
   "applyLinks": [
    {
-    "label": "Example BiH embassy visa page and form (Washington, for the general process)",
-    "url": "https://www.bhembassy.org/visainfo.html"
+    "label": "Indian Embassy guidance for visiting Bosnia and Herzegovina",
+    "url": "https://www.eoibudapest.gov.in/page/visiting-bosnia-and-herzegovina-tips/"
+   },
+   {
+    "label": "Bosnia and Herzegovina Service for Foreigners Affairs: visa and entry information",
+    "url": "https://sps.gov.ba/en/information-for-foreigners/entry-of-aliens-to-bih/"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid beyond the stay"
+    "note": "For a Bosnian visa application, the passport must be valid at least three months beyond the visa validity."
    },
    {
     "item": "Visa application form",
-    "note": "From the mission handling your case"
+    "note": "Form No. 1, completed accurately and in full. Confirm New Delhi submission instructions."
    },
    {
     "item": "Photo",
@@ -6653,8 +6663,8 @@
     "note": "Usually asked"
    },
    {
-    "item": "Valid multiple-entry Schengen/US/EU visa or residence permit",
-    "note": "Only if using the visa-free exemption"
+    "item": "Exemption document",
+    "note": "The Indian Embassy in Budapest lists a valid multiple-entry Schengen visa or a valid residence permit issued by a Schengen country, EU member state or the US."
    }
   ],
   "photo": {
@@ -6668,25 +6678,22 @@
   "processing": "UNVERIFIED",
   "applyEarly": "UNVERIFIED",
   "biometrics": "UNVERIFIED (BiH embassy states visa applications are submitted in person)",
-  "centres": "UNVERIFIED. No Bosnian embassy in India was confirmed",
+  "centres": "Embassy of Bosnia and Herzegovina, New Delhi. Confirm current appointment and submission instructions.",
   "warnings": [
-   "The official Foreign Ministry site failed an automated certificate check; open it in a normal browser.",
-   "Check the multiple-entry Schengen/US visa exemption on the official page before applying.",
+   "Check the India-specific waiver and confirm New Delhi submission instructions before travel.",
    "Airlines may refuse boarding without correct documents."
   ],
   "unverified": [
-   "Fee",
-   "Processing",
-   "Photo rules",
-   "Mission covering India",
-   "Biometrics",
-   "India page content not read (certificate error)"
+   "New Delhi fee, processing time, current application submission and appointment procedure, local document checklist, photo specifications and biometrics."
   ],
   "sources": [
-   "https://www.bhembassy.org/visainfo.html"
+   "https://www.bhembassy.org/visainfo.html",
+   "https://www.eoibudapest.gov.in/page/visiting-bosnia-and-herzegovina-tips/",
+   "https://sps.gov.ba/en/information-for-foreigners/entry-of-aliens-to-bih/",
+   "https://www.mea.gov.in/Portal/ForeignRelation/India-Bosnia-Herzegovina-2025.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2026-12-30",
+  "confidence": "partial"
  },
  {
   "country": "Brunei",
@@ -6695,22 +6702,31 @@
   "applyLinks": [
    {
     "label": "Brunei High Commission New Delhi: consular services and short visit visa",
-    "url": "https://www.mfa.gov.bn/india-newdelhi/SitePages/consularservices.aspx"
+    "url": "https://www.mfa.gov.bn/missions-abroad/in/consular-services"
    },
    {
     "label": "Brunei High Commission New Delhi home",
-    "url": "https://www.mfa.gov.bn/india-newdelhi/"
+    "url": "https://www.mfa.gov.bn/missions-abroad/in"
    },
    {
     "label": "Brunei MFA visa information",
-    "url": "https://www.mfa.gov.bn/Pages/Visa-Information.aspx"
+    "url": "https://www.mfa.gov.bn/visa-information"
+   },
+   {
+    "label": "Brunei Immigration E-Arrival Card",
+    "url": "https://www.imm.gov.bn/"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "Brunei MFA visa application form (PDF)",
+    "url": "https://www.mfa.gov.bn/wp-content/uploads/2026/11/mfa-site-visaform-907ee359.pdf"
+   }
+  ],
   "documents": [
    {
     "item": "Completed visa application form",
-    "note": "One per applicant; the form link was not isolated, see consular services page"
+    "note": "One per applicant. Use the Brunei MFA visa application PDF."
    },
    {
     "item": "Original passport",
@@ -6761,18 +6777,24 @@
    "The tourist route here needs a sponsor invitation or statutory declaration, so pure self-planned tourism may be hard; ask the High Commission.",
    "Passport needs 6 unmarked pages.",
    "Submission window is short (about 90 minutes in the morning).",
-   "Travel health insurance and e-arrival card are asked on entry per secondary sources, UNVERIFIED."
+   "Submit the mandatory online E-Arrival Card before entry. It is separate from the visa.",
+   "Travel medical insurance requirement for Indian visitors: UNVERIFIED."
   ],
   "unverified": [
-   "Application form download link",
    "Exact photo size",
    "Whether fingerprints are taken",
-   "Advance application limit"
+   "Advance application limit",
+   "Mandatory travel medical insurance for Indian visitors"
   ],
   "sources": [
-   "https://www.mfa.gov.bn/india-newdelhi/SitePages/consularservices.aspx"
+   "https://www.mfa.gov.bn/india-newdelhi/SitePages/consularservices.aspx",
+   "https://www.mfa.gov.bn/missions-abroad/in/consular-services",
+   "https://www.mfa.gov.bn/visa-information",
+   "https://www.mfa.gov.bn/wp-content/uploads/2026/11/mfa-site-visaform-907ee359.pdf",
+   "https://www.bruneitourism.com/travel-checklist/",
+   "https://www.imm.gov.bn/"
   ],
-  "lastChecked": "2026-11-08",
+  "lastChecked": "2026-12-30",
   "confidence": "official"
  },
  {

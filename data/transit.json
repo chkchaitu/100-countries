@@ -174,7 +174,7 @@
    "JP"
   ],
   "landTransit": "Not applicable (transit visa is issued at the airport only)",
-  "howToGet": "Apply for the transit visa at Brunei International Airport; details at https://www.mfa.gov.bn/Pages/transit-Visa.aspx",
+  "howToGet": "Brunei MFA says the 72-hour, non-extendable transit visa is issued at Brunei International Airport only. Check the current nationality-specific terms with the airline or Brunei Immigration before travel.",
   "fee": "UNVERIFIED (fee not stated on the page read)",
   "warnings": [
    "Residence permit holders of Australia, NZ, USA, Japan and UK can also get the transit visa; it is not a waiver",
@@ -182,14 +182,16 @@
    "Singapore, Indonesia, Cambodia, Bangladesh and others are listed in the nationality drop-down"
   ],
   "sources": [
-   "https://www.mfa.gov.bn/Pages/transit-Visa.aspx"
+   "https://www.mfa.gov.bn/Pages/transit-Visa.aspx",
+   "https://www.mfa.gov.bn/visa-information"
   ],
-  "lastChecked": "2026-11-08",
-  "confidence": "official",
+  "lastChecked": "2026-12-30",
+  "confidence": "partial",
   "unverified": [
    "Fee",
    "Whether airside transit needs a visa",
-   "Airline restriction"
+   "Airline restriction or sponsor requirement",
+   "The new MFA page confirms general 72-hour transit terms but does not restate the old India-specific or residence-permit eligibility lists."
   ]
  },
  {
@@ -1312,36 +1314,39 @@
   "country": "Bosnia and Herz.",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No published airside transit rule for Indians found. Treat as needing the entry visa rule.",
+   "rule": "UNVERIFIED for Indian passport holders who remain entirely airside. Bosnia and Herzegovina has an airport transit visa (Visa A), but the official page does not say whether Indians need it for a specific airside connection.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
    "visaNeeded": "depends",
-   "rule": "Per the Bosnia and Herzegovina embassy in Washington, nationals of visa-regime countries may enter without a visa if they hold a valid multiple-entry US visa, multiple-entry Schengen visa, an EU member state visa, or a US, Schengen or EU residence permit. Otherwise a visa is needed.",
+   "rule": "Leaving the international transit area is subject to the entry rules. The Indian Embassy in Budapest lists a valid multiple-entry Schengen visa or a valid residence permit issued by a Schengen country, EU member state or the US. Confirm any other exemption with the Bosnian embassy.",
    "maxHours": "UNVERIFIED",
    "scheme": "none"
   },
   "easedBy": [
-   "US"
+   "SC"
   ],
   "landTransit": "Not applicable",
-  "howToGet": "Apply at a Bosnian embassy or consulate; the embassy page is https://www.bhembassy.org/visainfo.html .",
+  "howToGet": "Check with the Embassy of Bosnia and Herzegovina in New Delhi to confirm the visa for your itinerary and how to apply.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "The waiver requires a multiple-entry visa, not single entry.",
-   "Information comes from an embassy page, not the ministry, so confirm before travel."
+   "A single-entry Schengen visa is not listed in the India-specific waiver. The Bosnian embassy in Norway describes a broader waiver than the India-specific guidance. Confirm before relying on a US visa or a non-Schengen EU visa alone."
   ],
   "sources": [
-   "https://www.bhembassy.org/visainfo.html"
+   "https://www.bhembassy.org/visainfo.html",
+   "https://www.eoibudapest.gov.in/page/visiting-bosnia-and-herzegovina-tips/",
+   "https://bhembassy.no/index.php/embassy/news/22-visas",
+   "https://sps.gov.ba/en/information-for-foreigners/entry-of-aliens-to-bih/",
+   "https://www.mea.gov.in/Portal/ForeignRelation/India-Bosnia-Herzegovina-2025.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-30",
+  "confidence": "partial",
   "unverified": [
-   "Airside transit rule",
-   "Fee",
-   "Stay length for the waiver",
-   "Ministry confirmation"
+   "Whether Indians need Visa A when remaining entirely airside",
+   "Maximum airside time",
+   "India-specific fee",
+   "Exact waiver stay ceiling and treatment of US or non-Schengen EU visas"
   ]
  },
  {
@@ -3352,35 +3357,39 @@
   "country": "Brazil",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Not required: secondary source says visas are not required for airport transit from any nationality as long as the traveller does not leave the international transit area",
-   "maxHours": "UNVERIFIED hours",
+   "rule": "No visitor visa is required for a stopover or connection if you do not leave the international transit area (Brazil Migration Law, Article 13(3)). Confirm with your airline whether the itinerary requires immigration clearance.",
+   "maxHours": "UNVERIFIED",
    "conditions": [
     "stay in international transit area"
    ]
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Indians need a Brazilian visa to leave the airport; the Indian entry visa type (e-visa) was not confirmed in this check",
+   "rule": "Indian ordinary passport holders need a Brazilian visitor visa (VIVIS) if they pass immigration. The Indian Embassy confirms domestic onward connections require immigration and customs.",
    "maxHours": "UNVERIFIED",
    "scheme": "none"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Brazilian e-visa portal or consulate; official page returned 429 to my check",
+  "howToGet": "Apply for a Brazilian visitor visa in advance through the appropriate consular e-consular system for New Delhi or Mumbai.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Re-checking baggage forces you through immigration",
-   "Official Itamaraty page was rate limited here"
+   "A domestic onward flight in Brazil requires immigration and customs. The Indian Embassy recommends allowing at least four hours at the same airport for that transfer.",
+   "Check whether your itinerary requires collecting baggage or otherwise leaving the international transit area."
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Brazil"
+   "https://en.wikipedia.org/wiki/Visa_policy_of_Brazil",
+   "https://www2.camara.leg.br/legin/fed/lei/2017/lei-13445-24-maio-2017-784925-publicacaooriginal-152812-pl.html",
+   "https://www.eoibrasilia.gov.in/pdf/Advisory%20for%20Indian%20Nationals%20Visiting%20Brazil.pdf",
+   "https://ec-novadelhi.itamaraty.gov.br/",
+   "https://ec-mumbai.itamaraty.gov.br/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-30",
+  "confidence": "partial",
   "unverified": [
-   "Official page blocked or not reachable; only Wikipedia visa-policy summary read, so rule is secondary evidence",
-   "Entry visa type for Indians",
-   "Fee"
+   "Exact separate-ticket rules: New Delhi and Addis Ababa transit pages returned HTTP 429.",
+   "Airside time limit",
+   "Indian visitor visa fee"
   ]
  },
  {

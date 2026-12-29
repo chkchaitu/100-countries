@@ -333,8 +333,8 @@
    },
    {
     "name": "Royal Regalia Museum",
-    "note": "",
-    "fee": "free"
+    "note": "Closed Fridays. Brunei Tourism lists free admission for residents.",
+    "fee": "B$5 per non-resident adult"
    }
   ],
   "bestMonths": [
@@ -366,10 +366,11 @@
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Brunei"
+   "https://en.wikipedia.org/wiki/Brunei",
+   "https://www.bruneitourism.com/places/royal-regalia-museum/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-30",
+  "confidence": "partial",
   "iso": "bn",
   "currency": {
    "name": "Brunei dollar",
@@ -2753,8 +2754,8 @@
    },
    {
     "name": "Kravice waterfalls",
-    "note": "",
-    "fee": "about ₹500"
+    "note": "Adult admission year-round; hours vary by month.",
+    "fee": "20 KM per adult"
    },
    {
     "name": "Bascarsija",
@@ -2797,7 +2798,8 @@
   ],
   "cautions": [
    "Mostar bridge diving: sources disagree whether tourists can try it and some call it unsafe, so only watch",
-   "Bosnia allows 30 days per stay only with a valid multiple entry Schengen, EU or US visa"
+   "The Indian Embassy in Budapest lists a valid multiple-entry Schengen visa or a valid residence permit issued by a Schengen country, EU member state or the US.",
+   "Landmines and unexploded weapons remain a risk off roads and paved surfaces in rural areas."
   ],
   "neighbours": [
    "Serbia",
@@ -2805,13 +2807,17 @@
    "Croatia"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina"
+   "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina",
+   "https://kravica.ba/en/for-visitors/",
+   "https://www.cbbh.ba/Content/Read/19?lang=en",
+   "https://www.eoibudapest.gov.in/page/visiting-bosnia-and-herzegovina-tips/",
+   "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-30",
+  "confidence": "partial",
   "iso": "ba",
   "currency": {
-   "name": "Bosnia convertible mark",
+   "name": "Convertible mark",
    "code": "BAM",
    "symbol": "KM"
   }
@@ -5186,7 +5192,8 @@
    }
   ],
   "cautions": [
-   "Botswana e visa at evisa.gov.bw"
+   "Botswana e visa at evisa.gov.bw",
+   "Take care after dark, particularly in urban areas, and keep valuables out of sight."
   ],
   "neighbours": [
    "Zambia",
@@ -5194,10 +5201,13 @@
    "Namibia"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Botswana"
+   "https://en.wikipedia.org/wiki/Botswana",
+   "https://botswanatourism.co.bw/explore/chobe-national-park",
+   "https://www.bankofbotswana.bw/content/currency",
+   "https://www.gov.uk/foreign-travel-advice/botswana/safety-and-security"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-30",
+  "confidence": "partial",
   "iso": "bw",
   "currency": {
    "name": "Botswana pula",
@@ -6801,13 +6811,13 @@
   "places": [
    {
     "name": "Christ the Redeemer",
-    "note": "",
-    "fee": "about ₹1,700"
+    "note": "Adult Corcovado train ticket for Christ the Redeemer. Check the operator for your date.",
+    "fee": "R$139 adult"
    },
    {
     "name": "Iguacu Falls Brazil",
-    "note": "",
-    "fee": ""
+    "note": "Iguacu National Park is open daily. The park operator lists the Caminho das Bananeiras trail as temporarily closed.",
+    "fee": "R$134 standard ticket in 2026; R$152 in the 2027 tariff"
    }
   ],
   "bestMonths": [
@@ -6839,17 +6849,23 @@
    }
   ],
   "cautions": [
-   "Indians need a Brazilian visa even with a US visa, or keep to the Argentine side of Iguazu",
-   "Avoid Carnival (Feb or Mar) and Christmas to New Year"
+   "Indian ordinary passport holders need a Brazilian visa before travel.",
+   "Avoid Carnival (Feb or Mar) and Christmas to New Year",
+   "The Indian Embassy recommends authorised taxis."
   ],
   "neighbours": [
    "Argentina"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Brazil"
+   "https://en.wikipedia.org/wiki/Brazil",
+   "https://www.tremdocorcovado.rio/",
+   "https://cataratasdoiguacu.com.br/",
+   "https://cataratasdoiguacu.com.br/blog/valor-ingressos-para-2026/",
+   "https://cataratasdoiguacu.com.br/blog/valor-do-ingresso-das-cataratas-em-2027/",
+   "https://www.eoibrasilia.gov.in/pdf/Advisory%20for%20Indian%20Nationals%20Visiting%20Brazil.pdf"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-30",
+  "confidence": "partial",
   "iso": "br",
   "currency": {
    "name": "Brazilian real",
