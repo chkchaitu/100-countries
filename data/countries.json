@@ -7015,13 +7015,13 @@
    },
    {
     "name": "Seven Rila Lakes",
-    "note": "Chairlift EUR 16 return, shuttle EUR 30 return, no Mondays",
+    "note": "Adult summer return EUR 20. The lift opens later on Mondays and closes for maintenance on the last Monday of each month. Winter fares and shuttle fares are UNVERIFIED. Check the operator before travelling.",
     "fee": ""
    },
    {
     "name": "Rila Monastery museum",
-    "note": "",
-    "fee": "EUR 4.50"
+    "note": "Church History Museum. A combined ticket for all monastery museum exhibits is EUR 12.",
+    "fee": "EUR 5 adult"
    }
   ],
   "bestMonths": [
@@ -7058,10 +7058,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Bulgaria",
-   "https://bulgariaguidebook.com"
+   "https://bulgariaguidebook.com",
+   "https://rilskiezera.bg/en/working-hours-and-prices/",
+   "https://rilskimanastir.org/en/museums/",
+   "https://rilskimanastir.org/en/museums/tc-rkovno-istoricheski-muzei/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "lastChecked": "2026-12-31",
+  "confidence": "partial",
   "iso": "bg",
   "currency": {
    "name": "Euro",
@@ -10486,7 +10489,7 @@
    {
     "name": "Sal: Santa Maria beach",
     "note": "Beach resort and kitesurfing",
-    "fee": "Free beach; TSA CVE 3,400 (about INR 3,000) on entry"
+    "fee": "Beach access fee UNVERIFIED; the airport security tax is separate."
    },
    {
     "name": "Sao Vicente: Mindelo",
@@ -10522,9 +10525,9 @@
    "Turtle watching on Boa Vista (June to October)"
   ],
   "cautions": [
-   "Visa must be arranged before flying, do not count on arrival",
-   "Petty theft in Praia and Mindelo, avoid walking alone at night",
-   "Strong Atlantic currents and winds, check swimming conditions"
+   "India’s Ministry of External Affairs lists a 30-day tourist visa on arrival for Indian ordinary passports. Pre-register on EASE before travel.",
+   "Pickpocketing, bag snatching and muggings occur, particularly in Praia and on Sal and Boa Vista, according to the UK FCDO.",
+   "Strong tides, currents and undertow: use lifeguarded beaches and follow the warning flags."
   ],
   "neighbours": [
    "Senegal",
@@ -10533,10 +10536,13 @@
   ],
   "sources": [
    "https://www.visit-caboverde.com/en/travel-wise/visa-and-immigration",
-   "https://www.ease.gov.cv"
+   "https://www.ease.gov.cv",
+   "https://www.mea.gov.in/vffin",
+   "https://www.gov.cv/pedir-visto",
+   "https://www.gov.uk/foreign-travel-advice/cape-verde/safety-and-security"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-31",
+  "confidence": "partial",
   "trip": "U",
   "iso": "cv",
   "currency": {
@@ -11940,7 +11946,7 @@
   "places": [
    {
     "name": "Ouagadougou",
-    "note": "Capital with the FESPACO film festival (odd years), craft villages and Grand Marche",
+    "note": "Capital with craft villages and Grand Marche. The FESPACO film festival is scheduled for 20 to 27 March 2027.",
     "fee": "UNVERIFIED"
    },
    {
@@ -11986,7 +11992,7 @@
    "Hippo watching at Lake Tengrela"
   ],
   "cautions": [
-   "Large areas, especially north, east and border zones, have jihadist violence and kidnapping; most Western governments advise against travel and Indian travellers should check MEA advisories before booking",
+   "The UK FCDO advises against all travel to Burkina Faso because of the threat of terrorist attacks and kidnapping and the unstable political situation. Indian travellers should check Indian government advisories before travel.",
    "Roadblocks, curfews and fuel shortages possible; overland travel is risky",
    "Yellow fever and malaria prophylaxis needed"
   ],
@@ -12000,10 +12006,12 @@
   ],
   "sources": [
    "https://www.visaburkina.bf/en/home",
-   "https://www.visaburkina.bf/en/entry-visas-to-burkina-faso-the-short-term-visa"
+   "https://www.visaburkina.bf/en/entry-visas-to-burkina-faso-the-short-term-visa",
+   "https://fespaco.bf/",
+   "https://www.gov.uk/foreign-travel-advice/burkina-faso"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-31",
+  "confidence": "partial",
   "trip": "Y",
   "iso": "bf",
   "currency": {
@@ -13950,9 +13958,9 @@
    "Burundi coffee and tea estates"
   ],
   "cautions": [
-   "Many Western governments warn of political tension and grenade or crime incidents, check current advisories",
-   "Border areas with DR Congo are unstable",
-   "Malaria and limited healthcare outside Bujumbura"
+   "UK FCDO advises against all travel to Rusizi National Park and routes through Kibira National Park near the DR Congo border.",
+   "The Rwanda land border is closed according to the UK FCDO. The Tanzania border continues to operate, but the FCDO warns that fuel shortages can limit transport.",
+   "Malaria and limited healthcare outside Bujumbura."
   ],
   "neighbours": [
    "Rwanda",
@@ -13961,10 +13969,11 @@
   ],
   "sources": [
    "https://burundiembassy.us/visa-services",
-   "https://www.netafri.com/burundi-visa"
+   "https://www.netafri.com/burundi-visa",
+   "https://www.gov.uk/foreign-travel-advice/burundi"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2026-12-31",
+  "confidence": "partial",
   "trip": "W",
   "iso": "bi",
   "currency": {

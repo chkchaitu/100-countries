@@ -1,6 +1,6 @@
 {
   "about": "Active travel alerts for an Indian passport holder: airline suspensions, Indian embassy or MEA advisories, entry restrictions and closures. An alert stays listed until it is lifted. sourceLevel is official (official page read) or news (reported by news, official page not read yet).",
-  "lastChecked": "2026-12-30",
+  "lastChecked": "2026-12-31",
   "alerts": [
     {
       "id": "saudi-arabia-air-india-suspension",
@@ -984,6 +984,22 @@
       "sources": [
         "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf",
         "https://www.faa.gov/air_traffic/publications/us_restrictions/#cuba"
+      ]
+    },
+    {
+      "id": "burkina-faso-nando-yellow-fever",
+      "country": "Burkina Faso",
+      "type": "advisory",
+      "severity": "medium",
+      "title": "CDC yellow fever notice for the Nando Region, Burkina Faso",
+      "summary": "The CDC reports a yellow fever outbreak in the Nando Region of Burkina Faso and advises enhanced precautions. Travellers to the affected region should get vaccinated at least 10 days before travel and take steps to prevent mosquito bites. Burkina Faso already requires proof of yellow fever vaccination for all arriving travellers aged 9 months or older.",
+      "since": "2026-11-09",
+      "until": "",
+      "lastChecked": "2026-12-31",
+      "sourceLevel": "official",
+      "sources": [
+        "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burkina-faso"
       ]
     }
   ]

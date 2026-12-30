@@ -2813,23 +2813,26 @@
   },
   "requiredVaccines": [],
   "recommendedVaccines": [
+   "Routine vaccines, including MMR",
    "Hepatitis A",
-   "Typhoid (not listed prominently by CDC; confirm with doctor)",
    "Hepatitis B",
-   "Measles (MMR), if not fully vaccinated"
+   "Tick-borne encephalitis for travellers with extensive tick exposure in affected areas",
+   "Rabies for some higher-risk itineraries",
+   "Mpox for specific activities"
   ],
   "malaria": "none",
   "otherHealth": [
-   "CDC lists tick-borne disease and Crimean-Congo haemorrhagic fever notices"
+   "CDC lists a global measles travel notice and recommends being fully vaccinated with MMR.",
+   "CDC lists tick-borne disease and Crimean-Congo haemorrhagic fever as risks; these are not Bulgaria-specific outbreak notices."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bulgaria"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bulgaria",
+   "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf?sfvrsn=be429f2_1&download=true"
   ],
-  "lastChecked": "2026-11-08",
+  "lastChecked": "2026-12-31",
   "confidence": "partial",
   "unverified": [
-   "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
-   "CDC lists no entry rule for travellers from India specifically; India is not a yellow fever risk country"
+   "Destination health ministry entry guidance was not verified."
   ]
  },
  {
@@ -4142,16 +4145,19 @@
   ],
   "malaria": "none",
   "otherHealth": [
-   "CDC page is titled Cape Verde; no malaria prophylaxis listed",
-   "CDC travel notice: increased Shigella infection in travellers returning from Santa Maria and Boa Vista, including resort guests; practise safe eating, drinking and handwashing"
+   "WHO certified Cabo Verde malaria-free in January 2024. The WHO country office reported 16 locally acquired cases in Praia through June 2025. The CDC destination page does not list a routine malaria prevention prescription for Cabo Verde. Take steps to avoid mosquito bites.",
+   "CDC continues to report increased Shigella infections in travellers returning from Santa Maria and Boa Vista, including resort guests. Follow food, water and handwashing precautions."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cape-verde"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cape-verde",
+   "https://www.afro.who.int/countries/cabo-verde/news/cabo-verde-strengthening-capacity-vector-control-agents",
+   "https://www.who.int/news/item/12-01-2024-who-certifies-cabo-verde-as-malaria-free--marking-a-historic-milestone-in-the-fight-against-malaria",
+   "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf?sfvrsn=be429f2_1&download=true"
   ],
-  "lastChecked": "2026-11-09",
+  "lastChecked": "2026-12-31",
   "confidence": "partial",
   "unverified": [
-   "WHO ITH country list and destination health ministry pages were not opened; yellow fever entry rules and risk taken from the CDC Travelers' Health page only"
+   "Latest 2026 local malaria case counts and destination health ministry entry guidance were not verified."
   ]
  },
  {
@@ -4735,16 +4741,19 @@
   ],
   "malaria": "widespread (all areas; prophylaxis advised)",
   "otherHealth": [
-   "CDC global measles notice: be fully vaccinated with MMR",
-   "CDC notes dengue, Zika and leishmaniasis risk"
+   "CDC Level 2 notice reports a yellow fever outbreak in the Nando Region. CDC advises vaccination at least 10 days before travel to the affected region and mosquito bite prevention.",
+   "CDC global measles notice: be fully vaccinated with MMR.",
+   "CDC also lists dengue, Zika and leishmaniasis risk."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burkina-faso"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burkina-faso",
+   "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana",
+   "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf?sfvrsn=be429f2_1&download=true"
   ],
-  "lastChecked": "2026-11-08",
-  "confidence": "partial",
+  "lastChecked": "2026-12-31",
+  "confidence": "official",
   "unverified": [
-   "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC yellow fever table dated April 23, 2025)"
+   "Destination health ministry entry guidance was not verified."
   ]
  },
  {
@@ -5588,7 +5597,7 @@
  {
   "country": "Burundi",
   "yellowFever": {
-   "entryRule": "Required for all arriving travelers 9 months or older (CDC), including from India",
+   "entryRule": "Required for all arriving travellers aged 9 months or older, including from India (CDC and WHO).",
    "riskInCountry": "yes",
    "vaccineAdvised": "yes"
   },
@@ -5596,7 +5605,7 @@
    {
     "vaccine": "Yellow fever",
     "when": "All arriving travellers aged 9 months or older, including from India",
-    "note": "Carry the international certificate (yellow card); valid 10 years or lifetime from 10 days after vaccination"
+    "note": "Carry the International Certificate of Vaccination or Prophylaxis (yellow card)."
    }
   ],
   "recommendedVaccines": [
@@ -5612,13 +5621,13 @@
    "Active cholera localized to Bujumbura and Burunga divisions"
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burundi"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burundi",
+   "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf?sfvrsn=be429f2_1&download=true"
   ],
-  "lastChecked": "2026-11-08",
+  "lastChecked": "2026-12-31",
   "confidence": "partial",
   "unverified": [
-   "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",
-   "Destination health ministry not checked; confirm with the embassy before travel"
+   "Destination health ministry entry notice not independently confirmed."
   ]
  },
  {
