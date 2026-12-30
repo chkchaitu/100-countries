@@ -1641,7 +1641,7 @@
       "name": "Bulgaria",
       "trip": "R",
       "category": "visa_required",
-      "rule": "Schengen visa required. Bulgaria is a full Schengen member since 1 Jan 2025 (land borders), so a valid Schengen short stay visa covers entry. 90 days in 180 shared across the area. Standard Schengen fee 90 euro, about 15 days processing.",
+      "rule": "Indian ordinary passport holders need a Schengen visa before travel. Bulgaria became a full Schengen member on 1 January 2025. A valid uniform Schengen short-stay visa covers Bulgaria, subject to the shared limit of 90 days in any 180 days. The standard adult fee for applicants in India is EUR 90. Processing normally takes 15 calendar days and may take up to 45 calendar days. Your passport must be valid at least three months after your planned departure from Schengen, have two blank pages and have been issued within the past 10 years.",
       "easedBy": [
         "SC"
       ],
@@ -1650,10 +1650,13 @@
         "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en",
         "https://etias.com/articles/what-is-the-schengen-area",
         "https://adambernards.co.uk/blog/countries-you-can-travel-with-a-schengen-visa-2026-full-list",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://www.indembsofia.gov.in/page/information-about-visas-for-bulgaria/",
+        "https://www.eeas.europa.eu/sites/default/files/documents/2024/Common%20Information%20Sheet_REV_2024.docx",
+        "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-31",
+      "note": "The Embassy of India in Sofia confirms the visa requirement for Indian ordinary passport holders. The EU delegation in India confirms the standard fee, passport rules and processing time."
     },
     {
       "country": "Romania",
@@ -2385,17 +2388,21 @@
       "country": "Cabo Verde",
       "name": "Cabo Verde",
       "trip": "U",
-      "category": "visa_free",
-      "rule": "No advance visa needed for Indian ordinary passports. From 1 January 2026 Cabo Verde requires an entry visa (and a transit or airport stopover visa) in advance only for nationals of 91 listed countries. I read the official list on ease.gov.cv (assets/lista_de_paises.pdf, scanned image, read by OCR and by eye): India is not on it. All foreign visitors must still pre-register on EASE (ease.gov.cv) up to 5 days before travel and pay the Airport Security Tax (TSA); passengers in transit are exempt from the TSA. Length of permitted visa-free stay for Indians, passport validity and the TSA amount are UNVERIFIED from an official page. Yellow fever certificate only if arriving from a risk country.",
+      "category": "on_arrival",
+      "rule": "Indian ordinary passport holders can obtain a 30-day tourist visa on arrival, according to India’s Ministry of External Affairs. India is not on Cabo Verde’s list of nationals who must get a visa before travelling, and it is not on Cabo Verde’s visa exemption list. Pre-register on EASE before travel and pay the applicable Airport Security Tax (TSA). The current TSA amount, the exact tourist visa charge for Indians and the passport validity rule for Indian visa-on-arrival applicants are UNVERIFIED.",
       "easedBy": [],
       "status": "probable",
       "sources": [
         "https://www.ease.gov.cv",
         "https://www.ease.gov.cv/assets/lista_de_paises.pdf",
-        "https://portalconsular.mnec.gov.cv/en/vistos"
+        "https://portalconsular.mnec.gov.cv/en/vistos",
+        "https://www.mea.gov.in/vffin",
+        "https://www.ease.gov.cv/",
+        "https://www.gov.cv/paises-com-visto-obrigatorio-para-cabo-verde",
+        "https://www.gov.cv/paises-isentos-de-visto-para-cabo-verde"
       ],
-      "lastChecked": "2026-11-09",
-      "note": "UNVERIFIED: permitted length of stay for Indians, passport validity, TSA amount. Visa-free is inferred from India being absent from the official visa-required list. Confirm with the Cabo Verde mission or your airline before travel."
+      "lastChecked": "2026-12-31",
+      "note": "India’s MEA lists a 30-day visa on arrival. India is absent from both Cabo Verde government lists: visa exemptions and nationalities requiring an advance visa. Confirm the visa charge and passport validity with the Cabo Verde mission or airline before departure."
     },
     {
       "country": "Angola",
@@ -2688,17 +2695,20 @@
       "name": "Burkina Faso",
       "trip": "Y",
       "category": "evisa",
-      "rule": "Visa needed, applied for online on Burkina Faso's official e-visa site (visaburkina.bf) or through a Burkina Faso embassy or consulate (embassy route: answer in 72 hours, you get a pre-visa to show on arrival). The short-stay visa is valid up to 90 days. Fees on the official short-stay page (read 2026-11-08): tourist visa 33,000 CFA single entry (about INR 5,000) or 55,000 CFA multiple, hotel reservation required; business 77,000 / 93,500 CFA; express 104,500 CFA for emergency travel. Official documents: valid passport (validity period not stated), 3.5 x 4.5 cm colour photos on white, proof of reason for stay, medical certificate, health insurance, stamp duty receipt. Border entry requires a health record under the International Health Regulations and a return ticket. Whether Indians have any exemption or a different fee: UNVERIFIED. Yellow fever certificate is expected on entry (CDC; not stated as a visa rule on the Burkina page). Passport validity of 6 months is standard but UNVERIFIED on the official page. No evidence that a US/UK/Schengen/Canada/Australia/NZ/Japan/Korea visa eases entry.",
+      "rule": "Apply for a short-stay visa before travelling. The Burkina Faso Embassy in New Delhi directs applicants to the official eVisa portal. The short-stay visa is valid for up to 90 days. The published tourist fee is CFA 33,000 for one entry or CFA 55,000 for multiple entries, with a hotel reservation required. The portal does not identify a separate fee or exemption for Indian ordinary passports. For entry, the official rules list a health record and a return ticket, a repatriation deposit or an exemption from that deposit. A yellow fever certificate is required for arrivals aged 9 months or older. Minimum passport validity, online processing time and in-person service at the New Delhi embassy are UNVERIFIED.",
       "easedBy": [],
       "status": "probable",
       "sources": [
         "https://www.visaburkina.bf/en/home",
         "https://www.visaburkina.bf/en/entry-visas-to-burkina-faso-the-short-term-visa",
         "https://www.visaburkina.bf/en/burkina-faso-entry-conditions/",
-        "https://www.visaburkina.bf/en/get-your-visa-online/"
+        "https://www.visaburkina.bf/en/get-your-visa-online/",
+        "https://inde.diplomatie.gov.bf/index.php/services/visa/",
+        "https://www.visaburkina.bf/en/entry-visas-to-burkina-faso-the-short-term-visa/",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burkina-faso"
       ],
-      "lastChecked": "2026-11-08",
-      "note": "Official fee table, documents and entry conditions pages read 2026-11-08. MEA advisory page loaded but no Burkina Faso item was found; Indian embassy site (Abidjan) did not open. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-31",
+      "note": "The Burkina Faso Embassy in New Delhi confirms the online route. Its page does not specify an Indian-only fee, waiver or a minimum passport validity."
     },
     {
       "country": "Mali",
@@ -3083,17 +3093,18 @@
       "name": "Burundi",
       "trip": "W",
       "category": "on_arrival",
-      "rule": "Visa on arrival for Indian passport holders, up to 30 days (the official portal calls it the airport entry visa). Apply online first on migration.gov.bi, pay online and show the printed certificate at the entry point; the Burundian embassy in Washington says the form must be completed before boarding. Fee: the official Services page lists the entry visa at 90 USD for 1 month (180 USD for 2 months, 270 USD for 3 months); the Washington embassy lists 70 USD single entry and 90 USD multiple entry, for visas bought from the embassy. Embassy documents: passport valid 6 months, round trip ticket or travel agency letter, 2 photos, yellow fever certificate copy, hotel reservation for tourists. Transit visa at the embassy: 40 USD, up to 72 hours. Entry via Bujumbura airport and land borders. Whether the airport visa fee differs for Indians: UNVERIFIED. No known waiver from US, UK, Schengen, Canada, Australia, NZ, Japan or Korea visas since visa on arrival is already open to Indians.",
+      "rule": "Indian ordinary passport holders can apply online before boarding for a Burundi airport entry visa. The form lists India and ordinary passports. The migration portal lists USD 90 for one month for the single-entry airport visa. The general entry visa schedule lists USD 90 for one month, USD 180 for two months and USD 270 for three months. No separate Indian tariff was published on the pages checked. The airport procedure is confirmed at Melchior Ndadaye International Airport. Airport passport validity and tourist visa issuance at land borders are UNVERIFIED.",
       "easedBy": [],
       "status": "probable",
       "sources": [
         "https://migration.gov.bi/Services",
         "https://migration.gov.bi/Apply/step1/8",
         "https://burundiembassy.us/visa-services",
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens",
+        "https://burundiembassy.us/visa-services/"
       ],
-      "lastChecked": "2026-11-08",
-      "note": "Official migration.gov.bi Services page and the embassy visa page read directly on 2026-11-08. MEA advisory page loaded but no Burundi item was found. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2026-12-31",
+      "note": "The Burundian migration portal lists India on the airport form and USD 90 for a one-month single-entry airport visa. Processing time, a separate Indian tariff, airport passport validity and tourist visa issuance at land borders are UNVERIFIED."
     },
     {
       "country": "Ukraine",

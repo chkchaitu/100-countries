@@ -3468,37 +3468,40 @@
   "country": "Bulgaria",
   "airside": {
    "visaNeeded": "no",
-   "rule": "Not required for Indian citizens: India is not among the 12 nationalities needing an airport transit visa (Afghanistan, Bangladesh, DR Congo, Eritrea, Ethiopia, Ghana, Iran, Iraq, Nigeria, Pakistan, Somalia, Sri Lanka), per secondary summary of EU rules. National add-on lists exist, so confirm Bulgaria has none for India",
-   "maxHours": "less than 1 day airside (EU transit privilege, secondary source)",
+   "rule": "Indian ordinary passport holders do not need an airport transit visa for an international-to-international connection that stays in the non-Schengen transit area in Bulgaria. India is not on the common EU list and Bulgaria is not marked for India on the European Commission national list.",
+   "maxHours": "UNVERIFIED",
    "conditions": [
-    "stay airside",
-    "transfer must not need leaving the international area"
+    "Stay in the international transit area.",
+    "Confirm that the airline can transfer baggage and that no Schengen entry is needed."
    ]
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Leaving the airport is entering Bulgaria; Indian citizens need a short-stay visa (Schengen or national visa as applicable)",
+   "rule": "Indian ordinary passport holders need a valid Schengen visa to enter Bulgaria for a short stay, including a connection that requires passing Schengen immigration.",
    "maxHours": "Not applicable",
    "scheme": "none"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Apply for a short-stay visa at a VFS Global or embassy for Bulgaria; official application page not confirmed here",
-  "fee": "UNVERIFIED",
+  "howToGet": "If you need to enter Schengen, apply for a short-stay Schengen visa through the competent country. Bulgaria uses VFS Global in India when Bulgaria is the competent country.",
+  "fee": "No visa fee for eligible visa-free airside transit. Standard adult short-stay Schengen visa fee EUR 90 if entry is required; any VFS fee is UNVERIFIED.",
   "warnings": [
    "Check whether your flights are Schengen-to-non-Schengen: arriving from a Schengen airport means passing immigration",
    "Separate tickets with baggage re-check usually force entry"
   ],
   "sources": [
    "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en",
-   "https://en.wikipedia.org/wiki/Visa_policy_of_Bulgaria"
+   "https://en.wikipedia.org/wiki/Visa_policy_of_Bulgaria",
+   "https://home-affairs.ec.europa.eu/document/download/7337515c-60a1-4510-b639-80de714f543e_en",
+   "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+   "https://www.eeas.europa.eu/sites/default/files/documents/2024/Common%20Information%20Sheet_REV_2024.docx",
+   "https://www.indembsofia.gov.in/page/information-about-visas-for-bulgaria/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-31",
   "confidence": "partial",
   "unverified": [
-   "Country-specific official pages (mfa) were unreachable or not opened",
-   "Fee",
-   "Current Bulgaria or Romania or Cyprus airside rule text from the national authority"
+   "Maximum airside hours and terminal-specific transfer arrangements",
+   "VFS fee if a short-stay application is needed"
   ]
  },
  {
@@ -4963,37 +4966,38 @@
  {
   "country": "Cabo Verde",
   "airside": {
-   "visaNeeded": "no",
-   "rule": "The official EASE notice says the transit and airport stopover visa applies only to nationals of the 91 listed countries. India is not on the list, so no transit visa is indicated for Indians. Passengers in transit are exempt from the TSA (consular portal).",
+   "visaNeeded": "unverified",
+   "rule": "India is not on the EASE list of nationals who must get an airport transit or stopover visa before travel. GOV.CV nevertheless lists passengers transiting international airports among those who may need a visa, so the exact rule for Indian passengers remaining airside is UNVERIFIED. The Cabo Verde consular portal exempts passengers in transit from the TSA.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
-   "visaNeeded": "unverified",
-   "rule": "Indians are not on the visa-required list, but EASE pre-registration is required for anyone entering; confirm with your airline before leaving the airport.",
+   "visaNeeded": "yes",
+   "rule": "If you enter Cabo Verde as a tourist during a connection, India’s MEA lists a 30-day visa on arrival after EASE pre-registration and payment of the applicable fee. The rule for Indians entering on a separate transit visa is UNVERIFIED.",
    "maxHours": "UNVERIFIED",
-   "scheme": "UNVERIFIED"
+   "scheme": "Indian tourist visa on arrival if admitted for tourism; a transit-specific Indian scheme is UNVERIFIED."
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Not applicable",
+  "howToGet": "For entry as a tourist, pre-register at https://www.ease.gov.cv/ before travel. Check with the airline or Cabo Verde consulate before relying on any transit exemption.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Rules could not be confirmed from an official source; confirm with the embassy and your airline before booking.",
-   "Avoid separate tickets, as you may have to enter the country to re-check baggage."
+   "Confirm the exact airside rule with the airline and Cabo Verde authorities before booking.",
+   "Separate tickets or baggage re-check may force you through immigration."
   ],
   "sources": [
    "https://www.ease.gov.cv/",
-   "https://portalconsular.mnec.gov.cv/en/vistos"
+   "https://portalconsular.mnec.gov.cv/en/vistos",
+   "https://www.ease.gov.cv/assets/lista_de_paises.pdf",
+   "https://www.gov.cv/pedir-visto",
+   "https://www.mea.gov.in/vffin"
   ],
-  "lastChecked": "2026-11-09",
+  "lastChecked": "2026-12-31",
   "confidence": "partial",
   "unverified": [
-   "airside rule",
-   "landside rule",
-   "time limits",
-   "fee",
-   "easing visas"
+   "Indian airside visa requirement and time limit",
+   "Landside transit-specific rule and fee",
+   "Exemptions based on third-country visas or residence permits for Indian transit itineraries"
   ]
  },
  {
@@ -5549,14 +5553,14 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "The official site lists a transit visa for foreigners transiting Burkina Faso, valid up to 5 days, for a missed connection, vehicle breakdown or force majeure. Fee 22 000 F CFA. Documents are the same as for the short-stay visa. Whether Indians are exempt: UNVERIFIED.",
+   "rule": "The official transit visa for foreigners is valid up to five days. The listed grounds include waiting for a connection, transport breakdown or force majeure. The published fee is CFA 22,000 and the document list matches the short-stay visa list. An Indian passport exemption is UNVERIFIED.",
    "maxHours": "120",
    "scheme": "none found"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Not applicable",
-  "fee": "22 000 F CFA (official transit visa page, read 2026-11-08)",
+  "howToGet": "The official transit visa page links to the government visa application portal. Whether it supports a complete online transit application for Indian passports is UNVERIFIED.",
+  "fee": "CFA 22,000 published transit visa fee. A separate Indian fee or waiver is UNVERIFIED.",
   "warnings": [
    "Connections here from India are rare and usually run via other hubs, which carry their own transit rules.",
    "Airside transit was not confirmed from an official page."
@@ -5564,13 +5568,13 @@
   "sources": [
    "https://www.visaburkina.bf/en/entry-visas-to-burkina-faso-the-transit-visa/"
   ],
-  "lastChecked": "2026-11-08",
+  "lastChecked": "2026-12-31",
   "confidence": "partial",
   "unverified": [
-   "Airside transit rule for Indian passport holders",
+   "Airside transit rule for Indian ordinary passport holders",
    "Maximum airside hours",
-   "Transit visa fee",
-   "Official application route"
+   "India-specific exemptions or fee variations",
+   "Whether the eVisa system accepts Indian applications for the transit visa end to end"
   ]
  },
  {
@@ -6330,34 +6334,34 @@
   "country": "Burundi",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No published transit rule found; treat as needing the entry visa rule. UNVERIFIED: the official immigration site could not be opened or did not state an airside transit rule for Indian passport holders.",
+   "rule": "The migration portal publishes a transit visa for foreign travellers continuing through Burundi, but does not state whether passengers who stay airside are exempt. Confirm with the airline and immigration before travel.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "A transit visa is listed by the Washington embassy: 40 USD, valid up to 72 hours. Assume it is needed to leave the airport. Not confirmed on the migration.gov.bi page for Indians.",
+   "rule": "The migration portal lists a three-day transit visa for foreign travellers passing through Burundi to another country. It says the visa is issued at any entry point. Submit the transit application before travel.",
    "maxHours": "72",
-   "scheme": "none found"
+   "scheme": "Online transit visa application before travel"
   },
   "easedBy": [],
-  "landTransit": "Not applicable",
-  "howToGet": "Check the official immigration portal or the nearest embassy or consulate before booking; no official application route could be verified.",
-  "fee": "40 USD for the embassy transit visa (Washington embassy page, read 2026-11-08)",
+  "landTransit": "The migration portal says a transit visa can be issued at any entry point. Check that the crossing is open before travelling.",
+  "howToGet": "Use the official online transit visa application before arrival: https://migration.gov.bi/Apply/step1/9. Carry the application confirmation for the point of entry.",
+  "fee": "USD 40 or equivalent in euros, according to the migration portal. A separate Indian tariff is UNVERIFIED.",
   "warnings": [
    "Not a realistic connection point for most India routings; avoid booking a connection here.",
    "Confirm with the airline (Timatic) before flying; separate tickets or baggage re-check can force you through immigration."
   ],
   "sources": [
-   "https://burundiembassy.us/visa-services"
+   "https://burundiembassy.us/visa-services",
+   "https://migration.gov.bi/Apply/step1/9"
   ],
-  "lastChecked": "2026-11-08",
+  "lastChecked": "2026-12-31",
   "confidence": "partial",
   "unverified": [
-   "airside transit rule",
-   "landside rule and time limit",
-   "fee",
-   "official application route"
+   "Airside exemption or maximum airside connection time",
+   "Any separate Indian transit tariff",
+   "Transit exemptions based on third-country visas"
   ]
  },
  {

@@ -6800,7 +6800,7 @@
  {
   "country": "Bulgaria",
   "route": "mixed",
-  "summary": "Bulgaria is in the Schengen area since 31 March 2024, so a short stay (Visa C) is applied for at the Bulgarian Embassy in New Delhi via VFS Global. Book a VFS appointment (slots reportedly open on the second Monday of the month at 2 pm), submit documents and biometrics, and wait for the embassy decision.",
+  "summary": "Apply for a short-stay Schengen visa through Bulgaria when it is your main destination. VFS Global handles Bulgaria short-stay applications in India. Book an appointment and submit the application and supporting documents; the consulate decides.",
   "applyLinks": [
    {
     "label": "Book a VFS appointment for Bulgaria in India",
@@ -6811,74 +6811,76 @@
     "url": "https://www.mfa.bg/en/services-travel/consular-services/travel-bulgaria/visa-bulgaria"
    }
   ],
-  "formLinks": [],
+  "formLinks": [
+   {
+    "label": "European Commission: Schengen visa application form",
+    "url": "https://home-affairs.ec.europa.eu/document/download/5fe79baa-2d46-4b65-84ec-ea2e9b5ab1d6_en?filename=Visa%20Application%20Form.pdf"
+   }
+  ],
   "documents": [
    {
     "item": "Schengen visa application form",
-    "note": "Signed"
+    "note": "Completed and signed"
    },
    {
     "item": "Passport",
-    "note": "Schengen rules: valid 3 months past departure, issued within 10 years, 2 blank pages (standard rule, UNVERIFIED for this mission)"
+    "note": "Valid at least three months after departure from Schengen, issued within the past 10 years, with at least two blank pages"
    },
    {
-    "item": "Photos",
-    "note": "Schengen standard"
+    "item": "Photo",
+    "note": "Recent and compliant with ICAO standards; check the centre for exact submission specifications"
    },
    {
     "item": "Travel medical insurance",
-    "note": "At least EUR 30,000 covering Bulgaria/Schengen"
+    "note": "At least EUR 30,000 throughout the Schengen area. For a multiple-entry application, show cover for the first planned visit."
    },
    {
-    "item": "Proof of funds",
-    "note": "At least EUR 50 per day and not less than EUR 500; bank statements for 3 months and income tax returns (old VFS checklist for another country, UNVERIFIED for India now)"
+    "item": "Proof of funds and return",
+    "note": "Show sufficient funds and intent to return. Bulgaria-specific thresholds, bank statement period and tax documents are UNVERIFIED."
    },
    {
-    "item": "Itinerary, flights and accommodation",
-    "note": "Required"
-   },
-   {
-    "item": "Employment or business proof, leave letter",
-    "note": "Usually required"
+    "item": "Purpose, itinerary and accommodation",
+    "note": "Provide documents supporting your purpose of travel and accommodation. Bulgaria-specific checklist is UNVERIFIED."
    }
   ],
   "photo": {
-   "size": "UNVERIFIED (Schengen standard 35 x 45 mm)",
-   "background": "UNVERIFIED",
-   "format": "UNVERIFIED",
-   "notes": "Check the VFS India Bulgaria page",
+   "size": "UNVERIFIED for Bulgaria VFS India",
+   "background": "UNVERIFIED for Bulgaria VFS India",
+   "format": "Recent, ICAO compliant",
+   "notes": "The EU India information sheet says the photo can be taken digitally at application or scanned from a recent compliant photograph.",
    "status": "unverified"
   },
-  "fee": "UNVERIFIED (Schengen visa fee is EUR 90 plus VFS service fee; not confirmed on a page opened)",
-  "processing": "Up to 15 calendar days normally, can extend to 30 or 60 (VFS checklist for another country, UNVERIFIED for India)",
-  "applyEarly": "Schengen rule: up to 6 months before travel; slots may be released monthly, UNVERIFIED",
-  "biometrics": "Yes, in person at VFS (fingerprints and photo) per Schengen rules",
+  "fee": "EUR 90 standard adult Schengen visa fee for applicants in India. The applicable INR amount and VFS service fee are UNVERIFIED.",
+  "processing": "Normally 15 calendar days; can extend to 45 calendar days in individual cases.",
+  "applyEarly": "Apply at least 15 calendar days before your trip and no more than six months in advance.",
+  "biometrics": "Appear in person for biometrics. Fingerprints can generally be reused from an application within the past five years; exemptions apply.",
   "centres": "VFS Global Bulgaria centres in New Delhi, Ahmedabad, Bengaluru, Chennai, Kolkata, Mumbai are announced for D visas; which of these take C visas is UNVERIFIED. VFS has handled C visas for Bulgaria in New Delhi",
   "warnings": [
-   "Appointment slots are scarce; reported to open monthly, so check on release day.",
+   "Check appointment availability directly with VFS Global. The slot release schedule is UNVERIFIED.",
    "Do not book non-refundable tickets before the visa.",
-   "Other Schengen countries follow the same Schengen rules but apply through their own missions.",
-   "The Bulgarian MFA site blocks automated tools."
+   "Apply through the Schengen country that is your main destination."
   ],
   "unverified": [
-   "Fee",
-   "Current document list for India",
-   "Photo rules",
-   "Which cities take C visas",
-   "Processing time for India"
+   "Bulgaria VFS current INR and service fees",
+   "Bulgaria-specific Indian tourist checklist and exact photo dimensions and background",
+   "Which VFS cities take C visas",
+   "Appointment slot release schedule"
   ],
   "sources": [
    "https://visa.vfsglobal.com/ind/en/bgr",
    "https://visa.vfsglobal.com/ind/en/bgr/book-an-appointment",
-   "https://www.vfsglobal.com/en/PDF/media-releases/2025/MR_Bulgaria_D_visa_services_rollout_in_India_Oct_2025.pdf"
+   "https://www.vfsglobal.com/en/PDF/media-releases/2025/MR_Bulgaria_D_visa_services_rollout_in_India_Oct_2025.pdf",
+   "https://www.eeas.europa.eu/sites/default/files/documents/2024/Common%20Information%20Sheet_REV_2024.docx",
+   "https://home-affairs.ec.europa.eu/document/download/5fe79baa-2d46-4b65-84ec-ea2e9b5ab1d6_en?filename=Visa%20Application%20Form.pdf",
+   "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2026-12-31",
   "confidence": "partial"
  },
  {
   "country": "Burkina Faso",
   "route": "online",
-  "summary": "Apply through the Burkina Faso eVisa portal (visaburkina.bf): fill in the form, pay the fee online and receive the decision by email. The portal lists a short-stay visa for tourism, business or family visits, valid up to 90 days. Whether an Indian passport holder can use the eVisa or must go through a Burkina Faso mission was not confirmed on an official page.",
+  "summary": "The Burkina Faso Embassy in New Delhi directs applicants to the official eVisa site to apply and pay online. The short-stay visa is valid for up to 90 days for tourism, business or family visits.",
   "applyLinks": [
    {
     "label": "Burkina Faso eVisa portal home",
@@ -6887,6 +6889,10 @@
    {
     "label": "Short-stay visa: documents and fees",
     "url": "https://www.visaburkina.bf/en/entry-visas-to-burkina-faso-the-short-term-visa"
+   },
+   {
+    "label": "Burkina Faso Embassy in New Delhi: visa guidance",
+    "url": "https://inde.diplomatie.gov.bf/index.php/services/visa/"
    }
   ],
   "formLinks": [],
@@ -6925,7 +6931,7 @@
    },
    {
     "item": "Yellow fever vaccination certificate",
-    "note": "Commonly required for entry; not seen on the pages read"
+    "note": "Required at entry for travellers aged 9 months or older. Not listed as part of the short-stay visa application checklist."
    }
   ],
   "photo": {
@@ -6935,11 +6941,11 @@
    "notes": "Two photos listed for the short-stay visa",
    "status": "verified"
   },
-  "fee": "Tourist visa: 33 000 F CFA single entry, 55 000 F CFA multiple entries; express visa 104 500 F CFA (official eVisa site, read 2026-11-08). Indian rupee amount not stated.",
+  "fee": "Published tourist visa fee: CFA 33,000 single entry or CFA 55,000 multiple entry. Express fee: CFA 104,500 for emergency travel. The portal does not list a separate fee for Indian passports or an INR amount.",
   "processing": "Via an embassy or consulate the official page says the answer comes 72 hours after submission. Online eVisa processing time UNVERIFIED.",
   "applyEarly": "UNVERIFIED",
   "biometrics": "UNVERIFIED (the eVisa is online; any in-person step for Indian applicants not confirmed)",
-  "centres": "UNVERIFIED (no Burkina Faso visa centre in India confirmed)",
+  "centres": "The Burkina Faso Embassy in New Delhi provides eVisa guidance. Whether it accepts in-person short-stay applications is UNVERIFIED.",
   "warnings": [
    "Hotel reservation is required for the tourist visa, so book (refundable) accommodation first.",
    "Use only the .bf government portal; look-alike agent sites charge extra service fees.",
@@ -6947,17 +6953,21 @@
    "Check yellow fever certificate rules before travel."
   ],
   "unverified": [
-   "Eligibility of Indian passport holders for the eVisa",
-   "Processing time and how early to apply",
-   "Passport validity requirement",
-   "Biometrics and any mission in India",
-   "Yellow fever requirement"
+   "Passport-specific eVisa exceptions or additional steps",
+   "India-specific fee or INR amount",
+   "Online processing time and how early to apply",
+   "Minimum passport validity",
+   "Biometrics and in-person short-stay submissions in New Delhi"
   ],
   "sources": [
    "https://www.visaburkina.bf/en/home",
-   "https://www.visaburkina.bf/en/entry-visas-to-burkina-faso-the-short-term-visa"
+   "https://www.visaburkina.bf/en/entry-visas-to-burkina-faso-the-short-term-visa",
+   "https://inde.diplomatie.gov.bf/index.php/services/visa/",
+   "https://www.visaburkina.bf/en/entry-visas-to-burkina-faso-the-short-term-visa/",
+   "https://www.visaburkina.bf/en/get-your-visa-online/",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burkina-faso"
   ],
-  "lastChecked": "2026-11-08",
+  "lastChecked": "2026-12-31",
   "confidence": "partial"
  },
  {
@@ -6994,7 +7004,7 @@
    },
    {
     "item": "Passport photo",
-    "note": "Spec not stated; embassy asks for two recent colour passport photos"
+    "note": "Online form accepts PNG, JPG or JPEG. The Washington embassy asks for two recent colour passport photos for its own applications."
    },
    {
     "item": "Return ticket",
@@ -7008,14 +7018,14 @@
   "photo": {
    "size": "UNVERIFIED",
    "background": "UNVERIFIED",
-   "format": "uploads limited to 200 kb (pdf, png, jpg, jpeg)",
-   "notes": "Photo rules not found on the official pages read",
+   "format": "PNG, JPG or JPEG",
+   "notes": "The online form attempts to compress images of 200 KB or more. PDF is listed for supporting documents, not for the passport photo.",
    "status": "unverified"
   },
-  "fee": "Entry visa 90 USD for 1 month, 180 USD for 2 months, 270 USD for 3 months (official migration.gov.bi Services page, read 2026-11-08). Whether the airport visa uses the same fee for Indians is UNVERIFIED. The Washington embassy lists 70 USD single entry for embassy visas.",
+  "fee": "The official airport form lists USD 90 or equivalent in euros for a one-month single-entry visa. The form lists India, but a separate Indian tariff is UNVERIFIED.",
   "processing": "UNVERIFIED",
-  "applyEarly": "UNVERIFIED",
-  "biometrics": "None expected for the airport entry visa; the visa is issued at the entry point. UNVERIFIED.",
+  "applyEarly": "Complete the airport visa form before boarding. The minimum lead time is UNVERIFIED.",
+  "biometrics": "UNVERIFIED",
   "centres": "No visa centre in India confirmed",
   "warnings": [
    "The visa is collected on arrival, so carry the printed application certificate.",
@@ -7024,28 +7034,33 @@
    "Cheap look-alike e-visa sites exist; check the domain."
   ],
   "unverified": [
-   "Tourist fee for Indian citizens",
-   "Photo specification",
-   "Processing time",
-   "Passport validity and ticket requirement",
-   "Any Burundi mission covering India"
+   "Whether an Indian-specific tariff applies",
+   "Photo dimensions and background",
+   "Processing time and minimum lead time",
+   "Airport passport validity, ticket requirement and biometrics",
+   "Any Burundian mission covering India"
   ],
   "sources": [
    "https://migration.gov.bi/Apply/step1/8",
    "https://migration.gov.bi/Services",
-   "https://www.migration.gov.bi"
+   "https://www.migration.gov.bi",
+   "https://burundiembassy.us/visa-services/"
   ],
-  "lastChecked": "2026-11-08",
+  "lastChecked": "2026-12-31",
   "confidence": "partial"
  },
  {
   "country": "Cabo Verde",
   "route": "mixed",
-  "summary": "Indian ordinary passport holders are not on the official list of nationalities that must get a Cabo Verde visa in advance (list on ease.gov.cv, from 1 January 2026). Every foreign visitor must pre-register on the EASE portal at least 5 days before travel and pay the Airport Security Fee (TSA). Visa applications for other nationalities go through the consular portal.",
+  "summary": "India’s Ministry of External Affairs lists a 30-day tourist visa on arrival for Indian ordinary passports, with EASE pre-registration and payment of the applicable fee. Complete EASE before travel and carry the confirmation.",
   "applyLinks": [
    {
     "label": "EASE pre-registration and airport security fee",
     "url": "https://www.ease.gov.cv/"
+   },
+   {
+    "label": "Cabo Verde government: visa requirements",
+    "url": "https://www.gov.cv/pedir-visto"
    },
    {
     "label": "Cabo Verde consular portal: visa types",
@@ -7056,27 +7071,27 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Valid for the stay; exact validity UNVERIFIED"
+    "note": "Indian visa-on-arrival validity requirement is UNVERIFIED. The consular portal gives six months for visa applications; GOV.CV gives at least three months beyond the stay."
    },
    {
     "item": "EASE pre-registration confirmation",
-    "note": "Register up to 5 days before the trip"
+    "note": "The consular FAQ lists passport, planned arrival and departure dates, flight number and accommodation details."
    },
    {
-    "item": "Proof of airport security fee (TSA) payment",
-    "note": "Paid through EASE"
+    "item": "Proof of Airport Security Tax payment",
+    "note": "Pay through EASE and keep proof."
    },
    {
     "item": "Return or onward ticket",
-    "note": "Typically asked at entry; not confirmed on official page"
+    "note": "Requirement for Indian visa-on-arrival applicants is UNVERIFIED."
    },
    {
-    "item": "Accommodation booking",
-    "note": "Typically asked; not confirmed"
+    "item": "Accommodation details",
+    "note": "Requested for EASE pre-registration. Whether a booking must be shown at the border is UNVERIFIED."
    },
    {
     "item": "Yellow fever certificate",
-    "note": "Only if arriving from a risk country; not confirmed"
+    "note": "Required for travellers aged 1 year or older arriving from a yellow fever risk country, not on a route from India that does not pass through a risk country."
    }
   ],
   "photo": {
@@ -7086,27 +7101,32 @@
    "notes": "No photo needed for EASE pre-registration as far as seen",
    "status": "unverified"
   },
-  "fee": "Airport security fee (TSA) is paid via EASE; amount UNVERIFIED. The consular portal lists a tourism visa with a 60 day use period and 90 day stay, but no fee was read.",
+  "fee": "The TSA is payable through EASE. The current amount and the exact visa-on-arrival fee for Indian passports are UNVERIFIED. GOV.CV lists CVE 4,898 for a visa generally; that figure is not confirmed as the Indian visa-on-arrival charge.",
   "processing": "UNVERIFIED",
-  "applyEarly": "Pre-register at least 5 days before departure (official).",
+  "applyEarly": "Complete EASE before travel. Check the current registration window on EASE.",
   "biometrics": "UNVERIFIED",
-  "centres": "No Cabo Verde mission in India confirmed; if a visa is required apply at the nearest embassy.",
+  "centres": "For questions about visa on arrival, contact Cabo Verde consular services. The mission covering India is UNVERIFIED.",
   "warnings": [
-   "Pre-registration must be done before check-in; airlines may refuse boarding without it.",
-   "Use ease.gov.cv only; copy sites add fees."
+   "Carry proof of EASE pre-registration and payment.",
+   "Start at ease.gov.cv and follow its official links. Copy sites can add fees."
   ],
   "unverified": [
-   "TSA amount",
-   "Permitted length of stay for Indians",
-   "Photo and passport validity rules",
-   "Nearest embassy covering India"
+   "Current TSA amount and local late-registration surcharge",
+   "Exact tourist visa-on-arrival charge for Indian passports",
+   "Passport validity and photo requirements for Indians using visa on arrival",
+   "Return ticket, border proof of accommodation and nearest Cabo Verde mission covering India"
   ],
   "sources": [
    "https://www.ease.gov.cv/",
    "https://www.ease.gov.cv/assets/lista_de_paises.pdf",
-   "https://portalconsular.mnec.gov.cv/en/vistos"
+   "https://portalconsular.mnec.gov.cv/en/vistos",
+   "https://www.mea.gov.in/vffin",
+   "https://portalconsular.mnec.gov.cv/perguntas-frequentes",
+   "https://www.gov.cv/paises-com-visto-obrigatorio-para-cabo-verde",
+   "https://www.gov.cv/pedir-visto",
+   "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf?sfvrsn=be429f2_1&download=true"
   ],
-  "lastChecked": "2026-11-09",
+  "lastChecked": "2026-12-31",
   "confidence": "partial"
  },
  {
