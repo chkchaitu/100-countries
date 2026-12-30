@@ -954,6 +954,21 @@
         "https://www.eoibudapest.gov.in/section/news/advisory-travel-fraud-and-illegal-entry-into-the-schengen-area-via-bosnia-and-herzegovina/",
         "https://www.eoibudapest.gov.in/content/Advisory-on-BiH.pdf"
       ]
+    },
+    {
+      "id": "cuba-american-airlines-change-fee-waiver-dec-2026",
+      "country": "Cuba",
+      "type": "flights",
+      "severity": "medium",
+      "title": "American Airlines waives change fees on eligible Cuba trips through 1 January",
+      "summary": "American Airlines says its change-fee waiver covers eligible travel to, from or through Camaguey, Havana, Holguin, Santa Clara, Santiago de Cuba and Varadero scheduled from 28 December 2026 through 1 January 2027. Tickets must have been bought by 27 December. Book the change by 1 January and travel by 15 January 2027 without changing your origin or destination. Rebook in the same cabin or pay the fare difference. The notice gives waiver terms, not a list of cancelled flights.",
+      "since": "2026-12-29",
+      "until": "2027-01-01",
+      "lastChecked": "2026-12-30",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.aa.com/web/i18n/travel-info/travel-alerts.html"
+      ]
     }
   ]
 }
