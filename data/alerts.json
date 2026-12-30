@@ -899,10 +899,10 @@
       "type": "advisory",
       "severity": "high",
       "title": "India advises its nationals in Bangladesh to limit movement and avoid protests",
-      "summary": "On 28 December 2026, India’s Ministry of External Affairs advised Indian nationals in Bangladesh to exercise utmost caution, limit movement, and avoid protests, crowds and non-essential travel, particularly around campuses. It advised Indian students to stay in their hostels or on campus if security worsens. The ministry also asks Indian nationals to keep travel documents up to date, monitor reliable local news and official advisories, and follow local authorities’ instructions.",
+      "summary": "On 28 December 2026, India’s Ministry of External Affairs advised Indian nationals in Bangladesh to exercise utmost caution, limit movement, and avoid protests, crowds and non-essential travel, particularly around campuses. It advised Indian students to stay in their hostels or on campus if security worsens. The ministry also asks Indian nationals to keep travel documents up to date, monitor reliable local news and official advisories, and follow local authorities’ instructions. The official advisory lists 24-hour emergency helplines for the Indian missions in Dhaka, Chittagong, Khulna, Rajshahi and Sylhet.",
       "since": "2026-12-28",
       "until": "",
-      "lastChecked": "2026-12-29",
+      "lastChecked": "2026-12-30",
       "sourceLevel": "official",
       "sources": [
         "https://www.mea.gov.in/advisories-details?80="
@@ -930,7 +930,7 @@
       "type": "advisory",
       "severity": "high",
       "title": "India advises its nationals in Cuba to limit movement and avoid crowds",
-      "summary": "On 28 December 2026, the Indian Embassy in Havana advised Indian nationals in Cuba to exercise utmost caution, limit movement and avoid non-essential travel and crowded places following air strikes. The embassy asks them to keep travel documents ready and up to date, monitor reliable news and official advisories, and follow instructions from local authorities. The notice gives no end date and does not announce a change to entry rules.",
+      "summary": "On 28 December 2026, the Indian Embassy in Havana advised Indian nationals in Cuba to exercise utmost caution, limit movement and avoid non-essential travel and crowded places following air strikes. The embassy asks them to keep travel documents ready and up to date, monitor reliable news and official advisories, and follow instructions from local authorities. The notice gives no end date and does not announce a change to entry rules. The embassy lists +53 5213 1818 as its emergency helpline.",
       "since": "2026-12-28",
       "until": "",
       "lastChecked": "2026-12-30",
@@ -968,6 +968,22 @@
       "sourceLevel": "official",
       "sources": [
         "https://www.aa.com/web/i18n/travel-info/travel-alerts.html"
+      ]
+    },
+    {
+      "id": "cuba-faa-eastern-airspace-restriction-dec-2026",
+      "country": "Cuba",
+      "type": "flights",
+      "severity": "medium",
+      "title": "FAA restricts certain flights over part of eastern Cuba",
+      "summary": "The US Federal Aviation Administration issued a ban at all altitudes over a defined area of eastern Cuba for US airlines and other operators covered by its notice. The order took effect at 18:43 UTC on 29 December 2026 and is scheduled to expire at 19:00 UTC on 30 December (12:30 am IST on 31 December). It is not a blanket airspace closure or a change to Cuba entry rules. The order does not list which passenger flights are cancelled.",
+      "since": "2026-12-29",
+      "until": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf",
+        "https://www.faa.gov/air_traffic/publications/us_restrictions/#cuba"
       ]
     }
   ]
