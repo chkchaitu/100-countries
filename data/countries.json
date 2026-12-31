@@ -159,7 +159,7 @@
    {
     "name": "Angkor Wat",
     "note": "Sunrise, Bayon, Ta Prohm",
-    "fee": "pass about US$37 for one day, US$62 for three, US$72 for seven"
+    "fee": "Angkor Pass: US$37 for 1 day, US$62 for 3 days, US$72 for 7 days"
    },
    {
     "name": "Royal Palace",
@@ -168,8 +168,8 @@
    },
    {
     "name": "Tuol Sleng Genocide Museum",
-    "note": "Phnom Penh",
-    "fee": "about ₹850"
+    "note": "Phnom Penh. Open daily, including public holidays, 8 am to 5 pm.",
+    "fee": "US$5 for international visitors 18 or older; US$3 ages 10 to 17; free under 10"
    },
    {
     "name": "Pub Street night market",
@@ -212,15 +212,19 @@
   ],
   "cautions": [
    "Khmer New Year (13 to 15 Apr) raises prices and shuts some places",
-   "Check the e visa rule"
+   "Check the e visa rule",
+   "Land crossings with Thailand remain suspended. Preah Vihear, Ta Krabey and Tamone Thom temples in the border area are closed."
   ],
   "neighbours": [
    "Vietnam"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Cambodia"
+   "https://en.wikipedia.org/wiki/Cambodia",
+   "https://www.angkorenterprise.gov.kh/en/available-tickets",
+   "https://tuolsleng.gov.kh/en/",
+   "https://www.gov.uk/foreign-travel-advice/cambodia"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2027-01-01",
   "confidence": "plan",
   "iso": "kh",
   "currency": {
@@ -7899,7 +7903,7 @@
    {
     "name": "Banff and Lake Louise",
     "note": "Rockies, turquoise lakes, hiking",
-    "fee": "Parks Canada day pass about CAD 11 per adult UNVERIFIED"
+    "fee": "Parks Canada daily admission CAD 12.25 per adult."
    },
    {
     "name": "Vancouver Stanley Park and Granville Island",
@@ -7918,8 +7922,8 @@
    },
    {
     "name": "Jasper and Icefields Parkway",
-    "note": "Glaciers, wildlife",
-    "fee": "Parks pass as above UNVERIFIED"
+    "note": "Jasper is open, but Maligne Canyon remains closed. Cavell Road is expected to reopen in summer 2027, subject to conditions.",
+    "fee": "Parks Canada daily admission CAD 12.25 per adult."
    },
    {
     "name": "Churchill polar bears or Northern lights Yellowknife",
@@ -7951,9 +7955,12 @@
   ],
   "sources": [
    "https://immigration.ca/electronic-travel-authorization",
-   "https://www.canadavisa.com/electronic-travel-authorization-eta-canadian-immigration-visitor-visa-exemptions.html"
+   "https://www.canadavisa.com/electronic-travel-authorization-eta-canadian-immigration-visitor-visa-exemptions.html",
+   "https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees",
+   "https://parks.canada.ca/pn-np/ab/jasper/visit/ouvert-fermee-open-closed",
+   "https://parks.canada.ca/pn-np/ab/jasper/visit/tarifs-fees"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2027-01-01",
   "confidence": "research",
   "notes": "USA by land or train: Amtrak Maple Leaf Toronto to New York, bus from Vancouver to Seattle. US visa required for the USA. Note: the user context assumption 'visa-exempt with a valid US visa' is NOT supported by sources for Indians. Best months low budget: [5, 9, 10]; best weather: [6, 7, 8, 9]. Warnings: Winter Nov to Mar: heavy snow, minus 20 to minus 40 in prairies; wildfire smoke Jun to Sep in west; Atlantic coast storms Sep to Oct; summer is peak and expensive. Budget pieces: Hostel or budget hotel INR 5,000 to 8,500; food INR 2,500 to 4,500; transit INR 800 to 1,500; sights INR 1,000 to 2,500 (estimate) MEA: UNVERIFIED: MEA has issued advisories for Indians in Canada in past years (hate crimes, 2023) but a current 2026 advisory was not found; check https://www.mea.gov.in/travel-advisories.",
   "iso": "ca",
@@ -12838,7 +12845,7 @@
    "Bamileke and Fon culture"
   ],
   "cautions": [
-   "Armed conflict in North-West and South-West regions; Far North has Boko Haram risk",
+   "Armed conflict affects the North-West and South-West regions, and the Far North has security risks. UK travel advice warns against all travel to the North-West, most of the South-West (including Buea), and most of the Far North. It advises against all but essential travel to Limbe and its listed N3 access road.",
    "Malaria endemic",
    "Check MEA advisory; UNVERIFIED here"
   ],
@@ -12851,9 +12858,10 @@
    "Equatorial Guinea"
   ],
   "sources": [
-   "https://www.evisacam.cm/"
+   "https://www.evisacam.cm/",
+   "https://www.gov.uk/foreign-travel-advice/cameroon"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2027-01-01",
   "confidence": "thin",
   "trip": "V",
   "iso": "cm",
@@ -12913,8 +12921,8 @@
    "Gorilla and forest elephant viewing at Dzanga-Sangha with a licensed operator"
   ],
   "cautions": [
-   "Armed groups remain active outside Bangui; many governments advise against travel",
-   "Roadblocks and banditry on overland routes",
+   "Canada advises against all travel because of unstable security and violent crime. The UK advises against all travel outside Bangui and all but essential travel to Bangui, including its airport.",
+   "Roadblocks and banditry are a risk. Canada advises avoiding all road travel outside Bangui.",
    "Very limited health care; malaria, yellow fever vaccination needed"
   ],
   "neighbours": [
@@ -12926,9 +12934,11 @@
    "Cameroon"
   ],
   "sources": [
-   "https://www.visahq.com/central-african-republic/"
+   "https://www.visahq.com/central-african-republic/",
+   "https://travel.gc.ca/destinations/central-african-republic",
+   "https://www.gov.uk/foreign-travel-advice/central-african-republic"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2027-01-01",
   "confidence": "thin",
   "trip": "Y",
   "iso": "cf",

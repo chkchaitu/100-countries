@@ -67,14 +67,16 @@
       "name": "Cambodia",
       "trip": "A",
       "category": "evisa",
-      "rule": "e-visa or visa on arrival, 30 days, about US$36.",
+      "rule": "Indian ordinary passport holders can apply online for a Type T tourist e-visa or get a tourist visa on arrival at designated checkpoints. The tourist stay is up to 30 days. Your passport must be valid for at least 6 months after entry. The current fee for Indian applicants is UNVERIFIED.",
       "easedBy": [],
       "status": "confirmed",
       "sources": [
-        "https://en.wikipedia.org/wiki/Visa_requirements_for_Indian_citizens"
+        "https://www.mea.gov.in/visa-on-arrival-facilities",
+        "https://cambodiaembassyinthailand.wordpress.com/consular-services/visa/",
+        "https://www.embassyofcambodiadc.org/tourist_visa_type-t.html"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2027-01-01",
+      "note": "Check your entry checkpoint before booking. Exact online processing and fees for Indian applicants remain UNVERIFIED."
     },
     {
       "country": "Laos",
@@ -1868,17 +1870,17 @@
       "name": "Canada",
       "trip": "H",
       "category": "visa_required",
-      "rule": "Indian citizens need a Temporary Resident Visa (visitor visa), CAD 100 per person (family maximum CAD 500 for 5 or more applying together) plus biometrics CAD 85 (family cap CAD 170); stay normally up to 6 months; IRCC does not publish a fixed India processing time (secondary sites report about 3 to 8 weeks, unconfirmed). IRCC's list of visa-required countries that can use an eTA instead (Antigua and Barbuda, Argentina, Brazil, Costa Rica, Mexico, Morocco, Panama, Philippines, St Kitts and Nevis, St Lucia, St Vincent and the Grenadines, Seychelles, Thailand, Trinidad and Tobago, Uruguay) does not include India, so a valid US visa does NOT waive the Canadian visa for Indians. Single or multiple entry decided by the officer; may need proof of funds and ties to India.",
+      "rule": "Indian ordinary passport holders normally need a visitor visa and a valid passport. A US visa does not make an Indian passport holder eligible for a Canadian eTA. The visitor visa costs CAD 100 per person, up to CAD 500 for a family of 5 or more applying at the same time and place. If required, biometrics cost CAD 85 per person, up to CAD 170 for eligible families. Most visitors can stay for up to 6 months. The border officer can allow a shorter or longer stay. IRCC publishes a processing estimate by country, not a fixed processing time.",
       "easedBy": [],
-      "status": "probable",
+      "status": "confirmed",
       "sources": [
-        "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html",
-        "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
         "https://ircc.canada.ca/english/information/fees/fees.asp",
-        "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/visitor-visa.html"
+        "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1016",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html"
       ],
-      "lastChecked": "2026-11-09",
-      "note": "Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2027-01-01",
+      "note": "IRCC lists India as visa-required. Check the current processing estimate before applying."
     },
     {
       "country": "United States of America",
@@ -2863,30 +2865,32 @@
       "name": "Cameroon",
       "trip": "V",
       "category": "evisa",
-      "rule": "Visa required; Cameroon runs an official e-visa portal at evisacam.cm. Fees from aggregators range USD 187 to 369 consular fee for e-visa depending on validity and speed (about INR 16,500 to 32,500), plus service fees on agent sites; official fee list not readable (JavaScript portal). Passport validity, stay and Indian-specific terms UNVERIFIED. Yellow fever certificate is required on entry, UNVERIFIED on an official page. No easing from US/UK/Schengen etc. found.",
+      "rule": "Visa required. Apply and pay online before travel through Cameroon eVisa. The short-stay visa can be valid for up to 6 months; follow the stay permitted on your visa. The short-stay application requires a passport valid for at least 6 months. Indian fees are UNVERIFIED. Cameroon requires a yellow fever certificate from arriving travellers aged 1 year or older, including those arriving from India.",
       "easedBy": [],
       "status": "probable",
       "sources": [
-        "https://www.evisacam.cm/",
-        "https://atlasvisa.com/visa/cameroon"
+        "https://www.prc.cm/files/47/4a/a3/a84330acd666b5684ff46711e2b7669e.pdf",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cameroon"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: official portal returned only a title; fees come from aggregators. MEA advisory not checked; Anglophone regions and Far North are flagged by many governments. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2027-01-01",
+      "note": "Do not travel expecting a walk-up visa on arrival. Follow the competent Cameroonian mission’s instructions after online application. Indian fees and biometric venue remain UNVERIFIED."
     },
     {
       "country": "Central African Republic",
       "name": "Central African Republic",
       "trip": "Y",
       "category": "visa_required",
-      "rule": "Visa required in advance from a CAR mission or a French mission; no on-arrival or e-visa found for Indians. Processing 1 to 4 weeks, fee set by the mission (UNVERIFIED amount). Passport valid at least 3 months on arrival (aggregator). Yellow fever certificate: DR Congo and CAR require it (India's embassy in Kinshasa asks for it 10 days before travel, plus polio); Chad and Congo also commonly require it, UNVERIFIED from official sources. No visa waiver or easing from US/UK/Schengen/Canada/Australia/NZ/Japan/Korea visas found. Entry mainly by air at Bangui. Indian embassy in Kinshasa covers CAR; MEA/embassy advise caution, treat as high risk, avoid road travel and areas outside Bangui.",
+      "rule": "The Central African Republic embassy in Washington says travellers must apply for a visa before entry. The mission serving Indian ordinary passport holders, the fee, processing time, passport validity and any visa on arrival or e-visa remain UNVERIFIED. CDC says yellow fever vaccination is required for all arrivals aged 9 months or older. India’s embassy in Kinshasa is accredited to the Central African Republic.",
       "easedBy": [],
       "status": "probable",
       "sources": [
-        "https://www.visahq.com/central-african-republic/",
-        "https://eoikinshasa.gov.in/pages/MjA,"
+        "https://www.usrcaembassy.org/visa",
+        "https://www.usrcaembassy.org/static/js/main.b7863f7f.js",
+        "https://wwwnc.cdc.gov/travel/destinations/traveler/none/central-african-republic",
+        "https://eoikinshasa.gov.in/"
       ],
-      "lastChecked": "2026-10-16",
-      "note": "UNVERIFIED: no official CAR immigration page found; fee and Indian-specific rule from aggregator only. Probable, not final. Confirm on the official government site 2 to 3 months before travel."
+      "lastChecked": "2027-01-01",
+      "note": "The Washington and Paris embassy pages describe their own procedures. Neither confirms the application route for Indian residents."
     },
     {
       "country": "Chad",

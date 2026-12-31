@@ -82,12 +82,13 @@
   ],
   "malaria": "some areas (pockets in rural and forested areas; negligible in Phnom Penh, Siem Reap and Angkor Wat)",
   "otherHealth": [
-   "CDC notes dengue risk"
+   "CDC lists Cambodia in its Level 1 Global Dengue notice, updated 16 December 2026. Prevent mosquito bites."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cambodia"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cambodia",
+   "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
   ],
-  "lastChecked": "2026-11-09",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; yellow fever risk status is from CDC (CDC says no vaccine recommended, which matches no WHO transmission risk)",
@@ -3181,7 +3182,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/canada"
   ],
-  "lastChecked": "2026-11-09",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; facts are from the CDC Travelers' Health page for the country (updated April 2025 for yellow fever entry rules)"
@@ -5125,23 +5126,26 @@
    "Measles (MMR)",
    "Yellow fever",
    "Meningococcal (meningitis belt, dry season Dec to Jun)",
-   "Cholera (only for Far North active areas, may be considered)",
-   "Polio booster or full series",
+   "Cholera (consider for active areas in East, Far North and North)",
+   "Routine polio vaccination up to date",
    "Rabies (consider)"
   ],
   "malaria": "widespread",
   "otherHealth": [
-   "CDC: poliovirus identified in Cameroon in the past year; adults with a childhood series may get one IPV booster, others should complete a series before travel. Entry polio certificate requirement not verified",
-   "Active cholera localized to Far North region"
+   "CDC no longer lists Cameroon in its Global Polio travel notice. Indian polio certificate rules are separate and remain UNVERIFIED.",
+   "CDC lists active cholera transmission in East, Far North and North regions.",
+   "UK travel advice says travellers may undergo temperature screening on arrival at Yaounde Nsimalen and Douala international airports."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cameroon"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cameroon",
+   "https://wwwnc.cdc.gov/travel/notices/level2/global-polio",
+   "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements"
   ],
-  "lastChecked": "2026-11-09",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
-   "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",
-   "Destination health ministry not checked; confirm with the embassy before travel"
+   "Current Cameroon national polio certification requirement and any change to India’s polio rules for travel to or from Cameroon.",
+   "Destination health ministry confirmation and screening protocols were not verified directly."
   ]
  },
  {
@@ -5155,7 +5159,7 @@
    {
     "vaccine": "Yellow fever",
     "when": "All arriving travellers aged 9 months or older, including from India",
-    "note": "Carry the international certificate (yellow card); valid 10 years or lifetime from 10 days after vaccination"
+    "note": "Carry the international certificate (yellow card). Under the WHO International Health Regulations it is valid for life, from 10 days after primary vaccination."
    }
   ],
   "recommendedVaccines": [
@@ -5170,17 +5174,19 @@
   ],
   "malaria": "widespread",
   "otherHealth": [
-   "CDC: poliovirus identified in the Central African Republic in the past year; adults with a childhood series may get one IPV booster, others should complete a series before travel. Entry polio certificate requirement not verified",
-   "Active cholera localized to Bangui"
+   "CDC’s Global Polio notice, updated 9 December 2026, still lists the Central African Republic. Adults who completed a childhood series may receive a single lifetime IPV booster; people not fully vaccinated should complete the series. A polio certificate requirement for entry was not verified.",
+   "CDC reports active cholera transmission localised to Bangui. Cholera vaccination may be considered for travellers to areas with active transmission."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/central-african-republic"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/central-african-republic",
+   "https://www.who.int/publications/m/item/lifetime-validity-of-one-dose-of-yellow-fever-vaccine",
+   "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
   ],
-  "lastChecked": "2026-11-10",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
-   "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",
-   "Destination health ministry not checked; confirm with the embassy before travel"
+   "Destination health ministry and WHO destination-specific entry rules were not confirmed. Yellow fever entry age is from CDC; certificate validity is from WHO International Health Regulations.",
+   "Any polio certificate requirement for entry to the Central African Republic."
   ]
  },
  {
