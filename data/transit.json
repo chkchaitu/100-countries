@@ -81,33 +81,32 @@
   "country": "Cambodia",
   "airside": {
    "visaNeeded": "unverified",
-   "rule": "No official rule found. Agency pages say a Type D transit visa is needed to leave the airport; airside transit rule not confirmed.",
+   "rule": "UNVERIFIED for Indian ordinary passport holders. Confirm with your airline whether you can stay airside on your itinerary.",
    "maxHours": "UNVERIFIED",
    "conditions": []
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Agency pages say Indians need a visa (e-visa or visa on arrival) to leave the airport. No transit scheme found.",
+   "rule": "If you clear Cambodian immigration, you need a visa. The Indian MEA lists a 30-day visa on arrival for Indian citizens; the Cambodian embassy lists the Type T tourist e-visa for eligible entry checkpoints.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "UNVERIFIED"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Cambodia e-visa portal (evisa.gov.kh) not opened; confirm there.",
+  "howToGet": "Apply at evisa.gov.kh if your entry checkpoint accepts Type T e-visas, or confirm visa on arrival at the checkpoint.",
   "fee": "UNVERIFIED",
   "warnings": [
-   "Indians are not on Cambodia's visa-exempt list per an agency",
-   "Treat as needing a visa if you leave the airport"
+   "Ask the airline whether you must clear immigration or collect checked bags. If you enter Cambodia, you need a visa."
   ],
   "sources": [
-   "https://www.indusindinsurance.com/travel-insurance/cambodia-visa-for-indians"
+   "https://www.mea.gov.in/visa-on-arrival-facilities",
+   "https://cambodiaembassyinthailand.wordpress.com/consular-services/visa/"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "lastChecked": "2027-01-01",
+  "confidence": "partial",
   "unverified": [
-   "Official airside transit rule",
-   "Visa fee",
-   "Transit scheme"
+   "Official airside rule for Indian passports",
+   "Any distinct transit visa, fee or time limit"
   ]
  },
  {
@@ -3939,33 +3938,37 @@
   "country": "Canada",
   "airside": {
    "visaNeeded": "yes",
-   "rule": "Indian passport holders need a Canadian visa to transit Canada. IRCC's Transit Without Visa (TWOV) program is open only to passports from Indonesia, Philippines, Thailand and Taiwan, so India is not eligible even with a valid US visa. The eTA for visa-required countries also excludes India.",
-   "maxHours": "Not applicable (no visa-free transit for India)",
-   "conditions": []
+   "rule": "For an eligible international air connection of 48 hours or less, Indian ordinary passport holders without a valid Canadian visitor visa need a Canadian transit visa. India is not eligible for Transit Without Visa or the eTA based on a US visa.",
+   "maxHours": "48 hours with a transit visa",
+   "conditions": [
+    "International air connection, not a visit to Canada.",
+    "A valid Canadian visitor visa can also be used for transit."
+   ]
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "A Canadian visitor visa (TRV) is needed to leave the airport, and also to transit airside.",
-   "maxHours": "Not applicable",
-   "scheme": "None for India (TWOV covers Indonesia, Philippines, Thailand, Taiwan only)"
+   "rule": "A Canadian visitor visa is required if you plan to visit Canada, transit for more than 48 hours, or cross the border by land or water. A transit visa is not a visitor visa.",
+   "maxHours": "Not applicable to a transit visa",
+   "scheme": "None for Indian ordinary passport holders."
   },
   "easedBy": [],
-  "landTransit": "Not applicable",
-  "howToGet": "Apply for a visitor visa/TRV online with IRCC (canada.ca). Secondary source quotes CAD 100 fee and 2 to 4 weeks, not confirmed officially.",
-  "fee": "UNVERIFIED (secondary source: CAD 100)",
+  "landTransit": "A Canadian visitor visa is required to cross the land border in transit.",
+  "howToGet": "Apply online in the IRCC Portal before travel. Select the transit visa application for an eligible air connection of 48 hours or less. IRCC asks for your itinerary, national identity document and passport or travel document.",
+  "fee": "CAD 0 for a Canadian transit visa. CAD 100 per person for a visitor visa, with biometrics fees if required.",
   "warnings": [
    "Canada has no airside transit exemption for Indians; a valid US visa does not waive the Canadian visa. Check IRCC before booking a connection.",
    "Confirm with the airline (Timatic) before flying."
   ],
   "sources": [
-   "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/transit/without-visa/eligibility.html",
-   "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html"
+   "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=420",
+   "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+   "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/transit/transit-visa/apply.html",
+   "https://ircc.canada.ca/english/information/fees/fees.asp"
   ],
-  "lastChecked": "2026-11-09",
-  "confidence": "partial",
+  "lastChecked": "2027-01-01",
+  "confidence": "official",
   "unverified": [
-   "exact transit visa fee",
-   "processing time for a transit visa"
+   "Current transit visa processing time for applicants in India"
   ]
  },
  {
@@ -5886,26 +5889,28 @@
   },
   "landside": {
    "visaNeeded": "yes",
-   "rule": "Assume the normal entry visa is needed for Indian ordinary passport holders to leave the airport. UNVERIFIED against an official page.",
+   "rule": "If you clear immigration en route to another country, Cameroon provides a transit visa. Articles 22 and 34 specify validity of up to 5 days, a passport valid for at least 6 months, onward travel proof, any required permission to enter the final destination, and required vaccination certificates.",
    "maxHours": "UNVERIFIED",
-   "scheme": "none found"
+   "scheme": "Transit visa valid for up to 5 days under the national decree"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Check the official immigration portal or the nearest embassy or consulate before booking; no official application route could be verified.",
-  "fee": "UNVERIFIED",
+  "howToGet": "Use the official eVisaCam portal and follow the competent Cameroonian mission’s instructions for a transit visa.",
+  "fee": "UNVERIFIED for Indian applicants.",
   "warnings": [
    "Not a realistic connection point for most India routings; avoid booking a connection here.",
    "Confirm with the airline (Timatic) before flying; separate tickets or baggage re-check can force you through immigration."
   ],
-  "sources": [],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin",
+  "sources": [
+   "https://www.prc.cm/files/47/4a/a3/a84330acd666b5684ff46711e2b7669e.pdf",
+   "https://www.evisacam.cm/ords/dl_portal/r/public_portal/home"
+  ],
+  "lastChecked": "2027-01-01",
+  "confidence": "partial",
   "unverified": [
-   "airside transit rule",
-   "landside rule and time limit",
-   "fee",
-   "official application route"
+   "Airside rule and time limit for Indian passports",
+   "Full transit visa fee for Indian applicants",
+   "Whether a longer transit category listed by the Cameroon mission in London applies to Indian applicants"
   ]
  },
  {

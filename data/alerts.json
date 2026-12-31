@@ -445,7 +445,7 @@
       "summary": "The Canada Border Services Agency confirms that the Remote Area Border Crossing permit programme closed on 1 December 2026. All travellers entering Canada through remote areas of northern Ontario or from the Northwest Angle into southern Manitoba must report to the agency in person at a port of entry or a designated telephone reporting site. This notice concerns those remote border crossings.",
       "since": "2026-12-01",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.cbsa-asfc.gc.ca/prog/canpass/rabc-pfre/menu-eng.html"
@@ -1000,6 +1000,52 @@
       "sources": [
         "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana",
         "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burkina-faso"
+      ]
+    },
+    {
+      "id": "cambodia-thailand-land-border-closure",
+      "country": "Cambodia",
+      "type": "closure",
+      "severity": "high",
+      "title": "Cambodia and Thailand land crossings remain closed",
+      "summary": "UK government travel advice confirms that land crossings between Cambodia and Thailand remain suspended and that the Preah Vihear, Ta Krabey and Tamone Thom border temples are closed. No reopening date is listed. First verified by the Atlas on 1 January 2027; the exact start date was not verified.",
+      "since": "2027-01-01",
+      "until": "",
+      "lastChecked": "2027-01-01",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.gov.uk/foreign-travel-advice/cambodia"
+      ]
+    },
+    {
+      "id": "cameroon-airport-thermal-screening",
+      "country": "Cameroon",
+      "type": "entry",
+      "severity": "medium",
+      "title": "Temperature screening possible at Yaounde and Douala airports",
+      "summary": "UK government travel advice says travellers may undergo temperature screening on arrival at Yaounde Nsimalen and Douala international airports. The screening measures can change at short notice. First verified by the Atlas on 1 January 2027; the exact start date was not verified.",
+      "since": "2027-01-01",
+      "until": "",
+      "lastChecked": "2027-01-01",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements"
+      ]
+    },
+    {
+      "id": "canada-ebola-entry-restrictions-2026",
+      "country": "Canada",
+      "type": "entry",
+      "severity": "high",
+      "title": "Canada extends Ebola-related entry and transit restrictions to 25 February 2027",
+      "summary": "Canada generally bars foreign nationals from boarding a flight to Canada, entering Canada or transiting through Canada if they were in or transited the Democratic Republic of the Congo in the previous 21 days, unless exempt. Recent travel through Uganda or South Sudan can trigger a 21-day quarantine on arrival, unless exempt. Canada also suspends immigration documents and does not finalise applications for affected foreign nationals who listed the Democratic Republic of the Congo, Uganda or South Sudan as their country of residence when they applied. These rules can affect Indian passport holders. They are not a general restriction on travel from India.",
+      "since": "2026-05-27",
+      "until": "2027-02-25",
+      "lastChecked": "2027-01-01",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.canada.ca/en/public-health/services/diseases/ebola/border-measures.html",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/special-measures/ebola-2026.html"
       ]
     }
   ]

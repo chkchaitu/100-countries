@@ -199,6 +199,10 @@
    {
     "label": "VFS Global Canada in India",
     "url": "https://visa.vfsglobal.com/ind/en/can"
+   },
+   {
+    "label": "IRCC: Check current processing times",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html"
    }
   ],
   "formLinks": [],
@@ -227,8 +231,8 @@
    "notes": "Photo is taken as part of biometrics at the VFS centre; any application upload photo rules were not read.",
    "status": "unverified"
   },
-  "fee": "Visitor visa CAD 100 per person; maximum CAD 500 per family of 5 or more applying together at the same time and place (IRCC fee list opened 2026-10-16). Biometrics CAD 85 per person, family maximum CAD 170 (IRCC biometrics page, seen in search result). VFS service charge UNVERIFIED.",
-  "processing": "Varies by country and excludes biometrics time (IRCC). IRCC's India figure was not read; a secondary site claims about 88 days as of January 2026, treat as unconfirmed.",
+  "fee": "IRCC visitor visa CAD 100 per person, up to CAD 500 for a family of 5 or more applying at the same time and place. If required, biometrics cost CAD 85 per person or up to CAD 170 for an eligible family of 2 or more applying at the same time. VFS service charge UNVERIFIED.",
+  "processing": "Use the IRCC processing-time tool: select Visitor visa (from outside Canada), then India. This estimate can change and is not guaranteed. The current India estimate was not verified.",
   "applyEarly": "UNVERIFIED on an official page. Apply well ahead because India times can be long.",
   "biometrics": "Yes for most applicants (fingerprints and photo) at a VFS Global Canada visa application centre in India, unless exempt.",
   "centres": "VFS Canada India lists 10 visa application centres (VFS search result), including Ahmedabad and Mumbai; full city list UNVERIFIED.",
@@ -247,9 +251,11 @@
   ],
   "sources": [
    "https://ircc.canada.ca/english/information/fees/fees.asp",
-   "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1237"
+   "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1237",
+   "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html",
+   "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2027-01-01",
   "confidence": "partial"
  },
  {
@@ -3849,7 +3855,7 @@
  {
   "country": "Cambodia",
   "route": "online",
-  "summary": "Apply for the Cambodia tourist e-visa (Visa T) on the official government eVisa portal, upload your photo and passport page, and pay online. Print the approval and show it on arrival. The portal sits behind a bot shield, so use a normal browser.",
+  "summary": "Apply online for a Type T tourist e-visa on Cambodia’s government portal. The tourist stay is up to 30 days. If you enter by air, submit the separate, free Cambodia e-Arrival card within 7 days before arrival.",
   "applyLinks": [
    {
     "label": "Apply for the Cambodia e-visa (official portal)",
@@ -3858,13 +3864,17 @@
    {
     "label": "Official visa type information (Tourist Visa T)",
     "url": "https://www.evisa.gov.kh/information/visa_type/4"
+   },
+   {
+    "label": "Cambodia e-Arrival card for air passengers",
+    "url": "https://arrival.gov.kh/"
    }
   ],
   "formLinks": [],
   "documents": [
    {
     "item": "Passport",
-    "note": "Validity requirement UNVERIFIED on the official portal."
+    "note": "Valid for at least 6 months after your entry date."
    },
    {
     "item": "Passport style photo",
@@ -3890,30 +3900,30 @@
    "notes": "Portal blocks automated access so the photo rules could not be read.",
    "status": "unverified"
   },
-  "fee": "Tourist e-visa (T) USD 30, single entry, valid 3 months from issue, per the official portal's visa type page and news item shown in search results (read 2026-10-16). Not opened directly.",
+  "fee": "UNVERIFIED. The e-visa portal could not be opened to confirm the amount for Indian applicants.",
   "processing": "UNVERIFIED",
   "applyEarly": "UNVERIFIED",
   "biometrics": "No embassy visit for the e-visa. Not otherwise confirmed.",
   "centres": "Not applicable (online).",
   "warnings": [
    "Use only the .gov.kh portal; lookalike sites add large service fees.",
-   "The e-visa is single entry and valid 3 months from issue, so apply close to travel.",
-   "Check the entry points allowed on the portal before booking your route."
+   "The Cambodian embassy lists the checkpoints that accept an e-visa. Check your checkpoint before booking."
   ],
   "unverified": [
-   "Processing time",
-   "Photo rules",
-   "Passport validity rule",
-   "How early to apply",
-   "Maximum stay",
-   "The portal returns a redirect loop or bot challenge to scripts, so facts come from official search snippets"
+   "Exact online processing time",
+   "Photo specifications and complete form requirements",
+   "How early to apply online",
+   "Current fees for Indian applicants; the e-visa portal redirects back to itself"
   ],
   "sources": [
    "https://www.evisa.gov.kh/information/visa_type/4",
-   "https://www.evisa.gov.kh/news"
+   "https://www.evisa.gov.kh/news",
+   "https://cambodiaembassyinthailand.wordpress.com/consular-services/visa/",
+   "https://www.embassyofcambodiadc.org/tourist_visa_type-t.html",
+   "https://www.gov.uk/foreign-travel-advice/cambodia/entry-requirements"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2027-01-01",
+  "confidence": "partial"
  },
  {
   "country": "Laos",
@@ -7132,7 +7142,7 @@
  {
   "country": "Cameroon",
   "route": "online",
-  "summary": "Apply on the official Cameroon e-visa portal (evisacam.cm): register, log in, open Visa Applications, fill in the form, upload documents and pay. Cameroon embassy pages state that all entry visas must now be applied for online. Fees, photo rules and any in-person step for Indians were not readable without logging in.",
+  "summary": "Register and submit your Cameroon visa application and payment online through eVisaCam. Follow the instructions from the competent Cameroonian mission for biometrics and visa issuance. Do not rely on a walk-up visa on arrival.",
   "applyLinks": [
    {
     "label": "Cameroon e-visa portal home",
@@ -7147,27 +7157,27 @@
   "documents": [
    {
     "item": "Passport",
-    "note": "Validity UNVERIFIED"
+    "note": "At least 6 months of validity for a short-stay application."
+   },
+   {
+    "item": "Round-trip transport",
+    "note": "Air ticket or other round-trip transport proof, or a customs carnet where applicable."
+   },
+   {
+    "item": "Accommodation or invitation",
+    "note": "Confirmed hotel booking for the stay, a host certificate endorsed by the relevant mayor, or a qualifying event invitation."
+   },
+   {
+    "item": "Purpose and funds",
+    "note": "Proof of purpose and sufficient means for the stay. Exact proof for Indian applicants is UNVERIFIED."
+   },
+   {
+    "item": "Vaccination certificates",
+    "note": "Required international vaccination certificates, including yellow fever for arrivals aged 1 year or older."
    },
    {
     "item": "Photo",
-    "note": "Upload; spec UNVERIFIED"
-   },
-   {
-    "item": "Accommodation booking or invitation",
-    "note": "Usually asked; UNVERIFIED"
-   },
-   {
-    "item": "Return ticket",
-    "note": "Usually asked; UNVERIFIED"
-   },
-   {
-    "item": "Bank statement",
-    "note": "Sometimes asked; UNVERIFIED"
-   },
-   {
-    "item": "Yellow fever certificate",
-    "note": "Usually required for entry; UNVERIFIED"
+    "note": "Exact upload and photo specifications for Indian applicants are UNVERIFIED."
    }
   ],
   "photo": {
@@ -7178,9 +7188,9 @@
    "status": "unverified"
   },
   "fee": "UNVERIFIED (shown after login)",
-  "processing": "UNVERIFIED",
+  "processing": "Cameroon’s decree specifies 3 days from online pre-enrolment for standard processing and 24 hours for express. This is the decision or authorisation timeline, not a guarantee of visa issuance by that time.",
   "applyEarly": "UNVERIFIED",
-  "biometrics": "UNVERIFIED (a Cameroon embassy page in the Netherlands mentions collecting biometrics at the border for some applicants; not confirmed for India)",
+  "biometrics": "The decree provides for enrolment at the competent mission and for border issuance when an online visa authorisation permits it. The exact procedure and venue for Indian applicants remain UNVERIFIED.",
   "centres": "UNVERIFIED (no mission in India confirmed)",
   "warnings": [
    "Use only evisacam.cm; there are many fake e-visa sites.",
@@ -7188,28 +7198,33 @@
    "Pay only through the portal's own payment step."
   ],
   "unverified": [
-   "Fee",
-   "Processing time",
-   "Documents list",
-   "Photo rules",
-   "Biometrics",
-   "Mission in India"
+   "Fee for Indian applicants",
+   "Exact photo and upload specifications",
+   "Proof of funds accepted for Indian applicants",
+   "Competent mission and biometric venue for India",
+   "How early Indian applicants can apply"
   ],
   "sources": [
    "https://www.evisacam.cm/ords/dl_portal/r/public_portal/home",
-   "https://www.evisacam.cm/ords/r/dl_portal/public_portal/login-page"
+   "https://www.evisacam.cm/ords/r/dl_portal/public_portal/login-page",
+   "https://www.prc.cm/files/47/4a/a3/a84330acd666b5684ff46711e2b7669e.pdf",
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cameroon"
   ],
-  "lastChecked": "2026-11-09",
-  "confidence": "thin"
+  "lastChecked": "2027-01-01",
+  "confidence": "partial"
  },
  {
   "country": "Central African Republic",
   "route": "embassy",
-  "summary": "No online visa portal for Central African Republic was found or confirmed. Visas are normally applied for at a Central African Republic embassy; no mission in India was confirmed, so the nearest embassy or the mission covering South Asia has to be contacted. The CAR embassy in Washington states all travellers need a visa.",
+  "summary": "The CAR embassy in Washington says travellers must apply for a visa. The CAR embassy in Paris offers an online or paper form for its own short-stay process, but still requires a printed application, passport, photos and supporting documents sent to that embassy. The mission that serves applicants in India and any India-accessible e-visa or prearranged visa on arrival are UNVERIFIED. Confirm jurisdiction before sending documents or paying.",
   "applyLinks": [
    {
     "label": "CAR embassy visa page (official, Washington, shows the general process)",
     "url": "https://www.usrcaembassy.org/visa"
+   },
+   {
+    "label": "CAR embassy in Paris: Short-stay visa instructions (Paris jurisdiction)",
+    "url": "https://paris.diplomatie.gouv.cf/services/24/visa-court-sejour"
    }
   ],
   "formLinks": [],
@@ -7257,15 +7272,16 @@
    "Embassy details for India must be confirmed before paying anyone."
   ],
   "unverified": [
-   "Whether any mission or e-visa serves Indian applicants",
-   "Fee, documents, photo, processing",
-   "Biometrics"
+   "Which mission serves applicants resident in India, and whether an e-visa or prearranged visa on arrival is available to Indian ordinary passport holders",
+   "Indian applicant fee, document checklist, photo specifications, processing time and biometrics"
   ],
   "sources": [
-   "https://www.usrcaembassy.org/visa"
+   "https://www.usrcaembassy.org/visa",
+   "https://www.usrcaembassy.org/static/js/main.b7863f7f.js",
+   "https://paris.diplomatie.gouv.cf/services/24/visa-court-sejour"
   ],
-  "lastChecked": "2026-10-16",
-  "confidence": "thin"
+  "lastChecked": "2027-01-01",
+  "confidence": "partial"
  },
  {
   "country": "Chad",
