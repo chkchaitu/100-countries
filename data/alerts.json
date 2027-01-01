@@ -1,6 +1,6 @@
 {
   "about": "Active travel alerts for an Indian passport holder: airline suspensions, Indian embassy or MEA advisories, entry restrictions and closures. An alert stays listed until it is lifted. sourceLevel is official (official page read) or news (reported by news, official page not read yet).",
-  "lastChecked": "2026-12-31",
+  "lastChecked": "2027-01-01",
   "alerts": [
     {
       "id": "saudi-arabia-air-india-suspension",
@@ -30,7 +30,7 @@
       "summary": "The Indian Embassy advisory of 13 October 2026 asks Indians in Saudi Arabia to remain calm and vigilant, stay indoors during aerial attacks and follow official local instructions. It also warns against circulating videos or news about the situation, which it says would violate Saudi law. The Embassy and Jeddah consulate say they are operating normally. The notice says Indian visitors on visit, tourist, Umrah or business visas who overstay because flights are unavailable can leave without fines, but should leave as soon as flights become available. Flight schedules in that October notice are historical; current airline suspensions are listed separately.",
       "since": "2026-10-13",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.eoiriyadh.gov.in/content/Hindi-version-EoI-Riyadh-Advisory-13.10.2026-5pm-updated-2.pdf",
@@ -46,7 +46,7 @@
       "summary": "The Chinese Embassy in New Delhi and the Consulate General in Mumbai now take visa applications directly. Apply online first at consular.mfa.gov.cn/VISA, then submit your passport and documents in person within 30 days of the approval email. Residents of Maharashtra and Karnataka apply through Mumbai. Residents of Bihar, Jharkhand, Odisha, Chhattisgarh and West Bengal apply through the Embassy in New Delhi for now. Everyone else applies through the Embassy in New Delhi. The Chinese Embassy in New Delhi has extended its fingerprint and on-site photo waiver for short-term visa stays of up to 180 days through 31 December 2027. The published fingerprint waiver for Mumbai covers stays of up to 180 days through 31 December 2026; a Mumbai extension has not been verified. Processing takes 7 working days, or 4 with express service. The embassy has extended reduced visa fees for Indian passport holders through 31 December 2027. A single-entry visa still costs Rs 2,900 under the embassy schedule. Fees are paid when you collect the visa, by bank-issued demand draft. The Embassy and Consulates temporarily do not accept cash or personal cheques.",
       "since": "2026-10-26",
       "until": "",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://mumbai.china-consulate.gov.cn/eng/lsyw/visa/",
@@ -64,7 +64,7 @@
       "summary": "From 26 October 2026, applicants for an Australian visa in India may be required to provide biometrics, including fingerprints and a facial image. Australia is expanding this to nearly 60 countries, including India. The Department of Home Affairs will tell you if you must provide biometrics and how to do it. Depending on your case, you may be asked to attend an Australian Biometrics Collection Centre in person, or to provide biometrics digitally through the Australian Immi App. If you gave biometrics at a centre before and hold a valid passport, you may be able to use the app at no cost. It applies only to new applications lodged from 26 October 2026 and does not affect applications already submitted. Processing times are not expected to change if you complete the biometrics promptly.",
       "since": "2026-10-26",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://india.highcommission.gov.au/ndli/vm_Biometric_collection_requirements_for_Australia_visa_applicants_in_India.html",
@@ -112,7 +112,7 @@
       "summary": "The Government of India Health Ministry advisory dated 23 May 2026, posted on the Indian embassy in Kinshasa website, advises all Indian citizens to avoid non-essential travel to the Democratic Republic of the Congo, Uganda and South Sudan because of the Ebola Bundibugyo outbreak, which WHO declared a public health emergency of international concern on 17 May 2026. CDC lists Ituri and North Kivu as Level 4 (avoid all travel).",
       "since": "2026-05-23",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://eoikinshasa.gov.in/",
@@ -125,11 +125,11 @@
       "country": "Malaysia",
       "type": "entry",
       "severity": "medium",
-      "title": "Malaysia ends visa-free entry for Indians from 1 January 2027",
-      "summary": "The Immigration Department of Malaysia announced on 17 November 2026 that Indian nationals entering Malaysia from 1 January 2027 must obtain a valid visa before arrival. Applications through the MyVISA portal open on 1 December 2026. Visa processing fees are non-refundable, including after a refusal, policy change or change of travel plans. The current exemption for visits of up to 30 days runs until 31 December 2026. The department says entry requirements may change under Malaysian government directives.",
+      "title": "Malaysia now requires a visa for Indian ordinary passport holders",
+      "summary": "Malaysia ended its 30-day visa exemption for Indian ordinary passport holders on 31 December 2026. From 1 January 2027, travellers need a valid Malaysian visa before arrival. Applications are available through the official MyVISA portal. The Immigration Department says processing fees are non-refundable.",
       "since": "2026-11-17",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://malaysiavisa.imi.gov.my/",
@@ -142,14 +142,14 @@
       "country": "Pakistan",
       "type": "flights",
       "severity": "medium",
-      "title": "Pakistan extends airspace ban on Indian aircraft until 24 December 2026",
-      "summary": "The Pakistan Airports Authority announced on 19 November 2026 that the ban on Indian-registered aircraft and aircraft owned, operated or leased by Indian airlines or operators, including military flights, is extended until 24 December 2026 at 04:59 AM. The restriction remains in force across Pakistani airspace. The announcement does not specify the time zone.",
+      "title": "Pakistan airspace ban on Indian aircraft reportedly extends to 24 January",
+      "summary": "HUM News cites a Pakistan Airports Authority notice extending restrictions on Indian-registered aircraft and aircraft operated by Indian airlines, including military flights, to 4:59 am on 24 January 2027. The updated official notice could not be independently opened.",
       "since": "2026-11-19",
-      "until": "2026-12-24",
-      "lastChecked": "2026-12-15",
-      "sourceLevel": "official",
+      "until": "2027-01-24",
+      "lastChecked": "2027-01-01",
+      "sourceLevel": "news",
       "sources": [
-        "https://x.com/Pk_PAA_Official/status/2123386785656893678"
+        "https://www.humenglish.com/news/1000620/pakistan-extends-airspace-ban-on-indian-aircraft-until-january-2027"
       ]
     },
     {
@@ -161,7 +161,7 @@
       "summary": "The Deputy High Commission in Kolkata announced replacement visa centres run by Swift Gateway Global Services from 1 December 2026. The new Kolkata centre is at Cimsys Towers, Plot Y-13, Block EP & GP, Sector V, Salt Lake City. The Siliguri centre is on the first floor of City Mall, Sevoke Road. Do not use the former DU Digital offices. The notice covers West Bengal, Bihar, Jharkhand, Odisha and Chhattisgarh.",
       "since": "2026-11-17",
       "until": "",
-      "lastChecked": "2026-12-28",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://kolkata.mofa.gov.bd/pages/files/circular-new-visa-application-centre-6cs7v4-6b068db216ca1df4d9ec1276",
@@ -179,7 +179,7 @@
       "summary": "The Embassy of India in Tehran issued a new advisory on 23 November 2026 in partial relaxation of its 19 July advisory. Indian citizens already in Iran and those wishing to travel there are advised to remain vigilant, maintain situational awareness, follow local developments through credible sources and comply with local authorities. Indians in Iran and those arriving are strongly advised to register with the Embassy and monitor its official website and social media for further updates. The new advisory does not repeat the July request to postpone all travel.",
       "since": "2026-07-19",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.indianembassytehran.gov.in/public_files/assets/pdf/advisory-november-20261125041249-8c80fa5500.pdf",
@@ -211,7 +211,7 @@
       "summary": "Kazakhstan MFA says the free QazETA rollout started at Aktau airport and selected road checkpoints on 1 November 2026, expands to Astana and Almaty airports on 1 January 2027 and all remaining checkpoints on 1 March 2027. It becomes mandatory from 1 July 2027. Until then, absence of an ETA alone is not grounds for refusing entry. The MFA recommends applying at least 72 hours before travel. The authorisation is valid for 180 days and does not extend the visa-free stay.",
       "since": "2026-11-01",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.gov.kz/org/mfa-ashgabat/press/news/details/1322929?lang=en"
@@ -226,7 +226,7 @@
       "summary": "The Indian High Commission in Nairobi says non-exempt foreign visitors entering Kenya from 5 October 2026 for stays under 12 months must obtain prescribed inbound travel health insurance before arrival, regardless of when their eTA or tickets were issued. Each visitor, including minors, needs individual coverage. Buy through the official eTA portal, or insurance.ecitizen.go.ke if already holding an eTA. Foreign travel or medical insurance is not a substitute. The policy is valid for 90 days and multiple entries while coverage remains valid. Airlines and immigration may verify it. Transit passengers who do not seek entry are exempt.",
       "since": "2026-10-05",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.hcinairobi.gov.in/public_files/assets/pdf/Travel_Advisory_Mandatory_Travel_Health_Insurance_15102026.pdf",
@@ -234,33 +234,18 @@
       ]
     },
     {
-      "id": "kenya-ebola-bundibugyo-nairobi",
-      "country": "Kenya",
-      "type": "advisory",
-      "severity": "medium",
-      "title": "CDC reports Ebola Bundibugyo cases in Nairobi",
-      "summary": "CDC reports an imported case and other linked cases of Ebola Bundibugyo virus disease in Nairobi. Its Level 1 notice recommends usual precautions, including avoiding contact with symptomatic people or their body fluids. Travellers who develop symptoms should isolate, not travel, and contact local health authorities or a healthcare facility before attending. No vaccines or specific treatments are approved for this disease.",
-      "since": "2026-10-19",
-      "until": "",
-      "lastChecked": "2026-12-15",
-      "sourceLevel": "official",
-      "sources": [
-        "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya"
-      ]
-    },
-    {
       "id": "ireland-short-stay-visa-waiver-2026",
       "country": "Ireland",
       "type": "entry",
       "severity": "medium",
-      "title": "Ireland short-stay visa waiver continues until 31 December 2026",
-      "summary": "Irish Immigration Service Delivery confirms that the Short-Stay Visa Waiver Programme continues until 31 December 2026 and may be amended at any time. Eligible Indian passport holders who are not living long term in the UK can travel to Ireland without a separate Irish visa after lawfully entering the UK on a qualifying short-stay visit or business visa. The intended Irish visit must end before their current UK immigration permission expires. The maximum stay is 90 days or the remaining UK permission, whichever is shorter, and an Irish immigration officer decides whether to admit the traveller and for how long. UK transit visas and visas for marriage or civil partnership visits do not qualify. An unused UK visa or airside transit through the UK is not sufficient. This programme is separate from the British Irish Visa Scheme.",
+      "title": "Ireland extends short-stay visa waiver through 31 March 2027",
+      "summary": "Irish statutory instrument 691 of 2026 extends the Short-Stay Visa Waiver Programme from 31 December 2026 to 31 March 2027. Eligible Indian passport holders who are not living long term in the UK can travel to Ireland without a separate Irish visa after lawfully entering the UK on a qualifying short-stay visit or business visa. The intended Irish visit must end before their current UK immigration permission expires. The maximum stay is 90 days or the remaining UK permission, whichever is shorter, and an Irish immigration officer decides whether to admit the traveller and for how long. UK transit visas and visas for marriage or civil partnership visits do not qualify. An unused UK visa or airside transit through the UK is not sufficient. This programme is separate from the British Irish Visa Scheme.",
       "since": "2026-11-23",
-      "until": "2026-12-31",
-      "lastChecked": "2026-12-15",
+      "until": "2027-03-31",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
-        "https://www.irishimmigration.ie/wp-content/uploads/2026/10/Irish-Short-Stay-Visa-Waiver-Programme-October-2026.pdf"
+        "https://www.irishstatutebook.ie/eli/2026/si/691/made/en/pdf"
       ]
     },
     {
@@ -272,7 +257,7 @@
       "summary": "The Indian Embassy reports that Decree No. 312 of 30 April 2026 revised Kyrgyz visa procedures and expanded visa categories. The official e-visa portal lists Tourist visa TS with validity up to 30 calendar days and Transit visa TR with validity up to 3 calendar days. Tourist and transit visas are not issued to foreigners already staying in Kyrgyzstan, including under a visa-free regime. The Embassy asks Indian visitors for tourism, business and work to follow the revised rules.",
       "since": "2026-04-30",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://indembbishkek.gov.in/docs/1781168326ADV-VISA%20REGLTN.pdf",
@@ -303,7 +288,7 @@
       "summary": "Indian passport holders entering Latvia without a visa or residence permit issued by Latvia must submit the Electronic Travel Declaration at eta.gov.lv at least 48 hours before arrival, including transit across Latvia. A valid visa or residence permit from another Schengen country does not exempt an Indian traveller. Latvian visa and residence permit holders are exempt. The declaration does not replace a visa or other entry conditions.",
       "since": "2025-09-01",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.mfa.gov.lv/en/electronic-travel-declaration",
@@ -319,7 +304,7 @@
       "summary": "The Indian Embassy in Beirut advisory dated 1 March 2026 asks Indian nationals in Lebanon to avoid unnecessary travel, remain vigilant and observe locally advised safety and emergency procedures. The advisory remains displayed on the embassy homepage.",
       "since": "2026-03-01",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.indianembassybeirut.gov.in/",
@@ -335,7 +320,7 @@
       "summary": "In its advisory of 6 August 2024, MEA partially modified the earlier travel ban and advised Indian nationals to avoid non-essential travel to Libya. Indians in Libya are advised to exercise caution, avoid inter-province travel by road and remain in contact with the Indian Embassy in Tripoli. The current MEA advisory listing marks this advisory valid.",
       "since": "2024-08-06",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.mea.gov.in/advisories-details?58",
@@ -351,7 +336,7 @@
       "summary": "The Indian Embassy in Vilnius reports that some Indian nationals carrying self-printed and laminated Indian e-driving licence cards have been detained over doubts about authenticity. It advises using the original physical card issued by the Indian licensing authority, or, if that is unavailable, a printed licence duly apostilled by the Ministry of External Affairs before travelling. It warns against self-printed or replica plastic cards and asks travellers to keep their licence and any applicable International Driving Permit valid and follow Lithuanian driving rules. The advisory remained on the Embassy website when checked on 26 November 2026.",
       "since": "2026-11-26",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.eoivilnius.gov.in/advisory-on-driving-licence.php",
@@ -367,7 +352,7 @@
       "summary": "The Indian Embassy in Bamako issued an advisory on 25 April 2026 following security developments and reported attacks in Kati and other parts of Mali. It urges Indian nationals residing in Mali to remain highly vigilant, exercise utmost caution, stay indoors and strictly follow instructions issued by Malian authorities. Indians are asked to stay in touch with the Embassy through its website and official social media accounts.",
       "since": "2026-04-25",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.embassyofindiabamako.gov.in/section/public-advisories/advisory-to-indian-nationals-in-mali-dated-25-april-2026/",
@@ -379,11 +364,11 @@
       "country": "Malta",
       "type": "closure",
       "severity": "medium",
-      "title": "Hypogeum last tour at noon on 18 December; closed 18 to 24 January",
-      "summary": "Heritage Malta says the last tour of the Hal Saflieni Hypogeum on Friday 18 December 2026 is at noon. The site will be closed to the public from 18 to 24 January 2027. It recommends booking visits early because demand is high.",
+      "title": "Hal Saflieni Hypogeum closed 18 to 24 January",
+      "summary": "Heritage Malta says the Hal Saflieni Hypogeum will be closed to the public from 18 to 24 January 2027. It recommends booking visits early because demand is high.",
       "since": "2026-12-18",
       "until": "2027-01-24",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://heritagemalta.mt/explore/hal-saflieni-hypogeum/"
@@ -398,7 +383,7 @@
       "summary": "Foreign nationals who travelled from, transited through or were present in the Democratic Republic of the Congo, Uganda or South Sudan in the preceding 21 days are temporarily prohibited from entering Mauritius. Mauritian nationals and holders of valid work permits, residence permits, occupation permits, business visas or student visas may enter, subject to mandatory 21-day quarantine. All passengers must complete the All-in-One Travel Form and Health Declaration Form before boarding. The Ministry of Health and Wellness advisory is dated 11 June 2026 and remains published on the immigration website. No lifting notice was found.",
       "since": "2026-06-11",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://passport.govmu.org/passport/?p=1494",
@@ -414,7 +399,7 @@
       "summary": "The Embassy of India reports Indian citizens being kidnapped, held hostage, assaulted and subjected to ransom demands after using agents or traffickers promising entry into Mexico without proper documentation. It warns against these agents and calls for travel only through legal and official immigration channels. Rescue is not guaranteed.",
       "since": "2025-05-25",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.indiainmexico.gov.in/",
@@ -430,7 +415,7 @@
       "summary": "The Indian Embassy in Bucharest reports entry refusals at Chisinau airport for travellers continuing to Ukraine or other regional destinations, despite valid transit and destination visas. Moldovan authorities have tightened border checks, and passengers must satisfactorily justify their purpose of travel and onward journey. The Embassy advises Indian nationals to exercise utmost caution when planning these journeys.",
       "since": "2026-01-05",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.eoibucharest.gov.in/alert_detail/?alertid=118"
@@ -475,7 +460,7 @@
       "summary": "The Indian Embassy in Panama says the Government of Nicaragua allows Indian citizens only two visa application options from 14 February 2026: the electronic visa portal at tramitesconsulares.mint.gob.ni or sending the visa application form to solicitudes@mint.gob.ni. Indian ordinary passport holders require a visa before entry. The embassy hosts the Category C application form.",
       "since": "2026-02-14",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://indianembassypanama.gov.in/eoipa_pages/MzEz",
@@ -491,7 +476,7 @@
       "summary": "The High Commission of India in Abuja advises Indian nationals that the security situation in Northern Nigeria warrants caution and prudence when planning travel. Its May 2026 advisory asks people to avoid high-risk areas affected by terrorism and banditry, avoid unnecessary movement during unrest, carry valid identification, use main roads and follow employer and local-authority security instructions. The advisory remains listed on the High Commission website. This is a May 2026 advisory, listed by the High Commission on 21 September 2026, not a newly issued warning.",
       "since": "2026-09-21",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.hciabuja.gov.in/content/Security_Advisory_May_2026_1.pdf",
@@ -507,7 +492,7 @@
       "summary": "CDC issued a Level 2 travel health notice on 17 November 2026 after increased malaria cases were reported in areas previously considered no-risk. Antimalarial medication in addition to mosquito-bite prevention is now recommended for Merca Panama and Camino de Cruces National Park. Mosquito-bite prevention for malaria is now recommended in Panama City and while transiting the Panama Canal.",
       "since": "2026-11-17",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://wwwnc.cdc.gov/travel/notices/level2/malaria-panama"
@@ -522,7 +507,7 @@
       "summary": "From 28 November 2026, Australia charges an extra AUD 1,500 per liable applicant for specified visa applications made in Australia, including Student, Student Guardian, Temporary Graduate and certain partner and family visas. The charge is added to the existing visa application charge. It can also apply to a family member outside Australia whose application is combined with that of a primary applicant in Australia. Indian passport holders have no nationality-based exemption, but Student visa applicants enrolled in eligible ELICOS or non-award courses are exempt. Other exemptions depend on the visa and applicant. The Student visa page lists a standard base fee of AUD 2,500, so a non-exempt onshore applicant pays AUD 4,000 before any other applicable charges. This is not a general surcharge on visa applications made from India. Applications made before 28 November 2026 are not affected by this change.",
       "since": "2026-11-28",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/pdf",
@@ -539,7 +524,7 @@
       "summary": "The Indian Embassy says travellers older than 9 months arriving in India from Paraguay must hold a valid yellow fever vaccination certificate issued by an authorised centre. The certificate becomes valid 10 days after vaccination. Travellers without a valid certificate face quarantine for up to 6 days.",
       "since": "2026-10-18",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.eoiasuncion.gov.in/yellow-fever-advisory.php"
@@ -554,7 +539,7 @@
       "summary": "MEA confirms that its 30 September 2026 advisory remains valid. It strongly discourages Indians from seeking recruitment into Russian armed forces or giving up Indian citizenship to join them, and asks for due diligence before accepting offers through agents not registered with MEA. Its 26 July 2026 Black Sea advisory also remains valid: commercial vessels face missile and drone risks, and Indian nationals considering maritime employment should assess the route, security arrangements, insurance and emergency provisions. These are recruitment and maritime employment warnings, not a general Indian tourist entry ban.",
       "since": "2026-07-26",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.mea.gov.in/advisories-details?78",
@@ -567,11 +552,11 @@
       "country": "Saint Kitts and Nevis",
       "type": "entry",
       "severity": "high",
-      "title": "Entry barred after recent travel or transit in eight African countries",
-      "summary": "interCaribbean Airways states that restrictions effective 31 October 2026 bar non-nationals who visited or transited through Democratic Republic of the Congo, Uganda, South Sudan, Rwanda, Kenya, Burundi, Nigeria or Central African Republic within 21 days before their flight. Intermediate stops count even if passengers remain on the aircraft. The restrictions remain in effect until further notice. The government notice of 16 October listed six countries; the later airline notice adds Nigeria and Central African Republic. These restrictions can affect Indian passport holders with recent travel or connections through the listed countries.",
+      "title": "Ebola-related entry restrictions after recent travel or transit",
+      "summary": "The Saint Kitts and Nevis government bars non-nationals who visited or transited the Democratic Republic of the Congo, Uganda, South Sudan, Rwanda, Kenya or Burundi in the previous 21 days, even if they stayed on the aircraft. A later interCaribbean notice previously listed Nigeria and the Central African Republic as well, but its page was not readable on 1 January 2027 and those two additions were not independently reconfirmed.",
       "since": "2026-10-31",
       "until": "",
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.intercaribbean.com/weather-alerts/st-kitts-nevis-ebola-travel-advisory-2026.html",
@@ -587,7 +572,7 @@
       "summary": "Effective 18 June 2026, all travellers, including foreign visitors, must register and submit the Health Declaration and Travel Information Form through the Sierra Leone Health Travel Portal within 72 hours before travel. Travellers must keep the confirmation QR code or reference number and present it when requested. Inaccurate or misleading information may result in delays, denial of entry or departure clearance, or additional screening.",
       "since": "2026-06-18",
       "until": "",
-      "lastChecked": "2026-12-14",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://webadmin.npha.gov.sl/Files/Travel%20Advisory.pdf",
@@ -604,7 +589,7 @@
       "summary": "The Embassy of India in Abu Dhabi announced that the Indian Consular Application Centres at Musaffah and Al Reem in Abu Dhabi, Dubai Investment Park-I in Dubai and Al Majaz in Sharjah were discontinued from 22 October 2026 for administrative reasons. Its current service page confirms that services continue at 12 centres across the UAE, including Al Danah in Abu Dhabi and Bur Dubai at UW Mall. The specific arrangements reported for collecting passports previously held at the closed centres have not been independently confirmed from the service provider.",
       "since": "2026-10-22",
       "until": "",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.indembassyuae.gov.in/content/Press-release-for-21.10.2026.pdf",
@@ -617,11 +602,11 @@
       "country": "Somalia",
       "type": "other",
       "severity": "high",
-      "title": "Somalia eVisa data breach reported as ongoing",
-      "summary": "UK government travel advice reports an ongoing breach affecting Somalia's eVisa system. It says leaked data includes applicants' names, photos, dates and places of birth, email addresses, marital status and home addresses, and that further information submitted could be exposed. An eVisa is still required before travel. The breach start date is UNVERIFIED; the date below records when this alert was first checked here.",
+      "title": "UK travel advice warns of Somalia eVisa data breach",
+      "summary": "UK travel advice says Somalia's eVisa system has been subject to a data breach and warns applicants to consider the risks. An eVisa is still required. The source does not establish whether the incident is still ongoing.",
       "since": "2026-12-15",
       "until": "",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements"
@@ -636,25 +621,10 @@
       "summary": "The road operator reports winter closure until early May 2027. The exact reopening date is not stated. The date below records when this closure was checked here; the closure start date is UNVERIFIED.",
       "since": "2026-12-15",
       "until": "",
-      "lastChecked": "2026-12-27",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.grossglockner.at/en"
-      ]
-    },
-    {
-      "id": "australia-opera-house-tour-holiday-closures-2026",
-      "country": "Australia",
-      "type": "closure",
-      "severity": "medium",
-      "title": "Sydney Opera House tours unavailable on 25 and 31 December",
-      "summary": "The Sydney Opera House Tour operator says tours are not available on 25 December 2026 or 31 December 2026. These are two separate dates, not a continuous closure, and the notice concerns tours rather than all performances or venues. Other tour dates remain subject to availability.",
-      "since": "2026-12-25",
-      "until": "2026-12-31",
-      "lastChecked": "2026-12-30",
-      "sourceLevel": "official",
-      "sources": [
-        "https://www.sydneyoperahouse.com/tours/sydney-opera-house-tour"
       ]
     },
     {
@@ -681,7 +651,7 @@
       "summary": "MEA advises Indian nationals to avoid all travel to Syria until further notification. Indians already in Syria are asked to remain in contact with the Indian Embassy in Damascus. Those who can are advised to leave on the earliest available commercial flights; others should take utmost precautions and restrict movements to the minimum. The advisory was issued on 6 December 2024 and the current MEA advisory listing explicitly marks it valid.",
       "since": "2024-12-06",
       "until": "",
-      "lastChecked": "2026-12-17",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.mea.gov.in/advisories-details?47",
@@ -698,7 +668,7 @@
       "summary": "UK FCDO advice updated on 2 December 2026 says El Nino is expected to affect Pacific rainfall and weather patterns from late 2026 through April 2027. Effects vary by location and may include heavy rainfall, flooding, disrupted travel and access to essential services, and increased tropical cyclone activity. The normal cyclone season is November to May, but cyclones can occur at any time.",
       "since": "2026-12-02",
       "until": "",
-      "lastChecked": "2026-12-20",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.gov.uk/foreign-travel-advice/tuvalu/safety-and-security",
@@ -714,7 +684,7 @@
       "summary": "Uganda announced a temporary closure of its border with the Democratic Republic of the Congo on 27 May 2026 because of the Ebola outbreak in the DRC. Uganda’s government notice says all non-essential cross-border travel was suspended, with exceptions for authorised Ebola response, humanitarian work, food and cargo transport, and essential security under health screening. Current UK travel guidance still lists the closure; no reopening date was confirmed.",
       "since": "2026-05-27",
       "until": "",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://govinfohub.go.ug/index.php/2026/05/28/uganda-tightens-cross-border-controls-amid-rising-ebola-risk-from-drc/",
@@ -730,7 +700,7 @@
       "summary": "India’s Ministry of External Affairs advises Indian nationals considering work aboard commercial vessels operating in or transiting the conflict-affected Black Sea region to assess the security risks before accepting. It asks workers to check the route, ports, security measures, insurance and emergency arrangements. The ministry lists the advisory as still valid under Ukraine. It is not a general tourist entry ban.",
       "since": "2026-07-26",
       "until": "",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.mea.gov.in/advisories-details?77",
@@ -746,7 +716,7 @@
       "summary": "On 27 October 2026, the Indian Embassy in Abu Dhabi and the Consulate General in Dubai advised Indian visitors and tourists to arrange adequate medical insurance before travelling, including cashless medical care and medical repatriation to India in an emergency. The advisory is not a new entry requirement.",
       "since": "2026-10-27",
       "until": "",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.cgidubai.gov.in/section/public-advisories/advisory-medical-insurance-27-10-2026/",
@@ -762,7 +732,7 @@
       "summary": "Qantas lists its nonstop Bengaluru to Sydney service as suspended in both directions from 28 March through 30 October 2027. Its seasonal nonstop service between Delhi and Melbourne operates until 27 March 2027. These are the only two India routes listed on the Qantas route page. That page does not give a restart date for Delhi to Melbourne.",
       "since": "2027-03-28",
       "until": "2027-10-30",
-      "lastChecked": "2026-12-21",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.qantas.com/en-in/where-we-fly/international-flight-routes"
@@ -777,7 +747,7 @@
       "summary": "Holders of an ordinary Indian passport with an electronic chip and a valid US, Canadian, UK or Schengen visa can enter without a Uruguayan consular visa for temporary tourism, business, congresses, conventions or seminars. First entry must be through Carrasco or Laguna del Sauce airport, or Montevideo or Colonia port. Verified on 22 December 2026; the official table does not state when the exception took effect.",
       "since": "2026-12-22",
       "until": "",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/regimen-visas-admision"
@@ -792,7 +762,7 @@
       "summary": "The Indian Embassy in Tashkent reiterated on 22 October 2026 that Indian visitors using the conditional visa exemption must hold the qualifying visa in their latest valid passport. Uzbek authorities do not accept qualifying visas in old or expired passports for this exemption. The 30-day scheme still requires a valid multiple-entry business or tourist visa from a listed country and a confirmed return or onward air ticket.",
       "since": "2026-10-22",
       "until": "",
-      "lastChecked": "2026-12-22",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://eoitashkent.gov.in/wp-content/uploads/2026/10/advisory-dt-oct-22-2026.pdf",
@@ -809,7 +779,7 @@
       "summary": "India withdrew its 2017 Yemen travel restrictions on 10 July 2026. The Ministry of External Affairs still advises Indian nationals against non-essential travel. If travel is unavoidable, it says to assess local security and avoid active conflict zones. It strongly advises Indians who are in Yemen or need to travel there to register with the Indian Embassy in Riyadh.",
       "since": "2026-07-11",
       "until": "",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.mea.gov.in/advisories-details?74=",
@@ -825,7 +795,7 @@
       "summary": "The S-Bahn section between Wien Praterstern and Wien Hauptbahnhof is closed until the end of October 2027. Trains do not stop at Rennweg or Wien Mitte on that section. A City Airport Train replacement bus serves Wien Mitte; ÖBB Railjet and Intercity services still run between Vienna Airport and Wien Hauptbahnhof.",
       "since": "2026-09-07",
       "until": "2027-10-31",
-      "lastChecked": "2026-12-27",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.wien.info/en/travel-info/arrival-departure/airport-to-center/important-information-for-airport-travellers-2026-2027-1118558"
@@ -840,7 +810,7 @@
       "summary": "The Bahamas says foreign nationals who have been in the Democratic Republic of the Congo, Uganda or South Sudan within 30 days of arrival may face enhanced health screening and possible quarantine or isolation. This is based on recent travel, not passport nationality.",
       "since": "2026-05-26",
       "until": "",
-      "lastChecked": "2026-12-27",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://mofa.gov.bs/ebola-bundibugyo-virus-disease-in-the-democratic-republic-of-the-congo-surrounding-countries/",
@@ -856,7 +826,7 @@
       "summary": "From 25 December 2026, a single-entry Saudi tourist visa is valid for three months and allows a stay of 90 days. A multiple-entry visa is valid for one year and allows 90 days total. The revised rules cover holders of valid US, UK or Schengen visit visas and qualifying US, UK, EU or Schengen residence permits. The new text does not state a prior-use requirement for those visit visas. It also covers Gulf Cooperation Council residents whose permits are valid for at least three months, and no longer lists a profession requirement. The regulation does not add Indian passport holders as a group to the direct eVisa list. A tourist visa alone does not authorise Hajj. Hajj requires a Hajj visa or a Hajj permit under the competent authority’s rules. Tourists may not perform Umrah during the Hajj season set by the Ministry of Hajj and Umrah. Separate conditions apply to the routes for credit card holders, event ticket holders and tourism packages; those conditions and how the revised rules are applied at check-in or on arrival have not been verified.",
       "since": "2026-12-25",
       "until": "",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4002689",
@@ -887,7 +857,7 @@
       "summary": "The UK Foreign, Commonwealth and Development Office says an ongoing public transport strike may disrupt travel between Bolivian cities. Taxis are still operating. Some bus tickets marked condicionado do not guarantee arrival at the destination. The advisory says to allow extra time and not attempt to cross roadblocks. This is general travel disruption, not a restriction on Indian passport holders.",
       "since": "2026-12-02",
       "until": "",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.gov.uk/foreign-travel-advice/bolivia"
@@ -902,7 +872,7 @@
       "summary": "On 28 December 2026, India’s Ministry of External Affairs advised Indian nationals in Bangladesh to exercise utmost caution, limit movement, and avoid protests, crowds and non-essential travel, particularly around campuses. It advised Indian students to stay in their hostels or on campus if security worsens. The ministry also asks Indian nationals to keep travel documents up to date, monitor reliable local news and official advisories, and follow local authorities’ instructions. The official advisory lists 24-hour emergency helplines for the Indian missions in Dhaka, Chittagong, Khulna, Rajshahi and Sylhet.",
       "since": "2026-12-28",
       "until": "",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.mea.gov.in/advisories-details?80="
@@ -933,7 +903,7 @@
       "summary": "On 28 December 2026, the Indian Embassy in Havana advised Indian nationals in Cuba to exercise utmost caution, limit movement and avoid non-essential travel and crowded places following air strikes. The embassy asks them to keep travel documents ready and up to date, monitor reliable news and official advisories, and follow instructions from local authorities. The notice gives no end date and does not announce a change to entry rules. The embassy lists +53 5213 1818 as its emergency helpline.",
       "since": "2026-12-28",
       "until": "",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://eoihavana.gov.in/public-advisories.php"
@@ -948,7 +918,7 @@
       "summary": "The Indian Embassy in Budapest said some Indian nationals were detained after agents took money for promised Schengen visas, jobs or entry and encouraged them to cross from Bosnia and Herzegovina without proper documents. Permission to enter Bosnia and Herzegovina does not grant Schengen entry or work rights. The embassy asks those already in Bosnia and Herzegovina on such a promise not to attempt a crossing and to contact its consular team for help returning to India.",
       "since": "2026-12-10",
       "until": "",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.eoibudapest.gov.in/section/news/advisory-travel-fraud-and-illegal-entry-into-the-schengen-area-via-bosnia-and-herzegovina/",
@@ -964,7 +934,7 @@
       "summary": "American Airlines says its change-fee waiver covers eligible travel to, from or through Camaguey, Havana, Holguin, Santa Clara, Santiago de Cuba and Varadero scheduled from 28 December 2026 through 1 January 2027. Tickets must have been bought by 27 December. Book the change by 1 January and travel by 15 January 2027 without changing your origin or destination. Rebook in the same cabin or pay the fare difference. The notice gives waiver terms, not a list of cancelled flights.",
       "since": "2026-12-29",
       "until": "2027-01-01",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://www.aa.com/web/i18n/travel-info/travel-alerts.html"
@@ -976,13 +946,13 @@
       "type": "flights",
       "severity": "medium",
       "title": "FAA restricts certain flights over part of eastern Cuba",
-      "summary": "The US Federal Aviation Administration issued a ban at all altitudes over a defined area of eastern Cuba for US airlines and other operators covered by its notice. The order took effect at 18:43 UTC on 29 December 2026 and is scheduled to expire at 19:00 UTC on 30 December (12:30 am IST on 31 December). It is not a blanket airspace closure or a change to Cuba entry rules. The order does not list which passenger flights are cancelled.",
+      "summary": "FAA notice A0064/26 prohibits covered US operators from flying at any altitude over a defined area of eastern Cuba. It took effect at 16:03 UTC on 30 December 2026 and is scheduled to expire at 19:00 UTC on 1 January 2027 (12:30 am IST on 2 January). This is not a nationwide closure or a change to entry rules.",
       "since": "2026-12-29",
-      "until": "2026-12-30",
-      "lastChecked": "2026-12-30",
+      "until": "2027-01-01",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
-        "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf",
+        "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0064_26_CUBA.pdf",
         "https://www.faa.gov/air_traffic/publications/us_restrictions/#cuba"
       ]
     },
@@ -995,7 +965,7 @@
       "summary": "The CDC reports a yellow fever outbreak in the Nando Region of Burkina Faso and advises enhanced precautions. Travellers to the affected region should get vaccinated at least 10 days before travel and take steps to prevent mosquito bites. Burkina Faso already requires proof of yellow fever vaccination for all arriving travellers aged 9 months or older.",
       "since": "2026-11-09",
       "until": "",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "sourceLevel": "official",
       "sources": [
         "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana",
@@ -1046,6 +1016,36 @@
       "sources": [
         "https://www.canada.ca/en/public-health/services/diseases/ebola/border-measures.html",
         "https://www.canada.ca/en/immigration-refugees-citizenship/services/special-measures/ebola-2026.html"
+      ]
+    },
+    {
+      "id": "china-mea-kailash-private-tour-travel-documents",
+      "country": "China",
+      "type": "advisory",
+      "severity": "medium",
+      "title": "MEA warns Kailash Manasarovar pilgrims to obtain permits before leaving India",
+      "summary": "India’s MEA says some pilgrims on privately organised tours were stranded in Nepal without the entry permits and visas needed for China. It advises pilgrims to obtain all documents for the complete journey before leaving India and to check that the operator is registered and authorised.",
+      "since": "2026-06-28",
+      "until": "",
+      "lastChecked": "2027-01-01",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.mea.gov.in/advisories-details?73="
+      ]
+    },
+    {
+      "id": "costa-rica-cdc-hepatitis-a-san-jose-2026",
+      "country": "Costa Rica",
+      "type": "advisory",
+      "severity": "medium",
+      "title": "CDC reports a hepatitis A outbreak in Costa Rica",
+      "summary": "CDC reports a hepatitis A outbreak in Costa Rica, with most cases in San José province.",
+      "since": "2026-09-18",
+      "until": "",
+      "lastChecked": "2027-01-01",
+      "sourceLevel": "official",
+      "sources": [
+        "https://wwwnc.cdc.gov/travel/notices/level1/hepatitis-a-costa-rica"
       ]
     }
   ]

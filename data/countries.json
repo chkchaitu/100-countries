@@ -2923,7 +2923,7 @@
    {
     "name": "Butrint",
     "note": "The operator lists entry hours of 08:30 to 18:00 from April to October and 09:00 to 15:00 from November to March. Park closing times are 20:00 and 17:30, respectively.",
-    "fee": "Individual admission: 1,000 lek through 31 December 2026; 1,200 lek from 1 January 2027. Group admission: 800 lek per person through 31 December 2026; 1,000 lek per person from 1 January 2027."
+    "fee": "Individual admission: 1,200 lek. Group admission: 1,000 lek per person."
    }
   ],
   "bestMonths": [
@@ -2945,7 +2945,7 @@
    },
    {
     "name": "Koman Lake ferry",
-    "note": "Detour from Shkoder",
+    "note": "The operator lists a Koman to Fierzë ferry with advance booking. Check the operator for your travel date.",
     "priceInr": null
    },
    {
@@ -2972,9 +2972,10 @@
    "https://butrint.al/merr-bileten-tende/",
    "https://butrint.al/informacion-per-vizitoret/",
    "https://dajtiekspres.com/rates-and-opening-hours/",
-   "https://www.bankofalbania.org/Markets/Official_exchange_rate/"
+   "https://www.bankofalbania.org/Markets/Official_exchange_rate/",
+   "https://komanilakeferry.com/en/"
   ],
-  "lastChecked": "2026-12-25",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "iso": "al",
   "currency": {
@@ -2983,7 +2984,7 @@
    "symbol": "L"
   },
   "unverified": [
-   "Bunk'Art and Skanderbeg Square fees and opening status, Dajti ticket prices, Koman Lake ferry and Osum Canyon rafting, and current cross-border bus schedules and fares were not verified.",
+   "Bunk'Art and Skanderbeg Square fees and opening status, Dajti ticket prices, seasonal ferry schedules, Osum Canyon rafting, and current cross-border bus schedules and fares were not verified.",
    "Seasonal budget recommendations and INR estimates remain planning figures, not verified prices.",
    "The Bank of Albania confirms the currency is the lek; the code and symbol were not independently reconfirmed."
   ]
@@ -6886,7 +6887,7 @@
    {
     "name": "Torres del Paine",
     "note": "",
-    "fee": "park fee about ₹3,000 to ₹4,000"
+    "fee": "2027 prices UNVERIFIED. CONAF lists a day pass or a pass covering 2 to 10 consecutive days. Check Pases Parques for current prices."
    },
    {
     "name": "Plaza de Armas Santiago",
@@ -6940,10 +6941,11 @@
   ],
   "neighbours": [],
   "sources": [
-   "https://en.wikipedia.org/wiki/Chile"
+   "https://en.wikipedia.org/wiki/Chile",
+   "https://www.conaf.cl/el-1-de-mayo-entra-en-vigencia-nuevo-sistema-tarifario-para-el-parque-nacional-torres-del-paine/"
   ],
   "lastChecked": "2026-10-16",
-  "confidence": "plan",
+  "confidence": "partial",
   "iso": "cl",
   "currency": {
    "name": "Chilean peso",
