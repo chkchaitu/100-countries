@@ -4277,35 +4277,39 @@
  {
   "country": "China",
   "airside": {
-   "visaNeeded": "unverified",
-   "rule": "UNVERIFIED. The official 240-hour transit rule does not apply to Indians: India is not among the 55 eligible countries listed by the Chinese consulate and visa centre pages. Whether airside transit without a visa is allowed for Indians was not confirmed.",
-   "maxHours": "UNVERIFIED",
-   "conditions": []
+   "visaNeeded": "depends",
+   "rule": "Indian passport holders may transit without a visa for up to 24 hours at open ports if they have valid travel documents and a confirmed onward ticket to a third country or region and stay within the designated restricted area.",
+   "maxHours": "24",
+   "conditions": [
+    "Confirmed onward ticket to a third country or region",
+    "Valid international travel documents",
+    "Stay within the designated restricted port area"
+   ]
   },
   "landside": {
-   "visaNeeded": "yes",
-   "rule": "A Chinese visa is needed to leave the airport. The 240-hour visa-free transit policy covers 55 named countries (including Qatar, UAE, US, Canada, Germany, Singapore, Korea and Japan) and India is not among them (consulate and visa centre pages). A 30-day unilateral visa-free list also excludes India (secondary source).",
-   "maxHours": "0",
-   "scheme": "240-hour visa-free transit: Indian citizens NOT eligible"
+   "visaNeeded": "depends",
+   "rule": "To leave the restricted port area during a qualifying 24-hour transit, first obtain a temporary entry permit from port immigration. If the permit is not granted, the airside exemption does not allow you to enter China. India is not on the separate 240-hour eligibility list.",
+   "maxHours": "24 on the qualifying transit",
+   "scheme": "24-hour transit with temporary entry permit"
   },
   "easedBy": [],
   "landTransit": "Not applicable",
-  "howToGet": "Apply for a Chinese visa (L or M) through the Chinese visa application centre in India (not verified).",
-  "fee": "UNVERIFIED",
+  "howToGet": "Ask the immigration inspection authority at the transit port for a temporary entry permit if you need to leave the restricted area.",
+  "fee": "No visa for qualifying airside transit. Temporary entry permit fee UNVERIFIED.",
   "warnings": [
-   "Do not assume the 240-hour transit policy applies to an Indian passport.",
-   "Even airside, confirm with the airline whether a transit visa is needed."
+   "The 240-hour scheme does not include Indian passport holders.",
+   "If you need to collect and recheck baggage or otherwise cross immigration, the airside exemption alone is not enough."
   ],
   "sources": [
    "https://chicago.china-consulate.gov.cn/eng/lsfw/qzsq/202605/t20260506_11904889.htm",
-   "https://www.visaforchina.cn/YYC3_EN/qianzhengyewu/jichuzhishi/changjianwenti/362332771198308352.html"
+   "https://www.visaforchina.cn/YYC3_EN/qianzhengyewu/jichuzhishi/changjianwenti/362332771198308352.html",
+   "https://en.nia.gov.cn/n147418/n147463/c183412/content.html",
+   "https://mumbai.china-consulate.gov.cn/eng/lsyw/visa/"
   ],
-  "lastChecked": "2026-10-16",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
-   "airside transit rule for Indians",
-   "fee",
-   "visa application centre link"
+   "Airport-specific connection arrangements and temporary entry permit fee"
   ]
  },
  {

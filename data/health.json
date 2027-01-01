@@ -1123,7 +1123,7 @@
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/albania",
    "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf?sfvrsn=bf42ac59_4&download=true"
   ],
-  "lastChecked": "2026-12-25",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
    "Whether airport transit through a yellow fever risk country triggers the certificate requirement. The CDC and WHO Albania entries do not specify an airport-transit threshold.",
@@ -2100,7 +2100,7 @@
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/botswana",
    "https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements"
   ],
-  "lastChecked": "2026-12-30",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH country list and the destination health ministry page were not opened; all facts are from the CDC Travelers' Health page (CDC Yellow Book data updated April 23, 2025)"
@@ -2546,12 +2546,15 @@
   ],
   "malaria": "some areas",
   "otherHealth": [
-   "CDC travel health notice: chikungunya outbreak in Costa Rica"
+   "CDC reports an ongoing chikungunya outbreak in northwest Costa Rica.",
+   "CDC reports a hepatitis A outbreak, with most cases in San José province."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica",
+   "https://wwwnc.cdc.gov/travel/notices/level1/hepatitis-a-costa-rica",
+   "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-costa-rica"
   ],
-  "lastChecked": "2026-11-11",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
    "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
@@ -2614,12 +2617,13 @@
   "malaria": "some areas",
   "otherHealth": [
    "CDC: elevated chikungunya risk, dengue, Zika, leishmaniasis",
-   "CDC travel notice (16 Oct 2026): increased number of yellow fever cases reported in Colombia"
+   "CDC reports increased yellow fever cases, mostly in Tolima, and recommends vaccination for travellers visiting newly affected areas shown on its notice map."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/colombia"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/colombia",
+   "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-colombia"
   ],
-  "lastChecked": "2026-11-11",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
    "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
@@ -2769,7 +2773,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/chile"
   ],
-  "lastChecked": "2026-11-10",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
    "Only CDC Travelers' Health opened (updated April 2025 to Feb 2026 for YF entry data); WHO ITH and destination health ministry not checked",
@@ -3439,7 +3443,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/china"
   ],
-  "lastChecked": "2026-11-10",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
    "WHO ITH and Chinese health authority pages not opened; CDC page used",
@@ -5210,13 +5214,14 @@
   ],
   "malaria": "widespread",
   "otherHealth": [
-   "CDC: poliovirus identified in Chad in the past year; adults with a childhood series may get one IPV booster, others should complete a series before travel. Entry polio certificate requirement not verified",
-   "Active cholera in Guera, Lac, Hadjer Lamis, N'Djamena, Ouaddai and Sila"
+   "CDC Global Polio notice updated 9 December 2026 includes Chad. A polio certificate requirement for entry was not verified.",
+   "Active cholera in Guera, Lac, Hadjer Lamis, N'Djamena, Ouaddai and Sila",
+   "CDC lists an Africa diphtheria outbreak notice updated 8 December 2026. Keep your routine diphtheria vaccination up to date."
   ],
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/chad"
   ],
-  "lastChecked": "2026-11-10",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
    "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",
@@ -5234,7 +5239,7 @@
    {
     "vaccine": "Yellow fever",
     "when": "All arriving travellers aged 9 months or older, including from India",
-    "note": "Carry the international certificate (yellow card); valid 10 years or lifetime from 10 days after vaccination"
+    "note": "Carry the international certificate. It is valid for life under the WHO International Health Regulations, starting 10 days after initial vaccination."
    }
   ],
   "recommendedVaccines": [
@@ -5247,12 +5252,13 @@
   ],
   "malaria": "widespread",
   "otherHealth": [
-   "Active cholera in several departments including Likouala and Plateaux (last case in past 3 months), Congo-Oubangui, Gamboma, Impfondo, Nkeni-Alima (3 to 6 months); Brazzaville last case 9 to 12 months ago (CDC)"
+   "CDC lists active cholera transmission in Brazzaville, Congo-Oubangui, Likouala, Nkeni-Alima, Plateaux and Sangha, with last cases reported 3 to 6 months ago."
   ],
   "sources": [
-   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/congo"
+   "https://wwwnc.cdc.gov/travel/destinations/traveler/none/congo",
+   "https://www.who.int/publications/m/item/lifetime-validity-of-one-dose-of-yellow-fever-vaccine"
   ],
-  "lastChecked": "2026-11-11",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
    "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",
@@ -5416,7 +5422,7 @@
   "sources": [
    "https://wwwnc.cdc.gov/travel/destinations/traveler/none/comoros"
   ],
-  "lastChecked": "2026-11-11",
+  "lastChecked": "2027-01-01",
   "confidence": "partial",
   "unverified": [
    "WHO International Travel and Health country list not opened; rules taken from CDC Travelers' Health page (updated April 23, 2025) only",
