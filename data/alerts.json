@@ -946,14 +946,29 @@
       "type": "flights",
       "severity": "medium",
       "title": "FAA restricts certain flights over part of eastern Cuba",
-      "summary": "FAA notice A0064/26 prohibits covered US operators from flying at any altitude over a defined area of eastern Cuba. It took effect at 16:03 UTC on 30 December 2026 and is scheduled to expire at 19:00 UTC on 1 January 2027 (12:30 am IST on 2 January). This is not a nationwide closure or a change to entry rules.",
+      "summary": "FAA notice A0001/27 extends a restriction on covered US operators flying at any altitude over a defined area of eastern Cuba. The replacement notice took effect at 15:53 UTC on 1 January 2027 and is scheduled to expire at 19:00 UTC on 3 January (12:30 am IST on 4 January). This is not a nationwide closure or a change to entry rules.",
       "since": "2026-12-29",
-      "until": "2027-01-01",
-      "lastChecked": "2027-01-01",
+      "until": "2027-01-03",
+      "lastChecked": "2027-01-02",
       "sourceLevel": "official",
       "sources": [
-        "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0064_26_CUBA.pdf",
+        "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0001_27_CUBA.pdf",
         "https://www.faa.gov/air_traffic/publications/us_restrictions/#cuba"
+      ]
+    },
+    {
+      "id": "cuba-southwest-havana-flight-cancellations-dec-2026",
+      "country": "Cuba",
+      "type": "flights",
+      "severity": "medium",
+      "title": "Southwest cancels Havana flights through 4 January",
+      "summary": "Southwest Airlines says all its flights to and from Havana are cancelled from 28 December 2026 through 4 January 2027 because of airport restrictions. The airline says it will provide another update on 4 January and directs affected passengers to its website or app for rebooking options. It has not confirmed a restart date.",
+      "since": "2026-12-28",
+      "until": "2027-01-04",
+      "lastChecked": "2027-01-02",
+      "sourceLevel": "official",
+      "sources": [
+        "https://www.southwest.com/travel-advisory/"
       ]
     },
     {
